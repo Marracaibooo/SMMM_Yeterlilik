@@ -1,0 +1,1 @@
+# SMMM_Yeterlilik
