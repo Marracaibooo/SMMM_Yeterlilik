@@ -104,7 +104,7 @@ Yanlış cevaplanan soruda “Anlamadım”a dokunulunca açılan sade anlatıml
 ### 6.3 İlk iOS derlemesi
 1. `codemagic.yaml` dosyasında `APP_STORE_APPLE_ID: 0000000000` satırına 6.1/3'te not ettiğin numarayı yaz → GitHub Desktop'ta commit + push.
 2. Codemagic → **Start new build** → workflow: **iOS – TestFlight / App Store** → ~15 dakika.
-3. Derleme App Store Connect'e yüklenir. İşlenmesi 10–30 dakika sürer; sonra iPhone'unda **TestFlight** uygulamasıyla deneyebilirsin (hesap sahibi olarak iç test kullanıcısısın).
+3. Derleme App Store Connect'e yüklenir. İşlenmesi 10–30 dakika sürer; workflow derlemeyi TestFlight beta incelemesine de gönderir. İnceleme onaylandıktan sonra TestFlight'ta **Dış Testler** grubuna derlemeyi ekle ve grubun **Public Link** ayarını aç; testerlar bu bağlantıdan katılabilir. İlk onay Apple incelemesi gerektirebilir. Kendi cihazında TestFlight uygulamasıyla deneyebilirsin (hesap sahibi olarak iç test kullanıcısısın).
 
 ### 6.4 İncelemeye gönder
 App Store Connect → uygulama → **1.0.0 sürümü**:

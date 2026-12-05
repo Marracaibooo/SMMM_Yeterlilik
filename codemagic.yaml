@@ -40,7 +40,7 @@ workflows:
     publishing:
       app_store_connect:
         auth: integration
-        submit_to_testflight: false # derleme yüklenir; TestFlight iç test ve App Store gönderimi için yeterli
+        submit_to_testflight: true # derlemeyi dış tester incelemesi için TestFlight'a gönder
         submit_to_app_store: false
 
   # Android'i GitHub Actions ile derlemek önerilir (.github/workflows/android.yml).
