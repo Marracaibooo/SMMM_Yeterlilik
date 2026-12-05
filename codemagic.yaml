@@ -13,7 +13,7 @@ workflows:
         distribution_type: app_store
         bundle_identifier: com.smmmyeterlilik.sorubankasi
       vars:
-        APP_STORE_APPLE_ID: 0000000000 # App Store Connect > Uygulama > Uygulama Bilgileri > Apple Kimliği (sayı)
+        APP_STORE_APPLE_ID: "6843271930" # App Store Connect > Uygulama > Uygulama Bilgileri > Apple Kimliği (sayı)
         XCODE_PROJECT: ios/App/App.xcodeproj
         XCODE_SCHEME: App
       node: 22
@@ -35,7 +35,10 @@ workflows:
               exit 1
               ;;
           esac
-          LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" --all-versions --silent)
+          if ! LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" --all-versions); then
+            echo "App Store Connect'ten son derleme numarası alınamadı: $LATEST" >&2
+            exit 1
+          fi
           case "$LATEST" in
             ''|*[!0-9]*)
               echo "App Store Connect'ten geçerli son derleme numarası alınamadı: $LATEST" >&2
