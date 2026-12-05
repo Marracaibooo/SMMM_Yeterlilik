@@ -29,9 +29,20 @@ workflows:
         script: xcode-project use-profiles --project "$XCODE_PROJECT"
       - name: Derleme numarasını artır
         script: |
-          LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" 2>/dev/null | tail -n 1)
-          case "$LATEST" in ''|*[!0-9]*) LATEST=0 ;; esac
-          cd ios/App && agvtool new-version -all $((LATEST + 1))
+          case "$APP_STORE_APPLE_ID" in
+            ''|*[!0-9]*|0000000000)
+              echo "APP_STORE_APPLE_ID geçerli değil; App Store Connect uygulama kimliğini codemagic.yaml dosyasına yazın." >&2
+              exit 1
+              ;;
+          esac
+          LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" --all-versions --silent)
+          case "$LATEST" in
+            ''|*[!0-9]*)
+              echo "App Store Connect'ten geçerli son derleme numarası alınamadı: $LATEST" >&2
+              exit 1
+              ;;
+          esac
+          cd ios/App && agvtool new-version -all "$((LATEST + 1))"
       - name: IPA oluştur
         script: xcode-project build-ipa --project "$XCODE_PROJECT" --scheme "$XCODE_SCHEME"
     artifacts:
