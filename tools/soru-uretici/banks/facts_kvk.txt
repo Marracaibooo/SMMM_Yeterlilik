@@ -1,0 +1,163 @@
+@ KVK | Mükellefiyet | Kurumlar vergisi mükellefiyetine
+? Merkezi yurt dışında olan bir yabancı şirketin Türkiye'deki şubesi kurumlar vergisi açısından nasıl değerlendirilir?
+= Dar mükelleftir; yalnızca Türkiye'de elde ettiği kazanç vergilendirilir
+~ Tam mükelleftir; dünya kazancı vergilendirilir | Kurumlar vergisinden muaftır | Gelir vergisi mükellefidir | Yalnızca KDV mükellefidir
+! KVK 3 (2026/2 testinde soruldu).
+
+? Aşağıdakilerden hangisi kurumlar vergisi mükellefi değildir?
+= Kollektif şirket
+~ Limited şirket | Kooperatif | İş ortaklığı | Derneğe ait iktisadi işletme
+! Kollektif şirket şahıs şirketidir; ortakları gelir vergisi mükellefidir (2026/1 testinde soruldu).
+
+@ KVK | İştirak kazancı istisnası | İştirak kazançları istisnasına
+? Yurt dışı iştirak kazancı istisnasında iştirak payının kesintisiz elde tutulması gereken asgari süre nedir?
+= 1 yıl
+~ 6 ay | 2 yıl | 3 yıl | 5 yıl
+! KVK 5/1-b.
+
+? Yurt dışı iştirak kazancı istisnasında yurt dışı iştirakin ödenmiş sermayesine asgari katılım oranı yüzde kaçtır?
+= %10
+~ %1 | %5 | %15 | %25
+! KVK 5/1-b.
+
+? Esas faaliyet konusu finansman veya sigorta olmayan bir yurt dışı iştirakten alınan kâr payının istisna olması için iştirak kazancının taşıması gereken asgari vergi yükü yüzde kaçtır?
+= %15
+~ %5 | %10 | %20 | %25
+! KVK 5/1-b.
+
+@ KVK | Taşınmaz ve iştirak hissesi satış kazancı | KVK 5/1-e istisnasına
+? İştirak hissesi satış kazancı istisnasından yararlanmak için hisselerin aktifte bulunması gereken asgari süre nedir?
+= 2 tam yıl (730 gün)
+~ 6 ay | 1 yıl | 3 yıl | 5 yıl
+! KVK 5/1-e.
+
+? 15.07.2023 tarihinden önce edinilen taşınmazların satış kazancında istisna oranı yüzde kaçtır?
+= %25
+~ %10 | %50 | %75 | %100
+! 7456 sayılı Kanun sonrası oran.
+
+? KVK 5/1-e kapsamında istisna edilen satış kazancı pasifte özel bir fon hesabında ne kadar süre tutulmalıdır?
+= Satışın yapıldığı yılı izleyen 5. yılın sonuna kadar
+~ Satış yılı sonuna kadar | Satışı izleyen 2. yıl sonuna kadar | Satışı izleyen 3. yıl sonuna kadar | Süresiz
+! KVK 5/1-e.
+
+? KVK 5/1-e istisnasında satış bedelinin tahsil edilmesi gereken son tarih nedir?
+= Satışın yapıldığı yılı izleyen ikinci takvim yılının sonu
+~ Satış tarihinden itibaren 1 ay | Satış yılı sonu | Satışı izleyen yılın Nisan ayı sonu | Satışı izleyen beşinci yılın sonu
+! KVK 5/1-e.
+
+@ KVK | Diğer istisnalar | Diğer kurumlar vergisi istisnalarına
+? Anonim şirketlerin kuruluş veya sermaye artırımında hisse senetlerini itibari değerinden fazla bedelle elden çıkarmasından doğan kazancın ne kadarı istisnadır?
+= Tamamı
+~ %25'i | %50'si | %75'i | İstisna değildir
+! KVK 5/1-ç: emisyon primi.
+
+? Yurt dışında yapılan inşaat, onarım ve montaj kazancı istisnasında aranan şart hangisidir?
+= Kazancın Türkiye'de genel sonuç hesaplarına intikal ettirilmesi
+~ Kazancın Türkiye'ye transfer edilmesi | En az %15 vergi yükü taşıması | İşin en az 2 yıl sürmesi | Kazancın yarısının sermayeye eklenmesi
+! KVK 5/1-h.
+
+@ KVK | Kanunen kabul edilmeyen giderler | Kanunen kabul edilmeyen giderlere
+? Finansman gider kısıtlamasında yatırım maliyetine eklenen finansman giderleri nasıl değerlendirilir?
+= Kısıtlamaya konu edilmez
+~ Tamamı KKEG'dir | %10'u KKEG'dir | %30'u KKEG'dir | Yarısı KKEG'dir
+! 2025/3 klasik sınavında yatırım maliyetine eklenen kısım hesaptan çıkarılmıştır.
+
+? Finansman gider kısıtlaması hangi kısma isabet eden finansman giderlerine uygulanır?
+= Yabancı kaynakların öz kaynakları aşan kısmına
+~ Yabancı kaynakların tamamına | Öz kaynakların tamamına | Yalnızca ortaklardan alınan borçlara | Yalnızca yabancı para borçlara
+! KVK 11/1-i ve 3490 sayılı Cumhurbaşkanı Kararı.
+
+? Otomobil kiralama işi yapmayan bir kurumun binek otomobillerine ait motorlu taşıtlar vergisinin ne kadarı kanunen kabul edilmeyen giderdir?
+= Tamamı
+~ %30'u | %50'si | %70'i | Hiçbiri
+! GVK 41/1-11; KVK 11/1-b.
+
+@ KVK | Zarar mahsubu ve asgari kurumlar vergisi | Zarar mahsubu ve asgari kurumlar vergisine
+? Mali zararların sonraki yıllarda indirilebilmesi için hangi şart aranır?
+= Zararın her yılın beyannamesinde gösterilmiş olması
+~ Zararın 1 yıl içinde mahsup edilmesi | Vergi dairesinin onay vermesi | Zararın YMM raporuyla tespit edilmesi | Şirketin sermayesini artırması
+! KVK 9.
+
+? Asgari kurumlar vergisi hangi tutar üzerinden hesaplanır?
+= İndirim ve istisnalar düşülmeden önceki kurum kazancı üzerinden (kanunda sayılanlar hariç)
+~ İndirim ve istisnalar düşüldükten sonraki matrah üzerinden | Yalnızca ticari bilanço kârı üzerinden | Hasılat üzerinden | Dağıtılan kâr payları üzerinden
+! KVK 32/C; oran %10.
+
+? Kanunen kabul edilmeyen giderler asgari kurumlar vergisi matrahına dahil midir?
+= Evet, kurum kazancının parçası olarak dahildir
+~ Hayır, düşülür | Yalnızca vergi cezaları dahildir | Yalnızca yarısı dahildir | Yalnızca geçici vergi dönemlerinde dahildir
+! 2026/2 testinde asgari vergi kâr + KKEG üzerinden hesaplanmıştır.
+
+? Yurt içi asgari kurumlar vergisi oranı yüzde kaçtır?
+= %10
+~ %5 | %15 | %20 | %25
+! KVK 32/C.
+
+@ KVK | Örtülü sermaye ve transfer fiyatlandırması | Örtülü sermayeye
+? Örtülü sermaye hesabında ilişkisiz bir bankadan alınan krediler nasıl değerlendirilir?
+= Örtülü sermaye hesabına dahil edilmez
+~ Tamamı dikkate alınır | Yarısı dikkate alınır | Üçte biri dikkate alınır | Yalnızca dövizli olanlar dikkate alınır
+! 2026/2 testinde soruldu.
+
+? Örtülü sermaye hesabında borç sınırı hangi öz sermayeye göre belirlenir?
+= Hesap dönemi başındaki öz sermayeye
+~ Hesap dönemi sonundaki öz sermayeye | Ödenmiş sermayeye | Kayıtlı sermayeye | Dönem ortalaması öz sermayeye
+! KVK 12: dönem başı öz sermayenin üç katı.
+
+? Örtülü sermaye üzerinden ödenen faizler hangi tarihte dağıtılmış kâr payı sayılır?
+= Hesap döneminin son günü itibarıyla
+~ Faizin ödendiği gün | Beyannamenin verildiği gün | Genel kurul tarihinde | Vergi incelemesinin bittiği gün
+! KVK 12/7.
+
+? İlişkili kişi tanımında ortağın kaçıncı dereceye kadar kan ve kayın hısımları ilişkili kişi sayılır?
+= Üçüncü derece dahil
+~ Birinci derece | İkinci derece dahil | Dördüncü derece dahil | Sadece eşi
+! KVK 13/2.
+
+@ KVK | Tasfiye, birleşme ve bölünme | Tasfiye ve birleşmeye
+? Tasfiye sonu kurum kazancına ilişkin beyanname, tasfiyenin sonuçlandığı tarihten itibaren kaç gün içinde verilir?
+= 30 gün
+~ 7 gün | 10 gün | 15 gün | 60 gün
+! 2026/2 testinde soruldu.
+
+? Birleşme ve devirde, devrolunan kurumun birleşme tarihine kadarki kazancına ait beyanname kim tarafından verilir?
+= Devrolan ve devralan kurumlarca birlikte (müştereken)
+~ Yalnızca devralan kurumca | Yalnızca devrolunan kurumun eski yöneticilerince | Ticaret sicili müdürlüğünce | YMM tarafından
+! KVK 20.
+
+? Tam bölünmede bölünen kurumun tüzel kişiliği için hangisi doğrudur?
+= Tasfiyesiz olarak infisah eder
+~ Aynen devam eder | Tasfiyeye girer | Şahıs şirketine dönüşür | İş ortaklığına dönüşür
+! KVK 19/3; kısmi bölünmede tüzel kişilik devam eder.
+
+@ KVK | Oran, beyan ve stopaj | Kurumlar vergisinin oranı, beyanı ve stopajına
+? Kurumlar vergisinde geçici vergi oranı nedir?
+= Kurumlar vergisi oranı (genel olarak %25)
+~ %15 | %20 | %10 | %30
+! KVK 32: geçici vergi, cari dönem kurumlar vergisi oranında hesaplanır.
+
+? Bankalar, sigorta ve finansal kiralama şirketlerine uygulanan kurumlar vergisi oranı yüzde kaçtır?
+= %30
+~ %20 | %22 | %25 | %35
+! KVK 32/1.
+
+? 2026 yılında ihracattan elde edilen kurum kazancına uygulanan oran yüzde kaçtır?
+= %20
+~ %15 | %22 | %24 | %25
+! Genel orana göre 5 puan indirimli.
+
+? Hesap dönemi takvim yılı olan bir kurumun kurumlar vergisi beyannamesi hangi süre içinde verilir?
+= Nisan ayının 1-25'i
+~ Mart ayının 1-25'i | Mart ayının 1-31'i | Nisan ayının 1-30'u | Mayıs ayının 1-25'i
+! Hesap döneminin kapandığı ayı izleyen 4. ayın 1-25'i; ödeme aynı ayın sonuna kadar.
+
+? Tam mükellef bir kurumun tam mükellef gerçek kişi ortağına dağıttığı kâr payında stopaj oranı yüzde kaçtır?
+= %15
+~ %0 | %5 | %10 | %20
+! 22.12.2024'ten itibaren.
+
+? Kârın sermayeye eklenmesi kâr payı stopajı açısından nasıl değerlendirilir?
+= Kâr dağıtımı sayılmaz; stopaj yapılmaz
+~ Kâr dağıtımı sayılır; %15 stopaj yapılır | Kâr dağıtımı sayılır; %10 stopaj yapılır | Yarısı üzerinden stopaj yapılır | Sermaye azaltımında %15 stopaj yapılır
+! GVK 94/6-b-i.

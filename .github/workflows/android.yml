@@ -1,0 +1,61 @@
+# Google Play'e yüklenecek imzalı AAB dosyasını üretir.
+# Çalıştırma: GitHub > Actions > "Android AAB" > Run workflow. Çıktı: çalıştırma sayfasındaki "smmm-aab-…" dosyası.
+# Gerekli sırlar (Settings > Secrets and variables > Actions):
+#   ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS
+name: Android AAB
+
+on:
+  workflow_dispatch:
+
+jobs:
+  aab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+
+      - name: Bağımlılıklar
+        run: npm ci
+
+      - name: Web paketini derle ve Android projesine kopyala
+        run: |
+          npm run build
+          npx cap sync android
+
+      - name: Yükleme anahtarını yerleştir
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$ANDROID_KEYSTORE_BASE64" ]; then
+            echo "::error::ANDROID_KEYSTORE_BASE64 sırrı yok. Önce 'Android yükleme anahtarı oluştur' iş akışını çalıştırın (YAYINLAMA_REHBERI.md)."
+            exit 1
+          fi
+          echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+
+      - name: İmzalı AAB derle
+        working-directory: android
+        env:
+          CM_KEYSTORE_PATH: ${{ runner.temp }}/upload.jks
+          CM_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          CM_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          CM_KEY_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew bundleRelease -PversionCode=$((1000 + GITHUB_RUN_NUMBER)) --no-daemon
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smmm-aab-${{ github.run_number }}
+          path: android/app/build/outputs/bundle/release/*.aab
+          if-no-files-found: error

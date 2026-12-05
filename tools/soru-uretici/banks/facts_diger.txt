@@ -1,0 +1,239 @@
+@ ÖTV | Konu, mükellef ve matrah | Özel tüketim vergisine
+? ÖTV Kanunu'na ekli (II) sayılı listedeki kayıt ve tescile tabi mallarda ÖTV kaç defa alınır?
+= İlk iktisapta bir defa
+~ Her el değiştirmede | Her yıl bir defa | Her satışta yarı oranda | Yalnızca ihracatta
+! ÖTV, her mal için yalnızca bir defa alınır.
+
+? Motorlu taşıt ticareti yapan bir bayinin satmak amacıyla kayıt ve tescil yaptırmadan otomobil satın alması ÖTV bakımından nasıl değerlendirilir?
+= İlk iktisap sayılmaz; ÖTV bayinin nihai tüketiciye teslimi sırasında doğar
+~ İlk iktisap sayılır ve ÖTV bu aşamada ödenir | ÖTV'den kalıcı olarak istisnadır | ÖTV yarı oranda uygulanır | ÖTV yalnızca ithalatçıdan aranır
+! 2026/2 testinde soruldu.
+
+? (II) sayılı listedeki taşıtlarda ÖTV ne zaman ödenir?
+= Kayıt ve tescil işleminden önce
+~ Kayıt ve tescilden sonraki ay | Tescil yılının sonunda | Taşıt satılırken | Yıllık beyannameyle
+! ÖTV ödenmeden kayıt ve tescil yapılamaz.
+
+? Aşağıdakilerden hangisi ÖTV (III) sayılı listede yer alır?
+= Kolalı gazozlar
+~ Benzin | Otomobil | Kürk | Cep telefonu
+! (III) sayılı liste: kolalı gazozlar, alkollü içkiler ve tütün mamulleri.
+
+? Aşağıdakilerden hangisi ÖTV (IV) sayılı listede yer alır?
+= Kürk mamulleri
+~ Motorin | Bira | Sigara | Helikopter
+! (IV) sayılı liste lüks ve dayanıklı tüketim mallarını kapsar.
+
+? Aşağıdakilerden hangisi ÖTV (II) sayılı listede yer alır?
+= Helikopter
+~ Benzin | Kolalı gazoz | Parfüm | Tütün mamulü
+! (II) sayılı liste: motorlu kara taşıtları, uçak, helikopter, yat ve diğer gezinti tekneleri.
+
+? ÖTV ile KDV arasındaki matrah ilişkisi hangisidir?
+= ÖTV, KDV matrahına dahildir; KDV ise ÖTV matrahına dahil değildir
+~ KDV, ÖTV matrahına dahildir | İki vergi de birbirinin matrahına dahildir | İki vergi de birbirinin matrahına dahil değildir | ÖTV yalnızca ithalatta KDV matrahına dahildir
+! KDVK md.24 ve ÖTVK md.11.
+
+? ÖTV oranlarını ve maktu tutarlarını kanunda belirtilen sınırlar içinde değiştirmeye yetkili makam hangisidir?
+= Cumhurbaşkanı
+~ Hazine ve Maliye Bakanı | Gelir İdaresi Başkanı | TBMM | Rekabet Kurumu
+! ÖTVK md.12.
+
+? (I) sayılı listedeki akaryakıt ürünleri için ÖTV vergilendirme dönemi nedir?
+= Ayın 1-15'i ve 16-son günü olmak üzere 15 günlük dönemler
+~ Takvim ayı | Üç aylık dönem | Takvim yılı | Haftalık dönem
+! ÖTVK md.14; diğer listelerde dönem takvim ayıdır.
+
+? (I) sayılı listedeki akaryakıt ürünlerinde ÖTV nasıl uygulanır?
+= Miktar üzerinden maktu tutar olarak
+~ Satış bedeli üzerinden nispi oranla | Motor gücüne göre | Taşıt değerine göre | Kâr üzerinden
+! (I) sayılı listede vergi birim miktar başına maktu tutardır.
+
+? Engellilere ÖTV istisnasıyla satılan taşıt kaç yıl geçmeden devredilirse, alınmayan ÖTV aranır?
+= 5 yıl
+~ 1 yıl | 2 yıl | 3 yıl | 10 yıl
+! ÖTVK md.7/2.
+
+? ÖTV Kanunu'nun sayısı hangisidir?
+= 4760
+~ 3065 | 5520 | 193 | 488
+! 4760 sayılı Özel Tüketim Vergisi Kanunu.
+
+@ Damga | Konu, mükellef ve oranlar | Damga vergisine
+? Damga vergisinin mükellefi kimdir?
+= Kâğıtları imza edenler
+~ Kâğıdı saklayanlar | Kâğıdı ibraz edenler | Yalnızca resmi daireler | Kâğıdı düzenleyen noter
+! DVK md.3.
+
+? Damga vergisinin konusunu oluşturan kâğıtlar hangi tabloda gösterilmiştir?
+= Kanuna ekli (1) sayılı tablo
+~ Kanuna ekli (2) sayılı tablo | Kanuna ekli (3) sayılı tablo | Harçlar Kanunu tarifeleri | ÖTV (IV) sayılı liste
+! (2) sayılı tablo istisnaları gösterir.
+
+? Belli parayı ihtiva eden mukavelenamelerde damga vergisi oranı nedir?
+= Binde 9,48
+~ Binde 1,89 | Binde 5,69 | Binde 7,59 | Binde 15
+! DVK (1) sayılı tablo I/A-1.
+
+? Kira mukavelenamelerinde damga vergisi oranı nedir?
+= Binde 1,89
+~ Binde 0,948 | Binde 5,69 | Binde 7,59 | Binde 9,48
+! DVK (1) sayılı tablo I/A-2.
+
+? Maaş, ücret, gündelik ve huzur hakkı ödemelerinde damga vergisi oranı nedir?
+= Binde 7,59
+~ Binde 1,89 | Binde 4,55 | Binde 5,69 | Binde 9,48
+! DVK (1) sayılı tablo IV/1-b.
+
+? Damga vergisinin ödenme şekilleri hangileridir?
+= Makbuz karşılığı ödeme, basılı damga konulması ve istihkaktan kesinti
+~ Yalnızca pul yapıştırılması | Yalnızca banka havalesi | Yıllık beyanname ve takas | Kredi kartıyla peşin ödeme ve mahsup
+! DVK md.16.
+
+? Resmi daireler ile kişiler arasında düzenlenen kâğıtlarda damga vergisini kim öder?
+= Kişiler
+~ Resmi daire | Taraflar yarı yarıya | Noter | Vergiden istisnadır
+! DVK md.3.
+
+? Bir kâğıtta birbirine bağlı birden fazla işlem bulunması halinde damga vergisi nasıl alınır?
+= En yüksek vergiyi doğuran işlem üzerinden tek vergi alınır
+~ Her işlemden ayrı ayrı vergi alınır | En düşük vergiyi doğuran işlem üzerinden alınır | Vergi alınmaz | İşlemlerin vergilerinin ortalaması alınır
+! DVK md.6; bağımsız işlemlerde her işlemden ayrı vergi alınır.
+
+? Belli parayı ihtiva etmeyen kâğıtlarda damga vergisi nasıl alınır?
+= Maktu olarak
+~ Nispi oranla | Artan oranlı tarifeyle | Hasılat üzerinden | Alınmaz
+! Belli parayı ihtiva edenlerde nispi, etmeyenlerde maktu vergi uygulanır.
+
+@ VİVK | Beyan, mükellef ve ödeme | Veraset ve intikal vergisine
+? Ölüm Türkiye'de vuku bulmuş ve mirasçılar Türkiye'de ise veraset beyannamesi hangi süre içinde verilir?
+= Ölüm tarihini izleyen tarihten itibaren 4 ay
+~ 1 ay | 2 ay | 6 ay | 8 ay
+! VİVK md.10/a.
+
+? Ölüm Türkiye'de vuku bulmuş, mirasçılar yabancı memlekette ise beyan süresi nedir?
+= 6 ay
+~ 1 ay | 4 ay | 8 ay | 12 ay
+! VİVK md.10/a.
+
+? Ölüm yabancı memlekette vuku bulmuş ve mirasçılar Türkiye'de ise beyan süresi nedir?
+= 6 ay
+~ 1 ay | 3 ay | 4 ay | 8 ay
+! VİVK md.10/b.
+
+? Ölüm yabancı memlekette vuku bulmuş ve mirasçılar ölenin bulunduğu memlekette ise beyan süresi nedir?
+= 4 ay
+~ 1 ay | 2 ay | 6 ay | 8 ay
+! VİVK md.10/b.
+
+? Ölüm yabancı memlekette vuku bulmuş ve mirasçılar ölenin bulunduğu memleketten başka bir yabancı memlekette ise beyan süresi nedir?
+= 8 ay
+~ 2 ay | 4 ay | 6 ay | 12 ay
+! VİVK md.10/b (2026/1 testinde soruldu).
+
+? İvazsız intikallerde veraset ve intikal vergisi beyannamesi hangi süre içinde verilir?
+= Malların hukuken iktisap edildiği tarihi izleyen tarihten itibaren 1 ay
+~ 15 gün | 2 ay | 4 ay | 6 ay
+! VİVK md.10/c.
+
+? Veraset ve intikal vergisi nasıl ödenir?
+= Tahakkuk ettiği yıldan başlayarak 3 yılda, her yıl Mayıs ve Kasım aylarında 6 eşit taksitte
+~ Tahakkuk ettiği ay tek seferde | 2 yılda 4 eşit taksitte | 5 yılda 10 eşit taksitte | Mart ve Eylül aylarında 2 eşit taksitte
+! VİVK md.15.
+
+? Veraset ve intikal vergisinde veraset yoluyla intikallere uygulanan tarifenin oran aralığı nedir?
+= %1 ile %10 arası
+~ %10 ile %30 arası | %5 ile %15 arası | %15 ile %40 arası | Sabit %20
+! VİVK md.16; ivazsız intikallerde oranlar %10 ile %30 arasıdır.
+
+? Veraset ve intikal vergisinde ivazsız intikallere uygulanan tarifenin oran aralığı nedir?
+= %10 ile %30 arası
+~ %1 ile %10 arası | %15 ile %40 arası | %5 ile %20 arası | Sabit %25
+! VİVK md.16.
+
+? Veraset ve intikal vergisinin mükellefi kimdir?
+= Veraset yoluyla veya ivazsız olarak mal iktisap eden kişi
+~ Murisin kanuni temsilcisi | Malı bağışlayan kişi | Tapu müdürlüğü | Noter
+! VİVK md.5.
+
+@ Emlak | Oran, mükellef ve ödeme | Emlak vergisine
+? Büyükşehir belediyesi sınırları dışında meskenlerde bina vergisi oranı nedir?
+= Binde 1
+~ Binde 2 | Binde 3 | Binde 4 | Binde 6
+! EVK md.8.
+
+? Büyükşehir belediyesi sınırları içinde işyeri olarak kullanılan bir binada bina vergisi oranı nedir?
+= Binde 4
+~ Binde 1 | Binde 2 | Binde 3 | Binde 6
+! Diğer binalarda binde 2, büyükşehirde %100 artırımlı binde 4.
+
+? Büyükşehir belediyesi sınırları içindeki arsalarda emlak vergisi oranı nedir?
+= Binde 6
+~ Binde 1 | Binde 2 | Binde 3 | Binde 4
+! Arsalarda binde 3; büyükşehirde %100 artırımlı binde 6.
+
+? Emlak vergisinin ikinci taksiti hangi ayda ödenir?
+= Kasım
+~ Haziran | Temmuz | Eylül | Aralık
+! İlk taksit Mart-Nisan-Mayıs, ikinci taksit Kasım ayında ödenir.
+
+? Yeni inşa edilen binalarda bina vergisi mükellefiyeti ne zaman başlar?
+= İnşaatın sona erdiği yılı izleyen yıldan
+~ İnşaat ruhsatının alındığı yıldan | İnşaatın başladığı yıldan | İnşaatın sona erdiği yıldan | Binanın satıldığı yıldan
+! 2026/2 testinde soruldu.
+
+? Emlak vergisini kim tarh ve tahsil eder?
+= Taşınmazın bulunduğu yerin belediyesi
+~ Vergi dairesi | Tapu müdürlüğü | İl özel idaresi | Defterdarlık
+! EVK md.1 ve 19.
+
+? Bina ve arazi üzerinde intifa hakkı bulunması halinde emlak vergisinin mükellefi kimdir?
+= İntifa hakkı sahibi
+~ Malik | Kiracı | Malik ve intifa hakkı sahibi yarı yarıya | Belediye
+! EVK md.3 ve 13.
+
+? Emlak vergisi bakımından konut niteliğindeki tek meskeni olan emeklilerin vergi oranının sıfır uygulanabilmesi için meskenin brüt alanı en fazla kaç m² olmalıdır?
+= 200 m²
+~ 100 m² | 120 m² | 150 m² | 250 m²
+! EVK md.8/2.
+
+@ MTV | Konu, mükellef ve ödeme | Motorlu taşıtlar vergisine
+? MTV hangi aylarda ödenir?
+= Ocak ve Temmuz aylarında iki eşit taksitte
+~ Mart ve Eylül aylarında | Mayıs ve Kasım aylarında | Haziran ve Aralık aylarında | Yalnızca Ocak ayında tek seferde
+! 197 sayılı MTV Kanunu md.10.
+
+? MTV'nin mükellefi kimdir?
+= Taşıtın kayıtlı olduğu sicilde adına kayıtlı olan gerçek veya tüzel kişi
+~ Taşıtı fiilen kullanan kişi | Taşıtın sigortasını yaptıran kişi | Taşıtı satan bayi | Taşıtın kiracısı
+! MTV Kanunu md.3.
+
+? MTV (I) sayılı tarifede yer alan taşıtlar hangileridir?
+= Otomobil, kaptıkaçtı ve arazi taşıtları
+~ Minibüs ve otobüs | Kamyonet ve kamyon | Uçak ve helikopter | Motosiklet ve çekici
+! (II) sayılı tarife: minibüs, panelvan, motosiklet, otobüs, kamyonet, kamyon ve çekiciler; (III): uçak ve helikopterler.
+
+? MTV (III) sayılı tarifede yer alan taşıtlar hangileridir?
+= Uçak ve helikopterler
+~ Otomobiller | Kamyonlar | Motosikletler | Otobüsler
+! (III) sayılı tarife hava taşıtlarına ilişkindir.
+
+? 2018 ve sonrasında ilk kez kayıt ve tescil edilen otomobillerde MTV tutarı hangi unsurlara göre belirlenir?
+= Motor silindir hacmi, taşıt yaşı ve taşıt değeri
+~ Yalnızca motor silindir hacmi | Yalnızca taşıt değeri | Yakıt türü ve renk | Oturma yeri sayısı ve azami ağırlık
+! MTV Kanunu md.5.
+
+? Kamyonlarda MTV tutarı hangi unsurlara göre belirlenir?
+= Azami toplam ağırlık ve taşıt yaşı
+~ Motor silindir hacmi ve taşıt değeri | Oturma yeri sayısı ve renk | Yalnızca taşıt değeri | Yakıt türü
+! (II) sayılı tarife.
+
+? Uçak ve helikopterlerde MTV tutarı hangi unsurlara göre belirlenir?
+= Azami kalkış ağırlığı ve yaş
+~ Motor silindir hacmi | Yolcu sayısı | Taşıt değeri | Uçuş saati
+! (III) sayılı tarife.
+
+? MTV ödenmeden aşağıdaki işlemlerden hangisi yapılamaz?
+= Taşıtın başkasına devri (satış işlemi)
+~ Taşıtın sigortalanması | Taşıtın yakıt alması | Taşıtın park edilmesi | Taşıtın servise götürülmesi
+! Vergisi ödenmeyen taşıtların devir işlemi yapılamaz.

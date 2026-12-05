@@ -1,0 +1,1155 @@
+// SPK Mevzuatı bilgi bankası — 1. bölüm: İhraç ve halka arz, Halka açık ortaklıklar, Kamuyu aydınlatma. Derleme: 02.12.2026.
+// Kaynak: 6362 sayılı Sermaye Piyasası Kanunu (güncel metin); II-5.1 İzahname ve İhraç Belgesi, II-5.2 Satış, VII-128.1 Pay, VII-128.8 Borçlanma Araçları,
+// II-31/B.1 Teminatlı İhraç, III-61.1 Kira Sertifikaları, III-35/A.2 Kitle Fonlaması, II-14.1 Finansal Raporlama, II-15.1 Özel Durumlar, II-17.1 Kurumsal Yönetim,
+// II-19.1 Kâr Payı, II-23.3 Önemli Nitelikteki İşlemler ve Ayrılma Hakkı, II-26.1 Pay Alım Teklifi, II-27.3 Ortaklıktan Çıkarma ve Satma Hakları tebliğleri;
+// 2026/1 ve 2026/2 SPK Mevzuatı test kitapçıkları. Yıllık güncellenen parasal tutarlar ve 2026'da ilke kararıyla değişen pay sahipliği eşikleri bilinçli olarak dışarıda bırakıldı.
+
+@k İhraç ve Halka Arz
+@konu Temel kavramlar
+@ref 6362 md. 1, 3
++ 6362 sayılı Kanun'un amacı, sermaye piyasasının güvenilir, şeffaf, etkin, istikrarlı, adil ve rekabetçi bir ortamda işleyişini sağlamak ve yatırımcıların hak ve menfaatlerini korumaktır.
+- 6362 sayılı Kanun'un amacı yalnızca ihraççıların menfaatlerini korumak ve borsaların gelirlerini artırmaktır.
+- 6362 sayılı Kanun'un temel amacı, halka açık ortaklıkların vergi denetimini sağlamaktır.
+
++ Sermaye piyasası araçları; menkul kıymetler, türev araçlar, yatırım sözleşmeleri ve Kurulca belirlenen diğer araçlardır.
+- Türev araçlar sermaye piyasası aracı sayılmaz; yalnızca menkul kıymetler sermaye piyasası aracıdır.
+- Yatırım sözleşmeleri sermaye piyasası aracı tanımının dışında bırakılmıştır.
+
++ Para, çek, poliçe ve bono menkul kıymet tanımına girmez.
+- Çek, poliçe ve bono gibi kambiyo senetleri 6362 sayılı Kanun'a göre menkul kıymet sayılır.
+
++ Halka açık ortaklık, payları halka arz edilmiş olan veya halka arz edilmiş sayılan anonim ortaklıktır.
+- Halka açık ortaklık, yalnızca payları borsada işlem gören anonim ortaklıklardır.
+- Limited şirketler de paylarını halka arz ederek halka açık ortaklık statüsü kazanabilir.
+
++ Kitle fonlaması yoluyla para toplayan şirketler, bu nedenle halka açık ortaklık sayılmaz.
+- Kitle fonlaması yoluyla pay karşılığında para toplayan girişim şirketleri halka açık ortaklık statüsü kazanır.
+
++ İhraççı; sermaye piyasası araçlarını ihraç eden, ihraç etmek üzere başvuran veya araçları halka arz edilen tüzel kişiler ile Kanuna tabi yatırım fonlarıdır.
+- Yatırım fonları tüzel kişiliği bulunmadığından ihraççı sayılmaz.
+
++ Yatırım kuruluşları; aracı kurumlar, bankalar ve Kurulca belirlenen diğer kurumlardır.
+- Yatırım kuruluşu kavramı yalnızca aracı kurumları kapsar; bankalar yatırım kuruluşu sayılmaz.
+
++ Kolektif yatırım kuruluşları, yatırım fonları ve yatırım ortaklıklarıdır.
+- Kolektif yatırım kuruluşları yalnızca yatırım fonlarından oluşur; yatırım ortaklıkları bu kapsamda değildir.
+- Portföy yönetim şirketleri ve aracı kurumlar kolektif yatırım kuruluşu sayılır.
+
+@ref Satış Tebliği md. 4
++ Halka arz, sermaye piyasası araçlarının satın alınması için her türlü yoldan yapılan genel bir çağrı ve bu çağrı devamında gerçekleştirilen satıştır.
+- Halka arz, sermaye piyasası araçlarının genel bir çağrı yapılmaksızın önceden belirlenmiş kişilere satışıdır.
+
+@konu İzahname ve ihraç belgesi
+@ref 6362 md. 4
+@c 2026/1
++ Sermaye piyasası araçlarının halka arz edilebilmesi veya borsada işlem görebilmesi için izahname hazırlanması ve Kurulca onaylanması zorunludur.
+- Sermaye piyasası araçlarının borsada işlem görmesi için izahname gerekmez; izahname yalnızca halka arzda aranır.
+- Halka arzda izahnamenin Kurulca onaylanması gerekmez; borsanın onayı yeterlidir.
+
++ Kitle fonlaması yoluyla toplanan paralar izahname veya ihraç belgesi yükümlülüğüne tabi değildir.
+- Kitle fonlaması yoluyla para toplanabilmesi için Kurulca onaylanmış izahname yayımlanması zorunludur.
+
+@ref 6362 md. 5
++ Kurul, izahname hazırlama ve yayımlama yükümlülüğünden kısmen veya tamamen muafiyet tanıyabilir.
+- Kurulun izahname yükümlülüğünden muafiyet tanıma yetkisi yoktur; muafiyet yalnızca Kanunla tanınabilir.
+
+@ref 6362 md. 11
+@c -
++ Halka arz edilmeksizin yapılacak ihraçlarda izahname yerine ihraç belgesi hazırlanır ve Kurulca onaylanır.
+- Halka arz edilmeksizin yapılan tahsisli satışlarda da izahname hazırlanması ve yayımlanması zorunludur.
+- Halka arz edilmeksizin yapılan ihraçlarda Kurul onayı aranmaz; ihraççının yönetim kurulu kararı yeterlidir.
+
+@ref İzahname Tebliği md. 2
++ Yatırım fonu katılma payları, emeklilik yatırım fonu payları ve değişken sermayeli yatırım ortaklığı paylarının ihracı İzahname ve İhraç Belgesi Tebliği'ne tabi değildir.
+- Yatırım fonu katılma paylarının ihracında İzahname ve İhraç Belgesi Tebliği'ndeki genel izahname hükümleri aynen uygulanır.
+
+@ref İzahname Tebliği md. 5
++ İzahname tek belge olarak veya ihraççı bilgi dokümanı, sermaye piyasası aracı notu ve özetten oluşacak şekilde birden fazla belge olarak hazırlanabilir.
+- İzahnamenin her durumda tek belge olarak hazırlanması zorunludur; birden fazla belgeden oluşan izahname kabul edilmez.
+
+@ref Borçlanma Tebliği md. 4
++ Borçlanma aracı ihracında kullanılacak izahnamenin birden fazla belgeden oluşacak şekilde hazırlanması zorunludur.
+- Borçlanma aracı ihracında izahnamenin tek belge olarak hazırlanması zorunludur.
+
+@ref 6362 md. 9
+@c 2026/1
++ İzahname, yayımlandığı tarihten itibaren on iki ay süreyle geçerlidir.
+- İzahname, yayımlandığı tarihten itibaren altı ay süreyle geçerlidir.
+- İzahnamenin geçerlilik süresi yoktur; ihraç tamamlanana kadar süresiz geçerlidir.
+
+@ref 6362 md. 8
++ Satış süresi içinde izahnamede değişiklik gerektiren yeni bir husus ortaya çıkarsa değişiklikler izahname eki olarak Kurul onayına sunulur.
+- Satış süresinde ortaya çıkan yeni hususlar için izahnamede değişiklik yapılamaz; satış iptal edilir.
+
++ İzahname ekinin yayımlanmasından önce talepte bulunan yatırımcılar, ekin yayımlanmasından itibaren iki iş günü içinde taleplerini geri alma hakkına sahiptir.
+- İzahname eki yayımlandığında önceden talepte bulunan yatırımcıların talepleri kesinleşir; talepler geri alınamaz.
+- İzahname eki yayımlanan yatırımcılar taleplerini ekin yayımlanmasından itibaren on iş günü içinde geri alabilir.
+
+@konu İzahnameden sorumluluk
+@ref 6362 md. 10
+@c -
++ İzahnamede yer alan yanlış, yanıltıcı veya eksik bilgilerden doğan zararlardan öncelikle ihraççı sorumludur.
+- İzahnamedeki yanlış bilgilerden doğan zararlardan öncelikle halka arza aracılık eden yatırım kuruluşu sorumludur.
+- İzahnameden doğan zararlardan öncelikle izahnameyi onaylayan Kurul sorumludur.
+
++ Zararın ihraççıdan tazmin edilemediği veya edilemeyeceğinin açıkça anlaşıldığı hâllerde halka arz edenler, halka arza aracılık eden lider yetkili kuruluş, varsa garantör ve ihraççının yönetim kurulu üyeleri, zararın kendilerine yükletilebildiği ölçüde sorumludur.
+- Halka arza aracılık eden yetkili kuruluş, ihraççının ödeme gücüne bakılmaksızın zararın tamamından öncelikle sorumludur.
+
++ Bağımsız denetim, derecelendirme ve değerleme kuruluşları, izahnameye esas teşkil eden raporlarındaki yanlış, yanıltıcı veya eksik bilgilerden sorumludur.
+- Bağımsız denetim kuruluşları izahnameye esas raporlarındaki hatalardan sorumlu tutulamaz; sorumluluk yalnızca ihraççıya aittir.
+
+@konu Satış yöntemleri
+@ref Satış Tebliği md. 6
+@c 2026/2
++ Sermaye piyasası araçları halka arz edilerek ya da halka arz edilmeksizin tahsisli olarak veya nitelikli yatırımcılara satılabilir.
+- Tahsisli satış, sermaye piyasası araçlarının halka arz yöntemlerinden biridir.
+- Nitelikli yatırımcılara satış, halka arzın bir türüdür.
+
++ Halka arz edilmeksizin yurt içinde yapılacak satışlarda, içeriği Kurulca belirlenen beyanların satıştan önce yatırımcılara imzalatılması zorunludur.
+- Halka arz edilmeksizin yapılan satışlarda yatırımcılardan herhangi bir beyan alınmasına gerek yoktur.
+
+@ref Satış Tebliği
++ Payların halka arzında talep toplama, borsada satış ve talep toplanmaksızın satış yöntemleri kullanılır.
+- Payların halka arzında yalnızca borsada satış yöntemi kullanılabilir.
+
++ Halka açılmak üzere pay satışı yapacak ortaklıklar, talep toplama veya borsada satış yöntemlerinden birini kullanmak zorundadır.
+- Payları ilk kez halka arz edilecek ortaklıklar talep toplanmaksızın satış yöntemini serbestçe kullanabilir.
+
++ Talep toplama yöntemi sabit fiyatla, fiyat aralığı ile veya fiyat teklifi alma yoluyla uygulanabilir.
+- Talep toplama yöntemi yalnızca sabit fiyatla uygulanabilir; fiyat aralığı ile talep toplanamaz.
+
++ Halka arzlarda talep toplama süresi en az iki iş günüdür.
+- Halka arzlarda talep toplama süresi en az on iş günüdür.
+
++ Talep toplama yönteminde yatırımcılar, talep toplama süresi içinde taleplerini değiştirebilir veya geri alabilir.
+- Talep toplama yönteminde verilen talepler süre içinde değiştirilemez ve geri alınamaz.
+
++ Kurumsal yatırımcılar, ödenmeme riskinin yetkili kuruluşlarca üstlenilmesi kaydıyla, satın aldıkları aracın bedelini talep toplama süresinin bitimini takiben ödeyebilir.
+- Kurumsal yatırımcılar araç bedelini her durumda talepte bulunurken peşin ödemek zorundadır.
+
+@ref Satış Tebliği md. 10
++ Halka arz fiyatı satış veya talep toplama süresinin başlangıcından önce revize edilirse, halka arza en erken bu revizeye ilişkin özel durum açıklamasını takip eden ikinci gün başlanabilir.
+- Halka arz fiyatı satış süresi başlamadan revize edilirse halka arz en az bir ay ertelenir.
+
++ Halka arz fiyatı satış veya talep toplama süresi içinde revize edilirse belirlenen halka arz süresine asgari iki iş günü ilave edilir.
+- Halka arz fiyatı satış süresi içinde revize edilirse halka arz süresi değişmeden devam eder.
+
+@konu Pay ihracı
+@ref 6362 md. 12, 13
+@c -
++ Halka arz edilen payların bedellerinin tamamen ve nakden ödenmesi şarttır.
+- Halka arz edilen payların bedelinin dörtte biri ödenerek kalan kısmı tescilden sonra ödenebilir.
+- Halka arz edilen payların bedeli ayni sermaye olarak da ödenebilir.
+
++ 6362 sayılı Kanun, Kurulca belirlenen esaslar çerçevesinde nominal değerinin altında pay ihracına imkân tanır.
+- Nominal değerinin altında pay ihracı 6362 sayılı Kanun'a göre hiçbir koşulda mümkün değildir.
+
++ Sermaye piyasası araçlarının kaydi olarak ihracı esastır.
+- Sermaye piyasası araçları ihraççının tercihine göre yalnızca basılı senet olarak ihraç edilir.
+
+@ref Pay Tebliği md. 22
+@c -
++ Payları borsada işlem gören ortaklıklarda yeni pay alma haklarının kullanım süresi 15 günden az, 60 günden fazla olamaz.
+- Payları borsada işlem gören ortaklıklarda yeni pay alma hakları en az 30, en fazla 90 gün süreyle kullandırılır.
+- Payları borsada işlem gören ortaklıklarda yeni pay alma hakkı kullanım süresi en az 7 gündür ve üst sınırı yoktur.
+
+@ref Pay Tebliği md. 27
++ Pay Tebliği'nin 27. maddesi kapsamındaki ortaklar; sermayenin %20 veya daha fazlasına tek başına veya birlikte hareket ettikleri kişilerle doğrudan sahip olanlar ile yönetim kurulu üyesi seçme veya aday gösterme hakkı veren imtiyazlı paylara sahip olanlardır.
+- Pay Tebliği'nin 27. maddesi yalnızca sermayenin yarısından fazlasına sahip ortakları kapsar.
+
++ Pay satış bilgi formu kapsamındaki satışlara, formun Kamuyu Aydınlatma Platformu'nda ilanını müteakip en erken üçüncü iş günü başlanabilir.
+- Pay satış bilgi formu kapsamındaki satışlara formun ilan edildiği gün başlanabilir.
+
+@konu Borçlanma araçları ve teminat
+@ref Borçlanma Tebliği md. 3
+@c -
++ Borçlanma araçları; tahvil, paya dönüştürülebilir tahvil, değiştirilebilir tahvil, finansman bonosu ve kıymetli maden bonosu gibi ihraççının borçlu sıfatıyla düzenlediği araçlardır.
+- Paya dönüştürülebilir tahviller borçlanma aracı değil, pay olarak sınıflandırılır.
+
++ Finansman bonosu, vadesi 30 günden az ve 364 günden fazla olmayan borçlanma aracıdır.
+- Finansman bonosu, vadesi en az bir yıl olan borçlanma aracıdır.
+- Finansman bonosunun vadesi 7 günden az ve 180 günden fazla olamaz.
+
+@ref 6362 md. 31
++ Halka açık ortaklıklarda borçlanma aracı ihraç yetkisi esas sözleşmeyle yönetim kuruluna süreli veya süresiz olarak devredilebilir.
+- Halka açık ortaklıklarda borçlanma aracı ihraç yetkisi yönetim kuruluna hiçbir şekilde devredilemez.
+
+@ref Borçlanma Tebliği md. 4, 9
++ Borçlanma araçları, ihraç limiti dahilinde kalmak kaydıyla Kurulca uygun görülen ihraç tavanı içinde farklı koşullarla tertipler hâlinde satılabilir.
+- Kurulca onaylanan ihraç tavanı tek seferde ve tek tertipte satılmak zorundadır.
+
++ İzahnamede belirtilmesi ve satışa sunulan toplam tutarın yüzde ellisini aşmaması kaydıyla ihraç tavanı dahilinde ek satış yapılabilir.
+- Borçlanma araçlarında ek satış, satışa sunulan tutarın iki katına kadar yapılabilir.
+
++ İpotek finansmanı kuruluşlarınca ihraç edilecek borçlanma araçları için ihraç limiti uygulanmaz.
+- İpotek finansmanı kuruluşlarının borçlanma aracı ihraçlarında ihraç limiti yarıya indirilerek uygulanır.
+
+@ref Teminatlı İhraç Tebliği
+@c 2026/1
++ Teminatlı ihraçta teminata konu varlıkların mülkiyeti teminat yöneticisine devredilir veya bunlar üzerinde teminat yöneticisi lehine sınırlı ayni hak tesis edilir.
+- Teminatlı ihraçta teminata konu varlıklar üzerinde teminat yöneticisi lehine herhangi bir hak tesis edilmez.
+
++ Teminata konu varlıkların teminat yöneticisine devri veya sınırlı ayni hak tesisi tamamlanmadan teminatlı sermaye piyasası aracının satışına başlanamaz.
+- Teminatlı sermaye piyasası aracının satışı tamamlandıktan sonra teminat tesisi işlemlerine başlanır.
+
++ Genel saklama yetkisine sahip yatırım kuruluşları teminat yöneticisi olarak görev yapabilir.
+- Teminat yöneticisi yalnızca ihraççının kendi bağlı ortaklığı olabilir.
+
+@ref Teminatlı Menkul Kıymetler Tebliği md. 4
+@c -
++ Teminatlı menkul kıymet, ihraççının genel yükümlülüğü niteliğinde olan ve teminat varlıklar karşılık gösterilerek ihraç edilen borçlanma aracı niteliğinde bir sermaye piyasası aracıdır.
+- Teminatlı menkul kıymet ihraççının genel yükümlülüğü değildir; yatırımcılar yalnızca teminat varlıklara başvurabilir.
+
+@konu Varlık finansmanı ve kira sertifikası
+@ref 6362 md. 58
++ Varlık finansmanı fonu, varlığa dayalı menkul kıymet sahipleri hesabına inançlı mülkiyet esasına göre kurulan, tüzel kişiliği olmayan malvarlığıdır.
+- Varlık finansmanı fonu, anonim ortaklık şeklinde kurulan tüzel kişiliği haiz bir kurumdur.
+
+@ref 6362 md. 57-58
++ Konut finansmanı; konut edinmek amacıyla tüketicilere kredi kullandırılmasını, konutların finansal kiralanmasını ve bu kredilerin yeniden finansmanını kapsar.
+- Konut finansmanı yalnızca ticari işletmelere kredi kullandırılmasını kapsar.
+
++ Konut finansmanı fonu, ipoteğe dayalı menkul kıymet sahipleri hesabına inançlı mülkiyet esaslarına göre kurulan, tüzel kişiliği olmayan malvarlığıdır.
+- Konut finansmanı fonu, anonim ortaklık şeklinde kurulan bir bankadır.
+
++ Varlık finansmanı fonları, tapu ve ticaret sicili gibi sicil işlemleriyle sınırlı olarak tüzel kişilik sayılır.
+- Varlık finansmanı fonları her bakımdan tam tüzel kişiliğe sahiptir.
+
++ Varlık finansmanı fonunu fon kurulu temsil eder.
+- Varlık finansmanı fonunu portföy saklama kuruluşu temsil eder.
+
+@ref 6362 md. 58-61
++ Varlık finansmanı fonu ve kira sertifikası yapılarındaki fon ve portföy varlıkları, itfaya kadar kamu alacakları dahil haczedilemez, iflas masasına dahil edilemez ve üzerlerine ihtiyati tedbir konulamaz.
+- Varlık finansmanı fonunun varlıkları kamu alacaklarının tahsili için haczedilebilir.
+
+@ref 6362 md. 60
++ İpotek finansmanı kuruluşları anonim ortaklık şeklinde kurulur; sermayeleri nakden ve muvazaadan ari şekilde ödenmiş olmalıdır.
+- İpotek finansmanı kuruluşları limited şirket olarak da kurulabilir ve sermayeleri ayni olarak ödenebilir.
+
+@ref 6362 md. 61
+@c 2026/1
++ Varlık kiralama şirketi, münhasıran kira sertifikası ihraç etmek amacıyla kurulan anonim ortaklıktır.
+- Varlık kiralama şirketi, kira sertifikası yanında tahvil ve finansman bonosu da ihraç edebilen limited şirkettir.
+
+@ref Kira Tebliği md. 4
++ Kira sertifikaları sahipliğe, yönetim sözleşmesine, alım-satıma, ortaklığa veya eser sözleşmesine dayalı olarak ya da bunların birlikte kullanılmasıyla ihraç edilebilir.
+- Kira sertifikaları yalnızca sahipliğe ve alım-satıma dayalı olarak ihraç edilebilir.
+
++ Sahipliğe dayalı kira sertifikası ihraç tutarı, değerleme raporunda tespit edilen gerçeğe uygun değerin %90'ını aşamaz.
+- Sahipliğe dayalı kira sertifikası ihraç tutarı, varlığın gerçeğe uygun değerinin iki katına kadar olabilir.
+
+@ref Kira Tebliği md. 3
++ Sahipliğe dayalı kira sertifikası ihracında varlık veya hakları varlık kiralama şirketine devreden kuruluşa kaynak kuruluş denir.
+- Sahipliğe dayalı kira sertifikası ihracında varlık veya hakları devralan kuruluşa kaynak kuruluş denir.
+
+@ref Kira Tebliği md. 4
++ Kira sertifikaları halka arz edilerek, tahsisli olarak veya nitelikli yatırımcılara satılmak üzere ihraç edilebilir.
+- Kira sertifikaları yalnızca nitelikli yatırımcılara satılabilir; halka arz edilemez.
+
+@ref Kira Tebliği md. 6
+@c -
++ Yönetim sözleşmesine dayalı kira sertifikaları, kaynak kuruluşa ait varlık veya hakların vade boyunca varlık kiralama şirketi lehine yönetilmesiyle elde edilen gelirlerin aktarılması amacıyla ihraç edilir.
+- Yönetim sözleşmesine dayalı kira sertifikaları, eserin meydana getirilmesini finanse etmek amacıyla ihraç edilir.
+
+@ref Kira Tebliği md. 7
++ Alım-satıma dayalı kira sertifikaları, bir varlık veya hakkın varlık kiralama şirketince satın alınarak vadeli olarak satılması işleminde varlık alımının finansmanı için ihraç edilir.
+- Alım-satıma dayalı kira sertifikaları, kaynak kuruluşa ait varlıkların varlık kiralama şirketi lehine yönetilmesi amacıyla ihraç edilir.
+
+@ref Kira Tebliği md. 9
++ Eser sözleşmesine dayalı kira sertifikaları, varlık kiralama şirketinin iş sahibi sıfatıyla taraf olduğu eser sözleşmesi kapsamında eserin meydana getirilmesini sağlamak amacıyla ihraç edilir.
+- Eser sözleşmesine dayalı kira sertifikalarında varlık kiralama şirketi yüklenici sıfatıyla eseri bizzat inşa eder.
+
+@konu Kitle fonlaması
+@ref 6362 md. 3, 35/A
+@c 2026/2
++ Kitle fonlaması, bir projenin veya girişim şirketinin ihtiyaç duyduğu fonu sağlamak amacıyla Kurulca belirlenen esaslar dahilinde kitle fonlama platformları aracılığıyla halktan para toplanmasıdır.
+- Kitle fonlaması, bankalar aracılığıyla mevduat toplanmasının özel bir türüdür.
+
++ Kitle fonlaması, 6362 sayılı Kanun'un yatırımcı tazminine ilişkin hükümlerine tabi değildir.
+- Kitle fonlaması yoluyla yatırım yapanlar Yatırımcı Tazmin Merkezi güvencesinden yararlanır.
+
++ Borçlanmaya dayalı kitle fonlamasına bankacılık mevzuatı uygulanmaz.
+- Borçlanmaya dayalı kitle fonlaması bankacılık mevzuatı kapsamında kredi faaliyeti sayılır ve BDDK iznine tabidir.
+
++ Kitle fonlama platformlarının kuruluşu ve faaliyete başlaması Kurul iznine tabidir.
+- Kitle fonlama platformları Kurul izni olmaksızın kurulabilir; yalnızca faaliyete başlarken Kurula bilgi verir.
+
++ Kitle fonlaması faaliyeti, 6362 sayılı Kanun'un 37 ve 38. maddeleri kapsamında yatırım hizmeti veya yan hizmet olarak değerlendirilmez.
+- Kitle fonlaması faaliyeti yatırım hizmeti sayılır ve yalnızca geniş yetkili aracı kurumlarca yürütülebilir.
+
+@ref Kitle Tebliği
++ Kitle fonlaması paya dayalı veya borçlanmaya dayalı olarak yapılabilir.
+- Kitle fonlaması yalnızca paya dayalı olarak yapılabilir; borçlanmaya dayalı kitle fonlaması mümkün değildir.
+
++ Kitle fonlama platformları anonim ortaklık şeklinde kurulur ve yönetim kurulları en az üç kişiden oluşur.
+- Kitle fonlama platformları limited şirket olarak da kurulabilir ve tek kişilik yönetim kuruluyla faaliyet gösterebilir.
+
++ Ödül veya bağış karşılığında platformlar aracılığıyla fon toplanması Kitle Fonlaması Tebliği hükümlerine tabi değildir.
+- Bağış karşılığında fon toplanması da Kitle Fonlaması Tebliği kapsamında Kurul iznine tabidir.
+
++ Kitle fonlamasında girişimci; projesine paya veya borçlanmaya dayalı kitle fonlamasıyla kaynak arayan Türkiye'de yerleşik kişiler ile limited veya anonim şirketlerdir.
+- Kitle fonlamasında yalnızca halka açık anonim ortaklıklar girişimci olarak fon toplayabilir.
+
++ Borçlanmaya dayalı kitle fonlamasında fon toplayacak girişimciler için kredibilite raporu hazırlanır ve bu rapor platformun yatırım komitesince değerlendirilir.
+- Borçlanmaya dayalı kitle fonlamasında girişimcinin kredibilitesi değerlendirilmez.
+
++ Kitle fonlamasında toplanan fonlar, girişim şirketine aktarılana veya yatırımcılara iade edilene kadar emanet yetkilisi nezdinde bloke edilir.
+- Kitle fonlamasında toplanan fonlar doğrudan platformun kendi hesabında tutulur ve platformca serbestçe kullanılabilir.
+
+@k Halka Açık Ortaklıklar
+@konu Halka açıklık ve borsaya başvuru
+@ref 6362 md. 16
+@c 2026/2
++ Pay sahibi sayısı beş yüzü aşan anonim ortaklıklar, paylarını halka arz etmiş sayılır.
+- Pay sahibi sayısı yüzü aşan anonim ortaklıklar, paylarını halka arz etmiş sayılır.
+- Pay sahibi sayısı bini aşmadıkça anonim ortaklık halka açık ortaklık sayılmaz.
+
++ Payları borsada işlem görmeyen halka açık ortaklıklar, halka açık ortaklık statüsünü kazandıktan sonra en geç iki yıl içinde paylarının borsada işlem görmesi için başvurmak zorundadır.
+- Halka açık ortaklık statüsünü kazanan ortaklıklar, paylarının borsada işlem görmesi için en geç beş yıl içinde başvurmak zorundadır.
+- Halka açık ortaklık statüsünü kazanan ortaklıklar için borsaya başvuru zorunluluğu yoktur.
+
++ İki yıllık süre içinde borsaya başvurulmazsa Kurul, payların borsada işlem görmesi veya ortaklığın halka açık ortaklık statüsünden çıkarılması için gerekli kararları alır.
+- İki yıllık süre içinde borsaya başvurmayan halka açık ortaklık kendiliğinden tasfiye hâline girer.
+
+@konu Kayıtlı sermaye
+@ref 6362 md. 18
+@c 2026/2
++ Halka açık ortaklıklar Kurul izniyle kayıtlı sermaye sistemini kabul edebilir.
+- Halka açık ortaklıkların kayıtlı sermaye sistemine geçişi için Kurul izni gerekmez; genel kurul kararı yeterlidir.
+
++ Kayıtlı sermaye sisteminde yönetim kurulu, esas sözleşmede belirlenen kayıtlı sermaye tavanına kadar sermaye artırabilir.
+- Kayıtlı sermaye sisteminde her sermaye artırımı için ayrıca genel kurul kararı alınması zorunludur.
+
++ Kayıtlı sermaye sisteminde yönetim kuruluna sermaye artırma yetkisi genel kurulca en çok beş yıl süreyle verilebilir.
+- Kayıtlı sermaye sisteminde yönetim kuruluna sermaye artırma yetkisi en çok üç yıl süreyle verilebilir.
+- Kayıtlı sermaye sisteminde yönetim kuruluna sermaye artırma yetkisi süresiz olarak verilir.
+
++ Kayıtlı sermaye tavanına ilişkin yetki, süresi sonunda genel kurul kararıyla en fazla beşer yıllık dönemler hâlinde uzatılabilir.
+- Kayıtlı sermaye tavanı yetkisinin süresi bir kez dolduktan sonra uzatılamaz.
+
++ Yönetim kurulunun yeni pay alma haklarını kısıtlayabilmesi için esas sözleşmede bu konuda yetki bulunması gerekir.
+- Yönetim kurulu, esas sözleşmede yetki bulunmasa da yeni pay alma haklarını serbestçe kısıtlayabilir.
+
+@c -
++ Kayıtlı sermaye sisteminde yönetim kurulu kararlarına karşı yönetim kurulu üyeleri veya hakları ihlal edilen pay sahipleri, kararın ilanından itibaren otuz gün içinde ortaklık merkezinin bulunduğu yer ticaret mahkemesinde iptal davası açabilir.
+- Kayıtlı sermaye sisteminde yönetim kurulu kararlarına karşı iptal davası kararın ilanından itibaren üç ay içinde açılabilir.
+- Kayıtlı sermaye sisteminde yönetim kurulu kararlarına karşı iptal davası yalnızca Kurul tarafından açılabilir.
+
+@ref 6362 md. 19
++ Bedelsiz paylar, artırım tarihindeki mevcut paylara dağıtılır.
+- Bedelsiz paylar yalnızca imtiyazlı pay sahiplerine dağıtılır.
+
+@konu Genel kurul
+@ref 6362 md. 29
+@c 2026/2
++ Halka açık ortaklıklarda genel kurul toplantı ilanı, ilan ve toplantı günleri hariç olmak üzere toplantı tarihinden en az üç hafta önce yapılır.
+- Halka açık ortaklıklarda genel kurul toplantı ilanı, toplantı tarihinden en az iki hafta önce yapılır.
+- Halka açık ortaklıklarda genel kurul toplantı ilanı, toplantı tarihinden en az bir ay önce yapılır.
+
+@c -
++ Önemli nitelikteki işlemlere ilişkin genel kurul kararlarında toplantı nisabı aranmaz; esas sözleşmede daha ağır nisap yoksa toplantıda hazır bulunan oy hakkını haiz payların üçte ikisinin olumlu oyu gerekir.
+- Önemli nitelikteki işlemlere ilişkin genel kurul kararları için sermayenin en az dörtte üçünün toplantıda hazır bulunması zorunludur.
+
++ Önemli nitelikteki işlemlere ilişkin genel kurulda sermayeyi temsil eden oy hakkını haiz payların en az yarısı hazır bulunursa toplantıda hazır bulunanların çoğunluğuyla karar alınabilir.
+- Önemli nitelikteki işlemlere ilişkin kararlar, hazır bulunan pay oranından bağımsız olarak her durumda oybirliğiyle alınır.
+
+@ref 6362 md. 30
++ Halka açık ortaklıklarda oy hakkı vekil aracılığıyla da kullanılabilir; çağrı yoluyla vekâlet toplanmasının usul ve esasları Kurulca belirlenir.
+- Halka açık ortaklıklarda çağrı yoluyla vekâlet toplanması yasaktır.
+
+@konu Kâr payı ve kâr payı avansı
+@ref 6362 md. 19
++ Halka açık ortaklıklar kârlarını, genel kurulca belirlenen kâr dağıtım politikaları çerçevesinde dağıtır.
+- Halka açık ortaklıklarda kâr dağıtım politikası her ortaklık için ayrı ayrı Kurul tarafından belirlenir.
+
++ Halka açık ortaklıklarda yapılacak bağışın üst sınırı genel kurulca belirlenir; Kurul bağış tutarına üst sınır getirebilir.
+- Halka açık ortaklıklarda bağış tutarı yönetim kurulunca sınırsız olarak belirlenir.
+
+@ref Kâr Payı Tebliği
++ Kâr payı dağıtım işlemlerine en geç, dağıtım kararı verilen genel kurul toplantısının yapıldığı hesap dönemi sonu itibarıyla başlanması gerekir.
+- Kâr payı dağıtımına genel kurul tarihinden itibaren en geç bir hafta içinde başlanması zorunludur.
+
++ Kâr payı eşit veya farklı tutarlı taksitlerle ödenebilir; taksit sayısı genel kurulca veya genel kurulca açıkça yetkilendirilmişse yönetim kurulunca belirlenir.
+- Halka açık ortaklıklarda kâr payı taksitle ödenemez; tek seferde ödenmesi zorunludur.
+
++ Payları borsada işlem görmeyen halka açık ortaklıklarda kâr payı dağıtım oranı, bağışlar eklenmiş net dağıtılabilir dönem kârının yüzde yirmisinden az olamaz.
+- Payları borsada işlem görmeyen halka açık ortaklıklarda kâr payı dağıtım oranı net dağıtılabilir dönem kârının yüzde ellisinden az olamaz.
+
+@ref 6362 md. 20
+@c 2026/1
++ Bir hesap döneminde dağıtılacak kâr payı avansının toplamı, bir önceki yıla ait dönem kârının yarısını aşamaz.
+- Bir hesap döneminde dağıtılacak kâr payı avansının toplamı, bir önceki yıla ait dönem kârının tamamına kadar çıkabilir.
+- Bir hesap döneminde dağıtılacak kâr payı avansı, bir önceki yıl kârının dörtte birini aşamaz.
+
++ Önceki dönemde verilen kâr payı avansları mahsup edilmeden ek kâr payı avansı verilemez ve kâr payı dağıtılamaz.
+- Önceki dönemde verilen kâr payı avansları mahsup edilmeden de ek kâr payı avansı dağıtılabilir.
+
++ Ara dönem finansal tablolardaki hatalar nedeniyle yanlış kâr payı avansı dağıtılmasından yönetim kurulu üyeleri sorumludur.
+- Hatalı ara dönem finansal tablolara dayanılarak dağıtılan kâr payı avansından yönetim kurulu üyeleri hiçbir şekilde sorumlu tutulamaz.
+
+@ref Kâr Payı Tebliği
++ Kâr payı avansı dağıtabilmek için esas sözleşmede hüküm bulunması ve genel kurulun, ilgili hesap dönemiyle sınırlı olmak üzere yönetim kuruluna yetki vermesi gerekir.
+- Genel kurul, kâr payı avansı dağıtımı için yönetim kuruluna beş yıl süreyle geçerli yetki verebilir.
+- Kâr payı avansı dağıtımı için esas sözleşmede hüküm bulunması gerekmez; yönetim kurulu kendiliğinden karar verebilir.
+
+@konu Örtülü kazanç aktarımı
+@ref 6362 md. 21
+@c 2026/1
++ Halka açık ortaklıklar; yönetim, denetim veya sermaye bakımından ilişkide bulundukları kişilerle emsallerine uygunluk, piyasa teamülleri ve ticari hayatın basiret ve dürüstlük ilkelerine aykırı işlemler yaparak kârlarını veya malvarlıklarını azaltamaz.
+- Halka açık ortaklıkların ilişkili taraflarla emsallerine aykırı işlemleri, ortaklığın kârını azaltsa bile örtülü kazanç aktarımı sayılmaz.
+
++ Halka açık ortaklıklar, örtülü kazanç aktarımı yasağı kapsamındaki işlemlere ilişkin belgeleri en az sekiz yıl süreyle saklamak zorundadır.
+- Örtülü kazanç aktarımı kapsamındaki işlemlere ilişkin belgelerin saklama süresi en az beş yıldır.
+- Örtülü kazanç aktarımı kapsamındaki işlemlere ilişkin belgelerin saklanması zorunlu değildir.
+
+@c -
++ Kurulca örtülü kazanç aktarımı tespit edildiğinde aktarılan tutar, Kurulca verilen süre içinde kanuni faiziyle birlikte ortaklığa iade edilir.
+- Örtülü kazanç aktarımında aktarılan tutar iade edilmez; yalnızca idari para cezası uygulanır.
+
+@ref 6362 md. 94
++ Örtülü kazanç aktarımı yoluyla ortaklıktan çıkan değerlerin iadesi için Kurul dava açabilir.
+- Örtülü kazanç aktarımında yalnızca pay sahipleri dava açabilir; Kurulun dava açma yetkisi yoktur.
+
+@konu Kurumsal yönetim
+@ref 6362 md. 17
++ Kurumsal yönetim ilkelerinin usul ve esasları Kurulca belirlenir; Kurul, payları borsada işlem gören ortaklıklara bu ilkelere uyum zorunluluğu getirebilir.
+- Kurumsal yönetim ilkelerine uyum her durumda ihtiyaridir; Kurul uyum zorunluluğu getiremez.
+
+@ref KY Tebliği
++ Bağımsız yönetim kurulu üye sayısı toplam üye sayısının üçte birinden az olamaz ve hesaplamada küsuratlar izleyen tam sayı olarak dikkate alınır.
+- Bağımsız yönetim kurulu üye sayısı toplam üye sayısının yarısından az olamaz.
+- Bağımsız üye sayısının hesaplanmasında küsuratlar dikkate alınmaz; aşağı yuvarlanır.
+
++ Bağımsız yönetim kurulu üyesi sayısı her durumda ikiden az olamaz.
+- Yönetim kurulunda bir bağımsız üye bulunması yeterlidir.
+
++ Bağımsız yönetim kurulu üyelerinin görev süresi üç yıla kadardır ve tekrar aday gösterilerek seçilmeleri mümkündür.
+- Bağımsız yönetim kurulu üyeleri beş yıl için seçilir ve yeniden seçilemez.
+
++ Son on yıl içinde altı yıldan fazla yönetim kurulu üyeliği yapmış olan kişi aynı ortaklıkta bağımsız yönetim kurulu üyesi olamaz.
+- Son on yıl içinde iki yıldan fazla yönetim kurulu üyeliği yapan kişi aynı ortaklıkta bağımsız üye olamaz.
+
++ Bağımsız üye adayı ile ortaklık arasında son beş yıl içinde önemli nitelikte istihdam, sermaye veya ticari ilişki kurulmamış olmalıdır.
+- Bağımsızlık için ortaklıkla yalnızca son bir yıl içinde ilişki bulunmaması yeterlidir.
+
++ Bağımsız yönetim kurulu üyesi, toplamda beşten fazla borsa şirketinde bağımsız yönetim kurulu üyesi olarak görev alamaz.
+- Bir kişi aynı anda yalnızca bir borsa şirketinde bağımsız yönetim kurulu üyesi olabilir.
+
++ Bağımsız yönetim kurulu üyesinin vergi mevzuatı uyarınca Türkiye'de yerleşik sayılması gerekir.
+- Bağımsız yönetim kurulu üyesinin Türkiye'de yerleşik olması aranmaz.
+
++ Kurumsal yönetim ilkelerine göre yönetim kurulu en az beş üyeden oluşur ve üyelerin çoğunluğu icrada görevli olmayan üyelerdir.
+- Kurumsal yönetim ilkelerine göre yönetim kurulu üyelerinin çoğunluğunun icrada görevli olması gerekir.
+
++ Denetimden sorumlu komitenin üyelerinin tamamı bağımsız yönetim kurulu üyeleri arasından seçilir.
+- Denetimden sorumlu komitenin üyelerinin çoğunluğu icrada görevli yöneticilerden oluşur.
+
++ Denetimden sorumlu komite dışındaki komitelerin başkanları bağımsız yönetim kurulu üyeleri arasından seçilir.
+- Kurumsal yönetim komitesinin başkanı genel müdür olmak zorundadır.
+
++ İcra başkanı veya genel müdür, yönetim kurulu bünyesindeki komitelerde görev alamaz.
+- Genel müdür, denetimden sorumlu komitenin başkanı olabilir.
+
++ Ayrı aday gösterme ve ücret komitesi oluşturulamadığı durumlarda bu komitelerin görevlerini kurumsal yönetim komitesi yerine getirir.
+- Ayrı aday gösterme komitesi kurulamazsa görevlerini denetimden sorumlu komite yerine getirir.
+
++ Önemli nitelikteki ilişkili taraf işlemlerinde bağımsız üyelerin çoğunluğunun onayı aranır; onay verilmezse işlem genel kurula sunulur ve ilişkili taraflar bu genel kurulda oy kullanamaz.
+- Önemli nitelikteki ilişkili taraf işlemlerinde genel kurulda ilişkili taraflar da oy kullanabilir.
+
++ Yatırımcı ilişkileri bölümü yöneticisinin ortaklıkta tam zamanlı çalışması ve Sermaye Piyasası Faaliyetleri İleri Düzey Lisansı ile Kurumsal Yönetim Derecelendirme Uzmanlığı Lisansına sahip olması gerekir.
+- Yatırımcı ilişkileri bölümü yöneticisinin herhangi bir lisansa sahip olması aranmaz.
+
++ Yatırımcı ilişkileri bölümü yöneticisi kurumsal yönetim komitesinin de üyesidir; yönetici görevden ayrılırsa otuz gün içinde yeni görevlendirme yapılır.
+- Yatırımcı ilişkileri bölümü yöneticisi görevden ayrılırsa yerine atama yapılması zorunlu değildir.
+
++ Yatırımcı ilişkileri bölümü genel müdüre, genel müdür yardımcısına veya muadil bir yöneticiye doğrudan bağlıdır ve en az yılda bir kez yönetim kuruluna rapor sunar.
+- Yatırımcı ilişkileri bölümü yalnızca genel kurula karşı sorumludur ve yönetim kuruluna rapor sunmaz.
+
++ Yaygın ve süreklilik arz eden ilişkili taraf işlemlerinde işlem tutarının alışlarda satışların maliyetine, satışlarda hasılata oranının %10'u aşması beklenirse işlem koşullarını piyasa koşullarıyla karşılaştıran bir rapor hazırlanır ve sonucu kamuya açıklanır.
+- Yaygın ve süreklilik arz eden ilişkili taraf işlemleri tutarı ne olursa olsun kamuya açıklanmaz.
+
++ Ortaklıklar; kendi tüzel kişilikleri, tam konsolidasyon kapsamındaki ortaklıkları ve olağan ticari faaliyetlerini yürütmek amacıyla üçüncü kişiler lehine teminat, rehin, ipotek ve kefalet verebilir.
+- Halka açık ortaklıklar hâkim ortaklarının kişisel borçları için sınırsız teminat ve rehin verebilir.
+
++ Ortaklıkların üçüncü kişiler lehine verdiği teminat, rehin, ipotek ve kefaletler genel kurul gündeminde ayrı bir madde olarak yer alır.
+- Verilen teminat, rehin ve ipotekler hakkında genel kurulda bilgi verilmez.
+
++ Yönetim kurulu, bağımsız üye aday listesini aday gösterme komitesinin raporuyla birlikte genel kurul toplantısından en az 60 gün önce Kurula gönderir; Kurul olumsuz görüşünü 30 gün içinde bildirir.
+- Bağımsız üye adayları Kurula bildirilmeksizin doğrudan genel kurulda seçilir.
+
++ Kurulun olumsuz görüş bildirdiği kişi genel kurula bağımsız üye adayı olarak sunulamaz.
+- Kurulun olumsuz görüş bildirdiği kişi de genel kurulda bağımsız üye olarak seçilebilir.
+
++ Bağımsız üye seçildikten sonra üniversite öğretim üyeliği hariç kamu kurum ve kuruluşlarında tam zamanlı çalışmamalıdır.
+- Bağımsız üyeler seçildikten sonra kamu kurumlarında tam zamanlı çalışmaya devam edebilir.
+
++ Kurumsal yönetim ilkelerine göre genel kurul ilanı, ortaklığın kurumsal internet sitesinde ve Kamuyu Aydınlatma Platformunda yapılır.
+- Kurumsal yönetim ilkelerine göre genel kurul ilanı yalnızca yerel bir gazetede yapılır.
+
++ Kâr dağıtım politikası genel kurulun onayına sunulur ve kurumsal internet sitesinde kamuya açıklanır; kâr dağıtılmaması önerilirse gerekçesi gündem maddesinde belirtilir.
+- Kâr dağıtılmaması önerildiğinde bunun gerekçesinin açıklanması gerekmez.
+
++ Dönem içinde yapılan bağışların tutarı ve yararlanıcıları genel kurulda ayrı bir gündem maddesiyle pay sahiplerinin bilgisine sunulur.
+- Halka açık ortaklıklarda yapılan bağışlar hakkında pay sahiplerine bilgi verilmez.
+
+@konu Önemli nitelikteki işlemler ve ayrılma hakkı
+@ref 6362 md. 23
+@c 2026/1
++ Birleşme, bölünme, tür değiştirme ile imtiyaz öngörülmesi veya mevcut imtiyazların kapsamının değiştirilmesi önemli nitelikteki işlemlerdendir.
+- Olağan genel kurulda yönetim kurulu üyelerinin ibrası önemli nitelikteki işlemlerdendir.
+- Kâr payı dağıtımına ilişkin genel kurul kararları önemli nitelikteki işlem sayılır.
+
+@ref 6362 md. 24
++ Önemli nitelikteki işleme ilişkin genel kurul toplantısına katılıp olumsuz oy veren ve muhalefetini toplantı tutanağına geçiren pay sahipleri, paylarını ortaklığa satarak ayrılma hakkına sahiptir.
+- Ayrılma hakkını, önemli nitelikteki işleme ilişkin genel kurula katılmayan tüm pay sahipleri kullanabilir.
+- Ayrılma hakkı, genel kurulda olumlu oy veren pay sahiplerine de tanınır.
+
++ Pay sahibinin genel kurula katılmasının haksız olarak engellenmesi, toplantıya usulüne uygun davet yapılmaması veya gündemin usulüne uygun ilan edilmemesi hâllerinde muhalefet şerhi şartı aranmaksızın ayrılma hakkı kullanılabilir.
+- Genel kurul gündemi usulüne uygun ilan edilmemiş olsa bile ayrılma hakkı için muhalefet şerhi şartı mutlaka aranır.
+
++ Ayrılma hakkı kullanıldığında paylar, Kurulun belirlediği esaslara göre adil bir bedel üzerinden ortaklıkça satın alınır.
+- Ayrılma hakkı kullanıldığında paylar, pay sahibinin talep ettiği fiyat üzerinden ortaklıkça satın alınır.
+
+@ref ÖNİ Tebliği
++ Payları borsada işlem gören ortaklıklarda ayrılma hakkı kullanım fiyatı, işleme ilişkin ilk özel durum açıklamasından önceki dönemde borsada oluşan günlük düzeltilmiş ağırlıklı ortalama fiyatların aritmetik ortalamasıdır.
+- Ayrılma hakkı kullanım fiyatı, genel kurul tarihinde borsada oluşan kapanış fiyatıdır.
+- Ayrılma hakkı kullanım fiyatı, işlemin açıklanmasından önceki dönemin en yüksek işlem fiyatıdır.
+
++ Ayrılma hakkı kullanım fiyatının hesaplanmasında esas alınan dönem, payları Yıldız Pazar'da işlem gören ortaklıklar için son bir ay, diğer pazarlarda işlem gören ortaklıklar için son altı aydır.
+- Ayrılma hakkı kullanım fiyatının hesaplanmasında bütün ortaklıklar için son bir yıllık dönem esas alınır.
+
++ Ayrılma hakkının kullanımına genel kurul tarihinden itibaren en geç altı iş günü içinde başlanır ve kullanım süresi on iş günüdür.
+- Ayrılma hakkının kullanım süresi genel kurul tarihinden itibaren bir aydır.
+- Ayrılma hakkının kullanımına genel kurul tarihinden itibaren en geç otuz gün içinde başlanır.
+
++ Ayrılma hakkına konu edilebilecek paylar, işlemin kamuya açıklandığı tarih itibarıyla sahip olunan paylardan genel kurul tarihine kadar yapılan satışlar düşülerek belirlenir.
+- Önemli nitelikteki işlemin kamuya açıklanmasından sonra satın alınan paylar için de ayrılma hakkı kullanılabilir.
+
++ Ayrılma hakkına sahip pay sahiplerini gösteren liste Merkezi Kayıt Kuruluşu tarafından hazırlanarak genel kurul toplantısından bir önceki iş günü ortaklığa verilir.
+- Ayrılma hakkına sahip pay sahipleri listesi genel kurul toplantısından sonra yönetim kurulunca hazırlanır.
+
+@konu Pay alım teklifi
+@ref 6362 md. 26
+@c -
++ Yönetim kontrolü; tek başına veya birlikte hareket edilen kişilerle doğrudan veya dolaylı olarak oy haklarının yüzde ellisinden fazlasına ya da yönetim kurulu üye sayısının salt çoğunluğunu seçme veya aday gösterme hakkı veren imtiyazlı paylara sahip olunmasıdır.
+- Yönetim kontrolü, oy haklarının yüzde yirmi beşine sahip olunmasıyla kazanılır.
+- Yönetim kontrolü yalnızca sermayenin tamamına sahip olunmasıyla kazanılır.
+
++ Halka açık ortaklıkta yönetim kontrolünü elde eden kişi, diğer ortakların paylarını satın almak için pay alım teklifinde bulunmak zorundadır.
+- Yönetim kontrolünü elde eden kişinin pay alım teklifinde bulunması isteğe bağlıdır.
+
+@ref PAT Tebliği
++ Fiili pay alım teklifi, bilgi formunun onaylanmasına ilişkin Kurul bildirim yazısının tarihini takiben en çok altı iş günü içinde başlar.
+- Fiili pay alım teklifi, bilgi formunun onayından itibaren en geç bir ay içinde başlar.
+
++ Fiili pay alım teklifi süresi 10 iş gününden az, 20 iş gününden fazla olamaz.
+- Fiili pay alım teklifi süresi 5 iş gününden az, 30 iş gününden fazla olamaz.
+- Fiili pay alım teklifi süresi en az bir aydır.
+
++ Zorunlu pay alım teklifi fiyatı; pay devri anlaşmasının kamuya duyurulduğu tarihten önceki altı aylık dönemde oluşan günlük düzeltilmiş ağırlıklı ortalama borsa fiyatlarının aritmetik ortalaması ile teklifte bulunanın son altı ay içinde aynı grup paylara ödediği en yüksek fiyattan düşük olamaz.
+- Zorunlu pay alım teklifi fiyatı, yalnızca teklif tarihindeki kapanış fiyatına göre belirlenir.
+- Zorunlu pay alım teklifi fiyatı, son bir aylık ağırlıklı ortalama borsa fiyatından düşük olamaz.
+
++ Pay alım teklifi çerçevesinde satın alınan payların bedeli en geç satışı takip eden iş günü içinde ödenir.
+- Pay alım teklifi çerçevesinde satın alınan payların bedeli teklif süresinin bitiminden itibaren bir ay içinde ödenir.
+
++ Pay Alım Teklifi Tebliği'nin uygulanmasında bir ay otuz gün olarak dikkate alınır.
+- Pay Alım Teklifi Tebliği'nin uygulanmasında bir ay, ilgili takvim ayındaki gün sayısı kadar dikkate alınır.
+
++ Pay alım teklifi yükümlülüğünün Kurulca resen tespit edildiği hâllerde, Kurul kararının yükümlülere tebliğini izleyen altı iş günü içinde Kurula başvuru yapılır.
+- Pay alım teklifi yükümlülüğü Kurulca resen tespit edilirse yükümlüye başvuru için altı ay süre verilir.
+
++ Pay alım teklifinin süresi içinde tamamlanmaması hâlinde idari para cezası uygulanır ve ilgili oy hakları donar.
+- Pay alım teklifi süresi içinde tamamlanmazsa herhangi bir yaptırım uygulanmaz.
+
++ Gönüllü pay alım teklifinde bulunan, fiili teklif süresinin bitiminden bir iş günü öncesine kadar teklif fiyatını artırabilir.
+- Gönüllü pay alım teklifinde fiyat, teklif süresince hiçbir şekilde değiştirilemez.
+
++ Kurul, Tebliğde belirtilen hâllerde pay alım teklifi yükümlülüğünden muafiyet tanıyabilir.
+- Pay alım teklifi yükümlülüğünden muafiyet tanınması hiçbir durumda mümkün değildir.
+
+@konu Ortaklıktan çıkarma ve satma hakları
+@ref Çıkarma Tebliği
++ Pay alım teklifi sonucunda veya birlikte hareket etmek dahil başka bir şekilde oy haklarının yüzde doksan sekizine veya daha fazlasına ulaşılması hâlinde, hâkim ortak için ortaklıktan çıkarma, diğer ortaklar için satma hakkı doğar.
+- Ortaklıktan çıkarma ve satma hakları, oy haklarının yüzde doksan beşine ulaşılmasıyla doğar.
+- Ortaklıktan çıkarma hakkı, yönetim kontrolünün kazanılmasıyla birlikte kendiliğinden doğar.
+
++ Diğer ortaklar satma haklarını iki aylık hak düşürücü süre içinde kullanır.
+- Diğer ortaklar satma haklarını üç yıllık hak düşürücü süre içinde kullanır.
+
++ Hâkim ortak, satma hakkına ilişkin iki aylık sürenin sona ermesini takiben en geç üç iş günü içinde ortaklıktan çıkarma hakkını kullanabilir.
+- Hâkim ortak, ortaklıktan çıkarma hakkını satma hakkı süresi başlamadan önce kullanmak zorundadır.
+
++ Bedelsiz veya yeni pay alma haklarının sınırlandırılmadığı bedelli sermaye artırımlarında mevcut ortaklarca alınan paylar nedeniyle satma ve çıkarma hakkı doğmaz.
+- Bedelsiz sermaye artırımında alınan paylar nedeniyle %98 eşiği aşılırsa ortaklıktan çıkarma hakkı doğar.
+
+@konu Birleşme ve bölünme
+@ref TTK md. 159
+@c 2026/2
++ Kısmi bölünmede bölünen şirketin bir veya birden fazla bölümü diğer şirketlere devredilir ve bölünen şirketin varlığı devam eder.
+- Kısmi bölünmede bölünen şirket sona erer ve tüzel kişiliği ortadan kalkar.
+
++ Tam bölünmede bölünen şirketin bütün malvarlığı bölümlere ayrılarak diğer şirketlere devrolunur ve bölünen şirket sona erer.
+- Tam bölünmede bölünen şirketin varlığı devam eder; yalnızca bir bölümü devrolunur.
+
+@ref Birleşme Tebliği
++ Kısmi bölünmede devralan şirketin payları bölünen şirketin ortaklarına verilirse ortaklara pay devri modeli söz konusudur.
+- Kısmi bölünmede devralan şirketin payları bölünen şirketin ortaklarına verilirse şirkete pay devri modeli söz konusudur.
+
++ Kısmi bölünmede devralan şirketin payları bölünen şirketin kendisine verilirse şirkete pay devri modeli söz konusudur.
+- Kısmi bölünmede devralan şirketin payları bölünen şirkete verilirse ortaklara pay devri modeli uygulanmış olur.
+
+@konu Payların geri alınması
+@ref 6362 md. 22
+@c -
++ Halka açık ortaklıkların kendi paylarını satın almasına ilişkin şartlar, işlem sınırları ve usuller Kurulca belirlenir.
+- Halka açık ortaklıklar kendi paylarını hiçbir şekilde geri alamaz.
+
+@k Kamuyu Aydınlatma
+@konu Finansal raporlama
+@ref 6362 md. 14
++ Finansal tablo ve raporlar Kurulca belirlenen düzenlemelere uygun olarak zamanında, tam ve doğru hazırlanır ve yönetim kurulunca ayrıca kabul edilir.
+- Finansal tabloların yönetim kurulunca kabulüne gerek yoktur; genel müdürün onayı yeterlidir.
+
++ Kurul düzenlemelerinde öngörülen finansal tablolar için bağımsız denetim raporu alınması zorunludur.
+- Halka açık ortaklıkların finansal tablolarının bağımsız denetimi her durumda ihtiyaridir.
+
+@ref FR Tebliği md. 10
++ Konsolide finansal tablo hazırlama yükümlülüğü bulunmayan borsa şirketleri yıllık finansal raporlarını hesap döneminin bitimini izleyen 60 gün içinde kamuya açıklar.
+- Borsa şirketleri yıllık finansal raporlarını hesap döneminin bitimini izleyen 90 gün içinde kamuya açıklar.
+
++ Konsolide finansal tablo hazırlama yükümlülüğü bulunan borsa şirketleri yıllık finansal raporlarını hesap döneminin bitimini izleyen 70 gün içinde kamuya açıklar.
+- Konsolide finansal tablo hazırlayan borsa şirketlerinde yıllık finansal rapor süresi 45 gündür.
+
+@ref FR Tebliği md. 11
++ Ara dönem finansal raporlar, konsolide tablo hazırlama yükümlülüğü yoksa ara dönemin bitimini izleyen 30 gün, varsa 40 gün içinde kamuya açıklanır.
+- Ara dönem finansal raporlar, ara dönemin bitimini izleyen 60 gün içinde kamuya açıklanır.
+
++ Ara dönem finansal tabloların sınırlı bağımsız denetime veya bağımsız denetime tabi tutulması hâlinde açıklama sürelerine 10 gün ilave edilir.
+- Sınırlı bağımsız denetimden geçen ara dönem finansal tablolarda açıklama süresine 30 gün eklenir.
+
+@ref FR Tebliği md. 7
++ Ara dönem finansal raporlar 3, 6 ve 9 aylık dönemler itibarıyla düzenlenir.
+- Ara dönem finansal rapor yalnızca 6 aylık dönem itibarıyla düzenlenir.
+
+@ref FR Tebliği md. 8, 9
++ Yıllık ve ara dönem finansal raporların finansal raporlama standartlarına uygun hazırlanmasından ve gerçeğe uygunluğundan işletmenin yönetim kurulu sorumludur.
+- Finansal raporların gerçeğe uygunluğundan yalnızca bağımsız denetim kuruluşu sorumludur.
+
++ İşletmeler yıllık finansal tablolarıyla birlikte yönetim kurulu yıllık faaliyet raporu düzenler.
+- Halka açık ortaklıkların yönetim kurulu faaliyet raporu düzenleme yükümlülüğü yoktur.
+
+@ref FR Tebliği md. 5
++ İşletmeler finansal tablolarını Kamu Gözetimi Kurumunca yayımlanan Türkiye Muhasebe ve Finansal Raporlama Standartlarına göre hazırlar.
+- Halka açık ortaklıklar finansal tablolarını yalnızca Vergi Usul Kanunu hükümlerine göre hazırlar.
+
+@konu Özel durumlar ve içsel bilgi
+@ref 6362 md. 15
++ Sermaye piyasası araçlarının değerini, fiyatını veya yatırımcıların yatırım kararlarını etkileyebilecek bilgi, olay ve gelişmeler kamuya açıklanır.
+- Yatırım kararlarını etkileyebilecek bilgiler yalnızca Kurula bildirilir; kamuya açıklanmaz.
+
++ İçsel bilgilerin kamuya açıklanmasının ertelenmesine ilişkin usul ve esaslar Kurulca belirlenir.
+- İçsel bilgilerin kamuya açıklanmasının ertelenmesine ilişkin esaslar her ihraççının esas sözleşmesiyle serbestçe belirlenir.
+
+@ref ÖD Tebliği
++ Payları borsada işlem görmeyen halka açık ortaklıkların özel durumlarının kamuya açıklanmasına ilişkin esaslar ayrı bir tebliğle düzenlenmiştir.
+- Payları borsada işlem görmeyen halka açık ortaklıklar özel durum açıklama yükümlülüğünden tamamen muaftır.
+
+@ref ÖD Tebliği
++ İçsel bilgi; sermaye piyasası aracının değerini, fiyatını veya yatırımcıların yatırım kararlarını etkileyebilecek ve henüz kamuya açıklanmamış bilgidir.
+- İçsel bilgi, kamuya açıklanmış ve borsada fiyatlanmış bilgidir.
+
++ Sürekli bilgi, içsel bilgi tanımı dışında kalan ve Tebliğde açıklanması öngörülen bilgi, olay ve gelişmelerdir.
+- Sürekli bilgi, içsel bilginin bir alt türüdür.
+
++ İhraççı, meşru çıkarlarının zarar görmemesi için yatırımcıları yanıltmamak ve bilginin gizliliğini sağlamak kaydıyla içsel bilginin kamuya açıklanmasını erteleyebilir.
+- İçsel bilginin kamuya açıklanması hiçbir koşulda ertelenemez.
+
++ İçsel bilgiler, ihraççı tarafından öğrenildiğinde derhâl kamuya açıklanır.
+- İçsel bilgiler, ihraççının uygun gördüğü bir sonraki finansal rapor döneminde açıklanır.
+
++ Geleceğe yönelik değerlendirmeler, yönetim kurulu kararına veya yönetim kurulunun yetkilendirdiği kişinin yazılı onayına dayanır ve yılda en fazla dört kez kamuya açıklanabilir.
+- Geleceğe yönelik değerlendirmeler, genel müdürün sözlü onayıyla sınırsız sayıda açıklanabilir.
+
++ Finansal raporlar Kurula ve borsaya bildirim yerine kamuya açıklanma esasına göre Kamuyu Aydınlatma Platformunda yayımlanır.
+- Finansal raporlar kamuya açıklanmaz; yalnızca Kurula gizli olarak gönderilir.
+
++ Ertelenen içsel bilgi açıklanırken erteleme kararı ve bunun temelindeki sebepler de belirtilir; Kurul erteleme sebeplerinin yerinde olup olmadığını inceleyebilir.
+- Ertelenen içsel bilgi açıklanırken erteleme kararından söz edilmez ve Kurul erteleme sebeplerini inceleyemez.
+
++ Özel durumlar Kamuyu Aydınlatma Platformu aracılığıyla kamuya açıklanır.
+- Özel durumlar yalnızca ihraççının internet sitesinde ilan edilir.
+
++ Özel durumlar hakkında bilgi sahibi olan kişiler, bu bilgiler kamuya duyuruluncaya kadar gizliliğini korumakla yükümlüdür.
+- İçsel bilgiye sahip kişiler bu bilgiyi kamuya açıklanmadan önce yakın çevreleriyle paylaşabilir.
+
++ İhraççılar içsel bilgilere erişimi olan kişilerin listesini oluşturur ve günceller.
+- İhraççıların içsel bilgilere erişimi olan kişilerin listesini tutma yükümlülüğü yoktur.
+
++ Fiyatı etkileyebilecek nitelikteki haber ve söylentilere ilişkin olarak ihraççı, bunların doğru olup olmadığını açıklar.
+- İhraççılar basın yayın organlarında çıkan haber ve söylentiler hakkında hiçbir koşulda açıklama yapmaz.
+
++ Pay dışındaki sermaye piyasası aracını yurt içinde halka arz eden ihraççılar, izahnamenin onaylandığı tarihten ilgili aracın itfa tarihine kadar Özel Durumlar Tebliği'ne tabidir.
+- Borçlanma aracı ihraç eden ihraççılar Özel Durumlar Tebliği'ne hiçbir şekilde tabi değildir.
+
+@konu Kamuyu aydınlatma belgelerinden sorumluluk
+@ref 6362 md. 32
+@c 2026/1
++ Kamuya açıklanan finansal tablo ve raporlar ile diğer kamuyu aydınlatma belgelerindeki yanlış, yanıltıcı veya eksik bilgilerden doğan zararlardan ihraççı sorumludur.
+- Kamuyu aydınlatma belgelerindeki yanlış bilgilerden doğan zararlardan ihraççı sorumlu tutulamaz.
+
++ Kamuyu aydınlatma belgelerinden doğan tazminat talebi, zararın meydana geldiği tarihten itibaren altı ay içinde zamanaşımına uğrar.
+- Kamuyu aydınlatma belgelerinden doğan tazminat talebi, zararın meydana geldiği tarihten itibaren üç ay içinde zamanaşımına uğrar.
+- Kamuyu aydınlatma belgelerinden doğan tazminat talebi on yıllık zamanaşımına tabidir.
+
+// ============================================================================ öğeler (bölüm 1)
+@k İhraç ve Halka Arz
+@konu Temel kavramlar
+@ref 6362 md. 3
+@c -
+#kume
+? 6362 sayılı Kanun'a göre aşağıdakilerden hangisi menkul kıymet değildir?
+= Pay
+= Tahvil
+= Finansman bonosu
+= Paylara ilişkin depo sertifikası
+= Katılma intifa senedi
+~ Çek
+~ Poliçe
+~ Kambiyo senedi niteliğindeki bono
+~ Para
+
+@konu Temel kavramlar
+@ref 6362 md. 3
+#kume
+? 6362 sayılı Kanun'a göre aşağıdakilerden hangisi kolektif yatırım kuruluşu değildir?
+= Yatırım fonu
+= Menkul kıymet yatırım ortaklığı
+= Gayrimenkul yatırım ortaklığı
+= Girişim sermayesi yatırım ortaklığı
+= Değişken sermayeli yatırım ortaklığı
+~ Portföy yönetim şirketi
+~ Varlık kiralama şirketi
+~ Aracı kurum
+~ Kitle fonlama platformu
+
+@konu Satış yöntemleri
+@ref Satış Tebliği
+@c 2026/2
+#kume
+? Sermaye Piyasası Araçlarının Satışı Tebliği'ne göre aşağıdakilerden hangisi payların halka arzında kullanılan satış yöntemlerinden biri değildir?
+= Sabit fiyatla talep toplama
+= Fiyat aralığı ile talep toplama
+= Fiyat teklifi alma yoluyla talep toplama
+= Borsada satış
+= Talep toplanmaksızın satış
+~ Tahsisli satış
+~ Nitelikli yatırımcıya satış
+
+@konu Borçlanma araçları ve teminat
+@ref Borçlanma Tebliği md. 3
+@c -
+#kume
+? Borçlanma Araçları Tebliği'ne göre aşağıdakilerden hangisi borçlanma aracı değildir?
+= Tahvil
+= Paya dönüştürülebilir tahvil
+= Değiştirilebilir tahvil
+= Finansman bonosu
+= Kıymetli maden bonosu
+~ Katılma intifa senedi
+~ Yatırım fonu katılma payı
+~ Pay
+
+@konu Varlık finansmanı ve kira sertifikası
+@ref Kira Tebliği md. 4
+@c 2026/1
+#kume
+? Kira Sertifikaları Tebliği'ne göre aşağıdakilerden hangisi kira sertifikası türlerinden biri değildir?
+?+ Kira Sertifikaları Tebliği'ne göre aşağıdakilerden hangisi kira sertifikası türlerinden biridir?
+= Sahipliğe dayalı kira sertifikası
+= Yönetim sözleşmesine dayalı kira sertifikası
+= Alım-satıma dayalı kira sertifikası
+= Ortaklığa dayalı kira sertifikası
+= Eser sözleşmesine dayalı kira sertifikası
+~ Faize dayalı kira sertifikası
+~ İskontoya dayalı kira sertifikası
+~ Endekse dayalı kira sertifikası
+~ Paya dönüştürülebilir kira sertifikası
+
+@konu Varlık finansmanı ve kira sertifikası
+@ref Kira Tebliği md. 5-9
+@c -
+#tanim
+? Kira Sertifikaları Tebliği'ne göre {t} amacıyla ihraç edilen kira sertifikası hangisidir?
+= Yönetim sözleşmesine dayalı kira sertifikası :: kaynak kuruluşa ait varlık veya hakların vade boyunca varlık kiralama şirketi lehine yönetilmesiyle elde edilen gelirlerin aktarılması
+= Alım-satıma dayalı kira sertifikası :: bir varlık veya hakkın varlık kiralama şirketince satın alınıp vadeli olarak satılması işleminde varlık alımının finansmanı
+= Eser sözleşmesine dayalı kira sertifikası :: varlık kiralama şirketinin iş sahibi sıfatıyla taraf olduğu sözleşme kapsamında bir eserin meydana getirilmesinin finansmanı
+= Sahipliğe dayalı kira sertifikası :: varlık kiralama şirketine devredilen varlık veya hakların kiralanmasından elde edilen gelirlerin sertifika sahiplerine aktarılması
+~ Faize dayalı kira sertifikası
+~ Endekse dayalı kira sertifikası
+
+@konu Satış yöntemleri
+@ref Satış Tebliği md. 4
+#tanim
+? Sermaye piyasası mevzuatına göre {t} aşağıdakilerden hangisidir?
+= Halka arz :: sermaye piyasası araçlarının satın alınması için her türlü yoldan yapılan genel bir çağrı ve bu çağrı devamında gerçekleştirilen satış
+= Tahsisli satış :: sermaye piyasası araçlarının halka arz edilmeksizin önceden belirlenmiş kişilere satışı
+= Nitelikli yatırımcıya satış :: sermaye piyasası araçlarının halka arz edilmeksizin yalnızca nitelikli yatırımcılara satışı
+~ Talep toplanmaksızın satış
+~ Ek pay satışı
+~ Borsada satış
+
+@konu Kitle fonlaması
+@ref 6362 md. 35/A
+@c 2026/2
+#kume
+?+ Kitle fonlaması ile ilgili olarak aşağıdakilerden hangisi doğrudur?
+= Borçlanmaya dayalı kitle fonlamasına bankacılık mevzuatı uygulanmaz.
+= Kitle fonlaması yatırımcı tazminine ilişkin hükümlere tabi değildir.
+= Kitle fonlaması yoluyla toplanan paralar izahname yükümlülüğüne tabi değildir.
+~ Kitle fonlama platformları Kurul izni olmaksızın kurulabilir.
+~ Kitle fonlaması yalnızca paya dayalı olarak yapılabilir.
+~ Kitle fonlaması yoluyla pay karşılığı para toplayan şirket halka açık ortaklık sayılır.
+~ Kitle fonlaması 6362 sayılı Kanun'un 37. maddesi kapsamında yatırım hizmetidir.
+~ Kitle fonlaması faaliyeti yalnızca bankalarca yürütülebilir.
+
+@konu İzahname ve ihraç belgesi
+@ref 6362 md. 9
+@c 2026/1
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İzahname, yayımlandığı tarihten itibaren …… süreyle geçerlidir.
+= on iki ay
+~ altı ay | üç ay | iki yıl | dokuz ay | on sekiz ay | bir ay
+
+@konu İzahname ve ihraç belgesi
+@ref 6362 md. 8
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İzahname ekinin yayımlanmasından önce talepte bulunan yatırımcılar, ekin yayımlanmasından itibaren …… içinde taleplerini geri alma hakkına sahiptir.
+= iki iş günü
+~ bir iş günü | beş iş günü | yedi iş günü | on iş günü | üç iş günü | on beş gün
+
+@konu Satış yöntemleri
+@ref Satış Tebliği
+@c -
+#sayi
+? Sermaye Piyasası Araçlarının Satışı Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Halka arz fiyatı talep toplama süresi içinde revize edilirse belirlenen halka arz süresine asgari …… ilave edilir.
+= iki iş günü
+~ bir iş günü | beş iş günü | on iş günü | bir hafta | üç iş günü | on beş gün
+
+@konu Pay ihracı
+@ref Pay Tebliği md. 22
+#sayi
+? Pay Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Payları borsada işlem gören ortaklıklarda yeni pay alma haklarının kullanım süresi …… günden az, 60 günden fazla olamaz.
+= 15
+~ 7 | 10 | 20 | 30 | 45 | 21
+
+@konu Pay ihracı
+@ref Pay Tebliği md. 22
+#sayi
+? Pay Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Payları borsada işlem gören ortaklıklarda yeni pay alma haklarının kullanım süresi 15 günden az, …… günden fazla olamaz.
+= 60
+~ 30 | 45 | 90 | 120 | 75 | 180
+
+@konu Borçlanma araçları ve teminat
+@ref Borçlanma Tebliği md. 3
+#sayi
+? Borçlanma Araçları Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Finansman bonosu, vadesi 30 günden az ve …… günden fazla olmayan borçlanma aracıdır.
+= 364
+~ 180 | 365 | 730 | 270 | 90 | 540
+
+@konu Borçlanma araçları ve teminat
+@ref Borçlanma Tebliği md. 4
+#sayi
+? Borçlanma Araçları Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İzahnamede belirtilmesi ve satışa sunulan toplam tutarın …… aşmaması kaydıyla ihraç tavanı dahilinde ek satış yapılabilir.
+= yüzde ellisini
+~ yüzde yirmisini | yüzde onunu | yüzde yirmi beşini | tamamını | yüzde otuzunu | iki katını
+
+@konu Varlık finansmanı ve kira sertifikası
+@ref Kira Tebliği md. 5
+#sayi
+? Kira Sertifikaları Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sahipliğe dayalı kira sertifikası ihraç tutarı, değerleme raporunda tespit edilen gerçeğe uygun değerin …… aşamaz.
+= %90'ını
+~ %50'sini | %75'ini | %80'ini | %100'ünü | %60'ını | %95'ini
+
+@konu Kitle fonlaması
+@ref Kitle Tebliği
+#sayi
+? Kitle Fonlaması Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kitle fonlama platformlarının yönetim kurulu en az …… kişiden oluşur.
+= üç
+~ iki | beş | yedi | dört | dokuz | altı
+
+@k Halka Açık Ortaklıklar
+@konu Halka açıklık ve borsaya başvuru
+@ref 6362 md. 16
+@c 2026/2
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Pay sahibi sayısı …… aşan anonim ortaklıklar, paylarını halka arz etmiş sayılır.
+= beş yüzü
+~ yüzü | iki yüz ellisi | bini | üç yüzü | yedi yüz ellisi | iki bini
+
+@konu Halka açıklık ve borsaya başvuru
+@ref 6362 md. 16
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Payları borsada işlem görmeyen halka açık ortaklıklar, bu statüyü kazandıktan sonra en geç …… içinde paylarının borsada işlem görmesi için başvurmak zorundadır.
+= iki yıl
+~ bir yıl | üç yıl | beş yıl | altı ay | on sekiz ay | dört yıl
+
+@konu Kayıtlı sermaye
+@ref 6362 md. 18
+@c 2026/2
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kayıtlı sermaye sisteminde yönetim kuruluna sermaye artırma yetkisi genel kurulca en çok …… süreyle verilebilir.
+= beş yıl
+~ üç yıl | iki yıl | on yıl | yedi yıl | bir yıl | dört yıl
+
+@konu Kayıtlı sermaye
+@ref 6362 md. 18
+@c -
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kayıtlı sermaye sisteminde yönetim kurulu kararlarına karşı, kararın ilanından itibaren …… içinde iptal davası açılabilir.
+= otuz gün
+~ on beş gün | altmış gün | yedi gün | üç ay | on gün | bir yıl
+
+@konu Genel kurul
+@ref 6362 md. 29
+@c 2026/2
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Halka açık ortaklıklarda genel kurul toplantı ilanı, ilan ve toplantı günleri hariç olmak üzere toplantı tarihinden en az …… önce yapılır.
+= üç hafta
+~ iki hafta | bir ay | on beş gün | bir hafta | dört hafta | yirmi gün
+
+@konu Kâr payı ve kâr payı avansı
+@ref 6362 md. 20
+@c 2026/1
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Bir hesap döneminde dağıtılacak kâr payı avansının toplamı, bir önceki yıla ait dönem kârının …… aşamaz.
+= yarısını
+~ tamamını | üçte birini | dörtte birini | üçte ikisini | beşte birini | dörtte üçünü
+
+@konu Kâr payı ve kâr payı avansı
+@ref Kâr Payı Tebliği
+@c -
+#sayi
+? Kâr Payı Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Payları borsada işlem görmeyen halka açık ortaklıklarda kâr payı dağıtım oranı, bağışlar eklenmiş net dağıtılabilir dönem kârının …… az olamaz.
+= yüzde yirmisinden
+~ yüzde onundan | yüzde ellisinden | yüzde yirmi beşinden | yüzde otuzundan | yüzde beşinden | yüzde kırkından
+
+@konu Örtülü kazanç aktarımı
+@ref 6362 md. 21
+@c 2026/1
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Halka açık ortaklıklar, örtülü kazanç aktarımı yasağı kapsamındaki işlemlere ilişkin belgeleri en az …… süreyle saklamak zorundadır.
+= sekiz yıl
+~ beş yıl | on yıl | üç yıl | altı yıl | yedi yıl | on iki yıl
+
+@konu Kurumsal yönetim
+@ref KY Tebliği
+@c -
+#sayi
+? Kurumsal Yönetim Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Son on yıl içinde …… fazla yönetim kurulu üyeliği yapmış olan kişi aynı ortaklıkta bağımsız yönetim kurulu üyesi olamaz.
+= altı yıldan
+~ dört yıldan | beş yıldan | yedi yıldan | sekiz yıldan | üç yıldan | iki yıldan
+
+@konu Kurumsal yönetim
+@ref KY Tebliği
+#sayi
+? Kurumsal Yönetim Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Bağımsız yönetim kurulu üyelerinin görev süresi …… kadardır ve tekrar aday gösterilerek seçilmeleri mümkündür.
+= üç yıla
+~ beş yıla | iki yıla | bir yıla | dört yıla | altı yıla | on yıla
+
+@konu Kurumsal yönetim
+@ref KY Tebliği
+#kume
+? Kurumsal Yönetim Tebliği'ne göre aşağıdakilerden hangisi yönetim kurulu bünyesinde oluşturulan komitelerden biri değildir?
+= Denetimden sorumlu komite
+= Riskin erken saptanması komitesi
+= Kurumsal yönetim komitesi
+= Aday gösterme komitesi
+= Ücret komitesi
+~ Kâr dağıtım komitesi
+~ Sermaye artırım komitesi
+~ Halka arz komitesi
+
+@konu Önemli nitelikteki işlemler ve ayrılma hakkı
+@ref 6362 md. 23
+@c 2026/1
+#kume
+? Sermaye piyasası mevzuatına göre aşağıdakilerden hangisi önemli nitelikteki işlemlerden biri değildir?
+= Birleşme işlemine taraf olma
+= Bölünme
+= Tür değiştirme
+= İmtiyaz öngörülmesi veya mevcut imtiyazların kapsamının değiştirilmesi
+= Önemli büyüklükteki malvarlığının devredilmesi
+~ Olağan genel kurulda yönetim kurulu üyelerinin ibrası
+~ Bağımsız denetim kuruluşunun seçilmesi
+~ Kâr payı dağıtımına karar verilmesi
+~ Yönetim kurulu üyelerinin seçilmesi
+
+@konu Önemli nitelikteki işlemler ve ayrılma hakkı
+@ref ÖNİ Tebliği
+#sayi
+? Önemli Nitelikteki İşlemler ve Ayrılma Hakkı Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Ayrılma hakkının kullanımına genel kurul tarihinden itibaren en geç …… içinde başlanır.
+= altı iş günü
+~ on iş günü | üç iş günü | otuz gün | on beş gün | iki iş günü | bir ay
+
+@konu Önemli nitelikteki işlemler ve ayrılma hakkı
+@ref ÖNİ Tebliği
+#sayi
+? Önemli Nitelikteki İşlemler ve Ayrılma Hakkı Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Ayrılma hakkı kullanılmaya başlandıktan sonra kullanım süresi …… olarak uygulanır.
+= on iş günü
+~ altı iş günü | beş iş günü | otuz gün | yirmi iş günü | iki iş günü | bir ay
+
+@konu Pay alım teklifi
+@ref PAT Tebliği
+@c -
+#sayi
+? Pay Alım Teklifi Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Fiili pay alım teklifi süresi …… iş gününden az, 20 iş gününden fazla olamaz.
+= 10
+~ 5 | 3 | 15 | 7 | 6 | 2
+
+@konu Pay alım teklifi
+@ref PAT Tebliği
+#sayi
+? Pay Alım Teklifi Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Fiili pay alım teklifi, bilgi formunun onaylanmasına ilişkin Kurul bildirim yazısının tarihini takiben en çok …… içinde başlar.
+= altı iş günü
+~ on iş günü | üç iş günü | bir ay | on beş gün | iki iş günü | yirmi iş günü
+
+@konu Ortaklıktan çıkarma ve satma hakları
+@ref Çıkarma Tebliği
+#sayi
+? Ortaklıktan Çıkarma ve Satma Hakları Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Oy haklarının …… veya daha fazlasına ulaşılması hâlinde ortaklıktan çıkarma ve satma hakları doğar.
+= yüzde doksan sekizine
+~ yüzde doksan beşine | yüzde doksanına | yüzde doksan dokuzuna | yüzde yetmiş beşine | yüzde altmış yedisine | yüzde ellisine
+
+@konu Ortaklıktan çıkarma ve satma hakları
+@ref Çıkarma Tebliği
+#sayi
+? Ortaklıktan Çıkarma ve Satma Hakları Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Diğer ortaklar satma haklarını …… hak düşürücü süre içinde kullanır.
+= iki aylık
+~ üç aylık | bir aylık | altı aylık | dört aylık | on beş günlük | bir yıllık
+
+@konu Birleşme ve bölünme
+@ref TTK md. 159
+@c 2026/2
+#tanim
+? Türk Ticaret Kanunu ve Birleşme ve Bölünme Tebliği'ne göre {t} hangi bölünme türü veya modelidir?
+= Tam bölünme :: bölünen şirketin bütün malvarlığının bölümlere ayrılarak diğer şirketlere devrolunduğu ve bölünen şirketin sona erdiği bölünme
+= Kısmi bölünme :: bölünen şirketin bir veya birden fazla bölümünün diğer şirketlere devredildiği ve bölünen şirketin varlığının devam ettiği bölünme
+= Ortaklara pay devri modeli :: kısmi bölünmede devralan şirketin paylarının bölünen şirketin ortaklarına verildiği model
+= Şirkete pay devri modeli :: kısmi bölünmede devralan şirketin paylarının bölünen şirketin kendisine verildiği model
+~ Kolaylaştırılmış birleşme
+~ Tür değiştirme
+~ Devralma yoluyla birleşme
+
+@k Kamuyu Aydınlatma
+@konu Finansal raporlama
+@ref FR Tebliği md. 10
+@c -
+#sayi
+? Sermaye Piyasasında Finansal Raporlamaya İlişkin Esaslar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Konsolide finansal tablo hazırlama yükümlülüğü bulunmayan borsa şirketleri yıllık finansal raporlarını hesap döneminin bitimini izleyen …… içinde kamuya açıklar.
+= 60 gün
+~ 30 gün | 45 gün | 70 gün | 90 gün | 75 gün | 120 gün
+
+@konu Finansal raporlama
+@ref FR Tebliği md. 10
+#sayi
+? Sermaye Piyasasında Finansal Raporlamaya İlişkin Esaslar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Konsolide finansal tablo hazırlama yükümlülüğü bulunan borsa şirketleri yıllık finansal raporlarını hesap döneminin bitimini izleyen …… içinde kamuya açıklar.
+= 70 gün
+~ 60 gün | 40 gün | 90 gün | 50 gün | 100 gün | 80 gün
+
+@konu Finansal raporlama
+@ref FR Tebliği md. 11
+#sayi
+? Sermaye Piyasasında Finansal Raporlamaya İlişkin Esaslar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Konsolide finansal tablo hazırlama yükümlülüğü bulunmayan işletmeler ara dönem finansal raporlarını ara dönemin bitimini izleyen …… içinde kamuya açıklar.
+= 30 gün
+~ 15 gün | 20 gün | 40 gün | 45 gün | 60 gün | 10 gün
+
+@konu Özel durumlar ve içsel bilgi
+@ref ÖD Tebliği
+#tanim
+? Özel Durumlar Tebliği'ne göre {t} aşağıdakilerden hangisidir?
+= İçsel bilgi :: sermaye piyasası aracının değerini, fiyatını veya yatırımcıların yatırım kararlarını etkileyebilecek, henüz kamuya açıklanmamış bilgi
+= Sürekli bilgi :: içsel bilgi tanımı dışında kalan ve Tebliğde açıklanması öngörülen bilgi, olay ve gelişmeler
+= Özel durum :: içsel bilgileri ve sürekli bilgileri doğuran olaylar
+~ Ticari sır
+~ Kamuya açık bilgi
+~ Piyasa bilgisi
+
+@konu Kamuyu aydınlatma belgelerinden sorumluluk
+@ref 6362 md. 32
+@c 2026/1
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kamuyu aydınlatma belgelerinden doğan tazminat talebi, zararın meydana geldiği tarihten itibaren …… içinde zamanaşımına uğrar.
+= altı ay
+~ üç ay | bir yıl | iki yıl | beş yıl | bir ay | on yıl
+
+@k Halka Açık Ortaklıklar
+@konu Kurumsal yönetim
+@ref KY Tebliği
+@c -
+#kume
+? Kurumsal Yönetim Tebliği'ne göre aşağıdakilerden hangisi bağımsız yönetim kurulu üyesinde aranan kriterlerden biri değildir?
+= Gelir Vergisi Kanunu'na göre Türkiye'de yerleşik sayılmak
+= Son on yıl içinde altı yıldan fazla yönetim kurulu üyeliği yapmamış olmak
+= Seçildikten sonra üniversite öğretim üyeliği hariç kamuda tam zamanlı çalışmamak
+= Ortaklıkla son beş yıl içinde önemli ölçüde ticari ilişki içinde bulunmamış olmak
+= Görevini gereği gibi yapabilecek mesleki eğitim, bilgi ve tecrübeye sahip olmak
+= Ortaklığın işlerine yeterli zaman ayırabilmek
+~ Ortaklığın sermayesinin en az %5'ine sahip olmak
+~ Ortaklığın genel müdürü olarak görev yapıyor olmak
+~ Hâkim ortağın birinci derece yakını olmak
+
+@konu Kurumsal yönetim
+@ref KY Tebliği
+#sayi
+? Kurumsal Yönetim Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yönetim kurulu, bağımsız üye aday listesini genel kurul toplantısından en az …… önce Kurula gönderir.
+= 60 gün
+~ 30 gün | 15 gün | 90 gün | 45 gün | 21 gün | 120 gün
+
+@konu Kurumsal yönetim
+@ref KY Tebliği md. 10
+#sayi
+? Kurumsal Yönetim Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yaygın ve süreklilik arz eden ilişkili taraf işlemlerinde işlem tutarının satışlarda hasılata oranının …… aşması beklenirse işlem koşullarını piyasa koşullarıyla karşılaştıran bir rapor hazırlanır.
+= %10'unu
+~ %5'ini | %20'sini | %25'ini | %50'sini | %15'ini | %1'ini
+
+@k Kamuyu Aydınlatma
+@konu Özel durumlar ve içsel bilgi
+@ref ÖD Tebliği
+@c -
+#sayi
+? Özel Durumlar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Geleceğe yönelik değerlendirmeler yılda en fazla …… kamuya açıklanabilir.
+= dört kez
+~ iki kez | bir kez | altı kez | on iki kez | üç kez | beş kez

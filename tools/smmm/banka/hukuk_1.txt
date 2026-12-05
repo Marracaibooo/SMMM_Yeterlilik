@@ -1,0 +1,1052 @@
+// Hukuk bilgi bankası — 1. bölüm: Ticaret Hukuku (6102 sayılı TTK) ve Borçlar Hukuku (6098 sayılı TBK). Derleme: 01.12.2026.
+// Kaynak: kanun metinleri; 2026/1 ve 2026/2 test kitapçıkları. Belirsiz/sık değişen tutarlar (asgari sermaye, cezalar) bilinçli olarak dışarıda bırakıldı.
+
+@k Ticaret Hukuku
+@konu Ticari işletme ve tacir
+@ref TTK md. 11-18
++ Ticari işletme, esnaf işletmesi için öngörülen sınırı aşan düzeyde gelir sağlamayı hedef tutan faaliyetlerin devamlı ve bağımsız şekilde yürütüldüğü işletmedir.
+- Ticari işletme, gelir düzeyine bakılmaksızın her türlü ekonomik faaliyetin yürütüldüğü işletmedir.
+
++ Bir ticari işletmeyi kısmen de olsa kendi adına işleten kişiye tacir denir.
+- Bir ticari işletmeyi başkası adına ve hesabına işleten kişiye tacir denir.
+
++ Bir ticari işletmeyi kurup açtığını ilan araçlarıyla halka bildiren veya işletmesini ticaret siciline tescil ettirerek ilan eden kişi, fiilen işletmeye başlamamış olsa bile tacir sayılır.
+- Ticari işletmesini ticaret siciline tescil ettirerek ilan eden kişi, fiilen işletmeye başlamadıkça tacir sayılmaz.
+
++ Kanuni bir yasak nedeniyle ticaret yapması yasak olan kişi, bir ticari işletmeyi işletirse tacir sayılır.
+- Kanunen ticaret yapması yasak olan kişi, bir ticari işletmeyi işletse bile tacir sayılmaz.
+
++ Ticaret şirketleri tacir sayılır.
+- Ticaret şirketlerinden yalnızca anonim şirketler tacir sayılır.
+
++ Ekonomik faaliyeti sermayesinden çok bedenî çalışmasına dayanan ve geliri belirlenen sınırı aşmayan kişi esnaftır.
+- Ekonomik faaliyeti bedenî çalışmasından çok sermayesine dayanan kişi esnaftır.
+
++ Ticari işletme bir bütün hâlinde devredilebilir ve diğer hukuki işlemlere konu olabilir.
+- Ticari işletme bir bütün olarak devredilemez; unsurlarının ayrı ayrı devredilmesi gerekir.
+
++ Tacir, ticaretine ait bütün faaliyetlerinde basiretli bir iş insanı gibi hareket etmek zorundadır.
+- Tacir, ticari faaliyetlerinde yalnızca olağan bir kişinin özenini göstermekle yükümlüdür.
+
++ Tacirler arasında diğer tarafı temerrüde düşürmeye, sözleşmeyi feshetmeye veya sözleşmeden dönmeye ilişkin ihbarlar noter, taahhütlü mektup, telgraf veya güvenli elektronik imza kullanılarak kayıtlı elektronik posta yoluyla yapılır.
+- Tacirler arasında temerrüde düşürmeye yönelik ihbarlar her durumda sözlü olarak yapılabilir.
+
++ Tacir olmanın başlıca hukuki sonuçları; iflasa tabi olmak, ticaret siciline kaydolmak, ticaret unvanı seçmek ve kullanmak ile ticari defter tutmaktır.
+- Tacir olmanın sonuçlarından biri, iflasa tabi olmama ayrıcalığıdır.
+
+@konu Ticari işler ve faiz
+@ref TTK md. 3-9, 19-23
++ Asliye ticaret mahkemesi, dava olunan şeyin değer veya tutarına bakılmaksızın ticari davalara bakmakla görevlidir.
+- Ticari davalarda dava değeri belli bir tutarın altında ise sulh hukuk mahkemesi görevlidir.
+
++ Bir tacirin borçlarının ticari olması asıldır; ancak gerçek kişi tacir, işlemin ticari işletmesiyle ilgili olmadığını işlem sırasında diğer tarafa açıkça bildirmişse borç adi sayılır.
+- Bir tacirin borçlarının adi borç sayılması asıldır.
+
++ İki veya daha fazla kişi diğer tarafa karşı ticari bir işlemle borç altına girmişse, kanunda veya sözleşmede aksi öngörülmedikçe müteselsilen sorumludur.
+- Ticari işlemle birlikte borç altına giren kişiler, sözleşmede açıkça belirtilmedikçe yalnızca kendi payları oranında sorumludur.
+
++ Ticari işlerde faiz oranı serbestçe belirlenir.
+- Ticari işlerde sözleşmeyle kararlaştırılacak faiz oranı, kanuni faizin yüzde elli fazlasını aşamaz.
+
++ Ticari işlerde üç aydan aşağı olmamak üzere faizin anaparaya eklenmesi suretiyle bileşik faiz uygulanabilir.
+- Ticari işlerde bileşik faiz hiçbir şekilde uygulanamaz.
+
++ Tacir sıfatını taşıyan borçlu, fahiş olduğu iddiasıyla ceza koşulunun indirilmesini mahkemeden isteyemez.
+- Tacir sıfatını taşıyan borçlu, ceza koşulunun fahiş olduğu iddiasıyla indirilmesini her zaman isteyebilir.
+
++ Bir faturayı alan kişi, aldığı tarihten itibaren sekiz gün içinde içeriği hakkında itirazda bulunmamışsa bu içeriği kabul etmiş sayılır.
+- Faturayı alan kişi, otuz gün içinde itiraz etmezse içeriği kabul etmiş sayılır.
+
++ Ticari satışta malın ayıplı olduğu teslim sırasında açıkça belli ise alıcı iki gün içinde durumu satıcıya ihbar etmelidir.
+- Ticari satışta açıkça belli olan ayıp, teslimden itibaren otuz gün içinde satıcıya ihbar edilebilir.
+
++ Ticari satışta ayıp açıkça belli değilse alıcı, malı teslim aldıktan sonra sekiz gün içinde incelemek veya incelettirmek ve ayıp ortaya çıkarsa bu süre içinde satıcıya ihbar etmekle yükümlüdür.
+- Ticari satışta açıkça belli olmayan ayıplar için alıcının inceleme ve ihbar yükümlülüğü yoktur.
+
+@konu Ticaret sicili ve ticaret unvanı
+@ref TTK md. 24-53
++ Gerçek kişi tacirin ticaret unvanı, kısaltılmamış ad ve soyadından oluşur.
+- Gerçek kişi tacirin ticaret unvanında ad ve soyadının bulunması zorunlu değildir.
+
++ Kollektif şirketin ticaret unvanı, bütün ortakların veya ortaklardan en az birinin ad ve soyadıyla şirketin türünü gösteren bir ibareyi içerir.
+- Kollektif şirketin ticaret unvanı, ortakların adı bulunmaksızın yalnızca işletme konusundan oluşturulabilir.
+
++ Anonim, limited ve kooperatif şirketlerin ticaret unvanları, işletme konusu belirtilmek ve şirket türünü gösteren ibare kullanılmak şartıyla serbestçe seçilebilir.
+- Anonim şirketin ticaret unvanında pay sahiplerinden en az birinin ad ve soyadının bulunması zorunludur.
+
++ Ticaret unvanı, işletmeden ayrı olarak devredilemez.
+- Ticaret unvanı, ticari işletmeden bağımsız olarak üçüncü kişilere devredilebilir.
+
++ Ticaret sicili kayıtları herkese açıktır; herkes sicil kayıtlarının içeriğini öğrenebilir ve onaylı suret alabilir.
+- Ticaret sicili kayıtları gizlidir ve yalnızca tacirin kendisi tarafından görülebilir.
+
++ Tescil edilen hususlar Türkiye Ticaret Sicili Gazetesinde ilan edilir.
+- Tescil edilen hususlar yalnızca Resmî Gazetede ilan edilir.
+
++ Tescili gereken bir husus tescil edilmemişse, bu husus üçüncü kişilere ancak onların bunu bildikleri ispat edilirse ileri sürülebilir.
+- Tescil edilmemiş bir husus, üçüncü kişilerin bilip bilmediğine bakılmaksızın onlara karşı ileri sürülebilir.
+
+@konu Ticari defterler
+@ref TTK md. 64-88
++ Ticari defterler ve envanter, açılış bilançoları, ara bilançolar ve finansal tablolar gibi belgeler on yıl süreyle saklanır.
+- Ticari defterler beş yıl süreyle saklanır.
+
++ Saklama süresi, ticari deftere son kaydın yapıldığı takvim yılının bitiminden başlar.
+- Saklama süresi, ticari deftere ilk kaydın yapıldığı tarihten başlar.
+
++ Her tacir, ticari defterleri tutmak ve defterlerinde ticari işlemleriyle ticari işletmesinin iktisadi ve mali durumunu açıkça görülebilir bir şekilde ortaya koymak zorundadır.
+- Tacirler ticari defter tutmak zorunda değildir; defter tutulması yalnızca vergi mevzuatına göre gereklidir.
+
++ Pay defteri, yönetim kurulu karar defteri ve genel kurul toplantı ve müzakere defteri gibi işletmenin muhasebesiyle ilgili olmayan defterler de ticari defterdir.
+- İşletmenin muhasebesiyle ilgili olmayan yönetim kurulu karar defteri ticari defter sayılmaz.
+
++ Fiziki ortamda tutulan yevmiye defteri, defteri kebir ve envanter defterinin açılış onayları kuruluş sırasında ve kullanılmaya başlanmadan önce noter tarafından yapılır.
+- Fiziki ortamda tutulan yevmiye defterinin açılış onayı, defter kullanılmaya başlandıktan sonraki üç ay içinde yapılabilir.
+
++ Ticari defterlerin elektronik ortamda tutulması hâlinde, defterlerin açılışında ve yevmiye defteri ile yönetim kurulu karar defterinin kapanışında noter onayı aranmaz.
+- Elektronik ortamda tutulan ticari defterlerin açılış onayının noter tarafından yapılması zorunludur.
+
++ Bir kayıt veya kaydın içeriği, ilk içeriği belirlenemeyecek şekilde değiştirilemez ve silinemez.
+- Ticari defterdeki hatalı kayıtlar, ilk içeriği okunamayacak şekilde silinerek düzeltilir.
+
+@konu Ticaret şirketleri ve şahıs şirketleri
+@ref TTK md. 124-328
++ Ticaret şirketleri kollektif, komandit, anonim, limited ve kooperatif şirketlerdir.
+- Adi ortaklık bir ticaret şirketidir.
+
++ Kollektif ve komandit şirketler şahıs şirketi; anonim, limited ve sermayesi paylara bölünmüş komandit şirketler sermaye şirketidir.
+- Kollektif şirket bir sermaye şirketidir.
+
++ Bütün ticaret şirketleri tüzel kişiliğe sahiptir.
+- Şahıs şirketlerinin tüzel kişiliği yoktur.
+
++ Kollektif şirket ortakları yalnızca gerçek kişiler olabilir ve şirket borçlarından sınırsız ve müteselsilen sorumludur.
+- Kollektif şirket ortakları şirket borçlarından yalnızca koydukları sermaye ile sınırlı sorumludur.
+
++ Komandit şirkette ortaklardan bir kısmı sınırsız (komandite), bir kısmı sınırlı (komanditer) sorumludur.
+- Komandit şirkette bütün ortaklar sınırsız sorumludur.
+
+@konu Anonim şirket
+@ref TTK md. 329-563
++ Anonim şirket tek pay sahibiyle kurulabilir.
+- Anonim şirketin kurulabilmesi için en az beş pay sahibi gereklidir.
+
++ Anonim şirkette pay sahipleri şirket borçlarından değil, yalnızca taahhüt ettikleri sermaye payları ile şirkete karşı sorumludur.
+- Anonim şirkette pay sahipleri şirket borçlarından sınırsız sorumludur.
+
++ Anonim şirket ticaret siciline tescil ile tüzel kişilik kazanır.
+- Anonim şirket, esas sözleşmenin noterde onaylanmasıyla tüzel kişilik kazanır.
+
++ Nakden taahhüt edilen payların itibari değerlerinin en az yüzde yirmi beşi tescilden önce, gerisi şirketin tescilini izleyen yirmi dört ay içinde ödenir; payların çıkarma primlerinin tamamı tescilden önce ödenir.
+- Nakden taahhüt edilen payların tamamının tescilden önce ödenmesi zorunludur.
+
++ Anonim şirketlerde payların itibari değeri en az bir kuruştur.
+- Anonim şirketlerde payların itibari değeri en az 25 TL'dir.
+
++ Anonim şirkette yönetim kurulu, esas sözleşmeyle atanan veya genel kurul tarafından seçilen bir veya daha fazla kişiden oluşur.
+- Anonim şirkette yönetim kurulu en az üç kişiden oluşmak zorundadır.
+
++ Bir tüzel kişi yönetim kuruluna üye seçildiğinde, tüzel kişi adına onun belirlediği yalnızca bir gerçek kişi de tescil ve ilan olunur.
+- Tüzel kişiler anonim şirket yönetim kuruluna üye seçilemez.
+
++ Anonim şirkette yönetim kurulu üyeleri en çok üç yıl için seçilebilir; esas sözleşmede aksine hüküm yoksa yeniden seçilebilir.
+- Anonim şirkette yönetim kurulu üyeleri en çok beş yıl için seçilir ve yeniden seçilemez.
+
++ Esas sözleşmede ağırlaştırıcı hüküm yoksa yönetim kurulu, üye tam sayısının çoğunluğu ile toplanır ve kararlarını toplantıda hazır bulunan üyelerin çoğunluğu ile alır.
+- Yönetim kurulu kararları her durumda oy birliğiyle alınır.
+
++ Yönetim kurulu üyesi, genel kuruldan izin almadıkça şirketin işletme konusuna giren ticari türden bir işlemi kendi veya başkası hesabına yapamaz.
+- Yönetim kurulu üyesinin şirketle rekabet etmesi herhangi bir izne bağlı değildir.
+
++ Anonim şirkette olağan genel kurul, her faaliyet dönemi sonundan itibaren üç ay içinde toplanır.
+- Anonim şirkette olağan genel kurul, faaliyet dönemi sonundan itibaren altı ay içinde toplanır.
+
++ Genel kurul çağrısı, ilan ve toplantı günleri hariç olmak üzere toplantı tarihinden en az iki hafta önce yapılır.
+- Genel kurul çağrısının toplantı tarihinden en az iki gün önce yapılması yeterlidir.
+
++ Sermayenin en az onda birini, halka açık şirketlerde yirmide birini oluşturan pay sahipleri, yönetim kurulundan genel kurulu toplantıya çağırmasını isteyebilir.
+- Genel kurulu toplantıya çağırma isteminde bulunabilmek için sermayenin en az yarısına sahip olmak gerekir.
+
++ Genel kurullar, kanunda veya esas sözleşmede daha ağır nisap öngörülmedikçe sermayenin en az dörtte birini karşılayan payların sahiplerinin veya temsilcilerinin varlığıyla toplanır; ilk toplantıda bu nisap sağlanamazsa ikinci toplantıda nisap aranmaz.
+- Genel kurulun toplanabilmesi için her durumda sermayenin en az yarısının temsil edilmesi gerekir.
+
++ Esas sözleşmeyi değiştiren kararlar, kural olarak sermayenin en az yarısının temsil edildiği genel kurulda alınır; ilk toplantıda bu nisap sağlanamazsa ikinci toplantıda sermayenin en az üçte birinin temsili aranır.
+- Esas sözleşme değişikliği kararları için toplantı nisabı aranmaz.
+
++ Kanun veya esas sözleşme hükümlerine ve özellikle dürüstlük kuralına aykırı genel kurul kararlarına karşı, karar tarihinden itibaren üç ay içinde iptal davası açılabilir.
+- Genel kurul kararlarına karşı iptal davası, karar tarihinden itibaren bir yıl içinde açılabilir.
+
++ Yıllık kârın yüzde beşi, ödenmiş sermayenin yüzde yirmisine ulaşıncaya kadar genel kanuni yedek akçeye ayrılır.
+- Yıllık kârın yüzde onu, ödenmiş sermayenin yarısına ulaşıncaya kadar genel kanuni yedek akçeye ayrılır.
+
++ Son yıllık bilançodan sermaye ile kanuni yedek akçeler toplamının yarısının zarar sebebiyle karşılıksız kaldığı anlaşılırsa, yönetim kurulu genel kurulu hemen toplantıya çağırır ve iyileştirici önlemleri sunar.
+- Sermaye ile kanuni yedek akçeler toplamının yarısının karşılıksız kalması hâlinde şirket kendiliğinden sona erer.
+
++ Sermaye ile kanuni yedek akçeler toplamının üçte ikisinin zarar sebebiyle karşılıksız kaldığı anlaşılırsa, derhâl toplantıya çağrılan genel kurul sermayenin üçte biri ile yetinme veya sermayenin tamamlanmasına karar vermezse şirket kendiliğinden sona erer.
+- Sermaye ile kanuni yedek akçeler toplamının üçte ikisinin karşılıksız kalması hâlinde yönetim kurulunun genel kurula yalnızca bilgi vermesi yeterlidir.
+
+@konu Limited şirket ve kooperatif
+@ref TTK md. 573-644; 1163 s. K.
++ Limited şirket bir veya daha fazla gerçek veya tüzel kişi tarafından kurulabilir; ortak sayısı elliyi aşamaz.
+- Limited şirketin ortak sayısı yüzü aşamaz.
+
++ Limited şirkette esas sermaye paylarının itibari değeri en az 25 TL'dir.
+- Limited şirkette esas sermaye paylarının itibari değeri en az bir kuruştur.
+
++ Limited şirkette nakdi sermaye paylarının bedellerinin tescilden önce ödenmesi zorunlu değildir; bedeller şirketin tescilini izleyen yirmi dört ay içinde ödenebilir.
+- Limited şirkette nakdi sermaye paylarının en az yüzde yirmi beşinin tescilden önce ödenmesi zorunludur.
+
++ Limited şirkette en az bir ortağın müdür sıfatıyla yönetim hakkının ve temsil yetkisinin bulunması şarttır.
+- Limited şirketin yönetimi tamamen ortak olmayan üçüncü kişilere bırakılabilir.
+
++ Limited şirkette esas sermaye payının devri ve devir borcunu doğuran işlem yazılı şekilde yapılır ve tarafların imzaları noterce onaylanır.
+- Limited şirkette esas sermaye payı sözlü anlaşmayla devredilebilir.
+
++ Kooperatifler en az yedi ortakla kurulur.
+- Kooperatifler en az iki ortakla kurulabilir.
+
+@konu Kıymetli evrak
+@ref TTK md. 645-670
++ Kıymetli evrak, içerdiği hakkın senetten ayrı olarak ileri sürülemediği ve başkalarına devredilemediği senettir.
+- Kıymetli evrakta hak, senetten bağımsız olarak her zaman ileri sürülebilir.
+
++ Emre yazılı senetlerin devri için ciro ve senedin zilyetliğinin devri gerekir.
+- Emre yazılı senetler yalnızca sözlü devir beyanıyla devredilir.
+
++ Hamiline yazılı senetlerin devri, senedin zilyetliğinin devriyle (teslimle) gerçekleşir.
+- Hamiline yazılı senetlerin devri için noter onaylı devir sözleşmesi gerekir.
+
++ Nama yazılı senetlerin devri için yazılı devir beyanı ve senedin teslimi gerekir.
+- Nama yazılı senetler yalnızca teslimle devredilir.
+
++ Zayi olan kıymetli evrakın iptali, senedin ödeneceği yer mahkemesinden istenir.
+- Zayi olan kıymetli evrakın iptali vergi dairesinden istenir.
+
+@konu Kambiyo senetleri
+@ref TTK md. 671-823
++ Kambiyo senetleri poliçe, bono ve çektir.
+- Kambiyo senetleri fatura, irsaliye ve makbuzdur.
+
++ Kambiyo senetleri elektronik imzayla düzenlenemez.
+- Kambiyo senetleri güvenli elektronik imzayla düzenlenebilir.
+
++ Poliçe görüldüğünde, görüldükten belirli bir süre sonra, düzenleme gününden belirli bir süre sonra veya belirli bir günde ödenmek üzere düzenlenebilir; birbirini izleyen vadeli poliçeler batıldır.
+- Poliçe birbirini izleyen taksit vadeleriyle düzenlenebilir.
+
++ Aval veren, kimin için aval vermişse onun gibi sorumludur.
+- Aval veren, asıl borçludan önce ve ondan daha ağır şekilde sorumludur.
+
++ Bonoyu düzenleyen, poliçeyi kabul eden muhatap gibi sorumludur.
+- Bonoyu düzenleyen, poliçeyi düzenleyen gibi yalnızca kabul ve ödemeyi temin ile sorumludur.
+
++ Poliçeyi kabul edene ve bonoyu düzenleyene karşı ileri sürülecek istemler vadeden itibaren üç yıl geçmekle zamanaşımına uğrar.
+- Bonoyu düzenleyene karşı ileri sürülecek istemler vadeden itibaren on yıl geçmekle zamanaşımına uğrar.
+
++ Poliçede hamilin cirantalara ve düzenleyene karşı istemleri, süresinde çekilen protesto tarihinden veya gidersiz iade kaydı varsa vadeden itibaren bir yıl geçmekle zamanaşımına uğrar.
+- Poliçede hamilin cirantalara karşı istemleri vadeden itibaren üç yıl geçmekle zamanaşımına uğrar.
+
++ Bir cirantanın diğer cirantalara ve düzenleyene karşı istemleri, senedi ödediği veya kendisine dava yöneltildiği günden itibaren altı ay geçmekle zamanaşımına uğrar.
+- Cirantaların birbirlerine karşı istemleri iki yıllık zamanaşımına tabidir.
+
++ Çek görüldüğünde ödenir; buna aykırı her kayıt yazılmamış sayılır.
+- Çekte vade gösterilmesi zorunludur.
+
++ Çek kabul için ibraz olunamaz; çek üzerine yazılmış kabul şerhi yazılmamış sayılır.
+- Çek, ödenmeden önce muhatap banka tarafından kabul edilmek zorundadır.
+
++ Türkiye'de ödenecek çek, düzenlendiği yerde ödenecekse on gün, başka bir yerde ödenecekse bir ay içinde ibraz edilmelidir.
+- Türkiye'de ödenecek çekler her durumda üç ay içinde ibraz edilmelidir.
+
++ Yabancı bir ülkede düzenlenip Türkiye'de ödenecek çekler, düzenleme yeri ile ödeme yeri ayrı kıtalarda ise üç ay içinde ibraz edilmelidir.
+- Düzenleme yeri ile ödeme yeri ayrı kıtalarda olan çeklerin ibraz süresi on gündür.
+
++ Hamilin cirantalar, düzenleyen ve diğer çek borçlularına karşı başvurma hakları, ibraz süresinin bitiminden itibaren üç yıl geçmekle zamanaşımına uğrar.
+- Çekte hamilin başvurma hakları, ibraz süresinin bitiminden itibaren altı ay geçmekle zamanaşımına uğrar.
+
+@konu Haksız rekabet ve taşıma
+@ref TTK md. 54-63, 850-930
++ Rakipler arasında veya tedarik edenlerle müşteriler arasındaki ilişkileri etkileyen aldatıcı veya dürüstlük kuralına diğer şekillerde aykırı davranışlar ile ticari uygulamalar haksız rekabettir.
+- Haksız rekabet yalnızca rakip tacirler arasındaki ilişkilerde söz konusu olabilir.
+
++ Başkasının malları, iş ürünleri, faaliyetleri veya işletmesiyle karıştırılmaya yol açan önlemler almak haksız rekabettir.
+- Başkasının ürünleriyle karıştırılmaya yol açan ambalaj kullanmak, ürün kaliteli olduğu sürece haksız rekabet sayılmaz.
+
++ Başkalarını, onların mallarını, iş ürünlerini veya faaliyetlerini yanlış, yanıltıcı veya gereksiz yere incitici açıklamalarla kötülemek haksız rekabettir.
+- Bir rakibin ürünlerini gerçeğe aykırı açıklamalarla kötülemek, ifade özgürlüğü kapsamında olduğundan haksız rekabet sayılmaz.
+
++ Haksız rekabet davaları, hak sahibinin öğrenmesinden itibaren bir yıl ve her hâlde haksız rekabetin doğduğu tarihten itibaren üç yıl içinde açılmalıdır.
+- Haksız rekabet davaları, haksız rekabetin doğduğu tarihten itibaren on yıl içinde açılabilir.
+
++ Taşıyıcının sorumluluğuna ilişkin istemler bir yıllık zamanaşımına tabidir; kasıt veya pervasızca davranış hâlinde bu süre üç yıldır.
+- Taşıyıcının kasıtlı davranışından doğan istemler de bir yıllık zamanaşımına tabidir.
+
+@konu Ticaret şirketleri ve şahıs şirketleri
+@ref TTK md. 124
+#kume
+? TTK'ya göre aşağıdakilerden hangisi sermaye şirketi değildir?
+?+ TTK'ya göre aşağıdakilerden hangisi sermaye şirketidir?
+= Anonim şirket
+= Limited şirket
+= Sermayesi paylara bölünmüş komandit şirket
+~ Kollektif şirket
+~ Adi komandit şirket
+~ Kooperatif
+~ Adi ortaklık
+
+@konu Kambiyo senetleri
+@ref TTK md. 671-823
+#kume
+? TTK'ya göre aşağıdakilerden hangisi kambiyo senedi değildir?
+?+ TTK'ya göre aşağıdakilerden hangisi kambiyo senedidir?
+= Poliçe
+= Bono
+= Çek
+~ Fatura
+~ Makbuz senet
+~ Konşimento
+~ Hisse senedi
+~ Tahvil
+
+@konu Kambiyo senetleri
+@ref TTK md. 1526
+#kume
+? TTK'ya göre aşağıdakilerden hangisi elektronik imzayla düzenlenemez?
+?+ TTK'ya göre aşağıdakilerden hangisi güvenli elektronik imzayla düzenlenebilir?
+= Fatura
+= Tahsilat makbuzu
+= Sigorta poliçesi
+= Tediye makbuzu
+= Teklif mektubu
+~ Kambiyo senedi
+~ Bono
+~ Çek
+~ Poliçe
+
+@konu Kambiyo senetleri
+@ref TTK md. 776
+#kume
+? TTK'ya göre aşağıdakilerden hangisi bononun zorunlu unsurlarından biri değildir?
+= Senet metninde "bono" veya "emre yazılı senet" kelimesi
+= Kayıtsız şartsız belirli bir bedeli ödeme vaadi
+= Lehtarın adı ve soyadı
+= Düzenleme tarihi
+= Düzenleyenin imzası
+~ Muhatabın adı
+~ Faiz kaydı
+~ Avalistin imzası
+~ Noter onayı
+
+@konu Kambiyo senetleri
+@ref TTK md. 780
+#kume
+? TTK'ya göre aşağıdakilerden hangisi çekin zorunlu unsurlarından biri değildir?
+= Senet metninde "çek" kelimesi
+= Belirli bir bedelin kayıtsız şartsız ödenmesi için havale
+= Muhatap bankanın ticaret unvanı
+= Ödeme yeri
+= Düzenleme tarihi ve yeri
+= Düzenleyenin imzası
+~ Vade
+~ Lehtarın adı ve soyadı
+~ Kabul şerhi
+~ Faiz kaydı
+
+@konu Kambiyo senetleri
+@ref TTK md. 707
+#kume
+? TTK'ya göre aşağıdakilerden hangisi poliçede geçerli vade türlerinden biri değildir?
+?+ TTK'ya göre aşağıdakilerden hangisi poliçede geçerli bir vade türüdür?
+= Görüldüğünde
+= Görüldükten belirli bir süre sonra
+= Düzenleme gününden belirli bir süre sonra
+= Belirli bir günde
+~ Birbirini izleyen taksitler hâlinde
+~ Malların teslim edildiği günde
+~ Alacaklının dilediği bir tarihte
+~ Hasat zamanında
+
+@konu Haksız rekabet ve taşıma
+@ref TTK md. 56
+#kume
+? TTK'ya göre aşağıdakilerden hangisi haksız rekabet nedeniyle açılabilecek davalardan biri değildir?
+= Fiilin haksız olup olmadığının tespiti
+= Haksız rekabetin men'i
+= Haksız rekabetin sonucu olan maddi durumun ortadan kaldırılması
+= Kusur varsa maddi tazminat
+= Manevi tazminat
+~ Tenkis davası
+~ Ortaklığın giderilmesi davası
+~ Nafaka davası
+
+@konu Limited şirket ve kooperatif
+@ref TTK md. 573
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Limited şirketin ortak sayısı …… aşamaz.
+= elliyi
+~ yirmiyi | yüzü | otuzu | iki yüzü
+
+@konu Anonim şirket
+@ref TTK md. 409
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Anonim şirkette olağan genel kurul, her faaliyet dönemi sonundan itibaren …… içinde toplanır.
+= üç ay
+~ bir ay | altı ay | dokuz ay | bir yıl
+
+@konu Anonim şirket
+@ref TTK md. 362
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Anonim şirkette yönetim kurulu üyeleri en çok …… için seçilebilir.
+= üç yıl
+~ bir yıl | iki yıl | beş yıl | dört yıl
+
+@konu Ticari defterler
+@ref TTK md. 82
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Ticari defterler ve envanter …… süreyle saklanır.
+= on yıl
+~ beş yıl | üç yıl | yirmi yıl | yedi yıl
+
+@konu Ticari işler ve faiz
+@ref TTK md. 21
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Bir faturayı alan kişi, aldığı tarihten itibaren …… içinde içeriği hakkında itirazda bulunmamışsa bu içeriği kabul etmiş sayılır.
+= sekiz gün
+~ iki gün | on gün | on beş gün | otuz gün
+
+@konu Anonim şirket
+@ref TTK md. 344
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Nakden taahhüt edilen payların itibari değerlerinin en az …… tescilden önce ödenir.
+= yüzde yirmi beşi
+~ yüzde onu | yüzde yirmisi | yarısı | yüzde yetmiş beşi
+
+@konu Anonim şirket
+@ref TTK md. 445
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Genel kurul kararlarına karşı iptal davası, karar tarihinden itibaren …… içinde açılır.
+= üç ay
+~ bir ay | iki ay | altı ay | bir yıl
+
+@konu Kambiyo senetleri
+@ref TTK md. 796
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Türkiye'de ödenecek çek, düzenlendiği yerde ödenecekse …… içinde ibraz edilmelidir.
+= on gün
+~ beş gün | yedi gün | on beş gün | bir ay
+
+@konu Anonim şirket
+@ref TTK md. 414
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Genel kurul, ilan ve toplantı günleri hariç olmak üzere toplantı tarihinden en az …… önce toplantıya çağrılır.
+= iki hafta
+~ bir hafta | üç gün | bir ay | üç hafta
+
+@konu Anonim şirket
+@ref TTK md. 519
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yıllık kârın yüzde beşi, ödenmiş sermayenin …… ulaşıncaya kadar genel kanuni yedek akçeye ayrılır.
+= yüzde yirmisine
+~ yüzde onuna | yarısına | yüzde yirmi beşine | yüzde otuzuna
+
+@konu Limited şirket ve kooperatif
+@ref 1163 s. K. md. 2
+#sayi
+? 1163 sayılı Kooperatifler Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kooperatif ortaklarının sayısı …… az olamaz.
+= yediden
+~ üçten | beşten | ondan | ikiden
+
+@konu Haksız rekabet ve taşıma
+@ref TTK md. 60
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Haksız rekabet davaları, hak sahibinin öğrenmesinden itibaren …… ve her hâlde doğumundan itibaren üç yıl içinde açılmalıdır.
+= bir yıl
+~ altı ay | iki yıl | üç ay | beş yıl
+
+@konu Ticari işler ve faiz
+@ref TTK md. 23
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Ticari satışta malın ayıplı olduğu teslim sırasında açıkça belli ise alıcı …… içinde durumu satıcıya ihbar etmelidir.
+= iki gün
+~ bir gün | üç gün | sekiz gün | on gün
+
+@konu Kambiyo senetleri
+@ref TTK md. 749
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Poliçeyi kabul edene ve bonoyu düzenleyene karşı istemler vadeden itibaren …… geçmekle zamanaşımına uğrar.
+= üç yıl
+~ bir yıl | altı ay | beş yıl | on yıl
+
+@konu Haksız rekabet ve taşıma
+@ref TTK md. 855
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Taşıyıcının sorumluluğuna ilişkin istemler, kasıt veya pervasızca davranış hâli dışında, …… zamanaşımına tabidir.
+= bir yıllık
+~ iki yıllık | üç yıllık | altı aylık | beş yıllık
+
+@konu Anonim şirket
+@ref TTK md. 411
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sermayenin en az onda birini, halka açık şirketlerde …… oluşturan pay sahipleri, genel kurulun toplantıya çağrılmasını isteyebilir.
+= yirmide birini
+~ onda birini | dörtte birini | beşte birini | yüzde birini
+
+@konu Ticaret sicili ve ticaret unvanı
+@ref TTK md. 40
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Gerçek kişi tacirin ticaret unvanı, kısaltılmamış …… oluşur.
+= ad ve soyadından
+~ adından | soyadından | ad ve soyadının baş harflerinden | işletme konusundan
+
+@konu Anonim şirket
+@ref TTK md. 476
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Anonim şirketlerde payların itibari değeri en az …… .
+= bir kuruştur
+~ bir liradır | yirmi beş liradır | on kuruştur | yüz liradır
+
+@konu Limited şirket ve kooperatif
+@ref TTK md. 583
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Limited şirkette esas sermaye paylarının itibari değeri en az …… .
+= 25 TL'dir
+~ 1 TL'dir | 1 kuruştur | 50 TL'dir | 100 TL'dir
+
+@konu Limited şirket ve kooperatif
+@ref TTK md. 585
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Limited şirkette nakdi sermaye payı bedelleri, şirketin tescilini izleyen …… içinde ödenebilir.
+= yirmi dört ay
+~ on iki ay | altı ay | otuz altı ay | üç ay
+
+@konu Ticari işler ve faiz
+@ref TTK md. 8
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Ticari işlerde, …… aşağı olmamak üzere faizin anaparaya eklenmesi suretiyle bileşik faiz uygulanabilir.
+= üç aydan
+~ bir aydan | altı aydan | bir yıldan | iki aydan
+
+@konu Ticari işler ve faiz
+@ref TTK md. 23
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Ticari satışta ayıp açıkça belli değilse alıcı, malı teslim aldıktan sonra …… içinde incelemek veya incelettirmekle yükümlüdür.
+= sekiz gün
+~ iki gün | üç gün | on beş gün | otuz gün
+
+@konu Kambiyo senetleri
+@ref TTK md. 796
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yabancı bir ülkede düzenlenip Türkiye'de ödenecek çekler, düzenleme yeri ile ödeme yeri ayrı kıtalarda ise …… içinde ibraz edilmelidir.
+= üç ay
+~ bir ay | on gün | altı ay | iki ay
+
+@konu Kambiyo senetleri
+@ref TTK md. 749
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Bir cirantanın diğer cirantalara ve düzenleyene karşı istemleri, senedi ödediği günden itibaren …… geçmekle zamanaşımına uğrar.
+= altı ay
+~ bir yıl | üç yıl | üç ay | iki yıl
+
+@konu Kambiyo senetleri
+@ref TTK md. 814
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Hamilin çek borçlularına karşı başvurma hakları, ibraz süresinin bitiminden itibaren …… geçmekle zamanaşımına uğrar.
+= üç yıl
+~ altı ay | bir yıl | on yıl | beş yıl
+
+@konu Anonim şirket
+@ref TTK md. 418
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Genel kurullar, kural olarak sermayenin en az …… karşılayan payların sahiplerinin veya temsilcilerinin varlığıyla toplanır.
+= dörtte birini
+~ yarısını | üçte birini | onda birini | üçte ikisini
+
+@konu Anonim şirket
+@ref TTK md. 376
+#sayi
+? TTK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Son yıllık bilançodan sermaye ile kanuni yedek akçeler toplamının …… zarar sebebiyle karşılıksız kaldığı anlaşılırsa yönetim kurulu genel kurulu hemen toplantıya çağırır.
+= yarısının
+~ üçte birinin | dörtte birinin | tamamının | onda birinin
+
+@k Borçlar Hukuku
+@konu Sözleşmenin kurulması ve şekil
+@ref TBK md. 1-29
++ Borç ilişkisinin kaynakları sözleşme, haksız fiil ve sebepsiz zenginleşmedir.
+- Amme alacağı da Türk Borçlar Kanunu'nda düzenlenen borç ilişkisi kaynaklarındandır.
+
++ Sözleşme, tarafların iradelerini karşılıklı ve birbirine uygun olarak açıklamalarıyla kurulur.
+- Sözleşme, tarafların iradelerinden birinin açıklanmasıyla kurulur.
+
++ Taraflar sözleşmenin esaslı noktalarında uyuşmuşlarsa, ikinci derecedeki noktalar üzerinde durulmamış olsa bile sözleşme kurulmuş sayılır.
+- Sözleşme, ikinci derecedeki noktaların tamamında uyuşulmadıkça kurulmuş sayılmaz.
+
++ Bir süre belirterek sözleşme yapılmasını öneren, bu sürenin sonuna kadar önerisiyle bağlıdır.
+- Süreli öneride bulunan, süre bitmeden önerisini dilediği zaman geri alabilir.
+
++ Hazır olanlar arasında süre belirlenmeden yapılan öneri hemen kabul edilmezse öneren öneriyle bağlı değildir.
+- Hazır olanlar arasında süre belirlenmeden yapılan öneri, makul bir süre boyunca öneren tarafı bağlar.
+
++ Sözleşmelerin geçerliliği, kanunda aksi öngörülmedikçe hiçbir şekle bağlı değildir.
+- Sözleşmelerin geçerliliği kural olarak yazılı şekle bağlıdır.
+
++ Kanunda sözleşmeler için öngörülen şekil, kural olarak geçerlilik şeklidir.
+- Kanunda öngörülen şekil kural olarak yalnızca ispat şeklidir.
+
++ Kanunda yazılı şekilde yapılması öngörülen bir sözleşmenin değiştirilmesinin de yazılı şekilde yapılması zorunludur; sözleşmeye aykırı olmayan tamamlayıcı yan hükümler bu kuralın dışındadır.
+- Yazılı şekilde yapılması zorunlu sözleşmeler, sonradan sözlü olarak değiştirilebilir.
+
++ Yazılı şekilde yapılması gereken sözleşmelerde borç altına girenlerin imzalarının bulunması zorunludur.
+- Yazılı şekle tabi sözleşmelerde borç altına girenin imzası aranmaz.
+
++ Genel işlem koşullarında yer alan bir hüküm açık ve anlaşılır değilse veya birden çok anlama geliyorsa, düzenleyenin aleyhine ve karşı tarafın lehine yorumlanır.
+- Genel işlem koşullarındaki belirsiz hükümler düzenleyenin lehine yorumlanır.
+
++ Kanunun emredici hükümlerine, ahlaka, kamu düzenine, kişilik haklarına aykırı veya konusu imkânsız olan sözleşmeler kesin olarak hükümsüzdür.
+- Konusu imkânsız olan sözleşme geçerlidir; yalnızca tazminat yükümlülüğü doğurur.
+
++ Sözleşmenin içerdiği hükümlerden bir kısmının hükümsüz olması diğerlerinin geçerliliğini etkilemez; ancak bu hükümler olmaksızın sözleşmenin yapılmayacağı açıkça anlaşılırsa sözleşmenin tamamı kesin olarak hükümsüz olur.
+- Sözleşmedeki tek bir hükmün hükümsüzlüğü, her durumda sözleşmenin tamamını hükümsüz kılar.
+
++ Aşırı yararlanmada zarar gören, durumu öğrendiği andan başlayarak bir yıl ve her hâlde sözleşmenin kurulmasından başlayarak beş yıl içinde sözleşmeyle bağlı olmadığını bildirebilir veya edimler arasındaki aşırı oransızlığın giderilmesini isteyebilir.
+- Aşırı yararlanmada zarar görenin hakkı, sözleşmenin kurulmasından itibaren on yıl içinde kullanılabilir.
+
+@konu İrade bozuklukları ve temsil
+@ref TBK md. 30-48
++ Sözleşme kurulurken esaslı bir yanılmaya düşen taraf, sözleşmeyle bağlı değildir.
+- Sözleşme kurulurken yanılmaya düşen taraf, yanılmanın türüne bakılmaksızın sözleşmeyle bağlıdır.
+
++ Basit hesap yanlışlıkları sözleşmenin geçerliliğini etkilemez; bu yanlışlıklar düzeltilir.
+- Basit hesap yanlışlığı esaslı yanılma sayılır ve sözleşmeyi geçersiz kılar.
+
++ Yanılan, yapmak istediğinden başka bir sözleşmeyi yapmışsa esaslı yanılma vardır.
+- Yanılanın yapmak istediğinden başka bir sözleşmeyi yapmış olması esaslı yanılma sayılmaz.
+
++ Yanılma veya aldatma nedeniyle ya da korkutma sonucu sözleşme yapan taraf, yanılma veya aldatmayı öğrendiği ya da korkutmanın etkisinin ortadan kalktığı andan başlayarak bir yıl içinde sözleşmeyle bağlı olmadığını bildirmezse sözleşmeyi onamış sayılır.
+- Aldatılan taraf, aldatmayı öğrendiği andan başlayarak beş yıl içinde sözleşmeyle bağlı olmadığını bildirebilir.
+
++ Aldatmada, aldatma sonucu düşülen yanılma esaslı olmasa bile aldatılan taraf sözleşmeyle bağlı değildir.
+- Aldatmada, aldatılan tarafın yanılmasının esaslı olması şarttır.
+
++ Karşı tarafın veya üçüncü kişinin korkutması sonucu sözleşme yapan taraf sözleşmeyle bağlı değildir.
+- Korkutma ancak sözleşmenin karşı tarafınca yapılmışsa sözleşmenin bağlayıcılığını ortadan kaldırır.
+
++ Yetkili temsilcinin temsil olunan adına yaptığı hukuki işlemin sonuçları doğrudan temsil olunanı bağlar.
+- Yetkili temsilcinin temsil olunan adına yaptığı işlemin sonuçları önce temsilciyi bağlar.
+
++ Yetkisi olmadığı hâlde başkasının temsilcisi olarak sözleşme yapan kişinin yaptığı sözleşme, temsil olunanın onaması hâlinde onu bağlar.
+- Yetkisiz temsilcinin yaptığı sözleşme, temsil olunan onasa bile onu bağlamaz.
+
+@konu Haksız fiil ve sebepsiz zenginleşme
+@ref TBK md. 49-82
++ Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür.
+- Hukuka aykırı fiille zarar veren kişi, kusuru bulunmasa bile her durumda tazminatla yükümlüdür.
+
++ Zarar gören, zararını ve zarar verenin kusurunu ispat yükü altındadır.
+- Haksız fiilde zarar veren, kusursuz olduğunu ispat etmedikçe sorumlu tutulur.
+
++ Birden çok kişi birlikte bir zarara sebep olursa, bu kişilerin sorumluluğuna müteselsil sorumluluk hükümleri uygulanır.
+- Birlikte zarara sebep olan kişiler, her durumda yalnızca kendi kusurları oranında sorumludur.
+
++ Adam çalıştıran, çalışanın kendisine verilen işin yürütülmesi sırasında başkalarına verdiği zararı gidermekle yükümlüdür; zararın doğmasını önlemek için durumun gerektirdiği özeni gösterdiğini ispat ederse sorumlu olmaz.
+- Adam çalıştıran, çalışanının verdiği zarardan hiçbir şekilde kurtuluş kanıtı getiremez.
+
++ Bir binanın veya diğer yapı eserinin maliki, yapımındaki bozukluklardan veya bakımındaki eksikliklerden doğan zararı gidermekle yükümlüdür.
+- Yapı maliki, ancak bozukluğun kendi kusurundan kaynaklandığı ispat edilirse sorumludur.
+
++ Haksız fiilden doğan tazmin istemi, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve her hâlde fiilin işlendiği tarihten başlayarak on yıl geçmekle zamanaşımına uğrar.
+- Haksız fiilden doğan tazmin istemi, zararın öğrenildiği tarihten başlayarak beş yıl geçmekle zamanaşımına uğrar.
+
++ Haksız fiil aynı zamanda ceza kanunlarına göre daha uzun zamanaşımı süresine tabi bir suç oluşturuyorsa, bu daha uzun süre uygulanır.
+- Haksız fiil suç oluştursa bile ceza zamanaşımı tazminat istemine hiçbir zaman uygulanmaz.
+
++ Haklı bir sebep olmaksızın bir başkasının malvarlığından veya emeğinden zenginleşen, bu zenginleşmeyi geri vermekle yükümlüdür.
+- Sebepsiz zenginleşen kişi, zenginleşmeyi geri vermekle değil yalnızca faiz ödemekle yükümlüdür.
+
++ Sebepsiz zenginleşmeden doğan geri verme istemi, hak sahibinin geri isteme hakkını öğrendiği tarihten başlayarak iki yıl ve her hâlde zenginleşmenin gerçekleştiği tarihten başlayarak on yıl geçmekle zamanaşımına uğrar.
+- Sebepsiz zenginleşmeden doğan istem bir yıllık zamanaşımına tabidir.
+
+@konu İfa, temerrüt ve faiz
+@ref TBK md. 83-126
++ Para borçları, aksi kararlaştırılmadıkça alacaklının ifa zamanındaki yerleşim yerinde ödenir.
+- Para borçları, aksi kararlaştırılmadıkça borçlunun yerleşim yerinde ödenir.
+
++ Parça borçları, sözleşmenin kurulduğu sırada borç konusu şeyin bulunduğu yerde ifa edilir.
+- Parça borçları her durumda alacaklının yerleşim yerinde ifa edilir.
+
++ İfa zamanı sözleşmede kararlaştırılmamışsa veya hukuki ilişkinin niteliğinden anlaşılmıyorsa, her borç doğumu anında muaccel olur.
+- İfa zamanı kararlaştırılmamış borçlar, doğumundan itibaren bir yıl sonra muaccel olur.
+
++ Muaccel bir borcun borçlusu alacaklının ihtarıyla temerrüde düşer; ifa günü birlikte belirlenmişse bu günün geçmesiyle temerrüde düşer.
+- Muaccel borcun borçlusu, ifa günü birlikte belirlenmiş olsa bile ancak ihtarla temerrüde düşer.
+
++ Sözleşmeyle kararlaştırılacak yıllık faiz oranı, kanuni faiz oranının yüzde elli fazlasını aşamaz.
+- Sözleşmeyle kararlaştırılacak yıllık faiz oranı, kanuni faiz oranının yüzde iki yüz fazlasına kadar serbestçe belirlenebilir.
+
++ Sözleşmeyle kararlaştırılacak yıllık temerrüt faizi oranı, kanuni faiz oranının yüzde yüz fazlasını aşamaz.
+- Sözleşmeyle kararlaştırılacak temerrüt faizi oranı, kanuni faiz oranının yüzde elli fazlasını aşamaz.
+
++ Karşılıklı borç yükleyen bir sözleşmenin ifasını isteyen taraf, kendi borcunu ifa etmiş veya ifasını önermiş olmalıdır.
+- Karşılıklı borç yükleyen sözleşmelerde taraflardan biri, kendi borcunu ifa etmeden karşı taraftan her zaman ifa isteyebilir.
+
++ Sözleşmenin yapıldığı sırada öngörülmeyen olağanüstü bir durum, edimler arasındaki dengeyi borçlu aleyhine aşırı ölçüde bozarsa borçlu, hâkimden sözleşmenin yeni koşullara uyarlanmasını, bu mümkün değilse sözleşmeden dönmeyi isteyebilir.
+- Aşırı ifa güçlüğü hâlinde borçlu, hâkime başvurmadan sözleşmeyi kendiliğinden yeni koşullara uyarlayabilir.
+
+@konu Borçların sona ermesi
+@ref TBK md. 131-145
++ Borç; ifa, ibra, yenileme, takas, alacaklı ve borçlu sıfatlarının birleşmesi ve borçlunun sorumlu olmadığı sonraki imkânsızlık gibi sebeplerle sona erer.
+- Borç, alacaklının alacağını talep etmemesiyle kendiliğinden sona erer.
+
++ Borç, ibra sözleşmesiyle tamamen veya kısmen ortadan kaldırılabilir.
+- İbra yalnızca borcun tamamı için yapılabilir; kısmi ibra mümkün değildir.
+
++ Yenileme, mevcut bir borcu yeni bir borç yaratarak sona erdirme amacına yönelik bir sözleşmedir.
+- Yenilemede mevcut borç sona ermez; yeni borçla birlikte devam eder.
+
++ Takas, karşılıklı ve muaccel olan aynı türden iki alacağın birbirine mahsup edilmesidir.
+- Takas yapılabilmesi için alacakların farklı türden olması gerekir.
+
++ Borcun ifası borçlunun sorumlu tutulamayacağı sebeplerle imkânsızlaşırsa borç sona erer.
+- Borçlunun sorumlu olmadığı sonraki imkânsızlık hâlinde de borç aynen devam eder.
+
+@konu Zamanaşımı
+@ref TBK md. 146-161
++ Kanunda aksine bir hüküm bulunmadıkça her alacak on yıllık zamanaşımına tabidir.
+- Kanunda aksine bir hüküm bulunmadıkça her alacak beş yıllık zamanaşımına tabidir.
+
++ Kira bedelleri, anapara faizleri ve ücret alacakları gibi dönemsel edimler beş yıllık zamanaşımına tabidir.
+- Kira bedelleri on yıllık zamanaşımına tabidir.
+
++ Otel, motel ve benzeri yerlerde konaklama bedelleri ile lokanta ve benzeri yerlerde yeme içme bedelleri beş yıllık zamanaşımına tabidir.
+- Konaklama ve yeme içme bedelleri iki yıllık zamanaşımına tabidir.
+
++ Küçük sanat işlerinden ve perakende satışlardan doğan alacaklar beş yıllık zamanaşımına tabidir.
+- Perakende satışlardan doğan alacaklar on yıllık zamanaşımına tabidir.
+
++ Vekâlet ve komisyon sözleşmelerinden doğan alacaklar beş yıllık zamanaşımına tabidir.
+- Vekâlet sözleşmesinden doğan alacaklar iki yıllık zamanaşımına tabidir.
+
++ Banka kredilerinden doğan alacaklar, beş yıllık zamanaşımına tabi alacaklar arasında sayılmadığından genel zamanaşımı süresine tabidir.
+- Banka kredilerinden doğan alacaklar beş yıllık zamanaşımına tabidir.
+
++ Zamanaşımı, alacağın muaccel olmasıyla işlemeye başlar.
+- Zamanaşımı, alacaklının alacağını talep ettiği tarihte işlemeye başlar.
+
++ Borçlunun borcunu ikrar etmesi (faiz ödemesi, kısmi ödeme yapması, rehin veya kefil göstermesi) zamanaşımını keser; kesilen zamanaşımı yeniden işlemeye başlar.
+- Borçlunun kısmi ödeme yapması zamanaşımını kesmez.
+
++ Hâkim, zamanaşımını kendiliğinden göz önüne alamaz.
+- Hâkim, zamanaşımını kendiliğinden göz önüne almak zorundadır.
+
++ Zamanaşımı alacağı ortadan kaldırmaz; borçluya ifadan kaçınma (def'i) hakkı verir.
+- Zamanaşımına uğrayan alacak kendiliğinden ortadan kalkar ve ödenmişse geri istenebilir.
+
+@konu Müteselsil borç ve ceza koşulu
+@ref TBK md. 162-182
++ Birden çok borçludan her biri, alacaklıya karşı borcun tamamından sorumlu olmayı kabul ettiğini bildirirse müteselsil borçluluk doğar.
+- Birden çok borçlunun her birinin borcun yalnızca kendi payından sorumlu olduğu ilişki müteselsil borçluluktur.
+
++ Müteselsil borçluluk, böyle bir irade bulunmadıkça ancak kanunda öngörülen hâllerde doğar.
+- Borçlar hukukunda müteselsil borçluluk karine olarak her durumda kabul edilir.
+
++ Müteselsil borçlulardan biri ödeme veya takas yoluyla borcu ne ölçüde sona erdirmişse, diğer borçlular da o ölçüde borçtan kurtulur.
+- Müteselsil borçlulardan birinin ödemesi, diğer borçluların alacaklıya karşı sorumluluğunu etkilemez.
+
++ Bir sözleşmenin hiç veya gereği gibi ifa edilmemesi durumu için ceza kararlaştırılmışsa, aksine bir hüküm yoksa alacaklı ya borcun ifasını ya da cezanın ödenmesini isteyebilir.
+- Ceza koşulu kararlaştırılmışsa alacaklı, kural olarak hem borcun ifasını hem de cezayı birlikte isteyebilir.
+
++ Hâkim, aşırı gördüğü ceza koşulunu kendiliğinden indirir.
+- Hâkim, sözleşmede kararlaştırılan ceza koşulunu hiçbir durumda indiremez.
+
++ Sözleşme kurulurken verilen bağlanma parası, cayma parası değil, sözleşmenin kurulduğunun kanıtı sayılır.
+- Sözleşme kurulurken verilen bağlanma parası, aksi kararlaştırılmadıkça cayma parası sayılır.
+
+@konu Satış ve kira
+@ref TBK md. 207-356
++ Satış sözleşmesi, satıcının satılanın zilyetliğini ve mülkiyetini alıcıya devretmeyi, alıcının da buna karşılık bir bedel ödemeyi üstlendiği sözleşmedir.
+- Satış sözleşmesinde satıcı yalnızca satılanın zilyetliğini devretmeyi üstlenir.
+
++ Satılanın ayıbından doğan davalar, satıcı daha uzun bir süre için sorumluluk üstlenmemişse, satılanın alıcıya tesliminden başlayarak iki yıl geçmekle zamanaşımına uğrar.
+- Satılanın ayıbından doğan davalar, ayıbın öğrenilmesinden başlayarak on yıl içinde açılabilir.
+
++ Konut ve çatılı işyeri kiralarında sözleşmeyle kiracıya güvence verme borcu getirilmişse, bu güvence üç aylık kira bedelini aşamaz.
+- Konut kiralarında kiracıdan alınacak güvence altı aylık kira bedeline kadar çıkabilir.
+
++ Konut ve çatılı işyeri kiralarında kira bedelindeki artış oranı, bir önceki kira yılında tüketici fiyat endeksindeki on iki aylık ortalamalara göre değişim oranını geçemez.
+- Konut ve çatılı işyeri kiralarında kira artış oranı, üretici fiyat endeksinin iki katını geçemez.
+
++ Beş yıldan uzun süreli veya beş yıldan sonra yenilenen kira sözleşmelerinde yeni kira yılında uygulanacak kira bedeli hâkim tarafından hakkaniyete uygun olarak belirlenir.
+- Beş yıldan sonra yenilenen kira sözleşmelerinde kira bedeli yalnızca kiraya verenin tek taraflı bildirimiyle belirlenir.
+
++ Konut ve çatılı işyeri kiralarında kiracı, belirli süreli sözleşmenin bitiminden en az on beş gün önce bildirimde bulunmadıkça sözleşme aynı koşullarla bir yıl uzar.
+- Konut kiralarında belirli süreli sözleşme süre bitiminde kendiliğinden sona erer.
+
++ Konut ve çatılı işyeri kiralarında on yıllık uzama süresi sonunda kiraya veren, her uzama yılının bitiminden en az üç ay önce bildirimde bulunarak herhangi bir sebep göstermeksizin sözleşmeye son verebilir.
+- Konut kiralarında kiraya veren, sözleşmenin ilk yılının sonunda sebep göstermeksizin sözleşmeyi sona erdirebilir.
+
+@konu Ödünç, vekâlet ve kefalet
+@ref TBK md. 386-603
++ Tüketim ödüncünde faiz kararlaştırılmamışsa ödünç alan faiz ödemekle yükümlü değildir; ticari ödünç sözleşmelerinde ise faiz kararlaştırılmamış olsa bile faiz ödenir.
+- Ticari ödünç sözleşmelerinde faiz kararlaştırılmamışsa faiz istenemez.
+
++ Faizin anaparaya eklenerek birlikte yeniden faiz yürütülmesine ilişkin anlaşmalar kural olarak geçersizdir; ticari faize ilişkin hükümler saklıdır.
+- Adi ödünç sözleşmelerinde bileşik faiz serbestçe kararlaştırılabilir.
+
++ Vekâlet veren ve vekil, sözleşmeyi her zaman tek taraflı olarak sona erdirebilir.
+- Vekâlet sözleşmesi, belirlenen süre dolmadan taraflarca sona erdirilemez.
+
++ Kefalet sözleşmesi yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz.
+- Kefalet sözleşmesi sözlü olarak da geçerli biçimde yapılabilir.
+
++ Eşlerden biri, mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça ancak diğerinin yazılı rızasıyla kefil olabilir; rıza sözleşmenin kurulmasından önce veya en geç kurulması anında verilmelidir.
+- Eşlerden birinin kefil olması için diğer eşin rızası hiçbir durumda aranmaz.
+
++ Adi kefalette alacaklı, kural olarak asıl borçluya başvurmadan kefile başvuramaz.
+- Adi kefalette alacaklı, asıl borçluya başvurmadan doğrudan kefili takip edebilir.
+
++ Gerçek kişiler tarafından verilen her türlü kefalet, sözleşmenin kurulmasından başlayarak on yılın geçmesiyle kendiliğinden ortadan kalkar.
+- Gerçek kişilerin verdiği kefalet, süre sınırı olmaksızın asıl borç sona erinceye kadar devam eder.
+
+@konu Zamanaşımı
+@ref TBK md. 147
+#kume
+? TBK'ya göre aşağıdakilerden hangisi beş yıllık zamanaşımına tabi değildir?
+?+ TBK'ya göre aşağıdakilerden hangisi beş yıllık zamanaşımına tabidir?
+= Kira bedeli alacakları
+= Anapara faizi alacakları
+= Konaklama bedelleri
+= Perakende satışlardan doğan alacaklar
+= Küçük sanat işlerinden doğan alacaklar
+= Vekâlet sözleşmesinden doğan alacaklar
+~ Banka kredisinden doğan alacaklar
+~ Satış sözleşmesinden doğan bedel alacağı (genel kural)
+~ Ödünç sözleşmesinden doğan anapara alacağı
+~ Haksız fiilden doğan tazminat alacağı
+
+@konu Sözleşmenin kurulması ve şekil
+@ref TBK md. 1-82
+#kume
+? TBK'ya göre aşağıdakilerden hangisi borç ilişkisinin kaynaklarından biri değildir?
+?+ TBK'ya göre aşağıdakilerden hangisi borç ilişkisinin kaynaklarındandır?
+= Sözleşme
+= Haksız fiil
+= Sebepsiz zenginleşme
+~ Amme alacağı
+~ Zamanaşımı
+~ Takas
+~ İbra
+
+@konu Borçların sona ermesi
+@ref TBK md. 131-145
+#kume
+? TBK'ya göre aşağıdakilerden hangisi borcu sona erdiren sebeplerden biri değildir?
+?+ TBK'ya göre aşağıdakilerden hangisi borcu sona erdiren sebeplerdendir?
+= İbra
+= Yenileme
+= Takas
+= Alacaklı ve borçlu sıfatlarının birleşmesi
+= Borçlunun sorumlu olmadığı sonraki imkânsızlık
+~ Temerrüt
+~ Alacağın devri
+~ Borçlunun ihtar edilmesi
+~ Kefil gösterilmesi
+
+@konu İrade bozuklukları ve temsil
+@ref TBK md. 31-32
+#kume
+? TBK'ya göre aşağıdakilerden hangisi esaslı yanılma hâllerinden biri değildir?
+= Yanılanın yapmak istediğinden başka bir sözleşmeyi yapmış olması
+= Yanılanın istediğinden başka bir şey üzerinde sözleşme yapmış olması
+= Sözleşme konusu kişi kendisi için önemli olduğu hâlde yanılanın başka biriyle sözleşme yapmış olması
+= Yanılanın kendi edimini istediğinden önemli ölçüde fazla veya karşı tarafın edimini önemli ölçüde az belirlemiş olması
+~ Basit hesap yanlışlığı
+~ Sözleşmenin esaslı noktalarıyla ilgisi olmayan ikinci derecedeki bir hususta yanılma
+
+@konu Borçların sona ermesi
+@ref TBK md. 28, 132-139, 162
+#tanim
+? TBK'ya göre {t} aşağıdakilerden hangisidir?
+= Müteselsil borçluluk :: birden çok borçludan her birinin alacaklıya karşı borcun tamamından sorumlu olduğunu bildirmesiyle doğan borç ilişkisi
+= Takas :: karşılıklı, muaccel ve aynı türden iki alacağın birbirine mahsup edilmesi
+= İbra :: alacaklının, borçluyla yaptığı sözleşmeyle alacağından tamamen veya kısmen vazgeçmesi
+= Yenileme :: yeni bir borç yaratılarak mevcut borcun sona erdirilmesi
+= Aşırı yararlanma :: edimler arasında açık bir oransızlığın, zarar görenin zor durumda kalması, düşüncesizliği veya deneyimsizliğinden yararlanılarak sağlanması
+~ Seçimlik borç
+~ Bölünemez borç
+
+@konu Zamanaşımı
+@ref TBK md. 146
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kanunda aksine bir hüküm bulunmadıkça her alacak …… zamanaşımına tabidir.
+= on yıllık
+~ beş yıllık | iki yıllık | yirmi yıllık | üç yıllık
+
+@konu Haksız fiil ve sebepsiz zenginleşme
+@ref TBK md. 72
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Haksız fiilden doğan tazmin istemi, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak …… zamanaşımına uğrar.
+= iki yıl geçmekle
+~ bir yıl geçmekle | beş yıl geçmekle | üç yıl geçmekle | altı ay geçmekle
+
+@konu İfa, temerrüt ve faiz
+@ref TBK md. 88
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sözleşmeyle kararlaştırılacak yıllık faiz oranı, kanuni faiz oranının …… fazlasını aşamaz.
+= yüzde elli
+~ yüzde yirmi beş | yüzde yüz | yüzde iki yüz | yüzde yetmiş beş
+
+@konu İfa, temerrüt ve faiz
+@ref TBK md. 120
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sözleşmeyle kararlaştırılacak yıllık temerrüt faizi oranı, kanuni faiz oranının …… fazlasını aşamaz.
+= yüzde yüz
+~ yüzde elli | yüzde yirmi beş | yüzde iki yüz | yüzde yetmiş beş
+
+@konu Satış ve kira
+@ref TBK md. 342
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Konut ve çatılı işyeri kiralarında kiracıdan alınacak güvence …… kira bedelini aşamaz.
+= üç aylık
+~ bir aylık | iki aylık | altı aylık | on iki aylık
+
+@konu Ödünç, vekâlet ve kefalet
+@ref TBK md. 598
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Gerçek kişiler tarafından verilen her türlü kefalet, sözleşmenin kurulmasından başlayarak …… geçmesiyle kendiliğinden ortadan kalkar.
+= on yılın
+~ beş yılın | iki yılın | yirmi yılın | üç yılın
+
+@konu Satış ve kira
+@ref TBK md. 231
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Satılanın ayıbından doğan davalar, satıcı daha uzun bir süre için sorumluluk üstlenmemişse, satılanın alıcıya tesliminden başlayarak …… geçmekle zamanaşımına uğrar.
+= iki yıl
+~ bir yıl | beş yıl | altı ay | on yıl
+
+@konu Sözleşmenin kurulması ve şekil
+@ref TBK md. 28
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Aşırı yararlanmada zarar gören, durumu öğrendiği andan başlayarak bir yıl ve her hâlde sözleşmenin kurulmasından başlayarak …… içinde hakkını kullanabilir.
+= beş yıl
+~ iki yıl | üç yıl | on yıl | altı ay
+
+@konu Zamanaşımı
+@ref TBK md. 147
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kira bedelleri, anapara faizleri ve ücret alacakları gibi dönemsel edimler …… zamanaşımına tabidir.
+= beş yıllık
+~ on yıllık | iki yıllık | bir yıllık | üç yıllık
+
+@konu İrade bozuklukları ve temsil
+@ref TBK md. 39
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yanılma veya aldatma nedeniyle sözleşme yapan taraf, yanılmayı veya aldatmayı öğrendiği andan başlayarak …… içinde sözleşmeyle bağlı olmadığını bildirmezse sözleşmeyi onamış sayılır.
+= bir yıl
+~ altı ay | iki yıl | beş yıl | on yıl
+
+@konu Satış ve kira
+@ref TBK md. 347
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Konut ve çatılı işyeri kiralarında kiracı, belirli süreli sözleşmenin bitiminden en az …… önce bildirimde bulunmadıkça sözleşme aynı koşullarla bir yıl uzar.
+= on beş gün
+~ bir ay | üç ay | yedi gün | altı ay
+
+@konu Haksız fiil ve sebepsiz zenginleşme
+@ref TBK md. 72
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Haksız fiilden doğan tazmin istemi, her hâlde fiilin işlendiği tarihten başlayarak …… geçmekle zamanaşımına uğrar.
+= on yıl
+~ beş yıl | iki yıl | yirmi yıl | üç yıl
+
+@konu Haksız fiil ve sebepsiz zenginleşme
+@ref TBK md. 82
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sebepsiz zenginleşmeden doğan geri verme istemi, hak sahibinin geri isteme hakkını öğrendiği tarihten başlayarak …… geçmekle zamanaşımına uğrar.
+= iki yıl
+~ bir yıl | beş yıl | on yıl | altı ay
+
+@konu Satış ve kira
+@ref TBK md. 347
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Konut ve çatılı işyeri kiralarında …… uzama süresi sonunda kiraya veren, sebep göstermeksizin sözleşmeye son verebilir.
+= on yıllık
+~ beş yıllık | üç yıllık | yirmi yıllık | yedi yıllık
+
+@konu Satış ve kira
+@ref TBK md. 344
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Beş yıldan uzun süreli kira sözleşmelerinde yeni kira yılında uygulanacak kira bedeli …… tarafından hakkaniyete uygun olarak belirlenir.
+= hâkim
+~ kiraya veren | kiracı | noter | bilirkişi kurulu
+
+@konu Satış ve kira
+@ref TBK md. 344
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Konut ve çatılı işyeri kiralarında kira artışı, bir önceki kira yılında …… on iki aylık ortalamalara göre değişim oranını geçemez.
+= tüketici fiyat endeksindeki
+~ üretici fiyat endeksindeki | asgari ücretteki | kanuni faiz oranındaki | yeniden değerleme oranındaki
+
+@konu Satış ve kira
+@ref TBK md. 347
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> On yıllık uzama süresi sonunda kiraya veren, uzama yılının bitiminden en az …… önce bildirimde bulunarak sözleşmeye son verebilir.
+= üç ay
+~ bir ay | on beş gün | altı ay | iki ay
+
+@konu Sözleşmenin kurulması ve şekil
+@ref TBK md. 4
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Hazır olanlar arasında süre belirlenmeden yapılan öneri …… kabul edilmezse öneren öneriyle bağlı değildir.
+= hemen
+~ bir gün içinde | yedi gün içinde | on beş gün içinde | otuz gün içinde
+
+@konu Müteselsil borç ve ceza koşulu
+@ref TBK md. 162
+#sayi
+? TBK'ya göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Müteselsil borçluluk, borçlular böyle bir irade açıklamadıkça ancak …… öngörülen hâllerde doğar.
+= kanunda
+~ örf ve adette | genel işlem koşullarında | yargı kararlarında | ticari teamülde

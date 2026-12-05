@@ -1,0 +1,229 @@
+@ VUK | Temel kavramlar | Vergi Usul Kanunu'ndaki temel kavramlara
+? Vergi alacağının kanunlarda gösterilen matrah ve oranlar üzerinden vergi dairesi tarafından hesaplanarak miktar itibarıyla tespit edilmesine ne denir?
+= Tarh
+~ Tahakkuk | Tebliğ | Tahsil | Terkin
+! VUK 20.
+
+? Tarh edilen verginin ödenmesi gereken bir safhaya gelmesine ne denir?
+= Tahakkuk
+~ Tarh | Tebliğ | Tahsil | Mahsup
+! VUK 22.
+
+? Verginin kanuna uygun surette ödenmesine ne denir?
+= Tahsil
+~ Tahakkuk | Tarh | Terkin | Tebliğ
+! VUK 23.
+
+? Verginin ödenmesi bakımından alacaklı vergi dairesine karşı muhatap olan kişiye ne ad verilir?
+= Vergi sorumlusu
+~ Mükellef | Kanuni temsilci | Vekil | Kefil
+! VUK 8.
+
+@ VUK | Tarh türleri | Vergi tarhı türlerine
+? Herhangi bir suretle tarh edilmiş bir verginin matrahına ilişkin olup sonradan defter, kayıt ve belgelere dayanılarak tespit edilen matrah farkı üzerinden yapılan tarh hangisidir?
+= İkmalen vergi tarhı
+~ Re'sen vergi tarhı | İdarece vergi tarhı | Beyana dayanan tarh | Kısmi tarh
+! VUK 29 (2024/2 klasik sınavında soruldu).
+
+? Matrahın kısmen veya tamamen defter, kayıt ve belgelere veya kanuni ölçülere dayanılarak tespitine imkân bulunmayan hallerde yapılan tarh hangisidir?
+= Re'sen vergi tarhı
+~ İkmalen vergi tarhı | İdarece vergi tarhı | Beyana dayanan tarh | Mükerrer tarh
+! VUK 30.
+
+? Vergi inceleme raporunda VUK 30. maddeye göre belirlenen matrah farkı nasıl kabul edilir?
+= Re'sen takdir edilmiş sayılır
+~ İkmalen tespit edilmiş sayılır | İdarece tespit edilmiş sayılır | Mükellef beyanı sayılır | Takdir komisyonuna gönderilmesi gerekir
+! VUK 30 (2024/2 klasik sınavı).
+
+@ VUK | Tebliğ ve süreler | Tebliğ ve sürelere
+? Adresi hiç bilinmeyen bir mükellefe tebliğ hangi yolla yapılır?
+= İlan yoluyla
+~ Memur vasıtasıyla | Posta yoluyla | Elektronik ortamda | Telefonla bildirimle
+! VUK 103.
+
+? Elektronik tebligatta belge hangi tarihte tebliğ edilmiş sayılır?
+= Elektronik adrese ulaştığı tarihi izleyen 5. günün sonunda
+~ Elektronik adrese ulaştığı gün | Elektronik adrese ulaştığı tarihi izleyen gün | Elektronik adrese ulaştığı tarihi izleyen 7. günün sonunda | Elektronik adrese ulaştığı tarihi izleyen 15. günün sonunda
+! VUK 107/A.
+
+? İlan yoluyla tebliğde tebliğ hangi tarihte yapılmış sayılır?
+= İlan tarihinden itibaren 1 ay sonra
+~ İlan tarihinde | İlan tarihinden itibaren 7 gün sonra | İlan tarihinden itibaren 15 gün sonra | İlan tarihinden itibaren 3 ay sonra
+! VUK 104.
+
+? Mücbir sebep hallerinde vergi kanunlarındaki süreler için hangisi doğrudur?
+= Mücbir sebep ortadan kalkıncaya kadar süreler işlemez
+~ Süreler aynen işlemeye devam eder | Süreler kendiliğinden ikiye katlanır | Süreler 1 yıl uzar | Yalnızca ödeme süreleri durur
+! VUK 15.
+
+@ VUK | Hatalar | Vergi hatalarına
+? VUK 117'de sayılan hesap hataları hangileridir?
+= Matrah hataları, vergi miktarında hatalar, verginin mükerrer olması
+~ Mükellefin şahsında hata, mükellefiyette hata, konuda hata | Matrah hataları, konuda hata, vergilendirme döneminde hata | Vergi miktarında hata, mükellefiyette hata, muafiyet döneminde hata | Yalnızca verginin mükerrer olması
+! 2024/3 klasik sınavında soruldu; diğerleri VUK 118'deki vergilendirme hatalarıdır.
+
+? Mükellefin şahsında hata VUK'a göre hangi hata türüne girer?
+= Vergilendirme hatası
+~ Hesap hatası | Matrah hatası | Vergi miktarında hata | Usul hatası değildir, hiç düzeltilemez
+! VUK 118.
+
+@ VUK | Mükellefiyet ve zamanaşımı | Zamanaşımına
+? VUK 114'e göre vergi dairesinin matrah takdiri için takdir komisyonuna başvurması zamanaşımını nasıl etkiler?
+= Zamanaşımını durdurur; durma toplam 1 yılı geçemez
+~ Zamanaşımını keser ve süre yeniden başlar | Zamanaşımını etkilemez | Zamanaşımını 2 yıl durdurur | Zamanaşımını kaldırır
+! 2025/3 klasik sınavında soruldu.
+
+? Vergi alacağının doğduğu takvim yılını izleyen yılın başından itibaren kaç yıl içinde tarh ve tebliğ edilmeyen vergiler zamanaşımına uğrar?
+= 5 yıl
+~ 2 yıl | 3 yıl | 4 yıl | 10 yıl
+! VUK 114.
+
+? Vergi ziyaı cezasında ceza kesme yetkisinin zamanaşımı süresi nasıl hesaplanır?
+= Vergi alacağının doğduğu yılı izleyen yılın başından itibaren 5 yıl
+~ Fiilin işlendiği tarihten itibaren 2 yıl | Vergi alacağının doğduğu yıldan itibaren 3 yıl | Tarhiyattan itibaren 5 yıl | Vergi alacağının doğduğu yılı izleyen yıldan itibaren 10 yıl
+! VUK 374 (2026/2 testinde soruldu).
+
+@ VUK | Defter, belge ve bildirimler | Defter, belge ve bildirim ödevlerine
+? Aşağıdakilerden hangisi VUK 153'e göre işe başlamayı vergi dairesine bildirmek zorunda olanlardan biri değildir?
+= Yalnızca ücret geliri elde eden kişiler
+~ Vergiye tabi ticaret ve sanat erbabı | Serbest meslek erbabı | Kurumlar vergisi mükellefleri | Kollektif ve adi şirket ortakları
+! 2023/3 klasik sınavında soruldu.
+
+? Defter ve belgelerin saklama süresi nedir ve ne zaman başlar?
+= 5 yıl; ilgili oldukları yılı izleyen takvim yılından başlar
+~ 5 yıl; ilgili oldukları yıldan başlar | 3 yıl; ilgili oldukları yılı izleyen yıldan başlar | 10 yıl; ilgili oldukları yıldan başlar | 4 yıl; ilgili oldukları yılı izleyen yıldan başlar
+! VUK 253 (2024/1 klasik sınavında soruldu).
+
+? Fatura düzenleme süresi içinde düzenlenmeyen fatura için hangisi doğrudur?
+= Hiç düzenlenmemiş sayılır
+~ Geçerli sayılır, yalnızca usulsüzlük cezası kesilir | Ertesi ay düzenlenirse geçerlidir | Alıcı kabul ederse geçerlidir | Gider pusulası yerine geçer
+! VUK 231/5.
+
+? Vergiden muaf esnaftan satın alınan mallar için düzenlenen belge hangisidir?
+= Gider pusulası
+~ Müstahsil makbuzu | Serbest meslek makbuzu | Sevk irsaliyesi | Perakende satış fişi
+! VUK 234.
+
+? Çiftçiden satın alınan zirai ürünler için düzenlenen belge hangisidir?
+= Müstahsil makbuzu
+~ Gider pusulası | Serbest meslek makbuzu | Fatura | Perakende satış fişi
+! VUK 235.
+
+? Yevmiye defteri, defteri kebir ve envanter defteri hangi defter tutma esasında tutulur?
+= Bilanço esası
+~ İşletme hesabı esası | Serbest meslek kazanç defteri esası | Zirai işletme hesabı esası | Basit usul
+! VUK 182.
+
+@ VUK | Değerleme | Değerlemeye
+? VUK'a göre alınan sipariş avansları hangi ölçüyle değerlenir?
+= İtibari değer
+~ Mukayyet değer | Maliyet bedeli | Borsa rayici | Tasarruf değeri
+! 2026/1 testinde soruldu.
+
+? VUK'a göre borçlar hangi ölçüyle değerlenir?
+= Mukayyet değer
+~ Maliyet bedeli | Borsa rayici | İtibari değer | Rayiç bedel
+! VUK 285.
+
+? VUK'a göre hisse senetleri hangi ölçüyle değerlenir?
+= Alış bedeli
+~ Borsa rayici | Tasarruf değeri | İtibari değer | Mukayyet değer
+! VUK 279.
+
+? Bir değerin işletmenin hesaplarında kayıtlı olan değerine ne denir?
+= Mukayyet değer
+~ İtibari değer | Tasarruf değeri | Emsal bedeli | Vergi değeri
+! VUK 264.
+
+? Senetlerin üzerinde yazılı olan değere ne denir?
+= İtibari değer
+~ Mukayyet değer | Tasarruf değeri | Borsa rayici | Rayiç bedel
+! VUK 266.
+
+? Değerleme gününden önceki son muamele gününe ait borsa ortalama fiyatına ne denir?
+= Borsa rayici
+~ Tasarruf değeri | Rayiç bedel | Emsal bedeli | Mukayyet değer
+! VUK 263.
+
+? Aşağıdakilerden hangisi VUK'taki emsal bedeli tespit yöntemlerinden biri değildir?
+= Karşılaştırılabilir fiyat yöntemi
+~ Ortalama fiyat | Maliyet bedeline belirli oranda ilave yapılarak bulunan bedel | Takdir komisyonunca belirlenen bedel | Emsal ücretin takdir komisyonunca belirlenmesi
+! Karşılaştırılabilir fiyat yöntemi transfer fiyatlandırması yöntemidir (2026/2 testinde soruldu).
+
+@ VUK | Amortisman | Amortismana
+? Azalan bakiyeler yönteminde uygulanacak amortisman oranı en fazla yüzde kaç olabilir?
+= %50
+~ %20 | %25 | %40 | %66
+! VUK mük. 315.
+
+? Amortisman oranları ve faydalı ömürleri kim belirler?
+= Hazine ve Maliye Bakanlığı
+~ Mükellef serbestçe | Takdir komisyonu | Vergi dairesi | TÜRMOB
+! VUK 315.
+
+@ VUK | Vergi cezaları | Vergi cezalarına
+? Fatura vermemek ve almamak hangi cezayı gerektirir?
+= Özel usulsüzlük cezası
+~ Birinci derece usulsüzlük cezası | Kaçakçılık cezası | Vergi ziyaı cezası | Hapis cezası
+! VUK 353 (2026/1 testinde kaçakçılıktan ayrılması soruldu).
+
+? Tekerrür halinde vergi ziyaı cezası ne kadar artırılır?
+= %50
+~ %10 | %25 | %75 | %100
+! VUK 339.
+
+? Usulsüzlük cezalarında tekerrür için ceza kesinleştikten sonra hangi süre içinde aynı türden fiilin işlenmesi gerekir?
+= Cezanın kesinleştiği yılı izleyen yıldan başlayarak 2 yıl içinde
+~ Cezanın kesinleştiği yıl içinde | 1 yıl içinde | 5 yıl içinde | 10 yıl içinde
+! VUK 339: vergi ziyaında 5 yıl, usulsüzlükte 2 yıl.
+
+? 359. maddedeki fiillerle vergi ziyaına sebep olunması halinde vergi ziyaı cezası ne kadardır?
+= Ziyaa uğratılan verginin üç katı
+~ Ziyaa uğratılan verginin bir katı | Ziyaa uğratılan verginin 1,5 katı | Ziyaa uğratılan verginin iki katı | Ziyaa uğratılan verginin dört katı
+! VUK 344/2.
+
+? VUK 376 kapsamında vergi ziyaı cezasında uygulanan indirim oranı nedir?
+= %50
+~ %25 | %33 | %60 | %75
+! VUK 376.
+
+? 2026 yılında tutarı 40.000 TL'yi aşmayan usulsüzlük ve özel usulsüzlük cezalarında VUK 376 indirimi yüzde kaçtır?
+= %75
+~ %25 | %33 | %50 | %90
+! %50'lik indirim %50 artırımlı uygulanır.
+
+? VUK 376 indiriminden yararlanmak için ihbarnamenin tebliğinden itibaren kaç gün içinde başvurulmalıdır?
+= 30 gün
+~ 7 gün | 15 gün | 45 gün | 60 gün
+! Vergi ile kalan ceza vadesinde ödenmelidir.
+
+? 2026 yılında tarhiyat sonrası uzlaşma talep edilebilmesi için usulsüzlük ve özel usulsüzlük cezasının hangi tutarı aşması gerekir?
+= 40.000 TL
+~ 10.000 TL | 23.000 TL | 30.000 TL | 50.000 TL
+! VUK Ek 1.
+
+? VUK 359/b kapsamında sahte belge düzenleme fiili için öngörülen hapis cezası nedir?
+= 3 yıldan 8 yıla kadar
+~ 18 aydan 3 yıla kadar | 18 aydan 5 yıla kadar | 2 yıldan 5 yıla kadar | 5 yıldan 10 yıla kadar
+! VUK 359/b.
+
+@ VUK | Pişmanlık ve izaha davet | Pişmanlık ve izaha davete
+? Pişmanlık hükümlerinde hiç verilmemiş beyannamelerin, pişmanlık dilekçesinin verildiği tarihten itibaren kaç gün içinde verilmesi gerekir?
+= 15 gün
+~ 7 gün | 10 gün | 30 gün | 60 gün
+! VUK 371 (2025/2 klasik sınavında soruldu).
+
+? Pişmanlıkla beyan edilen ve ödeme süresi geçmiş vergiler hangi oranda zamla ödenir?
+= 6183 sayılı Kanun'un 51. maddesindeki gecikme zammı oranında pişmanlık zammıyla
+~ %10 sabit zamla | Kanuni faiz oranında | Zamsız | Yıllık %50 oranında
+! VUK 371.
+
+? İzaha davet yazısı tebliğ edilen mükellefin pişmanlıktan yararlanma durumu nedir?
+= İzaha davete konu tespitle sınırlı olarak pişmanlıktan yararlanamaz
+~ Her durumda pişmanlıktan yararlanır | Hiçbir konuda pişmanlıktan yararlanamaz | Yalnızca usulsüzlükler için yararlanır | Vergi dairesinin onayıyla yararlanır
+! VUK 370 ve 371 (2025/2 klasik sınavı).
+
+? İzaha davet üzerine şartları yerine getiren mükellefe vergi ziyaı cezası hangi oranda uygulanır?
+= %20
+~ %10 | %25 | %50 | %100
+! VUK 370 (2026/2 testinde soruldu).

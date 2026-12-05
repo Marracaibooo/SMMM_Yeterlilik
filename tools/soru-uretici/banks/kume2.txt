@@ -1,0 +1,250 @@
+@ GVK | Ücret | Ücrete
+# Aşağıdakilerden hangisi Gelir Vergisi Kanunu'na göre ücret sayılmaz?
+#R Aşağıdakilerden hangisi Gelir Vergisi Kanunu'na göre ücret sayılır?
+* Yönetim kurulu üyelerine ödenen huzur hakları
+* İhbar tazminatları
+* İşverenin çalışanına ödediği ikramiye ve primler
+* Sporculara ödenen transfer ücretleri
+* Hizmet erbabına işveren tarafından ödenen maaşlar
+x Yönetim kurulu üyelerine kurum kârından dağıtılan paylar => GVK 75/2'ye göre menkul sermaye iradıdır; huzur hakkı ise ücrettir.
+x Serbest çalışan avukatın aldığı vekâlet ücreti => Serbest meslek kazancıdır.
+x Bir binanın kiraya verilmesinden alınan kira => Gayrimenkul sermaye iradıdır.
+x Anonim şirketten alınan kâr payı => Menkul sermaye iradıdır.
+x Kendi muayenehanesinde çalışan doktorun muayene ücretleri => Serbest meslek kazancıdır.
+
+@ GVK | Gayrimenkul sermaye iradı | Gayrimenkul sermaye iradına
+# Aşağıdakilerden hangisi gayrimenkul sermaye iradı değildir?
+#R Aşağıdakilerden hangisi gayrimenkul sermaye iradıdır?
+* Bir konutun kiraya verilmesinden elde edilen kira
+* Arazinin kiraya verilmesinden elde edilen kira
+* Motorlu nakil vasıtalarının kiraya verilmesinden elde edilen kira
+* Gemilerin kiraya verilmesinden elde edilen kira
+* Gayrimenkul olarak tescil edilen hakların kiraya verilmesinden elde edilen gelir
+x Ticari işletmeye kayıtlı binanın kiraya verilmesinden elde edilen kira => İşletmeye dahil mal ve hakların kiralanması ticari kazançtır.
+x Mevduat faizi => Menkul sermaye iradıdır.
+x Hisse senedi kâr payı => Menkul sermaye iradıdır.
+x Konutun iktisaptan itibaren 5 yıl içinde satışından doğan kazanç => Değer artışı kazancıdır.
+
+@ GVK | Beyan ve indirimler | Beyan edilen gelirden yapılan indirimlere
+# Aşağıdakilerden hangisi GVK 89'a göre beyan edilen gelirden indirilebilecek unsurlardan biri değildir?
+#R Aşağıdakilerden hangisi GVK 89'a göre beyan edilen gelirden indirilebilecek unsurlardan biridir?
+* Şartları taşıyan şahıs sigorta primleri
+* Türkiye'de yapılan ve belgelendirilen eğitim ve sağlık harcamaları
+* Genel ve özel bütçeli kamu idarelerine yapılan bağışlar
+* AFAD aracılığıyla yapılan ayni ve nakdi bağışlar
+* Şartları taşıyan serbest meslek ve ticaret erbabı için engellilik indirimi
+x Bireysel emeklilik sistemine ödenen katkı payları => 2013'ten itibaren devlet katkısı sistemi uygulandığından gelirden indirilemez.
+x Mükellefin oturduğu konut için ödediği kira => Gelirden indirilebilecek unsurlar arasında sayılmamıştır.
+x Yurt dışında yapılan sağlık harcamaları => İndirim için harcamanın Türkiye'de yapılması şarttır.
+x Ödenen gelir vergisi => Gelir vergisi gelirden indirilemez.
+x Trafik para cezası => Para cezaları indirilemez.
+
+@ GVK | Ticari kazanç | Ticari kazanca
+# Aşağıdakilerden hangisi ticari kazanç sayılmaz?
+#R Aşağıdakilerden hangisi ticari kazanç sayılır?
+* Ticari işletmeye kayıtlı binanın kiraya verilmesinden doğan kazanç
+* Kollektif şirket ortaklarının şirket kârından aldıkları paylar
+* Komandit şirketlerde komandite ortakların kâr payları
+* Devamlılık arz edecek şekilde yapılan gayrimenkul alım satımından doğan kazanç
+* Maden ve taş ocaklarının işletilmesinden doğan kazanç
+x Anonim şirketten alınan kâr payı => Menkul sermaye iradıdır.
+x Ticari işletmeye dahil olmayan konutun kiraya verilmesinden alınan kira => Gayrimenkul sermaye iradıdır.
+x Mevduat faizi => Menkul sermaye iradıdır.
+x Hizmet erbabının aldığı maaş => Ücrettir.
+x Arızi olarak yapılan komisyonculuk kazancı => Arızi kazançtır (diğer kazanç ve iratlar).
+
+@ KVK | İstisnalar | Kurumlar vergisi istisnalarına
+# Aşağıdakilerden hangisi KVK 5. maddede düzenlenen kurumlar vergisi istisnalarından biri değildir?
+#R Aşağıdakilerden hangisi KVK 5. maddede düzenlenen kurumlar vergisi istisnalarından biridir?
+* Tam mükellef kurumlardan alınan kâr payları
+* Anonim şirketlerin kuruluşunda veya sermaye artırımında hisselerin itibari değerin üzerinde satışından doğan emisyon primi kazançları
+* Şartları taşıyan yurt dışı iştirak kazançları
+* En az iki tam yıl aktifte bulunan iştirak hisselerinin satış kazancının %75'i
+* Yurt dışında yapılan inşaat, onarım, montaj ve teknik hizmetlerden sağlanan ve genel sonuç hesaplarına aktarılan kazançlar
+x Bankada tutulan mevduattan elde edilen faiz geliri => İstisna değildir; kurum kazancına dahildir.
+x Ticari mal satışından doğan kâr => İstisna kapsamında değildir.
+x Kurumun kiraya verdiği işyerinden elde ettiği kira geliri => İstisna değildir.
+x Kur farkı gelirleri => İstisna değildir.
+x Bir yıldan kısa süre elde tutulan iştirak hissesinin satış kazancı => İştirak hissesi satış istisnası için en az iki tam yıl elde tutma şartı vardır.
+
+@ KVK | Örtülü sermaye | Örtülü sermayeye
+# Aşağıdakilerden hangisi örtülü sermaye uygulamasında kuruma göre ilişkili kişi sayılmaz?
+#R Aşağıdakilerden hangisi örtülü sermaye uygulamasında kuruma göre ilişkili kişi sayılır?
+* Kurumun ortakları
+* Ortağın doğrudan veya dolaylı olarak en az %10 sermayesine sahip olduğu kurum
+* Ortağın eşi
+* Ortağın üçüncü dereceye kadar kan hısımı
+* Ortağın üçüncü dereceye kadar kayın hısımı
+x Ortağın beşinci derece kan hısımı => İlişkili kişi kapsamı üçüncü dereceye kadar kan ve kayın hısımlarıdır.
+x Kurumla ortaklık ilişkisi bulunmayan banka => İlişkili olmayan bankalardan alınan krediler örtülü sermaye sayılmaz.
+x Kurumun ortak olmayan personeli => İlişkili kişi tanımına girmez.
+x Kurumun ilişkisiz tedarikçisi => İlişkili kişi tanımına girmez.
+x Ortağın %5 sermayesine sahip olduğu kurum => Ortakla ilişkili kurum için en az %10 pay şartı aranır.
+
+@ KDV | İstisnalar | KDV istisnalarına
+# Aşağıdakilerden hangisi KDV'den istisna değildir?
+#R Aşağıdakilerden hangisi KDV'den istisnadır?
+* Mal ihracatı
+* Hizmet ihracatı
+* Uluslararası yük ve yolcu taşımacılığı
+* Basit usulde vergilendirilen mükelleflerin teslim ve hizmetleri
+* Banka ve sigorta muameleleri vergisine tabi işlemler
+x Yurt içinde yapılan perakende gıda satışı => KDV'ye tabidir; indirimli oran istisna anlamına gelmez.
+x Serbest çalışan avukatın yurt içindeki müvekkiline verdiği hizmet => KDV'ye tabidir.
+x Yurt içinde yapılan otomobil satışı => KDV'ye tabidir.
+x Yurt içinde verilen kuaför hizmeti => KDV'ye tabidir.
+x Yurt içindeki bir otelde konaklama hizmeti => KDV'ye tabidir.
+
+@ KDV | Teslim ve hizmet | KDV'de teslim ve hizmet kavramlarına
+# Aşağıdakilerden hangisi KDV Kanunu'na göre hizmet sayılmaz?
+#R Aşağıdakilerden hangisi KDV Kanunu'na göre hizmet sayılır?
+* Bir şeyi yapmamayı taahhüt etmek
+* Bir malın kiraya verilmesi
+* Bir malın onarılması
+* Bir malın muhafaza edilmesi (depolama)
+* İşletmenin bir hizmetinden işletme sahibinin veya ortaklarının karşılıksız yararlanması
+x Bir malın satılması => Malın tasarruf hakkının devri teslimdir.
+x İşletmeden vergiye tabi işlemler dışında kullanılmak üzere mal çekilmesi => Teslim sayılan haldir.
+x Trampa (malın mal karşılığında değiştirilmesi) => Her biri ayrı teslim olarak değerlendirilir.
+x Malın komisyoncu aracılığıyla satılması => Teslim olarak değerlendirilir.
+x Bir malın kısmi teslimi => Teslimdir.
+
+@ VUK | Hatalar | Vergi hatalarına
+# Aşağıdakilerden hangisi VUK 118'e göre vergilendirme hatalarından biri değildir?
+#R Aşağıdakilerden hangisi VUK 118'e göre vergilendirme hatalarından biridir?
+* Mükellefin şahsında hata
+* Mükellefiyette hata
+* Verginin konusunda hata
+* Vergilendirme döneminde hata
+* Muafiyet döneminde hata
+x Matrah hatası => VUK 117'ye göre hesap hatasıdır.
+x Vergi miktarında hata => VUK 117'ye göre hesap hatasıdır.
+x Verginin mükerrer olması => VUK 117'ye göre hesap hatasıdır.
+x Vergi oranının yanlış uygulanması => Vergi miktarında hata olarak hesap hatasıdır.
+x Matrahın toplanmasında yapılan aritmetik hata => Matrah hatası olarak hesap hatasıdır.
+
+@ VUK | Bildirimler | İşe başlama bildirimine
+# Aşağıdakilerden hangisi işe başlamayı vergi dairesine bildirmek zorunda olanlardan biri değildir?
+#R Aşağıdakilerden hangisi işe başlamayı vergi dairesine bildirmek zorunda olanlardan biridir?
+* Vergiye tabi ticaret ve sanat erbabı
+* Serbest meslek erbabı
+* Kurumlar vergisi mükellefleri
+* Kollektif ve adi şirket ortakları
+* Komandit şirketlerin komandite ortakları
+x Yalnızca ücret geliri elde edenler => Bu kişilerin işe başlama bildirimi yükümlülüğü yoktur.
+x Yalnızca gayrimenkul sermaye iradı elde edenler => İşe başlama bildirimi zorunlu değildir.
+x Yalnızca menkul sermaye iradı elde edenler => İşe başlama bildirimi zorunlu değildir.
+x Yalnızca diğer kazanç ve irat elde edenler => İşe başlama bildirimi zorunlu değildir.
+
+@ VUK | Tarh türleri | Re'sen vergi tarhına
+# Aşağıdakilerden hangisi VUK 30'a göre re'sen vergi tarhını gerektiren hallerden biri değildir?
+#R Aşağıdakilerden hangisi VUK 30'a göre re'sen vergi tarhını gerektiren hallerden biridir?
+* Beyannamenin kanuni süresi geçtiği halde verilmemiş olması
+* Tutulması zorunlu defterlerin tutulmamış olması
+* Defter ve belgelerin ibraz edilmemesi
+* Defter kayıtlarının gerçek durumu yansıtmadığına dair kesin delil bulunması
+* Defter ve belgelerin vergi matrahının doğru ve kesin olarak tespitine imkân vermeyecek derecede karışık ve noksan olması
+x Matrah farkının defter, kayıt ve belgelere dayanılarak kesin olarak tespit edilmesi => İkmalen vergi tarhı nedenidir (VUK 29).
+x Verginin vadesinde ödenmemesi => 6183'e göre takip nedenidir; re'sen tarh nedeni değildir.
+x Beyannamenin süresinde ve eksiksiz verilmesi => Re'sen tarh nedeni değildir.
+x Mükellefin izaha davete süresinde icabet etmesi => Re'sen tarh nedeni değildir.
+
+@ VUK | Vergi cezaları | Vergi cezalarına
+#R Aşağıdakilerden hangisi Vergi Usul Kanunu'nda düzenlenen vergi cezalarından biridir?
+* Vergi ziyaı cezası
+* Usulsüzlük cezası
+* Özel usulsüzlük cezası
+x Gecikme zammı => 6183'e göre uygulanan bir fer'i alacaktır, vergi cezası değildir.
+x Gecikme faizi => VUK 112'ye göre uygulanan faizdir, ceza değildir.
+x Pişmanlık zammı => Pişmanlıkla verilen beyanlarda uygulanan zamdır, ceza değildir.
+x Tecil faizi => 6183'e göre tecil edilen alacağa uygulanan faizdir.
+
+@ VUK | Defterler | Defter tutma esaslarına
+#R Aşağıdakilerden hangisi bilanço esasına göre tutulan defterlerden biridir?
+* Yevmiye defteri
+* Defteri kebir
+* Envanter defteri
+x İşletme hesabı defteri => İşletme hesabı esasında tutulur.
+x Serbest meslek kazanç defteri => Serbest meslek erbabınca tutulur.
+x Çiftçi işletme defteri => Zirai işletme hesabı esasında tutulur.
+x Basit usul kayıt defteri => Bilanço esasında tutulan defter değildir.
+
+@ 6183 | Teminat ve ihtiyati haciz | İhtiyati hacze
+# Aşağıdakilerden hangisi 6183 md.13'e göre ihtiyati haciz sebeplerinden biri değildir?
+#R Aşağıdakilerden hangisi 6183 md.13'e göre ihtiyati haciz sebeplerinden biridir?
+* Teminat istenmesini gerektiren hallerin bulunması
+* Borçlunun belli ikametgâhının bulunmaması
+* Borçlunun kaçmış olması veya mallarını kaçırma ihtimalinin bulunması
+* İstenen teminatın belli müddette gösterilmemesi
+* Mal bildirimine çağrılan borçlunun süresinde bildirimde bulunmaması veya noksan bildirimde bulunması
+* Para cezasını gerektiren fiil nedeniyle kamu davası açılmış olması
+x Borçlunun tecil talebinde bulunması => İhtiyati haciz sebepleri arasında sayılmaz.
+x Borçlunun ödeme emrine karşı dava açması => İhtiyati haciz sebebi değildir.
+x Borçlunun pişmanlıkla beyanname vermesi => İhtiyati haciz sebebi değildir.
+x Borçlunun vergi borcunu vadesinden önce ödemesi => İhtiyati haciz sebebi değildir.
+x Borçlunun adres değişikliğini süresinde bildirmesi => İhtiyati haciz sebebi değildir.
+
+@ 6183 | Teminat ve ihtiyati haciz | Teminata
+# Aşağıdakilerden hangisi 6183 sayılı Kanun'a göre teminat olarak kabul edilen değerlerden biri değildir?
+#R Aşağıdakilerden hangisi 6183 sayılı Kanun'a göre teminat olarak kabul edilen değerlerden biridir?
+* Para
+* Bankalarca verilen teminat mektupları
+* Hazine ve Maliye Bakanlığınca belirlenen milli esham ve tahvilat
+* Gayrimenkul ipoteği
+* Tahsil dairesince kabul edilen müteselsil kefil
+x Borçlunun kendi düzenlediği bono => Kanunda sayılan teminatlar arasında yer almaz.
+x Borçlunun müşterisinden aldığı çek => Kanunda sayılan teminatlar arasında yer almaz.
+x Borçlunun kredi kartı limiti => Teminat olarak kabul edilmez.
+x Borçlunun sözlü ödeme taahhüdü => Teminat olarak kabul edilmez.
+
+@ ÖTV | Listeler | ÖTV listelerine
+# Aşağıdakilerden hangisi ÖTV (II) sayılı listede yer almaz?
+#R Aşağıdakilerden hangisi ÖTV (II) sayılı listede yer alır?
+* Otomobil
+* Motosiklet
+* Helikopter
+* Uçak
+* Yat
+x Benzin => (I) sayılı listede yer alır.
+x Sigara => (III) sayılı listede yer alır.
+x Kolalı gazoz => (III) sayılı listede yer alır.
+x Parfüm => (IV) sayılı listede yer alır.
+x Cep telefonu => (IV) sayılı listede yer alır.
+
+# Aşağıdakilerden hangisi ÖTV (III) sayılı listede yer almaz?
+#R Aşağıdakilerden hangisi ÖTV (III) sayılı listede yer alır?
+* Bira
+* Şarap
+* Rakı
+* Sigara
+* Kolalı gazoz
+x Otomobil => (II) sayılı listede yer alır.
+x Motorin => (I) sayılı listede yer alır.
+x Kürk => (IV) sayılı listede yer alır.
+x Parfüm => (IV) sayılı listede yer alır.
+x Helikopter => (II) sayılı listede yer alır.
+
+# Aşağıdakilerden hangisi ÖTV (IV) sayılı listede yer almaz?
+#R Aşağıdakilerden hangisi ÖTV (IV) sayılı listede yer alır?
+* Kürk mamulleri
+* Parfüm
+* Cep telefonu
+* Makyaj ürünleri
+* Buzdolabı
+x Benzin => (I) sayılı listede yer alır.
+x Sigara => (III) sayılı listede yer alır.
+x Otomobil => (II) sayılı listede yer alır.
+x Rakı => (III) sayılı listede yer alır.
+x LPG => (I) sayılı listede yer alır.
+
+@ MTV | İstisnalar | MTV istisnalarına
+# Aşağıdakilerden hangisi motorlu taşıtlar vergisinden istisna değildir?
+#R Aşağıdakilerden hangisi motorlu taşıtlar vergisinden istisnadır?
+* Genel bütçeli idarelere ait taşıtlar
+* Karşılıklılık esasıyla büyükelçilik ve konsolosluklara ait taşıtlar
+* Diplomatik statüdeki uluslararası kuruluşlara ait taşıtlar
+* Şartları taşıyan engellilere ait taşıtlar
+x Fahri konsolosluklara ait taşıtlar => Fahri konsolosluklar istisna kapsamında değildir (2026/2 testinde soruldu).
+x Taksi olarak kullanılan otomobiller => Vergiye tabidir.
+x Şirketlere ait binek otomobiller => Vergiye tabidir.
+x Araç kiralama şirketlerine ait otomobiller => Vergiye tabidir.

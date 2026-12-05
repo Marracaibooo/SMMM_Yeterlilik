@@ -1,0 +1,149 @@
+@ 6183 | Ödeme emri, haciz ve mal bildirimi | 6183 sayılı Kanun'a göre ödeme emri, haciz ve mal bildirimine
+? 6183 sayılı Kanun'a göre ödeme emri tebliğ edilen borçlu, borcunu ödemek veya mal bildiriminde bulunmak için kaç gün süreye sahiptir?
+= 15 gün
+~ 7 gün | 10 gün | 30 gün | 60 gün
+! 6183 md.55; 7061 sayılı Kanunla 2018'den itibaren 7 günden 15 güne çıkarılmıştır (2026/2 testinde soruldu).
+
+? Ödeme emrine karşı vergi mahkemesinde dava açma süresi nedir?
+= Tebliğden itibaren 15 gün
+~ Tebliğden itibaren 7 gün | Tebliğden itibaren 30 gün | Tebliğden itibaren 45 gün | Tebliğden itibaren 60 gün
+! 6183 md.58.
+
+? Ödeme emrine karşı açtığı davada haksız çıkan borçludan amme alacağı hangi oranda zamla tahsil edilir?
+= %10
+~ %5 | %15 | %20 | %25
+! 6183 md.58.
+
+? Mal bildiriminde bulunan amme borçlusu, sonradan edindiği malları ve gelirlerindeki artışları kaç gün içinde bildirmek zorundadır?
+= 15 gün
+~ 7 gün | 10 gün | 30 gün | 3 ay
+! 6183 md.60.
+
+? Ödeme emrine karşı dava hangi yargı merciinde açılır?
+= Vergi mahkemesi
+~ İdare mahkemesi | Asliye hukuk mahkemesi | İcra hukuk mahkemesi | Danıştay
+! 6183 md.58.
+
+? Ödeme süresi içinde ödenmeyen amme alacağının cebren tahsil şekilleri arasında aşağıdakilerden hangisi yer almaz?
+= Borçlunun maaşının tamamının kesilmesi
+~ Teminatın paraya çevrilmesi | Kefilin takibi | Borçlunun mallarının haczedilerek paraya çevrilmesi | Şartları varsa borçlunun iflasının istenmesi
+! 6183 md.54: teminatın paraya çevrilmesi veya kefilin takibi, haciz ve paraya çevirme, iflas istenmesi.
+
+@ 6183 | Gecikme zammı ve tecil | 6183 sayılı Kanun'a göre gecikme zammı ve tecile
+? 2026 yılında uygulanan gecikme zammı oranı aylık yüzde kaçtır?
+= %3,7
+~ %2,5 | %3 | %4,5 | %5
+! 6183 md.51; oran 13.11.2025'ten itibaren aylık %3,7'dir.
+
+? Gecikme zammı oranını belirlemeye yetkili makam hangisidir?
+= Cumhurbaşkanı
+~ Hazine ve Maliye Bakanı | Gelir İdaresi Başkanı | TBMM Plan ve Bütçe Komisyonu | Merkez Bankası Para Politikası Kurulu
+! 6183 md.51.
+
+? Ay kesirleri için gecikme zammı nasıl uygulanır?
+= Gün hesabıyla uygulanır
+~ Hiç uygulanmaz | Tam ay sayılır | 15 günden azsa uygulanmaz | Yarım ay sayılır
+! 6183 md.51.
+
+? 7582 sayılı Kanunla yapılan değişiklik sonrasında amme alacakları en fazla kaç ay süreyle tecil edilebilir?
+= 72 ay
+~ 12 ay | 24 ay | 36 ay | 48 ay
+! 6183 md.48 (RG 04.06.2026'da yürürlüğe giren değişiklik).
+
+? Tecil edilen amme alacağına aşağıdakilerden hangisi uygulanır?
+= Tecil faizi
+~ Gecikme zammı | Gecikme faizi | Pişmanlık zammı | %10 zam
+! 6183 md.48.
+
+? Tahsilat Genel Tebliği ile 13.11.2025'ten itibaren uygulanan genel tecil faizi oranı yıllık yüzde kaçtır?
+= %39
+~ %24 | %36 | %45 | %48
+! Genel tecil faizi yıllık %39'dur (önceki oran %48). 2026 yaz döneminde süreli başvurular için geçici olarak %29 uygulanmıştır.
+
+@ 6183 | Teminat ve ihtiyati haciz | 6183 sayılı Kanun'a göre teminat, ihtiyati haciz ve ihtiyati tahakkuka
+? İhtiyati haciz kararını kim alır?
+= Alacaklı amme idaresinin mahalli en büyük memuru
+~ Tahsil dairesinin icra memuru | Vergi mahkemesi | Vergi müfettişi | Defterdarlık uzlaşma komisyonu
+! 6183 md.13.
+
+? Haklarında ihtiyati haciz uygulananlar, ihtiyati haciz sebebine karşı hangi süre içinde vergi mahkemesinde dava açabilir?
+= Haczin uygulandığı, gıyapta yapılan hacizlerde tebliğ edildiği tarihten itibaren 15 gün
+~ Haczin uygulandığı tarihten itibaren 7 gün | Haczin uygulandığı tarihten itibaren 30 gün | Ödeme emrinin tebliğinden itibaren 15 gün | Haczin uygulandığı tarihten itibaren 60 gün
+! 6183 md.15; süre 2018 öncesinde 7 gündü.
+
+? 6183 sayılı Kanun'a göre teminat olarak gösterilebilecek kefaletle ilgili hangisi doğrudur?
+= Kefil müteselsil kefil sıfatıyla sorumludur ve kefaletnamenin noterce tasdikli olması gerekir
+~ Kefil yalnızca borcun yarısından sorumludur | Kefaletname için noter tasdiki aranmaz | Kefil ancak borçlu iflas ederse sorumlu olur | Kefalet teminat olarak kabul edilmez
+! 6183 md.10-11 (2024/1 klasik sınavında soruldu).
+
+? İhtiyati haciz hangi süreyle sınırlıdır?
+= Hiçbir süreyle sınırlı değildir; kanunda sayılan hallerden birinin varlığında uygulanabilir
+~ Amme alacağının vadesinden itibaren 15 günle | Ödeme emrinin tebliğinden itibaren 30 günle | Tarhiyattan itibaren 1 yılla | Vergi incelemesinin başlamasından itibaren 6 ayla
+! 6183 md.13.
+
+? İhtiyati haciz sebeplerinin sınırlı sayıda olmasıyla ilgili hangisi doğrudur?
+= 6183 md.13'te yedi bent halinde sayılmıştır; başka bir sebeple ihtiyati haciz uygulanamaz
+~ Tahsil dairesi takdirine göre yeni sebepler belirleyebilir | Sebepler Hazine ve Maliye Bakanlığı tebliğiyle belirlenir | Kanunda sebep sayılmamıştır | Yalnızca vergi ziyaı halinde uygulanır
+! 6183 md.13.
+
+? İhtiyati tahakkuk hangi amme alacakları için yapılabilir?
+= Henüz tarh edilmemiş veya vadesi gelmemiş amme alacakları için
+~ Yalnızca kesinleşmiş amme alacakları için | Yalnızca ödeme emri tebliğ edilmiş alacaklar için | Yalnızca tecil edilmiş alacaklar için | Yalnızca zamanaşımına uğramış alacaklar için
+! 6183 md.17.
+
+? Türkiye'de ikametgâhı bulunmayan amme borçlusundan, alacağın tahsilinin tehlikede olduğu durumlarda ne istenebilir?
+= Teminat
+~ Kefalet ücreti | Peşin ödeme indirimi | Pişmanlık zammı | Gecikme faizi
+! 6183 md.9.
+
+@ 6183 | Zamanaşımı ve sorumluluk | 6183 sayılı Kanun'a göre tahsil zamanaşımı ve sorumluluğa
+? 6183 sayılı Kanun'a göre amme alacağının tahsil zamanaşımı süresi nedir?
+= Vadenin rastladığı takvim yılı sonundan başlayarak 5 yıl
+~ Vade tarihinden itibaren 2 yıl | Vadenin rastladığı yıl başından itibaren 3 yıl | Vadenin rastladığı yıl sonundan başlayarak 10 yıl | Tarh tarihinden itibaren 5 yıl
+! 6183 md.102.
+
+? Kesilen tahsil zamanaşımı ne zamandan itibaren yeniden işlemeye başlar?
+= Kesilmenin rastladığı takvim yılını izleyen takvim yılı başından itibaren
+~ Kesilmenin olduğu günden itibaren | Kesilmeden 1 ay sonra | Kesilmenin rastladığı yılın başından itibaren | Kesilmeden 5 yıl sonra
+! 6183 md.103.
+
+? Amme borçlusunun yabancı memlekette bulunması tahsil zamanaşımını nasıl etkiler?
+= Zamanaşımını durdurur
+~ Zamanaşımını keser | Zamanaşımını etkilemez | Zamanaşımı süresini ikiye katlar | Zamanaşımını kaldırır
+! 6183 md.104 (2026/2 testinde soruldu).
+
+? Limited şirket ortaklarının, şirketten tahsil edilemeyen amme alacağından sorumluluğu nasıldır?
+= Sermaye payları oranında sorumludurlar
+~ Payına bakılmaksızın borcun tamamından sorumludurlar | Yalnızca müdür olan ortaklar sorumludur | Sorumlulukları yoktur | Borcun yarısından eşit olarak sorumludurlar
+! 6183 md.35 (2024/3 klasik sınavında soruldu).
+
+? Limited şirket ortaklık payını devreden ortağın devirden önceki amme borçları için sorumluluğu nasıldır?
+= Devralanla birlikte müteselsilen sorumludur
+~ Devirle birlikte sorumluluğu tamamen sona erer | Yalnızca devralan sorumludur | Yalnızca şirket müdürü sorumludur | Devreden yalnızca vergi cezalarından sorumludur
+! 6183 md.35.
+
+? Tüzel kişilerin varlığından tamamen veya kısmen tahsil edilemeyen amme alacakları kimden tahsil edilir?
+= Kanuni temsilcilerin şahsi mal varlıklarından
+~ Yalnızca tüzel kişinin alacaklılarından | Yalnızca hissedarlardan eşit olarak | Tüzel kişinin bağlı olduğu meslek odasından | Tahsil edilemez, terkin edilir
+! 6183 mük. md.35.
+
+@ 6183 | Kapsam ve genel hükümler | 6183 sayılı Kanun'un kapsam ve genel hükümlerine
+? 6183 sayılı Kanun'da yer alan sürelerin hesaplanmasında ve tebliğlerde hilafına hüküm yoksa hangi kanunun hükümleri uygulanır?
+= Vergi Usul Kanunu
+~ Hukuk Muhakemeleri Kanunu | İcra ve İflas Kanunu | İdari Yargılama Usulü Kanunu | Tebligat Kanunu
+! 6183 md.8.
+
+? Amme alacağının ödenmesi gereken zamana ne denir?
+= Vade
+~ Tahakkuk | Tecil | Mehil | Tarh
+! 6183 md.37.
+
+? Aşağıdakilerden hangisi 6183 sayılı Kanun kapsamında takip edilen amme alacağı değildir?
+= Bir anonim şirketin müşterisinden olan ticari alacağı
+~ Gelir vergisi | Vergi ziyaı cezası | Belediyeye ait emlak vergisi | Trafik idari para cezası
+! 6183 md.1: devlete, il özel idarelerine ve belediyelere ait vergi, resim, harç, ceza gibi alacaklar.
+
+? 6183 sayılı Kanun'a göre haczedilemeyecek mallar arasında aşağıdakilerden hangisi yer alır?
+= Borçlunun mesleği için gerekli alet ve edevatı
+~ Borçlunun yazlık konutu | Borçlunun ikinci aracı | Borçlunun banka mevduatı | Borçlunun hisse senetleri
+! 6183 md.70.

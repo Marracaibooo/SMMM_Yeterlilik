@@ -1,0 +1,76 @@
+// Maliyet Muhasebesi – hap bilgiler. Kaynak: tools/smmm/banka/maliyet_1.txt, mt_sablon.py, analiz_maliyet.html (01.12.2026).
+
+# Sınav taktiği
+- 20 soru, 45 dakika. 2026 testlerinde soruların yaklaşık %60'ı kısa hesaplamaydı; en çok soru **7/A kayıtları ve maliyet tabloları** (12/40), ardından maliyet unsurları (7), ortak ürünler ve kayıplar (6), maliyet sistemleri (5).
+- Hesap sorusunda önce **formülü** kenara yaz, sonra rakamları koy. Sapma sorularında işaret (olumlu/olumsuz) şıkları ayırır; tutarı bulduktan sonra yönü ayrıca kontrol et.
+- Hesap makinesi yok; sonuç küsuratlı çıkıyorsa eşdeğer birimi veya dağıtım anahtarını yanlış kurmuş olabilirsin.
+- 4 yanlış 1 doğruyu götürür; yöntemini bildiğin ama işlem hatasından emin olmadığın soruyu boş bırakma, kontrol edip işaretle. Başarı için her dersten en az 50 puan (10 net).
+
+## Temel kavramlar
++ **İlk maliyet** = DİMM + Dİ. **Dönüştürme maliyeti** = Dİ + GÜG. Üretim maliyeti = DİMM + Dİ + GÜG.
++ Gider yeri: maliyetin oluştuğu ve izlendiği birim (esas üretim, yardımcı üretim, yardımcı hizmet). Maliyet taşıyıcı: maliyetin yüklendiği mamul, sipariş, hizmet veya faaliyet.
++ Değişken maliyet toplamda üretimle değişir, birimde sabittir; sabit maliyet toplamda sabit, birimde üretim arttıkça düşer. Yarı değişken (karma) maliyet ikisini birlikte içerir.
++ Dönem maliyeti (pazarlama, genel yönetim, finansman) mamul maliyetine girmez; oluştuğu dönemde gider yazılır.
++ **Fırsat maliyeti**: vazgeçilen en iyi alternatifin getirisi; **batık maliyet**: geçmişte katlanılmış, karar için ilgisiz maliyet; **farksal maliyet**: alternatifler arasındaki fark.
+! Fabrika ile genel müdürlük ayrımı: fabrika binası amortismanı GÜG, genel müdürlük binası amortismanı genel yönetim gideri.
+
+## Maliyet unsurları
++ DİMM: mamule doğrudan yüklenebilen ilk madde. Depodan çıkış FIFO, ağırlıklı ortalama veya hareketli ortalamayla fiyatlandırılır.
++ Endirekt malzeme (yağ, sarf malzemesi) GÜG'dür. Normal fire maliyete girer, anormal fire dönem gideri / zarardır.
++ Dİ: üretim işçilerinin **brüt** ücreti ve işveren payı. **Fazla mesai zammı** ve **boş geçen süre** ücreti GÜG'dür (temel ücret Dİ).
++ GÜG: fabrika binası amortismanı, ustabaşı ücreti, fabrika elektriği, makine bakımı, endirekt malzeme ve işçilik…
++ Önceden belirlenmiş GÜG yükleme oranı = **tahmini GÜG ÷ tahmini faaliyet hacmi** (DİS, makine saati, DİMM tutarı…); yüklenen GÜG = oran × fiilî faaliyet.
+! "Fazla mesai saatlerinin tamamı GÜG" değildir; yalnız **zam kısmı** GÜG, normal saat ücreti Dİ'dir.
+
+## Gider dağıtımı
++ Birincil dağıtım: giderler gider yerlerine; ikincil dağıtım: yardımcı gider yerlerinin giderleri esas üretim gider yerlerine.
++ **Doğrudan** dağıtım: yardımcılar arası hizmet yok sayılır, yalnız esas üretime dağıtılır.
++ **Kademeli** dağıtım: en çok hizmet veren yardımcı önce dağıtılır; dağıtılan yere geri dağıtım yapılmaz.
++ **Karşılıklı (cebirsel)** dağıtım: A = A'nın gideri + B'den aldığı pay, B = B'nin gideri + A'dan aldığı pay; denklemler birlikte çözülür.
++ Faaliyet tabanlı maliyetleme: giderler faaliyet havuzlarına, oradan **maliyet etkenleriyle** (sipariş sayısı, kurulum sayısı, makine saati…) ürünlere. Faaliyet oranı = havuz gideri ÷ toplam etken miktarı.
+! Kademeli yöntemde ikinci sıradaki yardımcının dağıtılacak toplamı = kendi gideri + birinciden aldığı pay.
+
+## Sipariş ve safha maliyeti
++ Sipariş maliyeti: her siparişin DİMM + Dİ + yüklenen GÜG'ü sipariş maliyet kartında izlenir; uygun olduğu iş: inşaat, matbaa, mobilya gibi farklı siparişler.
++ Safha maliyeti: homojen ve sürekli üretim; maliyet safha (gider yeri) bazında toplanır ve **eşdeğer birime** bölünür.
++ **Ağırlıklı ortalama** eşdeğer birim = tamamlananlar + dönem sonu yarı mamul × tamamlanma derecesi; dönem başı maliyeti dönem maliyetine eklenir.
++ **FIFO** eşdeğer birim = dönem başı yarı mamul × **kalan** tamamlanma derecesi + dönemde başlanıp bitenler + dönem sonu × tamamlanma derecesi; yalnız dönem maliyeti bölünür.
++ Madde genellikle sürecin başında tamamen eklenir (madde için tamamlanma %100); dönüştürme giderleri işlem ilerledikçe eklenir.
++ Miktar akışı: dönem başı + başlanan = tamamlanan + dönem sonu + fire. "Tamamlanan" fire düşülmeden bulunmaz.
+! FIFO'da dönem başı yarı mamulün **daha önce yapılmış kısmı** eşdeğere girmez; yalnız bu dönemde tamamlanan kısmı girer.
+
+## Standart maliyet
++ DİMM fiyat sapması = (fiilî fiyat − standart fiyat) × **fiilî miktar**; miktar sapması = (fiilî miktar − standart miktar) × **standart fiyat**.
++ Dİ ücret sapması = (fiilî ücret − standart ücret) × **fiilî süre**; zaman (verimlilik) sapması = (fiilî süre − standart süre) × **standart ücret**.
++ Standart miktar/süre = fiilî üretim × birim başına standart. Fiilî > standart ise sapma **olumsuz**, küçükse olumlu.
++ GÜG üç sapma: **bütçe** = fiilî GÜG − (fiilî saat × değişken oran + bütçelenen sabit GÜG); **verimlilik** = (fiilî saat − standart saat) × toplam oran; **kapasite** = (normal kapasite − fiilî saat) × sabit oran.
++ Yüklenen − gerçekleşen GÜG farkı değişken ve sabit kısım için ayrı ayrı bulunur: yüklenen fiilîden fazlaysa **fazla yükleme = olumlu**, azsa **eksik yükleme = olumsuz** fark.
++ Fiilî ile yüklenen GÜG farkı 7/A'da **732 Genel Üretim Giderleri Bütçe Farkları** hesabında izlenir; dönem sonunda stok ve satış maliyeti hesaplarına dağıtılır.
+! Formüllerde çarpılan miktar şaşırtır: fiyat/ücret sapmasında **fiilî**, miktar/zaman sapmasında **standart** değer çarpılır.
+
+## 7/A kayıtları ve maliyet tabloları
++ 7/A gider hesapları: 710 DİMM, 720 Dİ, 730 GÜG, 740 Hizmet Üretim Maliyeti, 750 Ar-Ge, 760 Pazarlama Satış Dağıtım, 770 Genel Yönetim, 780 Finansman Giderleri; her birinin yansıtma (711, 721, 731, 741, 751, 761, 771, 781) ve fark hesapları (712, 713, 722, 723, 732, 733…) vardır.
++ İlk madde çıkışı: 710 borç / 150 alacak; dönem sonunda 711 Yansıtma borç / 710 alacak ve **151 Yarı Mamuller-Üretim** borç / 711 alacak.
++ Dİ: 720 borç / 335 (net ücret), 360, 361; yansıtma 151 / 721. GÜG: 730 borç / ilgili hesaplar; yüklenen GÜG 151 / 731.
++ Tamamlanan üretim 152 Mamuller borç / 151 alacak; satış maliyeti **620 Satılan Mamuller Maliyeti** borç / 152 alacak.
++ Hizmet işletmesinde 740 → 741 → **622 Satılan Hizmet Maliyeti**. Dönem gideri hesapları 761 / 771 / 781 yansıtmalarıyla **631 / 632 / 660**'a aktarılır.
++ Üretim maliyeti tablosu: DİMM (dönem başı + alış − dönem sonu) + Dİ + GÜG = dönem üretim maliyeti; ± yarı mamul değişimi = **mamul üretim maliyeti**; ± mamul stok değişimi = **satılan mamul maliyeti**.
++ Satışların maliyeti tablosu: satılan mamuller, satılan ticari mallar, satılan hizmetler ve diğer satışların maliyeti.
+! Yansıtma kaydında 7'li hesap **alacaklanır**, karşılığında 151 (üretim) veya 63x/660 (dönem gideri) borçlanır.
+
+## Ortak ürünler ve üretim kayıpları
++ Ortak maliyet ayrılma noktasına kadar oluşur; dağıtım yöntemleri: **fiziksel ölçü** (kg, litre), **satış değeri** (ayrılma noktasındaki), **net satış değeri** (satış değeri − ayrılma sonrası ek maliyet), **katsayı (ağırlıklı ortalama)** yöntemi.
++ Net satış değeri yönteminde ek maliyet satış değerinden düşülür; ürünün toplam maliyeti = dağıtılan ortak maliyet + ek maliyet.
++ Yan ürün: satış değeri ana ürüne göre önemsizdir. Net gerçekleşebilir değeri (satış − ek işlem − satış gideri) ortak maliyetten düşülür; ya da yan ürüne satış − normal kâr − ek işlem maliyeti kadar maliyet yüklenir.
++ Normal fire maliyeti sağlam birimlere yüklenir; anormal fire dönem zararı olarak ayrılır.
++ Kusurlu mamul ek işlemle birinci kaliteye dönüştürülebilir; bozuk mamul düzeltilemez, ikinci kalite satılır; artık (talaş, kırpıntı) düşük değerli kalıntıdır.
+! Fiziksel ölçü yönteminde kg başına maliyet tüm ürünlerde aynıdır; ayrılma noktasındaki satış değeri yönteminde ise ürünlerin brüt kâr oranları eşit çıkar.
+
+## Maliyet-hacim-kâr
++ Birim katkı payı = satış fiyatı − birim değişken maliyet; katkı payı oranı = katkı payı ÷ fiyat.
++ Başabaş (birim) = sabit giderler ÷ birim katkı payı; başabaş (TL) = sabit giderler ÷ katkı payı oranı.
++ Hedef kâr için satış miktarı = (sabit giderler + hedef kâr) ÷ birim katkı payı.
++ Güvenlik payı = (fiilî satış − başabaş satış) ÷ fiilî satış. Faaliyet kaldıracı = toplam katkı payı ÷ faaliyet kârı.
++ MHK varsayımları: giderler değişken ve sabit olarak ayrılabilir; birim fiyat ve birim değişken maliyet faaliyet aralığında sabittir; üretilen satılır (stok değişmez); çok ürünlüde satış karması sabittir.
++ Değişken maliyetlemede sabit GÜG dönem gideridir; tam maliyetlemede mamul maliyetine girer. Üretim > satış ise tam maliyet kârı, stokta kalan sabit GÜG kadar **daha yüksek** çıkar.
+! Başabaş sorusunda sabit giderleri satış fiyatına bölmek en sık hatadır; payda **katkı payıdır**.

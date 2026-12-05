@@ -1,0 +1,81 @@
+// Finansal Muhasebe – hap bilgiler. Kaynak: tools/smmm/banka/finansal_1.txt, fm_sablon.py ve analiz_finansal.html (01.12.2026).
+
+# Sınav taktiği
+- 20 soru, 45 dakika. 2026 testlerinde soruların yaklaşık üçte ikisi **yevmiye kaydı** sorusuydu: doğru kaydı seç, borçlanan/alacaklanan hesabı bul, kullanılmayan hesabı ele.
+- Kayıt sorusunda önce **işlemin türünü** (alış, satış, değerleme, tahakkuk, kapanış) bul, sonra **tutarı** (KDV dahil mi, nominal mi, kayıtlı değer mi) hesapla; şıkların çoğu yalnız hesap kodu veya tutar farkıyla ayrılır.
+- 4 yanlış 1 doğruyu götürür; iki şıkkı eleyebildiğin kayıt sorusunu işaretle. Başarı için her dersten en az 50 puan (10 net) gerekir.
+- Hesap makinesi yok: sınav tutarları akılda hesaplanacak yuvarlak sayılardır. Sonuç küsuratlı çıkıyorsa yöntemi kontrol et.
+- 2026'da en çok soru: duran varlıklar (9/40), stoklar (8), hazır değerler (6), dönem sonu (6), yabancı kaynaklar (5).
+
+## Kavramlar ve gelir tablosu
++ Temel kavramlar (MSUGT): **sosyal sorumluluk, kişilik, işletmenin sürekliliği, dönemsellik, parayla ölçülme, maliyet esası, tarafsızlık ve belgelendirme, tutarlılık, tam açıklama, ihtiyatlılık, önemlilik, özün önceliği**.
++ İhtiyatlılık: muhtemel gider ve zarar için karşılık ayrılır, muhtemel gelir ve kâr kaydedilmez. Özün önceliği: işlemin biçimi değil özü esas alınır. Tutarlılık: politikalar dönemden döneme değiştirilmez.
++ TMS 1: varlık, raporlama döneminden sonraki **12 ay** içinde gerçekleşmesi bekleniyorsa dönen varlıktır; hiçbir gelir veya gider olağandışı kalem olarak sunulamaz.
++ TFRS 16: süresi **12 ay** veya daha kısa ve satın alma opsiyonu içermeyen kiralama kısa vadelidir. TMS 8: politika değişikliği ve hata düzeltmesi **geriye dönük**, tahmin değişikliği **ileriye dönük** uygulanır. TMS 10: dönem sonundaki durumu doğrulayan olay düzeltme gerektirir.
++ Gelir tablosu (THP): 60 brüt satışlar, 61 satış indirimleri, 62 satışların maliyeti, 63 faaliyet giderleri, 64/65 diğer faaliyetlerden olağan gelir-kâr / gider-zarar, 66 finansman giderleri, 67/68 olağandışı gelir-kâr / gider-zarar, 69 dönem net kârı veya zararı.
++ 64 grubu: faiz gelirleri (642), komisyon gelirleri, konusu kalmayan karşılıklar (644), menkul kıymet satış kârları (645), kambiyo kârları (646), reeskont faiz gelirleri (647). 65 grubu: karşılık giderleri (654), menkul kıymet satış zararları (655), kambiyo zararları (656), reeskont faiz giderleri (657).
+! Faiz geliri 642, reeskont faiz geliri 647, menkul kıymet satış kârı 645: "hangi hesap" sorularında en sık karıştırılan üçlü.
+
+## Hazır değerler
++ Hazır değerler: 100 Kasa, 101 Alınan Çekler, 102 Bankalar, 103 Verilen Çekler ve Ödeme Emirleri (−), 108 Diğer Hazır Değerler.
++ **101** müşteriden alınan çek; **103** işletmenin kendi hesabına yazıp verdiği, henüz ödenmemiş çek (aktifi düzenleyici). Kredi kartlı satışta bankaya geçmemiş tutar **108**.
++ Kasa sayım noksanı **197 Sayım ve Tesellüm Noksanları**, fazlası **397 Sayım ve Tesellüm Fazlaları**; dönem sonuna kadar nedeni bulunamazsa noksan **689**, fazla **679** hesabına aktarılır.
++ Menkul kıymet: alış **110** (kamu bonosu 112); satış kârı **645**, zararı **655**. Değer düşüklüğü karşılığı 119 (−) / 654; karşılıklı menkul kıymet satışında kâr = satış bedeli − (maliyet − karşılık) ve karşılık **644** ile kapatılır.
++ Yabancı para dönem sonunda değerleme günü kuruyla değerlenir: kur artışı **646 Kambiyo Kârları**, düşüşü **656 Kambiyo Zararları**.
++ Mevduat faizi tahsilinde brüt faiz **642**'ye alacak, kesilen stopaj **193 Peşin Ödenen Vergiler**'e borç; dönem sonunda tahakkuk eden faiz **181 Gelir Tahakkukları** borç / 642 alacak.
+! 101 ↔ 103: müşterinin çeki 101, kendi çekin 103. Ciro edilen müşteri çeki 101'den çıkar; 103 kullanılmaz.
+
+## Alacaklar
++ 120 Alıcılar (senetsiz ticari alacak), 121 Alacak Senetleri, 122 Alacak Senetleri Reeskontu (−), 126 Verilen Depozito ve Teminatlar, 128 Şüpheli Ticari Alacaklar, 129 Şüpheli Ticari Alacaklar Karşılığı (−), 131 Ortaklardan Alacaklar, 136 Diğer Çeşitli Alacaklar (ör. demirbaşın veresiye satışı), 195 İş Avansları, 196 Personel Avansları.
++ Reeskont (iç iskonto): **N × n × o / (36.000 + n × o)**; yıl **360 gün**. Alacak senedi reeskontu: 657 borç / 122 alacak; yeni dönem başında 122 borç / **647** alacak ile iptal.
++ VUK'a göre reeskont isteğe bağlıdır; alacak senetlerini reeskonta tabi tutan borç senetlerini de tutmak zorundadır. Faiz oranı senette yoksa Merkez Bankası reeskont oranı kullanılır.
++ Şüpheli alacak: dava veya icra aşamasındaki alacak (ya da protestolu veya bir defadan fazla yazıyla istenip ödenmeyen küçük alacak) → **128**; karşılık **654 / 129**. Teminatlı alacakta karşılık teminatı aşan kısım için ayrılır.
++ Karşılık ayrılmış alacak tahsil edilirse 102 / 128 ve 129 / **644 Konusu Kalmayan Karşılıklar**; tamamen değersizleşirse 129 borç / 128 alacak.
++ Satıştan iade **610**, satış iskontosu **611** (KDV düzeltmesiyle).
+! Dış iskonto (N × o × n / 36.000) ile iç iskonto aynı değildir; sınavdaki reeskont iç iskontodur.
+
+## Stoklar
++ 150 İlk Madde ve Malzeme, 151 Yarı Mamuller, 152 Mamuller, 153 Ticari Mallar, 157 Diğer Stoklar, 158 Stok Değer Düşüklüğü Karşılığı (−), 159 Verilen Sipariş Avansları.
++ TMS 2 maliyeti: satın alma fiyatı, ithalat vergileri, getirme nakliyesi, yükleme-boşaltma ve **normal kapasiteye göre** dağıtılan sabit GÜG. Anormal fire, depolama (üretim süreci dışı), genel yönetim ve satış giderleri maliyete girmez; **indirilebilir KDV** maliyete eklenmez.
++ Alıcıya ait nakliye maliyete (153) eklenir; satıcıya ait nakliyeyi alıcı öderse satıcıya borçtan düşülür (320 borç); satıcı kendi ödediği satış nakliyesini 760'a yazar. Alış iadesi ve iskontosu 153 alacak (KDV 191 düzeltilir).
++ İthalatta ödenen gümrük vergisi ve giderler önce **159**'da toplanır, mal gelince 153'e aktarılır.
++ Değerleme yöntemleri: **FIFO** (ilk giren ilk çıkar), **ağırlıklı ortalama** (dönem sonunda toplam maliyet ÷ toplam miktar), **hareketli ortalama** (her alıştan sonra yeni ortalama). Fiyat artarken FIFO en yüksek kârı ve stoku verir.
++ Stoklar maliyet ile **net gerçekleşebilir değerden düşük olanla** ölçülür; NGD = tahmini satış fiyatı − tamamlama maliyeti − satış maliyetleri. Karşılık 654 / 158; sonraki artışta iptal **daha önce ayrılan karşılıkla sınırlıdır** (158 / 644).
++ Aralıklı envanterde SMM = dönem başı stok + alışlar − dönem sonu stok. Nedeni bulunamayan stok sayım farkları 197 / 397 üzerinden 689 / 679'a.
+! NGD karşılığının iptali ilk maliyeti aşamaz: karşılık yalnız ayrılan tutar kadar geri alınır.
+
+## Duran varlıklar
++ 250 Arazi ve Arsalar, 252 Binalar, 253 Tesis Makine ve Cihazlar, 254 Taşıtlar, 255 Demirbaşlar, 257 Birikmiş Amortismanlar (−), 258 Yapılmakta Olan Yatırımlar, 259 Verilen Avanslar, 260 Haklar, 264 Özel Maliyetler.
++ Normal amortisman = maliyet ÷ faydalı ömür. **Azalan bakiyeler** oranı normal oranın **2 katı** ve en çok **%50**; azalan bakiyelerden normale geçilebilir, normalden azalana geçilemez. Üretim miktarı yöntemi: (maliyet − hurda) × dönem kullanımı ÷ toplam kapasite. TMS 16 doğrusal: (maliyet − kalıntı değer) ÷ ömür.
++ Amortisman gideri varlığın kullanıldığı faaliyete göre (730 GÜG, 760 pazarlama, 770 genel yönetim…) borç, **257** alacak.
++ MDV satışı: kayıtlı değer = maliyet − birikmiş amortisman. Satış kârı **679**, zararı **689**; birikmiş amortisman borçlandırılarak kapatılır.
++ Yenileme fonu (VUK 328): satış kârı yenileme amacıyla **549 Özel Fonlar**'da tutulur; **3 yıl** içinde kullanılmazsa kâra eklenir; yeni varlığın amortismanlarına mahsup edilir.
++ TMS 16 yeniden değerleme: sınıfın tamamı değerlenir; artış diğer kapsamlı gelir ve özkaynakta (yeniden değerleme artışı), önceki giderleşmiş azalışı tersine çeviren kısım kâr-zarara. Azalış önce aynı varlığın artış fonundan düşülür, kalanı gider.
++ İştirak: oy veya yönetim hakkı **%10–%50** → **242 İştirakler**; %50'den fazla → **245 Bağlı Ortaklıklar**. Kısa vadede satılmak üzere alınan hisse 110.
++ Kiralanan yerde yapılan kalıcı tadilat **264 Özel Maliyetler**; patent ve lisans **260 Haklar**; ekonomik ömrü uzatan harcama varlığın maliyetine eklenir.
+! 159 ↔ 259 ↔ 340: stok için verilen avans 159, duran varlık için verilen avans 259, müşteriden alınan avans 340.
+
+## Yabancı kaynaklar
++ Mali borçlar: 300 Banka Kredileri, 303 Uzun Vadeli Kredilerin Anapara Taksitleri ve Faizleri, 304 Tahvil Anapara Borç Taksit ve Faizleri, 305 Çıkarılmış Bonolar ve Senetler, 308 Menkul Kıymetler İhraç Farkı (−). Uzun vadede 400, 405 Çıkarılmış Tahviller.
++ Kredi faiz tahakkuku: anapara × oran × gün / **360** → **780 Finansman Giderleri** borç / **381 Gider Tahakkukları** alacak. Uzun vadeli kredinin 1 yıl içinde ödenecek kısmı 400'den **303**'e aktarılır.
++ 320 Satıcılar, 321 Borç Senetleri, 322 Borç Senetleri Reeskontu (−): borç senedi reeskontu 322 borç / **647** alacak.
++ 326 Alınan Depozito ve Teminatlar, 335 Personele Borçlar (net ücret), 340 Alınan Sipariş Avansları, 360 Ödenecek Vergi ve Fonlar (ücretten kesilen gelir ve damga vergisi), 361 Ödenecek Sosyal Güvenlik Kesintileri.
++ KDV: alışta **191 İndirilecek KDV**, satışta **391 Hesaplanan KDV**; dönem sonunda 391 ile 191 mahsup edilir, fark **360**'a (ödenecek) ya da **190 Devreden KDV**'ye.
++ 370 Dönem Kârı Vergi ve Diğer Yasal Yükümlülük Karşılıkları, 371 Dönem Kârının Peşin Ödenen Vergi ve Diğer Yükümlülükleri (−); 372 Kıdem Tazminatı Karşılığı; 380 Gelecek Aylara Ait Gelirler, 381 Gider Tahakkukları.
+! 180 ↔ 381 ↔ 373: peşin ödenen gider 180, ödenmemiş döneme ait gider 381, maliyet gideri karşılığı 373.
+
+## Özkaynaklar
++ 500 Sermaye, 501 Ödenmemiş Sermaye (−), 502/503 Sermaye Düzeltmesi Olumlu/Olumsuz Farkları, 520 Hisse Senedi İhraç Primleri, 522 MDV Yeniden Değerleme Artışları, 540 Yasal Yedekler, 549 Özel Fonlar, 570 Geçmiş Yıllar Kârları, 580 Geçmiş Yıllar Zararları (−), 590 Dönem Net Kârı, 591 Dönem Net Zararı (−).
++ Kuruluşta taahhüt: 501 borç / 500 alacak. Nakdi payların itibari değerinin en az **%25**'i tescilden önce, kalanı tescilden itibaren **24 ay** içinde ödenir.
++ Genel kanuni yedek akçe: yıllık kârın **%5**'i, ödenmiş sermayenin **%20**'sine ulaşana kadar; ayrıca ortaklara **%5** kâr payı ödendikten sonra dağıtılacak tutarın **%10**'u eklenir.
++ Bedelli sermaye artırımı dış kaynaktan (501 / 500), bedelsiz (iç kaynaklardan) artırım yedekler, fonlar veya sermaye düzeltmesi farkları 500'e aktarılarak yapılır. Nominal üstü ihraçta fark **520**.
++ Kâr dağıtımı: 590 → 570; 570'ten yedeklere (540, 541, 542) ve ortaklara (331 Ortaklara Borçlar) dağıtım.
+! Özkaynakları azaltan (−) hesaplar: 501, 503, 580, 591.
+
+## Dönem sonu işlemleri
++ Peşin ödenen gider: gelecek aylara **180**, gelecek yıllara **280**; peşin tahsil edilen gelir: gelecek aylara **380**, yıllara **480**. Döneme ait tahsil edilmemiş gelir **181**, ödenmemiş gider **381**.
++ Kira örneği: peşin ödenen 12 aylık kiranın döneme ait kısmı gider, kalanı 180/280. Tutar = aylık kira × kalan ay.
++ 7/A'da gider hesapları dönem sonunda yansıtma hesaplarıyla (761, 771, 781…) gelir tablosu hesaplarına (631, 632, 660…) aktarılır.
++ Kapanış sırası: gelir tablosu hesapları **690 Dönem Kârı veya Zararı**'na; vergi karşılığı **691 / 370**; peşin ödenen geçici vergi 193 → 371 mahsubu; net kâr **692** → **590** (zarar 591).
++ 370 ile 371 bilançoda netleştirilir; kalan borç vergi borcudur.
+! 181 ↔ 380: tahsil edilmemiş gelir 181 (aktif), peşin tahsil edilmiş gelir 380 (pasif). Yönü ters seçmek en sık hata.

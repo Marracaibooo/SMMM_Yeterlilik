@@ -1,0 +1,85 @@
+// Sermaye Piyasası Mevzuatı – hap bilgiler. Kaynak: tools/smmm/banka/spk_*.txt (02.12.2026), analiz_spk.html.
+// Biçim: "- " genel (sınav taktiği), "## grup", "+ " hap bilgi, "! " dikkat/tuzak; **kalın** vurgu.
+
+# Sınav taktiği
+- 20 soru, 45 dakika: soru başına 2 dakikadan biraz fazla. SPK testinde hesap neredeyse yok; soruların yarıdan fazlası "hangisi yanlıştır / değildir" ve süre-sayı sorusu. Bildiğin süreyi hemen işaretle, zamanı öncüllülere ayır.
+- 4 yanlış 1 doğruyu götürür: net = doğru − yanlış ÷ 4, puan = net × 5. Hiç fikrin yoksa boş bırakmak ile rastgele işaretlemenin beklenen değeri aynıdır (0); **tek bir şıkkı bile eleyebiliyorsan işaretle**, beklenen değer artıya döner.
+- Soru kökündeki "değildir / yanlıştır / aranmaz" kelimesinin altını çiz; bu testte puanın çoğu olumsuz köklerde kaybediliyor.
+- 2026 testlerinde en çok soru: denetim-tedbir-yaptırımlar (10/40), ihraç ve halka arz (7), halka açık ortaklıklar (7), kolektif yatırım kuruluşları (6), piyasa kurumları (6).
+- Sayıları gruplayarak çalış: **2 iş günü** (talep toplama, izahname ekinde talep geri alma) · **6 ve 10 iş günü** (ayrılma hakkı) · **10–20 iş günü** (pay alım teklifi) · **%50** (kâr payı avansı) · **%98** (çıkarma-satma) · **184 / 45 gün** (para piyasası fonu).
+
+## İhraç ve Halka Arz
++ Halka arz **ve** borsada işlem görme için Kurulca onaylanmış izahname zorunludur; izahname yayımlandığı tarihten itibaren **12 ay** geçerlidir. Halka arz edilmeden yapılan ihraçta izahname yerine **ihraç belgesi** onaylatılır. Kurul izahnameden kısmen veya tamamen muafiyet tanıyabilir.
++ Satış süresinde yeni bir husus çıkarsa **izahname eki** Kurul onayına sunulur; ekten önce talepte bulunan yatırımcı, ekin yayımından itibaren **2 iş günü** içinde talebini geri alabilir.
++ Satış yolları: halka arz, tahsisli satış, nitelikli yatırımcıya satış. Payların halka arzında talep toplama (sabit fiyat, fiyat aralığı, fiyat teklifi alma), borsada satış ve talep toplanmaksızın satış kullanılır; halka açılacak ortaklık **talep toplama veya borsada satıştan** birini kullanmak zorundadır.
++ Talep toplama süresi en az **2 iş günü**. Fiyat süre içinde revize edilirse süreye en az **2 iş günü** eklenir; süre başlamadan revize edilirse halka arz, revize açıklamasını izleyen **ikinci gün** başlayabilir.
++ Payları borsada işlem gören ortaklıkta yeni pay alma hakkı kullanım süresi **15 günden az, 60 günden fazla** olamaz.
++ Borçlanma araçları: tahvil, paya dönüştürülebilir ve değiştirilebilir tahvil, finansman bonosu… Finansman bonosunun vadesi **30–364 gün**. Ek satış, satışa sunulan tutarın **%50**'sini aşamaz.
++ Teminatlı ihraçta varlıklar teminat yöneticisine devredilmeden ya da lehine sınırlı ayni hak kurulmadan satışa başlanamaz; genel saklama yetkili yatırım kuruluşu teminat yöneticisi olabilir.
++ Kira sertifikası: sahipliğe, yönetim sözleşmesine, alım-satıma, ortaklığa, eser sözleşmesine dayalı (birlikte de kullanılabilir). Sahipliğe dayalıda ihraç tutarı gerçeğe uygun değerin **%90**'ını aşamaz; varlığı devreden **kaynak kuruluş**, ihraç eden **varlık kiralama şirketi** (yalnız bu amaçla kurulan AŞ).
++ Kitle fonlaması paya veya borçlanmaya dayalıdır: izahname/ihraç belgesi yok, yatırımcı tazmini yok, bankacılık mevzuatı uygulanmaz, yatırım hizmeti sayılmaz. Platform Kurul izniyle AŞ olarak kurulur, yönetim kurulu en az **3** kişi; fonlar aktarılana kadar emanet yetkilisinde bloke. Para toplayan şirket halka açık ortaklık sayılmaz.
++ Menkul kıymet: pay, tahvil, finansman bonosu, depo sertifikası, katılma intifa senedi gibi araçlar; **para, çek, poliçe ve bono menkul kıymet değildir**.
++ İzahnamedeki yanlış bilgiden önce **ihraççı** sorumludur; tazmin edilemezse halka arz eden, lider yetkili kuruluş, garantör ve yönetim kurulu üyeleri kusurları oranında; bağımsız denetim, derecelendirme ve değerleme kuruluşları kendi raporlarından sorumludur.
+! "İzahname yalnız halka arzda aranır" yanlıştır: borsada işlem görme için de gerekir.
+! Kitle fonlaması şıklarında "izahname zorunludur", "yatırımcı tazmini kapsamındadır", "halka açık ortaklık olur" ifadeleri yanlıştır.
+
+## Halka Açık Ortaklıklar
++ Pay sahibi sayısı **500**'ü aşan anonim ortaklık halka arz etmiş sayılır; bu statüden itibaren **2 yıl** içinde borsaya başvurmazsa Kurul işlem görme veya statüden çıkarma kararı alır.
++ Kayıtlı sermaye: Kurul izniyle; yönetim kuruluna yetki genel kurulca en çok **5 yıl** verilir, beşer yıl uzatılabilir. Yönetim kurulu kararına ilanından itibaren **30 gün** içinde iptal davası açılabilir; yeni pay alma hakkını kısıtlamak için esas sözleşmede yetki gerekir.
++ Genel kurul ilanı, ilan ve toplantı günleri hariç toplantıdan en az **3 hafta** önce yapılır.
++ Kâr payı avansı: esas sözleşmede hüküm + genel kurulun o hesap dönemiyle sınırlı yetkisi gerekir; bir dönemdeki toplam avans **önceki yıl dönem kârının yarısını** aşamaz; önceki avanslar mahsup edilmeden yeni avans ve kâr payı dağıtılamaz.
++ Payları borsada işlem görmeyen halka açık ortaklıkta kâr payı, bağışlar eklenmiş net dağıtılabilir kârın **%20**'sinden az olamaz.
++ Örtülü kazanç aktarımı: ilişkili kişilerle emsale ve piyasa teamüllerine aykırı işlemlerle kâr veya malvarlığı aktarılamaz; belgeler en az **8 yıl** saklanır.
++ Bağımsız yönetim kurulu üyesi sayısı toplamın **üçte birinden** az olamaz (küsurat yukarı, en az 2); son 10 yılda **6 yıldan** fazla yönetim kurulu üyeliği yapmış kişi bağımsız olamaz; görev süresi **3 yıla** kadar. Aday listesi genel kuruldan en az **60 gün** önce Kurula gönderilir, Kurul olumsuz görüşünü 30 gün içinde bildirir.
++ Komiteler: denetimden sorumlu (üyelerin tamamı bağımsız), riskin erken saptanması, kurumsal yönetim; aday gösterme ve ücret komitesi kurulmazsa görevlerini kurumsal yönetim komitesi yapar. İcra başkanı veya genel müdür komitelerde görev alamaz.
++ Önemli nitelikteki işlemler: birleşme, bölünme, tür değiştirme, imtiyaz öngörülmesi veya değiştirilmesi, önemli malvarlığı devri vb. Olumsuz oy verip **muhalefetini tutanağa geçiren** pay sahibi ayrılma hakkını kullanır; kullanım genel kuruldan itibaren en geç **6 iş günü** içinde başlar, süresi **10 iş günü**. Fiyat: ilk özel durum açıklamasından önceki dönemin ortalaması (Yıldız Pazar **1 ay**, diğer pazarlar **6 ay**).
++ Yönetim kontrolü (oyların **%50**'sinden fazlası veya yönetim kurulu çoğunluğunu seçme hakkı) elde eden zorunlu pay alım teklifi yapar. Fiyat; son **6 ayın** ortalama borsa fiyatı ile teklif sahibinin son 6 ayda ödediği en yüksek fiyattan düşük olamaz. Fiili teklif, Kurul yazısından itibaren en çok **6 iş günü** içinde başlar ve **10–20 iş günü** sürer.
++ Oyların **%98**'ine ulaşılınca hâkim ortağa çıkarma, diğerlerine satma hakkı doğar; satma hakkı **2 ay** içinde, çıkarma hakkı bu sürenin bitiminden itibaren **3 iş günü** içinde kullanılır.
++ Bölünme: tam bölünmede şirket sona erer, kısmi bölünmede devam eder. Kısmi bölünmede paylar ortaklara verilirse **ortaklara pay devri**, şirkete verilirse **şirkete pay devri** modeli.
+! Ayrılma hakkı için olumsuz oy tek başına yetmez; muhalefet tutanağa geçmelidir (katılımın haksız engellenmesi, usulsüz davet veya gündem ilanı hâlleri hariç).
+! Avans sınırı "önceki yıl dönem kârının yarısı"dır; ara dönem kârının yarısı veya tamamı şıkları çeldiricidir.
+
+## Kamuyu Aydınlatma
++ Yıllık finansal rapor, hesap dönemi bitiminden itibaren konsolide yükümlülüğü **yoksa 60**, **varsa 70 gün** içinde açıklanır.
++ Ara dönem (3 ve 9 aylık) rapor: konsolide yükümlülüğü yoksa **30**, varsa **40 gün**. 6 aylık rapor sınırlı bağımsız denetime tabiyse **10 gün** eklenir (40 / 50 gün).
++ İçsel bilgi: araç fiyatını ve yatırım kararlarını etkileyebilecek, henüz kamuya açıklanmamış bilgi; sürekli bilgi: içsel bilgi dışındaki, Tebliğde açıklanması öngörülen bilgi; özel durum: bunları doğuran olaylar.
++ Geleceğe yönelik değerlendirmeler yılda en fazla **4 kez** açıklanabilir.
++ Kamuyu aydınlatma belgelerindeki yanlış, yanıltıcı veya eksik bilgiden doğan zarardan **ihraççı** sorumludur; tazminat talebi zararın doğduğu tarihten itibaren **6 ay** içinde zamanaşımına uğrar.
+! Finansal rapor süresi sorularında önce "konsolide mi?", sonra "sınırlı bağımsız denetim var mı?" diye sor: 30/40 → +10 gün.
+
+## Yatırım Kuruluşları
++ Yatırım hizmetleri: emirlerin alınması-iletilmesi, müşteri hesabına gerçekleştirilmesi, kendi hesabına alım satım, portföy yöneticiliği, yatırım danışmanlığı, halka arzda aracılık (yüklenimli/yüklenimsiz). Yan hizmetlere Kurula bildirimden **20 iş günü** sonra başlanabilir (aksi görüş yoksa).
++ İzin başvuruları en geç **6 ay** içinde karara bağlanır; **2 yıl** faaliyette bulunmayan kuruluşun izni iptal edilir.
++ Aracı kurum türleri: **dar yetkili** (emir iletimine aracılık, yatırım danışmanlığı) · **kısmi yetkili** (işlem aracılığı, en iyi gayret aracılığı, sınırlı saklama, bireysel portföy yöneticiliği) · **geniş yetkili** (portföy aracılığı, genel saklama, aracılık yüklenimi).
++ **Yerindelik testi**: yatırım danışmanlığı ve bireysel portföy yöneticiliği sözleşmesinden önce zorunlu; bilgi verilmezse bu hizmetler sunulamaz. **Uygunluk testi**: genel müşteriye pazarlanan veya talep edilen ürün/hizmet için; borsada işlem gören kamu borçlanma araçlarında zorunlu değil.
++ Mali durumu bozulan kuruluşa en fazla **3 ay** süre verilir; faaliyet durdurma, yetki kaldırma ve (bankalar hariç) **tedrici tasfiye** kararı alınabilir. Tasfiyeyi Yatırımcı Tazmin Merkezi yürütür; bu sırada iflas kararı verilemez, takipler durur.
+! Testleri eşleştir: yerindelik = danışmanlık + portföy yöneticiliği; uygunluk = diğer ürün ve hizmetler, genel müşteri.
+
+## Kolektif Yatırım Kuruluşları
++ Kolektif yatırım kuruluşları: **yatırım fonları ve yatırım ortaklıkları** (menkul kıymet, gayrimenkul, girişim sermayesi, değişken sermayeli). Yatırım ortaklıkları AŞ'dir; sabit sermayeli olanlar kayıtlı sermayeli olmalıdır.
++ Yatırım fonunu portföy yönetim şirketi kurar ve yönetir; fonun tüzel kişiliği yoktur (sicil işlemleri hariç). Fon malvarlığı ayrıdır: rehin, teminat, haciz ve iflas masası dışıdır. Kuruluş başvurusu **2 ay** içinde karara bağlanır; yatırımcı bilgi formu en fazla **2 sayfa**; süresiz fonda kurucu **6 ay** önceden feshi ihbar eder.
++ Değişken sermayeli yatırım ortaklığı: sermaye her zaman **net aktif değere** eşit; kurucu payları nama yazılı, yatırımcı payları idari hak vermez; TTK'nın asgari sermaye ve nominal değer hükümleri uygulanmaz.
++ GYO aktifinin en az **%51**'i gayrimenkul yatırımı; kuruluşta sermayenin **%25**'ini halka arz taahhüdü. Gayrimenkul yatırım fonunda fon toplam değerinin en az **%80**'i gayrimenkul.
++ Para piyasası fonu: portföyün tamamı vadesine en fazla **184 gün** kalmış araçlardan oluşur, ağırlıklı ortalama vade en fazla **45 gün**; vadesi hesaplanamayan varlık alınamaz.
++ Hisse senedi yoğun fon: en az **%80** BIST payı. Tek ihraççı sınırı fon değerinin **%10**'u, aynı grup **%20**'si.
++ Portföy saklama kuruluşu, yönetim şirketiyle aynı tüzel kişi olamaz; yatırım kararı almaz. Varlıkları saklar, işlemlerin içtüzüğe uygunluğunu izler, katılma payı ihraç-itfasını ve birim pay değeri hesabını kontrol eder.
+! Şemsiye fon tanımları birbirine karıştırılır: para piyasası (184/45 gün), katılım (faizsiz araçlar), fon sepeti (başka fonların payları), kıymetli madenler, borçlanma araçları, hisse senedi.
+
+## Piyasa Kurumları
++ Merkezi takas kuruluşu AŞ'dir; kuruluşuna Kurulun teklifiyle Bakan izin verir. Takasbank hem merkezi takas hem **merkezi karşı taraf** (alıcıya satıcı, satıcıya alıcı) rolündedir; MKT'de alınan teminatların mülkiyeti takas kuruluşuna geçer. MKK kaydi araçların merkezi saklamasını yapar.
++ Yatırımcı Tazmin Merkezi: yatırım kuruluşu nakit ödeme veya araç teslim yükümlülüğünü yerine getiremezse Kurul, tespitten itibaren **3 ay** içinde tazmin kararı verir; talep ilandan itibaren **1 yıl** içinde yapılır.
++ Tazmin edilmeyenler: kuruluşun yönetim kurulu üyeleri, yöneticileri, sermayesinin **%5** veya fazlasına sahip ortakları ve aynı gruptaki şirketler.
++ Türkiye Sermaye Piyasaları Birliğine üyelik başvurusu yetki belgesinden itibaren **3 ay** içinde yapılır.
++ Bağımsız denetçinin Kurula bildirimi hukuki ve cezai sorumluluk doğurmaz. Veri depolama kuruluşuna işlem bilgisi gizlilik gerekçesiyle saklanamaz.
++ Kripto varlık hizmet sağlayıcıların kuruluşu ve faaliyeti Kurul iznine tabidir; bilgi sistemleri **TÜBİTAK** kriterlerine uygun olmalı; yönetim kurulu üyeleri kurucu ortak şartlarını **mali güç hariç** taşır.
+! YTM sorularında kapsam: saklanan nakit ve sermaye piyasası araçları. Kuruluşun kendi yöneticisi ve %5+ ortağı kapsam dışıdır.
+
+## Denetim, Tedbirler ve Yaptırımlar
++ Kurulun karar organı başkan ve ikinci başkan dahil **7** üyedir; en az **5** üyeyle toplanır, en az **4** aynı yönde oyla karar alır. Ayrılan üye **2 yıl** yatırım kuruluşlarında görev alamaz.
++ Kurul hukuka aykırı, sermayeyi azaltan işlemler için tespitten **3 ay**, her hâlde işlemden **3 yıl** içinde iptal; **5 yıl** içinde butlan/yokluk davası açabilir. İzinsiz faaliyette dava süresi tespitten **1 yıl**, her hâlde **5 yıl**.
++ Kurul; sorumluluğu mahkeme kararıyla tespit edilen yönetim kurulu üyelerini görevden alıp ilk genel kurula kadar atama yapabilir, imza yetkisini sınırlayabilir, genel kurula oy hakkı olmayan gözlemci gönderebilir.
++ Piyasa bozucu eylem, bilgi suistimali, piyasa dolandırıcılığı incelemelerinde: geçici veya sürekli işlem yasağı, takas yönteminin değiştirilmesi, kredili alım ve açığa satışın sınırlanması; suçla bağlantılı internet içeriğinde erişim engeli.
++ İdari para cezası: menfaat sağlanmışsa menfaatin **2 katından** az olamaz; savunma için **30 gün**; tahsil edilen cezaların **yarısı** genel bütçeye, kalanı Yatırımcı Tazmin Merkezine.
++ Suçlar: **bilgi suistimali**, **işlem bazlı** ve **bilgi bazlı piyasa dolandırıcılığı**; izinsiz sermaye piyasası faaliyeti **2–5 yıl** hapis; kripto varlık hizmet sağlayıcıda zimmet **8–14 yıl** hapis. Davalara HSK'nın görevlendirdiği **asliye ceza** mahkemesi bakar.
+! **Piyasa bozucu eylem suç değildir**; idari para cezası gerektirir. Bu eyleme hapis cezası bağlayan şık yanlıştır.
+! Olay sorusunda ayırt et: açıklanmamış bilgiyle işlem → bilgi suistimali; yanıltıcı izlenim için alım-satım/emir → işlem bazlı; yalan haber-söylenti yayma → bilgi bazlı piyasa dolandırıcılığı.

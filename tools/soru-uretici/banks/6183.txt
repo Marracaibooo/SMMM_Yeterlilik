@@ -1,0 +1,63 @@
+@ 6183 | Teminat ve ihtiyati haciz | 6183 sayılı Kanun'a göre teminat, ihtiyati haciz ve ihtiyati tahakkuka
++ 6183 sayılı Kanun; devlete, il özel idarelerine ve belediyelere ait vergi, resim, harç, ceza gibi amme alacaklarının tahsilini düzenler.
++ Teminat olarak para, bankalarca verilen teminat mektupları, Hazine ve Maliye Bakanlığınca belirlenen menkul kıymetler ve ipotek gösterilebilir.
++ İhtiyati haciz kararı, alacaklı amme idaresinin en büyük memuru tarafından alınır.
++ Haklarında ihtiyati haciz uygulananlar, haczin uygulandığı (gıyapta yapılan hacizlerde tebliğ edildiği) tarihten itibaren 15 gün içinde ihtiyati haciz sebebine itiraz edebilir.
++ İhtiyati tahakkuk, ihtiyati haciz sebeplerinden birinin bulunması halinde, henüz tarh edilmemiş veya vadesi gelmemiş amme alacakları için yapılabilir.
+- İhtiyati haciz sebebine itiraz süresi 7 gündür. => 7061 sayılı Kanunla süre 15 güne çıkarılmıştır.
+- Amme alacağı için teminat olarak yalnızca nakit para kabul edilir. => Teminat mektubu, menkul kıymet, ipotek gibi değerler de kabul edilir.
+- İhtiyati haciz kararını tahsil dairesindeki icra memuru alır. => Karar, alacaklı amme idaresinin en büyük memuru tarafından alınır.
+- İhtiyati tahakkuk yalnızca vadesi geçmiş amme alacakları için yapılabilir. => Henüz tarh edilmemiş veya vadesi gelmemiş alacaklar için de yapılabilir.
+
+@ 6183 | Ödeme ve gecikme zammı | 6183 sayılı Kanun'a göre ödeme ve gecikme zammına
++ Vadesinde ödenmeyen amme alacaklarına vade tarihinden itibaren her ay için ayrı ayrı gecikme zammı uygulanır.
++ 13.11.2025 tarihinden itibaren gecikme zammı oranı aylık %3,7'dir.
++ Ay kesirlerine isabet eden gün sayısı için de gün hesabıyla gecikme zammı uygulanır.
++ Cumhurbaşkanı gecikme zammı oranını belirlemeye yetkilidir.
++ Vadesinde ödenmeyen amme alacağı için borçluya ödeme emri tebliğ edilir.
++ Amme alacağının ödeme zamanı, ilgili kanunlarda gösterilen zamandır (vade).
+- Gecikme zammı ay kesirleri için uygulanmaz. => Ay kesirlerine isabet eden günler için de gün hesabıyla uygulanır.
+- 2026 yılında gecikme zammı oranı aylık %4,5'tir. => 13.11.2025'ten itibaren oran aylık %3,7'dir.
+- Gecikme zammı oranını yalnızca TBMM kanunla değiştirebilir. => Cumhurbaşkanı oranı belirlemeye yetkilidir.
+- Gecikme zammı, vade tarihinden değil ödeme emrinin tebliğinden itibaren hesaplanır. => Gecikme zammı vade tarihinden itibaren işler.
+
+@ 6183 | Tecil ve taksitlendirme | 6183 sayılı Kanun'a göre tecil ve taksitlendirmeye
++ Amme alacağının vadesinde ödenmesi veya haczin uygulanması borçluyu çok zor duruma sokacaksa, alacak 72 ayı geçmemek üzere tecil edilebilir (7582 sayılı Kanunla 36 aydan 72 aya çıkarıldı).
++ Tecil edilen amme alacaklarına tecil faizi uygulanır.
++ Tecil talebi, borçlunun teminat göstermesi şartına bağlı olabilir.
+- Amme alacakları en fazla 36 ay süreyle tecil edilebilir. => Tecil süresi 72 ayı geçemez.
+- Tecil edilen alacaklara faiz uygulanmaz. => Tecil edilen alacaklara tecil faizi uygulanır.
+
+@ 6183 | Ödeme emri, haciz ve mal bildirimi | 6183 sayılı Kanun'a göre ödeme emri, haciz ve mal bildirimine
++ Ödeme emri tebliğ edilen borçlu, 15 gün içinde borcunu ödemek veya mal bildiriminde bulunmak zorundadır.
++ Ödeme emrine karşı tebliğden itibaren 15 gün içinde vergi mahkemesinde dava açılabilir.
++ Ödeme emrine karşı açılan davada haksız çıkan borçludan amme alacağı %10 zamla tahsil edilir.
++ Borçlunun ve ailesinin zaruri ihtiyaçları ile mesleği için gerekli alet ve edevat haczedilemez.
++ Ödeme emri tebliğ edildiği halde süresinde ödenmeyen amme alacağı, borçlunun mallarının haczi yoluyla tahsil edilir.
+- Ödeme emri tebliğ edilen borçlu, 7 gün içinde borcunu ödemek veya mal bildiriminde bulunmak zorundadır. => 7061 sayılı Kanunla bu süre 2018'den itibaren 15 gündür.
+- Ödeme emrine karşı 30 gün içinde dava açılabilir. => Ödeme emrine karşı dava süresi 15 gündür.
+- Ödeme emrine itirazda haksız çıkan borçludan alacak %20 zamla tahsil edilir. => Zam oranı %10'dur.
+- Borçlunun mesleği için gerekli alet ve edevat haczedilebilir. => Mesleki faaliyet için gerekli alet ve edevat haczedilemez.
+
+@ 6183 | Zamanaşımı ve sorumluluk | 6183 sayılı Kanun'a göre tahsil zamanaşımı ve sorumluluğa
++ Amme alacağı, vadesinin rastladığı takvim yılını izleyen takvim yılı başından itibaren 5 yıl içinde tahsil edilmezse zamanaşımına uğrar.
++ Ödeme, haciz tatbiki, cebren tahsil, ödeme emri tebliği ve mal bildiriminde bulunulması tahsil zamanaşımını keser.
++ Limited şirket ortakları, şirketten tahsil edilemeyen amme alacağından sermaye payları oranında sorumludur.
++ Tüzel kişilerin varlığından tamamen veya kısmen tahsil edilemeyen amme alacakları kanuni temsilcilerin şahsi varlıklarından tahsil edilir.
+- Amme alacağı, vadenin rastladığı yılı izleyen yılın başından itibaren 10 yıl içinde tahsil edilmezse zamanaşımına uğrar. => Süre, izleyen yıl başından itibaren 5 yıldır.
+- Limited şirket ortakları, şirketten tahsil edilemeyen amme alacağının tamamından payına bakılmaksızın sorumludur. => Sorumluluk sermaye payları oranındadır.
+- Ödeme emrinin tebliği tahsil zamanaşımını kesmez. => Ödeme emri tebliği zamanaşımını keser.
+- Mal bildiriminde bulunulması tahsil zamanaşımını kesmez. => Mal bildirimi zamanaşımını keser.
+
+# Aşağıdakilerden hangisi 6183 sayılı Kanun'a göre tahsil zamanaşımını kesen sebeplerden biri değildir?
+#R Aşağıdakilerden hangisi 6183 sayılı Kanun'a göre tahsil zamanaşımını kesen sebeplerden biridir?
+* Ödeme
+* Haciz tatbiki
+* Cebren tahsil
+* Ödeme emri tebliği
+* Mal bildiriminde bulunulması
+x Borçlunun adres değiştirmesi => Zamanaşımını kesen sebepler arasında sayılmamıştır.
+x Vergi dairesinin borçluya bilgilendirme mesajı göndermesi => Zamanaşımını kesmez.
+x Borçlunun işyerini kapatması => Zamanaşımını kesmez.
+x Borçlunun başka bir vergi dairesine nakli => Zamanaşımını kesmez.
+

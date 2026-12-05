@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<!-- Mağaza ekran görüntüsü çerçevesi: ?img=…&t=BAŞLIK&s=alt+yazı&dark=1 -->
+<link rel="stylesheet" href="/vergi-app/www/fonts/fonts.css">
+<style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden}
+body{background:radial-gradient(130% 75% at 18% 0%,#e2466d 0%,#cf2f57 42%,#a91f3e 100%);color:#fff;font-family:'Source Sans 3',sans-serif}
+body.dark{background:radial-gradient(130% 75% at 18% 0%,#3a1e27 0%,#1c1b1f 45%,#101012 100%)}
+.cap{position:absolute;left:6vw;right:6vw;text-align:center}
+h1{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:8.6vw;line-height:1;margin:0;letter-spacing:.01em}
+body.dark h1{color:#ff7d99}
+p{font-weight:600;font-size:3.9vw;line-height:1.28;margin:1.6vw auto 0;max-width:84vw;opacity:.93}
+.ph{position:absolute;background:#0e0e11;box-shadow:0 2.5vw 7vw rgba(0,0,0,.38),0 0 0 .25vw rgba(255,255,255,.14)}
+.ph img{display:block;width:100%;height:auto}
+.sc{overflow:hidden}
+</style></head>
+<body>
+<div class="cap" id="cap"><h1 id="t"></h1><p id="s"></p></div>
+<div class="ph" id="ph"><div class="sc" id="sc"><img id="im" alt=""></div></div>
+<script>
+const q = new URLSearchParams(location.search), W = innerWidth, H = innerHeight;
+if (q.get('dark') === '1') document.body.classList.add('dark');
+document.getElementById('t').textContent = q.get('t');
+document.getElementById('s').textContent = q.get('s');
+const im = document.getElementById('im');
+im.onload = () => document.fonts.ready.then(() => {
+  const cap = document.getElementById('cap');
+  const top0 = H * (H / W > 2 ? .052 : .045);
+  cap.style.top = top0 + 'px';
+  const capB = top0 + cap.getBoundingClientRect().height;
+  const gap = H * .035, alt = H / W > 2 ? H * .03 : H * .028;
+  const bez = W * .017, ar = im.naturalHeight / im.naturalWidth;
+  let sw = Math.min(W * .8, (H - capB - gap - alt - 2 * bez) / ar);
+  const ph = document.getElementById('ph'), sc = document.getElementById('sc');
+  ph.style.width = sw + 'px'; ph.style.padding = bez + 'px';
+  ph.style.left = ((W - sw) / 2 - bez) + 'px'; ph.style.top = (capB + gap) + 'px';
+  ph.style.borderRadius = (sw * .125 + bez) + 'px'; sc.style.borderRadius = (sw * .125) + 'px';
+  document.body.dataset.ready = '1';
+});
+im.src = q.get('img');
+</script>
+</body></html>

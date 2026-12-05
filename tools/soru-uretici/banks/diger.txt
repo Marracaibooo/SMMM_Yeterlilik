@@ -1,0 +1,100 @@
+@ ÖTV | Konu, vergiyi doğuran olay ve beyan | Özel tüketim vergisine
++ (I) sayılı listedeki akaryakıt ürünlerinin imalatçıları veya ithalatçıları tarafından teslimi ÖTV'ye tabidir.
++ (II) sayılı listedeki kayıt ve tescile tabi motorlu taşıtlarda ÖTV, ilk iktisapta bir defa alınır.
++ (III) sayılı listede alkollü içkiler, tütün mamulleri ve kolalı gazozlar yer alır.
++ ÖTV, her bir mal için yalnızca bir defa alınır.
++ (II) sayılı listedeki taşıtların ihracat amacıyla teslimi ÖTV'den istisnadır.
++ (I) sayılı listedeki mallar için vergilendirme dönemi ayın 1-15'i ve 16-son günü olmak üzere yarım aylık dönemlerdir.
++ (II) sayılı listedeki mallarda ÖTV, kayıt ve tescil işleminden önce ödenir.
++ (II) sayılı listedeki mallarda ÖTV matrahı, KDV hariç satış bedelidir.
+- (II) sayılı listedeki taşıtlarda ÖTV, her el değiştirmede yeniden alınır. => ÖTV yalnızca ilk iktisapta bir defa alınır.
+- (I) sayılı listedeki mallar için vergilendirme dönemi yıllıktır. => Ayın 1-15'i ve 16-son günü olmak üzere yarım aylık dönemlerdir.
+- ÖTV, aynı mal için her teslim aşamasında yeniden hesaplanır. => ÖTV her mal için bir defa alınır.
+- (II) sayılı listedeki taşıtların ihracatı ÖTV'ye tabidir. => İhracat amacıyla teslim istisnadır.
+- (II) sayılı listedeki mallarda ÖTV, tescilden sonraki yıl içinde ödenir. => ÖTV tescilden önce ödenir.
+
+# Aşağıdakilerden hangisi ÖTV (I) sayılı listede yer almaz?
+#R Aşağıdakilerden hangisi ÖTV (I) sayılı listede yer alır?
+* Benzin
+* Motorin
+* LPG
+* Fuel oil
+* Gazyağı
+x Otomobil => (II) sayılı listede yer alır.
+x Sigara => (III) sayılı listede yer alır.
+x Bira => (III) sayılı listede yer alır.
+x Kürk => (IV) sayılı listede yer alır.
+
+
+
+
+@ Damga | Konu, mükellef ve oranlar | Damga vergisine
++ Damga vergisinin konusunu Kanuna ekli (1) sayılı tabloda yazılı kâğıtlar oluşturur.
++ Kâğıtlar, yazılıp imzalanmak veya imza yerine geçen bir işaret konulmak suretiyle düzenlenen belgelerdir; elektronik imzayla oluşturulan belgeler de kapsamdadır.
++ Damga vergisinin mükellefi kâğıtları imza edenlerdir.
++ Resmi daireler ile kişiler arasında düzenlenen kâğıtlarda damga vergisini kişiler öder.
++ Kira mukavelenamelerinde damga vergisi oranı binde 1,89'dur.
++ Belli parayı ihtiva eden mukavelenameler ve taahhütnamelerde damga vergisi oranı binde 9,48'dir.
++ Maaş, ücret ve gündelik ödemelerinde damga vergisi oranı binde 7,59'dur.
++ Bir kâğıtta birbirinden bağımsız birden çok işlem bulunursa her birinden ayrı vergi alınır; aralarında bağlılık bulunan işlemlerde en yüksek vergiyi doğuran işlem esas alınır.
+- Kira mukavelenamelerinde damga vergisi oranı binde 9,48'dir. => Kira mukavelenamelerinde oran binde 1,89'dur.
+- Damga vergisinin mükellefi kâğıdı ibraz eden kişidir. => Mükellef kâğıdı imza edenlerdir.
+- Resmi daireler ile kişiler arasında düzenlenen kâğıtlarda vergiyi resmi daire öder. => Vergiyi kişiler öder.
+- Aralarında bağlılık bulunan işlemlerin her birinden ayrı ayrı damga vergisi alınır. => En yüksek vergiyi doğuran işlem üzerinden vergi alınır.
+- Elektronik imzayla oluşturulan belgeler damga vergisinin konusuna girmez. => Elektronik imzalı belgeler de kâğıt kapsamındadır.
+- Maaş ve ücret ödemelerinde damga vergisi oranı binde 9,48'dir. => Bu ödemelerde oran binde 7,59'dur.
+
+
+
+
+
+@ VİVK | Konu, mükellef, beyan ve ödeme | Veraset ve intikal vergisine
++ Türkiye Cumhuriyeti tabiiyetindeki kişilere ait mallar ile Türkiye'de bulunan malların veraset yoluyla veya ivazsız intikali veraset ve intikal vergisine tabidir.
++ Veraset ve intikal vergisinin mükellefi, veraset yoluyla veya ivazsız olarak mal iktisap eden kişidir.
++ Ölüm Türkiye'de vuku bulmuş ve mükellefler Türkiye'de ise beyanname ölüm tarihini izleyen 4 ay içinde verilir.
++ Ölüm yabancı memlekette vuku bulmuş ve mükellefler Türkiye'de ise beyan süresi 6 aydır.
++ İvazsız intikallerde beyanname, malların hukuken iktisap edildiği tarihi izleyen 1 ay içinde verilir.
++ Veraset ve intikal vergisi, tahakkuk ettiği yıldan başlayarak 3 yılda, her yıl Mayıs ve Kasım aylarında olmak üzere 6 eşit taksitte ödenir.
++ Para veya mal üzerine düzenlenen piyango, yarışma ve çekilişlerde kazanılan ikramiyeler ivazsız intikal sayılır.
++ Veraset yoluyla intikallerde murisin borçları ve cenaze masrafları matrahtan indirilir.
+- Ölüm Türkiye'de ve mükellefler Türkiye'de ise beyan süresi 6 aydır. => Bu durumda beyan süresi 4 aydır.
+- İvazsız intikallerde beyanname 3 ay içinde verilir. => İvazsız intikallerde süre 1 aydır.
+- Veraset ve intikal vergisi 2 yılda 4 eşit taksitte ödenir. => Vergi 3 yılda 6 eşit taksitte (Mayıs ve Kasım) ödenir.
+- Veraset ve intikal vergisinin mükellefi malı bağışlayan kişidir. => Mükellef, malı iktisap eden kişidir.
+- Murisin borçları ve cenaze masrafları matrahtan indirilemez. => Bu borç ve masraflar matrahtan indirilir.
+
+
+
+
+
+@ Emlak | Konu, oran ve ödeme | Emlak vergisine
++ Türkiye sınırları içindeki binalar bina vergisine, arazi ve arsalar arazi vergisine tabidir.
++ Emlak vergisinin mükellefi malik; varsa intifa hakkı sahibi; her ikisi de yoksa malik gibi tasarruf edendir.
++ Bina vergisi oranı meskenlerde binde 1, diğer binalarda binde 2'dir.
++ Arazi vergisi oranı arsalarda binde 3, arazilerde binde 1'dir.
++ Büyükşehir belediye sınırları ve mücavir alanlarda emlak vergisi oranları %100 artırımlı uygulanır.
++ Emlak vergisi iki eşit taksitte ödenir: birinci taksit Mart, Nisan ve Mayıs; ikinci taksit Kasım ayında.
++ Emlak vergisi, taşınmazın bulunduğu yerin belediyesince tarh ve tahsil edilir.
+- Büyükşehir dışında meskenlerde bina vergisi oranı binde 2'dir. => Büyükşehir dışında oran binde 1'dir.
+- Arsalarda emlak vergisi oranı binde 1'dir. => Arsalarda oran binde 3 (büyükşehirde binde 6) olarak uygulanır.
+- Emlak vergisi vergi dairelerince tarh ve tahsil edilir. => Emlak vergisi belediyelerce tarh ve tahsil edilir.
+- Emlak vergisi Mart ve Eylül aylarında iki taksitte ödenir. => Taksitler Mart-Mayıs ve Kasım aylarında ödenir.
+- Büyükşehir belediye sınırlarında emlak vergisi oranları %50 artırımlı uygulanır. => Artırım oranı %100'dür.
+
+
+
+
+
+@ MTV | Konu, mükellef ve ödeme | Motorlu taşıtlar vergisine
++ Motorlu taşıtlar vergisi, trafik siciline kayıtlı motorlu kara taşıtları ile Sivil Havacılık Genel Müdürlüğünce tescil edilmiş uçak ve helikopterler için alınır.
++ MTV'nin mükellefi, taşıtın kayıtlı olduğu sicilde adına kayıtlı gerçek veya tüzel kişidir.
++ MTV her yıl Ocak ve Temmuz aylarında iki eşit taksitte ödenir.
++ Engellilerin kullanımına mahsus özel tertibatlı taşıtlar, şartları sağlanırsa MTV'den istisnadır.
++ 2018 ve sonrasında ilk kez tescil edilen otomobillerde MTV; motor silindir hacmi, taşıt yaşı ve taşıt değerine göre belirlenir.
++ Taşıtın devrinde, o yıla ait vergi tamamen ödenmedikçe devir işlemi yapılamaz.
+- MTV her yıl Mart ve Eylül aylarında ödenir. => MTV Ocak ve Temmuz aylarında iki eşit taksitte ödenir.
+- MTV'nin mükellefi taşıtı fiilen kullanan kişidir. => Mükellef, sicilde adına kayıtlı kişidir.
+- Engellilere mahsus özel tertibatlı taşıtlar için MTV istisnası bulunmamaktadır. => Bu taşıtlar şartları sağlanırsa MTV'den istisnadır.
+- MTV yalnızca taşıtın motor silindir hacmine göre belirlenir; yaş ve değer dikkate alınmaz. => Otomobillerde yaş ve (2018 sonrası tescillerde) taşıt değeri de dikkate alınır.
+
+

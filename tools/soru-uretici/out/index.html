@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vergi Mevzuatı 1000 Soru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study tool: calm, exact, exam-hall plain
+   IDEA the SMMM test booklet page beside its optik answer sheet
+   PICTURE the live question page with a 20-row optik form that fills as you answer
+   COLOUR white paper, optik-form rose print, graphite fills; green right, rose wrong
+   TYPE Barlow Condensed for booklet numbers and heads + Source Sans 3 for text
+   LAYOUT laptop: booklet left, sticky optik form right; phone: optik strip, then the page */
+:root{color-scheme:light dark;--head:light-dark(#cf2f57,#7a1a33);--prib:light-dark(#cf2f57,#b3305a);--okb:light-dark(#1d7a4b,#2a8f60);--badb:light-dark(#c4223f,#c93b55);--bg:light-dark(#ffffff,#141416);--ink:light-dark(#1b1b1f,#f1f1f4);--mute:light-dark(#5d5d66,#a9a9b3);--print:light-dark(#cf2f57,#ff7d99);--soft:light-dark(#fce6ec,#3a1e27);--line:light-dark(#efc3cf,#4c2b35);--graph:light-dark(#232328,#ececf1);--ok:light-dark(#1d7a4b,#5fd39a);--oks:light-dark(#e2f3e9,#143327);--bad:light-dark(#c4223f,#ff7f92);--bads:light-dark(#fde4e8,#3d1a22);--panel:light-dark(#fbf6f7,#1c1b1f)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+button,select,input{font:inherit;color:inherit}
+h1,h2,h3{font-family:"Barlow Condensed",system-ui,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0}
+.top{background:var(--head);color:#fff;padding:14px max(4vw,16px) 0}
+.top .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 24px}
+.top h1{font-size:clamp(30px,4vw,44px);text-wrap:balance}
+.top p{margin:2px 0 10px;font-size:15px;opacity:.92}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;padding:10px 14px;border-radius:10px 10px 0 0;font-weight:600;font-size:16px;min-height:44px;display:flex;align-items:center}
+nav a[aria-current=page]{background:var(--bg);color:var(--print)}
+main{max-width:1240px;margin:0 auto;padding:20px max(4vw,16px) 48px}
+.view{display:none}
+.view.on{display:block}
+.btn{border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:9px 14px;min-height:44px;cursor:pointer;font-weight:600}
+.btn:hover{border-color:var(--print)}
+.btn:focus-visible,.opt:focus-visible,select:focus-visible,nav a:focus-visible,.tile:focus-visible{outline:3px solid var(--print);outline-offset:2px}
+.btn.pri{background:var(--prib);border-color:var(--prib);color:#fff}
+.btn[disabled]{opacity:.45;cursor:default}
+select{max-width:100%;border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 10px;min-height:44px;font-size:16px}
+.bar{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-bottom:14px}
+.bar .grow{flex:1 1 auto}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:none;padding:8px 12px;min-height:40px;cursor:pointer;font-weight:600;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--prib);color:#fff}
+.seg button[disabled]{cursor:default;opacity:.55}
+.timer{font-family:"Barlow Condensed",sans-serif;font-size:24px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:28px;align-items:start}
+.page{border:1.5px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,30px);background:var(--bg)}
+.head{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;margin-bottom:12px}
+.num{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:34px;color:var(--print);line-height:1}
+.chip{font-size:14px;font-weight:600;padding:3px 9px;border-radius:99px;background:var(--soft);color:var(--ink);white-space:nowrap}
+.chip.k{background:var(--prib);color:#fff}
+.chip.cik{background:none;border:1.5px solid var(--print);color:var(--print)}
+.tbl{display:grid;gap:0;border-top:1.5px solid var(--line);margin:6px 0 4px}
+.tbl div{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.tbl b{font-family:"Barlow Condensed",sans-serif;font-size:19px;color:var(--print)}
+.tbl .test b{color:var(--ok)}
+.stem{white-space:pre-line;font-size:17px;margin:4px 0 16px;max-width:70ch}
+.opts{display:grid;gap:8px}
+.opt{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;text-align:left;width:100%;border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:9px 12px;min-height:50px;cursor:pointer;font-size:16px;line-height:1.4}
+.opt:hover{border-color:var(--print)}
+.bub{width:34px;height:34px;border-radius:50%;border:2px solid var(--print);display:grid;place-items:center;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:19px;color:var(--print)}
+.opt.sel .bub{background:var(--graph);border-color:var(--graph);color:var(--bg)}
+.opt.ok{border-color:var(--ok);background:var(--oks)}
+.opt.ok .bub{background:var(--okb);border-color:var(--okb);color:#fff}
+.opt.no{border-color:var(--bad);background:var(--bads)}
+.opt.no .bub{background:var(--badb);border-color:var(--badb);color:#fff}
+.opt[disabled]{cursor:default}
+.exp{margin-top:16px;border-left:4px solid var(--ok);background:var(--panel);padding:12px 16px;border-radius:0 10px 10px 0;font-size:16px}
+.exp.no{border-left-color:var(--bad)}
+.exp b{display:block;margin-bottom:4px}
+.exp small{display:block;margin-top:6px;color:var(--mute);font-size:14px}
+.nav2{display:flex;gap:8px;justify-content:space-between;margin-top:18px;flex-wrap:wrap}
+.optik{position:sticky;top:12px;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--panel)}
+.optik h3{font-size:20px;color:var(--print);margin-bottom:8px}
+.orow{display:grid;grid-template-columns:28px repeat(5,26px);gap:4px;align-items:center;padding:2px 4px;border-radius:8px;cursor:pointer;border:0;background:none;width:100%}
+.orow.cur{background:var(--soft)}
+.orow span{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:16px;text-align:right;padding-right:4px;color:var(--mute)}
+.ob{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--print);font-size:11px;display:grid;place-items:center;color:var(--print);font-weight:700}
+.ob.f{background:var(--graph);border-color:var(--graph);color:var(--bg)}
+.ob.g{background:var(--okb);border-color:var(--okb);color:#fff}
+.ob.r{background:var(--badb);border-color:var(--badb);color:#fff}
+.strip{display:none;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px;scroll-snap-type:x mandatory}
+.strip button{flex:none;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--print);background:var(--bg);color:var(--print);font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:17px;cursor:pointer;scroll-snap-align:start}
+.strip button.f{background:var(--graph);border-color:var(--graph);color:var(--bg)}
+.strip button.g{background:var(--okb);border-color:var(--okb);color:#fff}
+.strip button.r{background:var(--badb);border-color:var(--badb);color:#fff}
+.strip button.cur{outline:3px solid var(--print);outline-offset:2px}
+.res{border:1.5px solid var(--print);border-radius:14px;padding:14px 18px;margin-bottom:16px;background:var(--soft);display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline}
+.res .big{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(34px,5vw,48px);color:var(--print);line-height:1}
+.res p{margin:0;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}
+.tile{border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg);cursor:pointer;text-align:left;min-height:84px;display:flex;flex-direction:column;justify-content:space-between}
+.tile:hover{border-color:var(--print)}
+.tile h3{font-size:22px;white-space:nowrap}
+.tile p{margin:0;font-size:14px;color:var(--mute)}
+.tile.done{background:var(--soft);border-color:var(--print)}
+.tile.done p{color:var(--ink);font-weight:600}
+.tile.go{border-style:dashed;border-color:var(--print)}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:10px 24px;margin:0 0 22px}
+.sum div{border-top:3px solid var(--print);padding-top:6px}
+.sum b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:36px;line-height:1.05}
+.sum span{font-size:14px;color:var(--mute)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:26px 40px}
+.rows{display:grid;gap:7px}
+.r3{display:grid;grid-template-columns:5.5em minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:15px}
+.r3 .tr{height:16px;background:var(--panel);border-radius:4px;overflow:hidden;display:flex}
+.r3 .tr i{display:block;height:100%;background:var(--print)}
+.r3 .tr i.b{background:var(--graph);opacity:.75}
+.r3 em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.key{display:flex;gap:16px;font-size:14px;color:var(--mute);margin:6px 0 10px;flex-wrap:wrap}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--print);margin-right:6px;vertical-align:-1px}
+.key i.b{background:var(--graph);opacity:.75}
+.txt{max-width:70ch}
+.txt h2,.sec h2{font-size:30px;margin:0 0 10px}
+.txt li{margin-bottom:6px}
+.note{font-size:14px;color:var(--mute);margin-top:12px}
+.empty{padding:28px;border:1.5px dashed var(--line);border-radius:14px;color:var(--mute)}
+@media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}.optik{display:none}.strip{display:flex}}
+@media(max-width:600px){nav a{padding:8px 10px;font-size:15px}.opt{grid-template-columns:34px minmax(0,1fr);padding:8px 10px}.bub{width:30px;height:30px;font-size:17px}.r3{grid-template-columns:4.6em minmax(0,1fr) 3.8em}}
+@media(prefers-reduced-motion:no-preference){.opt,.tile,.btn{transition:border-color .15s,background-color .15s}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+<div><h1>Vergi Mevzuatı 1000 Soru</h1><p>Zor seviye · çıkmış sorulara göre çok adımlı hesaplar · 50 deneme × 20 soru, karışık sıra · 4 yanlış 1 doğruyu götürür</p></div>
+<nav aria-label="Bölümler">
+<a href="#denemeler" data-v="denemeler">Denemeler</a>
+<a href="#konu" data-v="konu">Konu çalış</a>
+<a href="#yanlislar" data-v="yanlislar">Yanlışlarım</a>
+<a href="#analiz" data-v="analiz">Çıkmış analizi</a>
+</nav></div></header>
+<main>
+<section class="view" id="v-denemeler">
+<div class="sum" id="sum"></div>
+<div class="grid" id="grid"></div>
+<p class="note">Her deneme, 2026/1 ve 2026/2 test sınavlarındaki kanun dağılımına göre 20 sorudan oluşur; sorular karışık sıradadır, aynı kanundan iki soru art arda gelmez ve bir ifade ya da hesap kalıbı aynı denemede iki kez kullanılmaz. Puan sınavdaki gibi hesaplanır: net = doğru − yanlış ÷ 4, puan = net × 5. İlerlemen bu tarayıcıda saklanır.</p>
+</section>
+<section class="view" id="v-soru">
+<div class="bar" id="tool"></div>
+<div id="res"></div>
+<div class="strip" id="strip" aria-label="Soru numaraları"></div>
+<div class="wrap"><div><div class="page" id="page"></div><div class="nav2" id="nav2"></div></div><aside class="optik" id="optik"></aside></div>
+</section>
+<section class="view" id="v-analiz">
+<div class="two">
+<div class="txt">
+<h2>Sınav artık test</h2>
+<ul>
+<li>2021–2025 arasındaki Vergi Mevzuatı sınavları klasik (yazılı) yapıldı; 2026/1 oturumundan (25 Nisan 2026) itibaren sınav 5 seçenekli test.</li>
+<li>Oturumda 20 soru var; 4 yanlış 1 doğruyu götürür ve hesap makinesi kullanılamaz. Bu yüzden setteki tutarlar akılda hesaplanabilecek yuvarlak sayılarla kuruldu ve denemeler net üzerinden puanlanıyor.</li>
+<li>Kurs ve yayınevlerinin ücretli soru bankaları erişime kapalı; kamuya açık örnek ve tanıtım içeriklerinde en sık tuzak eski oran ve tutarlar (ödeme emrinde 7 gün, %4,5 gecikme zammı, %18 KDV gibi). Setteki çeldiriciler de bu kalıpta yazıldı.</li>
+</ul>
+<h2>Son 10 sınavda ne soruldu?</h2>
+<div class="tbl">
+<div class="test"><b>2026/2 test</b><span>Huzur hakkı + mesken kirası, yurt dışı vergi mahsubu, beyan dışı kalan gelirler; dönem KDV'si (sorumlu sıfatıyla ödenen KDV), ihraç kaydıyla teslim, KDV'nin konusu; emsal bedeli, VZC zamanaşımı, izaha davet %20; ödeme emrine 15 gün dava, zamanaşımının kesilmesi ve durması; AKV, örtülü sermaye, FGK, dar mükellef şube, tasfiye 30 gün; MTV istisnaları, ÖTV ilk iktisap, bina vergisinin başlangıcı.</span></div>
+<div class="test"><b>2026/1 test</b><span>Telif + kâr payı beyanı, beyanname yükümlülüğü, ticari kazançta Bağ-Kur ve BES; ihtiyati haciz sebepleri, dava süreleri; damga vergisi genel ilkeleri; KDV istisnaları, ihraç kaydıyla tecil-terkin, dönem KDV'si (imha edilen malın KDV'si); KV mükellefleri, matrah, binek oto KKEG; ÖTV ihracat istisnası; kaçakçılık, pişmanlık, değerleme; VİVK 8 ay.</span></div>
+<div><b>2025/3</b><span>Tarh zamanaşımı (takdir komisyonu durdurur, en çok 1 yıl); FGK; GV: tek işveren ücreti, sosyal içerik üreticiliği, eser satışı, alacak faizi, işyeri kirası, miras daire satışı.</span></div>
+<div><b>2025/2</b><span>Pişmanlık şartları (15 gün, izaha davet kısıtı); KDV'de özel matrah; GV: çok işveren, telif, mevduat, kâr payı beyan sınırı, ticari plaka satışı, bağış %5.</span></div>
+<div><b>2025/1</b><span>Çok kalemli GV beyanı (çok işveren, serbest meslek, kâr payı, Eurobond, repo ve BES, eğitim-sağlık); örtülü sermaye + FGK; ihracat istisnası ve beyanı.</span></div>
+<div><b>2024/3</b><span>VUK hesap hataları; KDV matrahına girmeyenler; limited ortak sorumluluğu; GV: yurt dışı emekli aylığı, konut kirası, zarar, hayat sigortası, bağış, geçici vergi.</span></div>
+<div><b>2024/2</b><span>İkmalen ve re'sen tarh; indirilemeyecek KDV (KDVK 30); ihtiyati haciz halleri; serbest meslek kazancı (telif, AFAD bağışı).</span></div>
+<div><b>2024/1</b><span>Saklama süresi (5 yıl); ÖTV mükellefleri; 6183'te kefalet; ticari kazanç − Bağ-Kur − zarar − şahıs sigortası ve iade.</span></div>
+<div><b>2023/3</b><span>İşe başlama bildirimi; KDV'de hizmet sayılan haller; teminat türleri; GV: Bağ-Kur, zarar, şahıs sigortası, geçici vergi.</span></div>
+<div><b>2023/2</b><span>Tebliğ usulleri; KDV matrahına dahil unsurlar; tecil şartları; ticari kazanç + istisnasız konut kirası + geçici vergi.</span></div>
+</div>
+<p class="note">2016–2023/1 dönemlerinin Vergi Mevzuatı kitapçıklarına açık kaynaklardan erişilemedi; analiz 2023/2–2026/2 arasındaki 10 sınava dayanır. Klasik sınavların hepsinde çok kalemli gelir vergisi beyanı soruldu; hesap soruları bu çok adımlı yapıya göre kuruldu.</p>
+<h2>Klasik sorular testte nasıl gelir?</h2>
+<ul>
+<li><b>Uzun GV beyan soruları</b> → "beyannameye dahil edilecek gelirlerin toplamı kaç TL?" Bu setteki en sık hesap kalıbı.</li>
+<li><b>"Sayınız" soruları</b> (hesap hataları, ihtiyati haciz halleri, teminat türleri, KDVK 30, işe başlama bildirimi) → "hangisi … değildir?" küme soruları.</li>
+<li><b>"Açıklayınız" soruları</b> (pişmanlık, re'sen tarh, zamanaşımı) → I-II-III öncüllü veya "hangisi yanlıştır?" soruları.</li>
+<li><b>Hesap tabloları</b> (KV matrahı, AKV, örtülü sermaye, FGK, dönem KDV'si) → tek sonuç istenen, ara adımlardan çeldirici üretilen sorular.</li>
+<li><b>Süreler</b> (ödeme emri 15 gün, tasfiye 30 gün, VİVK 4/6/8 ay, ihraç kaydıyla 3 ay) → tarih seçenekli sorular.</li>
+</ul>
+<h2>Bu sürümde ne değişti?</h2>
+<ul>
+<li><b>Karışık sıra:</b> Deneme içinde kanunlar karışık gelir; aynı kanundan iki soru art arda gelmez, hesap ve kavram soruları serpiştirilmiştir.</li>
+<li><b>Çok adımlı hesaplar:</b> Gelir vergisinde gelirleri ayıkla → beyan edilen gelir → indirim sınırları → tarife → kâr payı, kira, serbest meslek stopajı ve geçici vergi mahsubu → ödenecek ya da iade. Kurumlar vergisinde örtülü sermaye, FGK ve binek KKEG'si → istisnalar → zarar → bağış sınırı → stopaj, yurt dışı vergi ve geçici vergi mahsubu. Ayrıca aylık KDV (tevkifat, sorumlu sıfatıyla ödenen KDV, indirilemeyen KDV), ihracatta iade (genel gider dağıtımı), birden çok satışlı değer artışı, ceza + VUK 376, tarihli gecikme zammı, veraset vergisi hesabı.</li>
+<li><b>Daha zor kavram soruları:</b> I–IV öncüllü sorular eklendi, kanun geneline yayılan karma ifade soruları artırıldı, en kolay tanım soruları çıkarıldı.</li>
+<li>Çeldiriciler tipik hatalardan üretildi: kâr payı stopajının yarısını mahsup etmek, beyan sınırı havuzunu ayrı ayrı kontrol etmek, konut kira istisnasını yanlış uygulamak, %18 eski KDV oranı, örtülü sermayede dönem sonu öz sermaye gibi.</li>
+<li>Önceki düzeltmeler korunuyor: ödeme emrinde 15 gün, tahsil zamanaşımı vade yılını izleyen yıldan 5 yıl, ihtiyati hacze karşı dava 15 gün; yıllık GV hesapları 2025 gelir yılı hadleriyle.</li>
+</ul>
+</div>
+<div class="sec">
+<h2>Dağılım: sınav ve bu banka</h2>
+<div class="key"><span><i></i>2026/1 + 2026/2 (40 soru)</span><span><i class="b"></i>Bu banka (1000 soru)</span></div>
+<div class="rows" id="dist"></div>
+<h2 style="margin-top:26px">Soru tipleri</h2>
+<div class="rows" id="tips"></div>
+<h2 style="margin-top:26px">Senin ilerlemen</h2>
+<div class="rows" id="prog"></div>
+</div>
+</div>
+</section>
+<div class="empty" id="load">Sorular yükleniyor…</div>
+</main>
+<script>
+{
+const L = 'ABCDE';
+const SIRA = ['KVK', 'GVK', 'KDV', 'VUK', '6183', 'ÖTV', 'Damga', 'VİVK', 'Emlak', 'MTV'];
+const PAST = {KVK: 9, GVK: 8, KDV: 7, VUK: 6, '6183': 4, 'ÖTV': 2, Damga: 1, 'VİVK': 1, Emlak: 1, MTV: 1};
+const KEY = 'vm1000_v3';
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+let Q = [], byId = {}, byD = {}, ctx = null, tick = null;
+let S = {a: {}, da: {}, dn: {}, dm: {}, t: {}, mode: 'aninda', f: {k: '', t: '', c: '', u: false}};
+function load() {
+  try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && s.a) S = Object.assign(S, s); } catch (e) {}
+}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+const cur = () => byId[ctx.list[ctx.i]];
+const fmtT = s => { s = Math.max(0, Math.round(s)); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
+function show(v) {
+  for (const el of document.querySelectorAll('.view')) el.classList.toggle('on', el.id === 'v-' + v);
+  const navv = v === 'soru' ? (ctx && ctx.type === 'deneme' ? 'denemeler' : ctx ? ctx.type : 'denemeler') : v;
+  for (const a of document.querySelectorAll('nav a')) { if (a.dataset.v === navv) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
+  clearInterval(tick);
+  if (v === 'denemeler') drawGrid();
+  if (v === 'analiz') drawAnaliz();
+  window.scrollTo(0, 0);
+}
+function dmode(d) { return S.dm[d] || S.mode; }
+function dAns(d) { return S.da[d] || {}; }
+function denemeScore(d) { const A = dAns(d); return byD[d].filter(q => A[q.id] === q.a).length; }
+function denemeYanlis(d) { const A = dAns(d); return byD[d].filter(q => A[q.id] !== undefined && A[q.id] !== q.a).length; }
+const netOf = r => r.n !== undefined ? r.n : r.s;
+const sayi = x => (Math.round(x * 100) / 100).toLocaleString('tr-TR');
+function finishDeneme(d) {
+  const A = dAns(d);
+  for (const q of byD[d]) if (A[q.id] !== undefined) S.a[q.id] = A[q.id];
+  const s = denemeScore(d), y = denemeYanlis(d);
+  S.dn[d] = {s, y, n: s - y / 4, t: Math.round((Date.now() - (S.t[d] || Date.now())) / 1000)};
+  save();
+}
+function openDeneme(d) {
+  if (!byD[d]) d = 1;
+  const A = dAns(d);
+  const list = byD[d].map(q => q.id);
+  let i = list.findIndex(id => A[id] === undefined);
+  ctx = {type: 'deneme', d, list, i: i < 0 || S.dn[d] ? 0 : i};
+  if (!S.t[d]) { S.t[d] = Date.now(); save(); }
+  show('soru'); draw();
+  tick = setInterval(() => { const el = $('timer'); if (el && !S.dn[d]) el.textContent = fmtT((Date.now() - S.t[d]) / 1000); }, 1000);
+}
+function filtered() {
+  const f = S.f;
+  return Q.filter(q => (!f.k || q.k === f.k) && (!f.t || q.tip === f.t) && (!f.c || q.konu === f.c) && (!f.u || S.a[q.id] === undefined)).map(q => q.id);
+}
+function openKonu(keep) {
+  const list = filtered();
+  ctx = {type: 'konu', list, i: keep && ctx && ctx.type === 'konu' ? Math.min(ctx.i, Math.max(0, list.length - 1)) : 0};
+  show('soru'); draw();
+}
+function openYanlis() {
+  const list = Q.filter(q => S.a[q.id] !== undefined && S.a[q.id] !== q.a).map(q => q.id);
+  ctx = {type: 'yanlis', list, i: 0};
+  show('soru'); draw();
+}
+function choose(idx) {
+  const q = cur();
+  if (ctx.type === 'deneme') {
+    const d = ctx.d;
+    if (S.dn[d]) return;
+    const A = S.da[d] || (S.da[d] = {});
+    if (!S.dm[d]) S.dm[d] = S.mode;
+    if (dmode(d) === 'aninda') {
+      if (A[q.id] !== undefined) return;
+      A[q.id] = idx; S.a[q.id] = idx;
+      if (byD[d].every(x => A[x.id] !== undefined)) finishDeneme(d);
+    } else A[q.id] = idx;
+  } else {
+    if (S.a[q.id] !== undefined) return;
+    S.a[q.id] = idx;
+  }
+  save(); draw();
+}
+function state(q) {
+  if (ctx.type === 'deneme') {
+    const d = ctx.d, c = dAns(d)[q.id];
+    const fb = S.dn[d] ? true : dmode(d) === 'aninda' && c !== undefined;
+    return {c, fb, rev: !!S.dn[d]};
+  }
+  const c = S.a[q.id];
+  return {c, fb: c !== undefined, rev: false};
+}
+function toolHTML() {
+  if (ctx.type === 'deneme') {
+    const d = ctx.d, m = dmode(d), fin = !!S.dn[d], started = Object.keys(dAns(d)).length > 0;
+    const lock = fin || started;
+    return `<button class="btn" data-act="pd" ${d <= 1 ? 'disabled' : ''} aria-label="Önceki deneme">‹</button>
+      <h2 style="font-size:30px">Deneme ${d}</h2>
+      <button class="btn" data-act="nd" ${d >= 50 ? 'disabled' : ''} aria-label="Sonraki deneme">›</button>
+      <span class="grow"></span>
+      <span class="seg" role="group" aria-label="Mod"><button data-mode="aninda" aria-pressed="${m === 'aninda'}" ${lock ? 'disabled' : ''}>Anında açıklama</button><button data-mode="sinav" aria-pressed="${m === 'sinav'}" ${lock ? 'disabled' : ''}>Sınav modu</button></span>
+      <span class="timer" id="timer">${fmtT(fin ? S.dn[d].t : (Date.now() - (S.t[d] || Date.now())) / 1000)}</span>
+      ${fin ? '<button class="btn" data-act="reset">Yeniden çöz</button>' : m === 'sinav' ? '<button class="btn pri" data-act="finish">Denemeyi bitir</button>' : ''}`;
+  }
+  if (ctx.type === 'konu') {
+    const f = S.f;
+    const konular = [...new Set(Q.filter(q => !f.k || q.k === f.k).map(q => q.konu))].sort((a, b) => a.localeCompare(b, 'tr'));
+    return `<select id="fk" aria-label="Kanun"><option value="">Tüm kanunlar</option>${SIRA.map(k => `<option ${f.k === k ? 'selected' : ''}>${esc(k)}</option>`).join('')}</select>
+      <select id="fc" aria-label="Konu"><option value="">Tüm konular</option>${konular.map(c => `<option ${f.c === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select>
+      <select id="ft" aria-label="Soru tipi"><option value="">Tüm tipler</option>${['Hesaplama', 'Kavram', 'Süre-oran'].map(t => `<option ${f.t === t ? 'selected' : ''}>${t}</option>`).join('')}</select>
+      <label style="display:flex;gap:6px;align-items:center;font-size:15px"><input type="checkbox" id="fu" ${f.u ? 'checked' : ''} style="width:20px;height:20px">Yalnız çözülmemişler</label>
+      <span class="grow"></span><span class="chip">${ctx.list.length} soru</span>`;
+  }
+  return `<h2 style="font-size:30px">Yanlışlarım</h2><span class="grow"></span><span class="chip">${ctx.list.length} soru</span>`;
+}
+function resHTML() {
+  if (ctx.type !== 'deneme' || !S.dn[ctx.d]) return '';
+  const d = ctx.d, r = S.dn[d], A = dAns(d);
+  const per = SIRA.map(k => { const qs = byD[d].filter(q => q.k === k); if (!qs.length) return ''; return `${k} ${qs.filter(q => A[q.id] === q.a).length}/${qs.length}`; }).filter(Boolean).join(' · ');
+  const y = r.y !== undefined ? r.y : denemeYanlis(d), b = 20 - r.s - y, net = netOf(r);
+  return `<div class="res"><span class="big">${sayi(net)} net</span><p><b>${sayi(net * 5)} puan</b> · ${r.s} doğru, ${y} yanlış, ${b} boş · süre ${fmtT(r.t)}<br>${esc(per)}</p></div>`;
+}
+function pageHTML() {
+  if (!ctx.list.length) return `<div class="empty">${ctx.type === 'yanlis' ? 'Henüz yanlış cevapladığın soru yok. Deneme veya konu çalışırken yanlış yaptıkların burada toplanır.' : 'Bu filtreye uyan soru yok.'}</div>`;
+  const q = cur(), st = state(q);
+  const no = ctx.type === 'deneme' ? q.n : ctx.i + 1;
+  const tot = ctx.type === 'deneme' ? 20 : ctx.list.length;
+  const opts = q.o.map((o, i) => {
+    let cls = '';
+    if (st.fb) { if (i === q.a) cls = 'ok'; else if (i === st.c) cls = 'no'; }
+    else if (i === st.c) cls = 'sel';
+    const dis = st.rev || (st.fb && ctx.type !== 'deneme') || (st.fb && dmode(ctx.d) === 'aninda');
+    return `<button class="opt ${cls}" data-i="${i}" ${dis ? 'disabled' : ''} aria-pressed="${i === st.c}"><span class="bub">${L[i]}</span><span>${esc(o)}</span></button>`;
+  }).join('');
+  let exp = '';
+  if (st.fb) {
+    const dogru = st.c === q.a;
+    const ref = /^\d{4}\//.test(q.ref) ? 'Benzer çıkmış soru: ' + q.ref : /Kavram|Öncüllü|Küme|Bilgi/.test(q.ref) ? '' : 'Dayanak: ' + q.ref;
+    const bas = dogru ? 'Doğru.' : st.c === undefined ? 'Boş bırakıldı — doğru cevap ' + L[q.a] + '.' : 'Yanlış — doğru cevap ' + L[q.a] + '.';
+    exp = `<div class="exp ${dogru ? '' : 'no'}"><b>${bas}</b>${esc(q.e)}${ref ? `<small>${esc(ref)}</small>` : ''}</div>`;
+  }
+  const again = ctx.type !== 'deneme' && st.c !== undefined ? '<button class="btn" data-act="again">Tekrar çöz</button>' : '';
+  return `<div class="head"><span class="num">${no}</span><span class="chip k">${esc(q.k)}</span><span class="chip">${esc(q.konu)}</span><span class="chip">${esc(q.tip)}</span>${/^\d{4}\//.test(q.ref) ? '<span class="chip cik">Çıkmış konu</span>' : ''}<span style="margin-left:auto;color:var(--mute);font-size:14px">${no}/${tot}${ctx.type === 'deneme' ? '' : ' · Deneme ' + q.d + ', soru ' + q.n}</span></div>
+    <div class="stem">${esc(q.s)}</div><div class="opts">${opts}</div>${exp}${again ? `<div style="margin-top:12px">${again}</div>` : ''}`;
+}
+function cellCls(q) {
+  const st = state(q);
+  if (st.c === undefined) return '';
+  if (!st.fb) return 'f';
+  return st.c === q.a ? 'g' : 'r';
+}
+function toTop() {
+  const y = $('v-soru').getBoundingClientRect().top + window.scrollY - 8;
+  if (window.scrollY > y) window.scrollTo(0, y);
+}
+function draw() {
+  $('tool').innerHTML = toolHTML();
+  $('res').innerHTML = resHTML();
+  $('page').innerHTML = pageHTML();
+  const n = ctx.list.length;
+  $('nav2').innerHTML = n ? `<button class="btn" data-act="prev" ${ctx.i <= 0 ? 'disabled' : ''}>‹ Önceki</button><button class="btn pri" data-act="next" ${ctx.i >= n - 1 ? 'disabled' : ''}>Sonraki ›</button>` : '';
+  if (ctx.type === 'deneme') {
+    const qs = byD[ctx.d];
+    $('strip').innerHTML = qs.map((q, i) => `<button class="${cellCls(q)} ${i === ctx.i ? 'cur' : ''}" data-go="${i}" aria-label="Soru ${q.n}">${q.n}</button>`).join('');
+    $('optik').innerHTML = '<h3>Cevap kâğıdı</h3>' + qs.map((q, i) => {
+      const st = state(q);
+      const b = [0, 1, 2, 3, 4].map(j => {
+        let c = '';
+        if (st.fb) { if (j === q.a) c = 'g'; else if (j === st.c) c = 'r'; }
+        else if (j === st.c) c = 'f';
+        return `<i class="ob ${c}">${L[j]}</i>`;
+      }).join('');
+      return `<button class="orow ${i === ctx.i ? 'cur' : ''}" data-go="${i}" aria-label="Soru ${q.n}"><span>${q.n}</span>${b}</button>`;
+    }).join('');
+    $('optik').style.display = ''; $('strip').style.removeProperty('display');
+  } else {
+    $('strip').innerHTML = ''; $('optik').innerHTML = '';
+    $('optik').style.display = 'none'; $('strip').style.display = 'none';
+  }
+  const sp = $('strip'), sc = sp.querySelector('.cur');
+  if (sc) sp.scrollLeft = sc.offsetLeft - sp.clientWidth / 2 + sc.clientWidth / 2;
+}
+function drawGrid() {
+  const cevap = Object.keys(S.a).length;
+  const dogru = Object.entries(S.a).filter(([id, c]) => byId[id] && byId[id].a === c).length;
+  const bitti = Object.keys(S.dn).length;
+  const ort = bitti ? Object.values(S.dn).reduce((t, r) => t + netOf(r) * 5, 0) / bitti : 0;
+  $('sum').innerHTML = `<div><b>${cevap}</b><span>çözülen soru / 1000</span></div><div><b>${cevap ? Math.round(dogru / cevap * 100) : 0}%</b><span>doğru oranı</span></div><div><b>${bitti}</b><span>biten deneme / 50</span></div><div><b>${bitti ? sayi(ort) : '–'}</b><span>net puan ortalaması</span></div>`;
+  $('grid').innerHTML = Array.from({length: 50}, (_, i) => {
+    const d = i + 1, r = S.dn[d], n = Object.keys(dAns(d)).length;
+    const cls = r ? 'done' : n ? 'go' : '';
+    const t = r ? `${sayi(netOf(r))} net · ${sayi(netOf(r) * 5)} puan` : n ? `${n}/20 işaretli` : 'Başlanmadı';
+    return `<button class="tile ${cls}" data-d="${d}"><h3>Deneme ${d}</h3><p>${t}</p></button>`;
+  }).join('');
+}
+function drawAnaliz() {
+  const cnt = {}; for (const q of Q) cnt[q.k] = (cnt[q.k] || 0) + 1;
+  $('dist').innerHTML = SIRA.map(k => `<div class="r3"><span>${esc(k)}</span><span class="tr"><i style="width:${(PAST[k] / 40 * 100 / 0.25).toFixed(1)}%"></i></span><em>${PAST[k]}/40</em></div><div class="r3"><span></span><span class="tr"><i class="b" style="width:${(cnt[k] / Q.length * 100 / 0.25).toFixed(1)}%"></i></span><em>${cnt[k]}</em></div>`).join('');
+  const tc = {}; for (const q of Q) tc[q.tip] = (tc[q.tip] || 0) + 1;
+  const tips = [['Hesaplama'], ['Kavram'], ['Süre-oran']];
+  $('tips').innerHTML = tips.map(([t, s]) => `<div class="r3"><span>${t}</span><span class="tr"><i class="b" style="width:${(tc[t] / Q.length * 100).toFixed(1)}%"></i></span><em>%${Math.round(tc[t] / Q.length * 100)}</em></div>`).join('') + `<p class="note">2026/1 ve 2026/2 testlerindeki 40 sorunun konu listesine göre yaklaşık: hesaplama %27, kavram %55, süre-oran %18.</p>`;
+  const pr = SIRA.map(k => { const ids = Q.filter(q => q.k === k && S.a[q.id] !== undefined); const ok = ids.filter(q => S.a[q.id] === q.a).length; return [k, ids.length, ok]; });
+  $('prog').innerHTML = pr.some(p => p[1]) ? pr.map(([k, n, ok]) => `<div class="r3"><span>${esc(k)}</span><span class="tr"><i style="width:${n ? (ok / n * 100).toFixed(1) : 0}%"></i></span><em>${n ? Math.round(ok / n * 100) + '%' : '–'}</em></div>`).join('') + '<p class="note">Kanun bazında doğru oranı (çözdüğün sorular üzerinden).</p>' : '<p class="note">Soru çözdükçe kanun bazında doğru oranın burada görünür.</p>';
+}
+function route() {
+  const h = (location.hash || '').slice(1);
+  const m = /^deneme-(\d+)$/.exec(h);
+  if (m) openDeneme(+m[1]);
+  else if (h === 'konu') openKonu(true);
+  else if (h === 'yanlislar') openYanlis();
+  else if (h === 'analiz') { ctx = null; show('analiz'); }
+  else { ctx = null; show('denemeler'); }
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('button,[data-d]');
+  if (!t) return;
+  if (t.dataset.d) { location.hash = 'deneme-' + t.dataset.d; return; }
+  if (t.dataset.i !== undefined && t.classList.contains('opt')) { choose(+t.dataset.i); return; }
+  if (t.dataset.go !== undefined) { ctx.i = +t.dataset.go; draw(); toTop(); return; }
+  if (t.dataset.mode) { S.mode = t.dataset.mode; if (ctx && ctx.type === 'deneme') S.dm[ctx.d] = t.dataset.mode; save(); draw(); return; }
+  const a = t.dataset.act;
+  if (!a) return;
+  if (a === 'prev' && ctx.i > 0) { ctx.i--; draw(); toTop(); }
+  if (a === 'next' && ctx.i < ctx.list.length - 1) { ctx.i++; draw(); toTop(); }
+  if (a === 'pd') location.hash = 'deneme-' + (ctx.d - 1);
+  if (a === 'nd') location.hash = 'deneme-' + (ctx.d + 1);
+  if (a === 'finish') { const n = Object.keys(dAns(ctx.d)).length; if (n === 0) return; finishDeneme(ctx.d); ctx.i = 0; draw(); }
+  if (a === 'reset') { const d = ctx.d; delete S.da[d]; delete S.dn[d]; delete S.dm[d]; S.t[d] = Date.now(); save(); openDeneme(d); }
+  if (a === 'again') { delete S.a[cur().id]; save(); draw(); }
+});
+document.addEventListener('change', e => {
+  const id = e.target.id;
+  if (!['fk', 'fc', 'ft', 'fu'].includes(id)) return;
+  if (id === 'fk') { S.f.k = e.target.value; S.f.c = ''; }
+  if (id === 'fc') S.f.c = e.target.value;
+  if (id === 'ft') S.f.t = e.target.value;
+  if (id === 'fu') S.f.u = e.target.checked;
+  save(); openKonu(false);
+});
+document.addEventListener('keydown', e => {
+  if (!ctx || !$('v-soru').classList.contains('on') || e.target.closest('select,input')) return;
+  const k = e.key.toUpperCase();
+  if (L.includes(k) && k.length === 1) { const b = $('page').querySelector(`.opt[data-i="${L.indexOf(k)}"]:not([disabled])`); if (b) choose(L.indexOf(k)); }
+  else if (e.key === 'ArrowRight' && ctx.i < ctx.list.length - 1) { ctx.i++; draw(); }
+  else if (e.key === 'ArrowLeft' && ctx.i > 0) { ctx.i--; draw(); }
+});
+function start(hot) {
+  load();
+  if (hot && hot.a && !Object.keys(S.a).length) S = Object.assign(S, hot);
+  fetch('questions.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(data => {
+    Q = data;
+    for (const q of Q) { byId[q.id] = q; (byD[q.d] = byD[q.d] || []).push(q); }
+    for (const d in byD) byD[d].sort((a, b) => a.n - b.n);
+    $('load').remove();
+    route();
+  }).catch(() => { $('load').textContent = 'Soru dosyası yüklenemedi. Sayfayı yenilemeyi dene.'; });
+}
+window.addEventListener('hashchange', route);
+window.claude?.hot?.snapshot?.(() => S);
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+}
+</script>
+</body>
+</html>

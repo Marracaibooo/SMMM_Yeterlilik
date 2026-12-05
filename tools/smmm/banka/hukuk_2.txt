@@ -1,0 +1,1212 @@
+// Hukuk bilgi bankası — 2. bölüm: İş Hukuku (4857 sayılı İş Kanunu, 1475 md. 14), Sosyal Güvenlik (5510), İdari Yargılama (2577 sayılı İYUK). Derleme: 01.12.2026.
+// Prim oranları, idari para cezası tutarları ve analık izni süreleri gibi sık değişen veya belirsiz ayrıntılar bilinçli olarak dışarıda bırakıldı.
+
+@k İş Hukuku
+@konu Kapsam ve tanımlar
+@ref İş K. md. 1-7
++ Bir iş sözleşmesine dayanarak çalışan gerçek kişiye işçi, işçi çalıştıran gerçek veya tüzel kişiye ya da tüzel kişiliği olmayan kurum ve kuruluşlara işveren denir.
+- İşçi çalıştıran tüzel kişiliği olmayan kurum ve kuruluşlar işveren sayılmaz.
+
++ İşveren adına hareket eden ve işin, işyerinin ve işletmenin yönetiminde görev alan kimselere işveren vekili denir; işveren vekili sıfatı işçilik haklarını ortadan kaldırmaz.
+- İşveren vekili sıfatını kazanan kişi işçilik haklarından yararlanamaz.
+
++ Asıl işveren, alt işverenin işçilerine karşı o işyeriyle ilgili olarak İş Kanunu'ndan, iş sözleşmesinden veya alt işverenin taraf olduğu toplu iş sözleşmesinden doğan yükümlülüklerden alt işverenle birlikte sorumludur.
+- Asıl işveren, alt işverenin işçilerinin hiçbir alacağından sorumlu tutulamaz.
+
++ İşyerini kuran veya devralan işveren, işyerini bir ay içinde bildirmekle yükümlüdür.
+- İşyerini kuran işveren, işyerini bir yıl içinde bildirmekle yükümlüdür.
+
++ Deniz ve hava taşıma işlerinde, ev hizmetlerinde, sporcular, çıraklar ve rehabilite edilenler hakkında İş Kanunu uygulanmaz.
+- Kara taşıma işleri İş Kanunu'nun kapsamı dışındadır.
+
++ Kıyılarda veya liman ve iskelelerde gemilerden karaya ve karadan gemilere yapılan yükleme ve boşaltma işleri İş Kanunu'na tabidir.
+- Limanlarda gemilere yapılan yükleme ve boşaltma işleri deniz taşıma işi sayıldığından İş Kanunu'na tabi değildir.
+
++ Elli veya daha az işçi çalıştırılan tarım ve orman işlerinin yapıldığı işyerlerinde İş Kanunu uygulanmaz.
+- Tarım ve orman işlerinde işçi sayısına bakılmaksızın İş Kanunu uygulanır.
+
++ İş ilişkisinde dil, ırk, renk, cinsiyet, engellilik, siyasal düşünce, din ve benzeri sebeplere dayalı ayrım yapılamaz; eşit davranma borcuna aykırılıkta işçi dört aya kadar ücreti tutarında uygun bir tazminat isteyebilir.
+- Eşit davranma ilkesine aykırılıkta işçi on iki aylık ücreti tutarında tazminat isteyebilir.
+
++ İş Kanunu'nun uygulanmasına ilişkin yönetmelikler Çalışma ve Sosyal Güvenlik Bakanlığı tarafından çıkarılır.
+- İş Kanunu'na ilişkin yönetmelikler Hazine ve Maliye Bakanlığı tarafından çıkarılır.
+
+@konu İş sözleşmesi
+@ref İş K. md. 8-22
++ Taraflar iş sözleşmesini, kanunlarda aksine hüküm bulunmadıkça özel bir şekle tabi olmaksızın yapabilir.
+- İş sözleşmesinin geçerliliği her durumda yazılı şekle bağlıdır.
+
++ Süresi bir yıl ve daha fazla olan belirli süreli iş sözleşmelerinin yazılı şekilde yapılması zorunludur.
+- Süresi altı ay ve daha fazla olan iş sözleşmelerinin noterde yapılması zorunludur.
+
++ Yazılı sözleşme yapılmayan hâllerde işveren işçiye en geç iki ay içinde genel ve özel çalışma koşullarını gösteren yazılı bir belge vermekle yükümlüdür.
+- Yazılı sözleşme yapılmayan hâllerde işveren işçiye çalışma koşullarını gösteren belge vermekle yükümlü değildir.
+
++ Belirli süreli iş sözleşmesi, esaslı bir neden olmadıkça birden fazla üst üste (zincirleme) yapılamaz.
+- Belirli süreli iş sözleşmesi esaslı neden aranmaksızın sınırsız sayıda zincirleme yapılabilir.
+
++ İşveren, esaslı bir neden olmadıkça kısmi süreli iş sözleşmesiyle çalışan işçiye tam süreli emsal işçiye göre farklı işlem yapamaz.
+- Kısmi süreli çalışan işçilere tam süreli işçilere göre farklı işlem yapılması serbesttir.
+
++ Çağrı üzerine çalışmada haftalık çalışma süresi belirlenmemişse haftalık çalışma süresi yirmi saat kararlaştırılmış sayılır.
+- Çağrı üzerine çalışmada haftalık süre belirlenmemişse haftalık kırk beş saat kararlaştırılmış sayılır.
+
++ Taraflarca iş sözleşmesine deneme kaydı konulduğunda deneme süresi en çok iki ay olabilir; toplu iş sözleşmeleriyle dört aya kadar uzatılabilir.
+- Deneme süresi en çok altı ay olabilir ve toplu iş sözleşmesiyle bir yıla kadar uzatılabilir.
+
++ Deneme süresi içinde taraflar iş sözleşmesini bildirim süresine gerek olmaksızın ve tazminatsız feshedebilir.
+- Deneme süresi içinde iş sözleşmesini fesheden taraf ihbar tazminatı ödemek zorundadır.
+
++ İşveren, çalışma koşullarında esaslı bir değişikliği ancak durumu işçiye yazılı olarak bildirerek yapabilir; işçi tarafından altı iş günü içinde yazılı olarak kabul edilmeyen değişiklik işçiyi bağlamaz.
+- İşçi, çalışma koşullarındaki esaslı değişikliğe altı iş günü içinde itiraz etmezse değişikliği kabul etmiş sayılır.
+
+@konu Fesih ve iş güvencesi
+@ref İş K. md. 17-29
++ Belirsiz süreli iş sözleşmelerinde bildirim süresi; işi altı aydan az sürmüş işçi için iki hafta, altı aydan bir buçuk yıla kadar sürmüş işçi için dört hafta, bir buçuk yıldan üç yıla kadar sürmüş işçi için altı hafta, üç yıldan fazla sürmüş işçi için sekiz haftadır.
+- Belirsiz süreli iş sözleşmelerinde bildirim süresi kıdeme bakılmaksızın dört haftadır.
+
++ Fesih hakkının kötüye kullanılması hâlinde işçiye bildirim süresine ait ücretin üç katı tutarında tazminat ödenir.
+- Fesih hakkının kötüye kullanılması hâlinde işçiye bildirim süresine ait ücretin iki katı tutarında tazminat ödenir.
+
++ İş güvencesinden yararlanmak için işyerinde otuz veya daha fazla işçi çalışması ve işçinin en az altı aylık kıdeminin bulunması gerekir.
+- İş güvencesinden yararlanmak için işyerinde en az on işçi çalışması ve işçinin bir yıllık kıdeminin bulunması yeterlidir.
+
++ Feshin geçersizliği iddiasıyla dava açılmadan önce, fesih bildiriminin tebliğinden itibaren bir ay içinde arabulucuya başvurulması zorunludur.
+- İşe iade için doğrudan iş mahkemesinde dava açılır; arabulucuya başvuru zorunlu değildir.
+
++ Arabuluculuk faaliyeti sonunda anlaşma sağlanamazsa son tutanağın düzenlendiği tarihten itibaren iki hafta içinde iş mahkemesinde dava açılabilir.
+- Arabuluculukta anlaşma sağlanamazsa altı ay içinde iş mahkemesinde dava açılabilir.
+
++ İşe iade kararı kesinleşen işçi, kesinleşen kararın tebliğinden itibaren on iş günü içinde işe başlamak için işverene başvurmalıdır; işveren işçiyi bir ay içinde işe başlatmalıdır.
+- İşe iade kararı kesinleşen işçinin işverene başvurma süresi altı aydır.
+
++ İşçi işe başlatılmazsa işveren, işçiye en az dört aylık ve en çok sekiz aylık ücreti tutarında işe başlatmama tazminatı öder.
+- İşe başlatmama tazminatı en az bir aylık, en çok üç aylık ücret tutarındadır.
+
++ İşe iade davasında işçinin dava sonuçlanıncaya kadar çalıştırılmadığı süre için en çok dört aya kadar doğmuş ücret ve diğer hakları ödenir.
+- İşe iade davasında boşta geçen sürenin tamamına ait ücret, süre sınırı olmaksızın ödenir.
+
++ Bildirim süresi içinde işveren, işçiye yeni bir iş bulması için iş saatleri içinde ve ücret kesintisi yapmadan günde iki saatten az olmamak üzere iş arama izni vermek zorundadır.
+- Yeni iş arama izni ücretsizdir ve günde bir saati geçemez.
+
++ İşçi iş arama izin saatlerini birleştirerek toplu kullanabilir; bunu işten ayrılacağı günden önceki günlere rastlatmak ve işverene bildirmek zorundadır.
+- İşçi iş arama izin saatlerini hiçbir şekilde birleştiremez.
+
++ İşveren iş arama iznini vermez veya eksik kullandırırsa o süreye ilişkin ücreti işçiye öder; izin süresinde işçiyi çalıştırırsa ayrıca çalıştırdığı süreye ait ücreti yüzde yüz zamlı öder.
+- İşveren iş arama iznini vermezse o süreye ait ücreti ödemekle yükümlü değildir.
+
++ Toplu işçi çıkarmada işveren, durumu en az otuz gün önceden işyeri sendika temsilcilerine, ilgili bölge müdürlüğüne ve Türkiye İş Kurumuna yazılı olarak bildirir.
+- Toplu işçi çıkarma, çıkarmadan bir gün önce vergi dairesine bildirilir.
+
++ İşçi sayısı 20 ile 100 arasında olan işyerlerinde en az 10 işçinin işine otuz gün içinde aynı tarihte veya farklı tarihlerde son verilmesi toplu işçi çıkarma sayılır.
+- İşçi sayısı 20 ile 100 arasında olan işyerlerinde en az 30 işçinin çıkarılması toplu işçi çıkarma sayılır.
+
++ İşçi sayısı 101 ile 300 arasında olan işyerlerinde en az yüzde on oranında, 301 ve daha fazla olan işyerlerinde en az 30 işçinin işine otuz gün içinde son verilmesi toplu işçi çıkarma sayılır.
+- İşçi sayısı 301 ve daha fazla olan işyerlerinde en az yüzde yirmi oranında işçinin çıkarılması toplu işçi çıkarma sayılır.
+
+@konu Haklı nedenle fesih
+@ref İş K. md. 24-26
++ Ahlak ve iyi niyet kurallarına uymayan hâllere dayanan haklı fesih yetkisi, karşı tarafın bu eylemi öğrendiği günden başlayarak altı iş günü geçtikten sonra ve her hâlde fiilin gerçekleşmesinden itibaren bir yıl sonra kullanılamaz.
+- Ahlak ve iyi niyet kurallarına aykırılığa dayanan haklı fesih hakkı, öğrenmeden itibaren otuz gün içinde kullanılabilir.
+
++ İşçinin kendi kusurundan doğmayan hastalık veya kaza nedeniyle işine devam edememesi, bildirim süresini altı hafta aşarsa işveren iş sözleşmesini haklı nedenle feshedebilir.
+- İşçinin hastalık nedeniyle devamsızlığı, bildirim süresini aştığı anda işverene haklı fesih imkânı verir.
+
++ İşçinin izin almaksızın veya haklı bir sebebe dayanmaksızın ardı ardına iki iş günü veya bir ay içinde iki defa herhangi bir tatil gününden sonraki iş günü ya da bir ayda üç iş günü işine devam etmemesi işverene haklı fesih imkânı verir.
+- İşçi bir ay içinde beş iş günü devamsızlık yapmadıkça işveren haklı nedenle fesih yapamaz.
+
++ İşçiyi işyerinde bir haftadan fazla süreyle çalışmaktan alıkoyan zorlayıcı bir sebebin ortaya çıkması işverene haklı fesih imkânı verir.
+- Zorlayıcı sebep ancak bir ayı aşarsa işverene haklı fesih imkânı verir.
+
++ İşçinin gözaltına alınması veya tutuklanması hâlinde devamsızlığın bildirim süresini aşması işverene haklı fesih imkânı verir.
+- İşçinin tutuklanması, devamsızlık süresine bakılmaksızın derhâl haklı fesih sebebidir.
+
+@konu Ücret
+@ref İş K. md. 32-40
++ Ücret en geç ayda bir ödenir; iş sözleşmeleri veya toplu iş sözleşmeleriyle ödeme süresi bir haftaya kadar indirilebilir.
+- Ücret en geç üç ayda bir ödenebilir.
+
++ Ödeme gününden itibaren yirmi gün içinde mücbir bir neden dışında ücreti ödenmeyen işçi iş görme borcunu yerine getirmekten kaçınabilir.
+- Ücreti ödenmeyen işçi, ücretin ödenmesi gereken günden itibaren altı ay geçmedikçe iş görmekten kaçınamaz.
+
++ İşçilerin aylık ücretlerinin dörtte birinden fazlası haczedilemez veya başkasına devir ve temlik edilemez.
+- İşçilerin aylık ücretlerinin yarısına kadar haczedilebilir.
+
++ İşveren toplu iş sözleşmesinde veya iş sözleşmesinde gösterilmiş sebepler dışında işçiye ücret kesme cezası veremez; bu ceza bir ayda iki gündelikten fazla olamaz.
+- İşverenin işçiye vereceği ücret kesme cezası bir ayda on gündeliği geçemez.
+
++ Zorlayıcı sebepler dolayısıyla çalışamayan veya çalıştırılmayan işçiye bu bekleme süresi içinde bir haftaya kadar her gün için yarım ücret ödenir.
+- Zorlayıcı sebeple çalışamayan işçiye bekleme süresi boyunca tam ücret ödenir.
+
++ Asgari ücretler, Asgari Ücret Tespit Komisyonu aracılığıyla en geç iki yılda bir belirlenir.
+- Asgari ücretlerin her yıl iki defa belirlenmesi zorunludur.
+
+@konu Çalışma süreleri
+@ref İş K. md. 41-47, 63-69
++ Genel bakımdan çalışma süresi haftada en çok kırk beş saattir; aksi kararlaştırılmamışsa bu süre haftanın çalışılan günlerine eşit ölçüde bölünerek uygulanır.
+- Genel bakımdan çalışma süresi haftada en çok elli saattir.
+
++ Denkleştirme esasının uygulandığı hâllerde dahi günlük çalışma süresi on bir saati aşamaz.
+- Denkleştirme uygulanan hâllerde günlük çalışma süresi on dört saate kadar çıkarılabilir.
+
++ Denkleştirme süresi iki aydır; toplu iş sözleşmeleriyle dört aya kadar artırılabilir.
+- Denkleştirme süresi altı aydır.
+
++ Haftalık kırk beş saati aşan çalışmalar fazla çalışmadır; her bir saat fazla çalışma için normal saat ücretinin yüzde elli yükseltilmesiyle ödeme yapılır.
+- Fazla çalışma ücreti normal saat ücretinin yüzde yirmi beş fazlasıyla ödenir.
+
++ Haftalık çalışma süresinin sözleşmelerle kırk beş saatin altında belirlendiği hâllerde, bu süreyi aşan ve kırk beş saate kadar yapılan çalışmalar fazla sürelerle çalışmadır ve saat ücreti yüzde yirmi beş yükseltilerek ödenir.
+- Fazla sürelerle çalışma, normal saat ücretinin yüzde yüz fazlasıyla ödenir.
+
++ Fazla çalışmanın toplam süresi bir yılda iki yüz yetmiş saatten fazla olamaz.
+- Fazla çalışmanın toplam süresi bir yılda üç yüz saati geçemez.
+
++ Fazla çalışma için işçinin onayının alınması gerekir.
+- Fazla çalışma işçinin onayı aranmaksızın işverence tek taraflı olarak yaptırılabilir.
+
++ Fazla çalışma yapan işçi isterse fazla çalıştığı her saat için bir saat otuz dakikayı, fazla sürelerle çalıştığı her saat için bir saat on beş dakikayı serbest zaman olarak kullanabilir; serbest zaman altı ay içinde kullandırılır.
+- Fazla çalışma karşılığı serbest zaman, fazla çalışılan her saat için iki saattir ve iki yıl içinde kullandırılır.
+
++ Telafi çalışması, günlük en çok çalışma süresini aşmamak koşuluyla günde üç saatten fazla olamaz ve fazla çalışma sayılmaz; işveren dört ay içinde telafi çalışması yaptırabilir.
+- Telafi çalışması fazla çalışma sayılır ve yüzde elli zamlı ödenir.
+
++ Tatil günlerinde telafi çalışması yaptırılamaz.
+- Telafi çalışması yalnızca hafta tatili günlerinde yaptırılabilir.
+
++ İşçilerin gece çalışmaları yedi buçuk saati geçemez; gece, en geç saat 20.00'de başlayarak en erken 06.00'ya kadar geçen ve her hâlde en fazla on bir saat süren dönemdir.
+- Gece çalışmalarında işçilerin çalışma süresi on bir saate kadar çıkarılabilir.
+
++ Ara dinlenmesi; dört saat veya daha kısa süreli işlerde on beş dakika, dört saatten fazla ve yedi buçuk saate kadar (yedi buçuk saat dahil) işlerde yarım saat, yedi buçuk saatten fazla süreli işlerde bir saattir.
+- Ara dinlenmesi çalışma süresine bakılmaksızın her işte bir saattir.
+
++ İşçilere, tatil gününden önceki iş günlerinde çalışmış olmaları koşuluyla yedi günlük zaman dilimi içinde kesintisiz en az yirmi dört saat dinlenme (hafta tatili) verilir.
+- Hafta tatili, yedi günlük zaman diliminde kesintisiz en az on iki saattir.
+
++ Ulusal bayram ve genel tatil günlerinde çalışılmayan günler için işçiye ücret ödenir; tatil yapmayarak çalışılırsa çalışılan her gün için ayrıca bir günlük ücret ödenir.
+- Genel tatil gününde çalışan işçiye ilave ücret ödenmez.
+
+@konu Yıllık ücretli izin
+@ref İş K. md. 53-60
++ Yıllık ücretli izin hakkı için işçinin deneme süresi de dahil işe başladığı günden itibaren en az bir yıl çalışmış olması gerekir.
+- Yıllık ücretli izin hakkı için işçinin en az altı ay çalışmış olması yeterlidir.
+
++ Hizmet süresi bir yıldan beş yıla kadar (beş yıl dahil) olanlara on dört günden, beş yıldan fazla on beş yıldan az olanlara yirmi günden, on beş yıl (dahil) ve daha fazla olanlara yirmi altı günden az yıllık izin verilemez.
+- Hizmet süresi bir yıldan beş yıla kadar olan işçilere yirmi günden az yıllık izin verilemez.
+
++ On sekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz.
+- Elli yaş üstü işçilere verilecek yıllık izin süresi on dört günden az olamaz.
+
++ Yıllık ücretli izin, tarafların anlaşmasıyla bölümler hâlinde kullanılabilir; ancak bir bölümü on günden aşağı olamaz.
+- Yıllık izin en fazla iki parçaya bölünebilir ve her parça en az yedi gün olmalıdır.
+
++ Yıllık iznini işyerinin bulunduğu yerden başka bir yerde geçirecek işçilere, istemde bulunmaları ve bunu belgelemeleri koşuluyla gidiş ve dönüşlerinde toplam dört güne kadar ücretsiz yol izni verilir.
+- İşçilere yıllık izinlerinde on güne kadar ücretli yol izni verilir.
+
++ Yıllık izin süresine rastlayan ulusal bayram, hafta tatili ve genel tatil günleri izin süresinden sayılmaz.
+- Yıllık izin süresine rastlayan hafta tatili günleri izin süresinden sayılır.
+
++ Yıllık ücretli iznini kullanan işçinin izin süresi içinde ücret karşılığı bir işte çalıştığı anlaşılırsa, bu izin süresi için kendisine ödenen ücret geri alınabilir.
+- Yıllık izinde başka bir işte ücretle çalışan işçiye ödenen izin ücreti hiçbir şekilde geri alınamaz.
+
++ İş sözleşmesi herhangi bir nedenle sona erdiğinde, işçinin hak kazanıp kullanmadığı yıllık izin sürelerine ait ücreti son ücreti üzerinden ödenir.
+- İş sözleşmesi sona erdiğinde kullanılmayan yıllık izinler için ücret ödenmez.
+
+@konu Özel koruma ve yükümlülükler
+@ref İş K. md. 30, 71-75
++ Emziren kadın işçilere bir yaşından küçük çocuklarını emzirmeleri için günde toplam bir buçuk saat süt izni verilir; bu süre günlük çalışma süresinden sayılır.
+- Emziren kadın işçilere günde yarım saat süt izni verilir ve bu süre çalışma süresinden sayılmaz.
+
++ On sekiz yaşını doldurmamış çocuk ve genç işçilerin sanayiye ait işlerde gece çalıştırılmaları yasaktır.
+- On altı yaşını doldurmuş genç işçiler sanayi işlerinde gece çalıştırılabilir.
+
++ On beş yaşını doldurmamış çocukların çalıştırılması yasaktır; ancak on dört yaşını bitirmiş ve zorunlu ilköğretimi tamamlamış çocuklar gelişmelerine ve okula devamlarına engel olmayacak hafif işlerde çalıştırılabilir.
+- On iki yaşını doldurmuş çocuklar her türlü işte çalıştırılabilir.
+
++ Maden ocakları ile kablo döşemesi, kanalizasyon ve tünel inşaatı gibi yer altında veya su altında çalışılacak işlerde on sekiz yaşını doldurmamış erkeklerin ve her yaştaki kadınların çalıştırılması yasaktır.
+- Yer altı ve su altı işlerinde on altı yaşını doldurmuş erkek işçiler çalıştırılabilir.
+
++ İşverenler, elli veya daha fazla işçi çalıştırdıkları özel sektör işyerlerinde yüzde üç oranında engelli işçi çalıştırmakla yükümlüdür; oranın hesabında yarıma kadar kesirler dikkate alınmaz, yarım ve daha fazlası tama çevrilir.
+- Özel sektör işyerlerinde engelli çalıştırma yükümlülüğü yirmi işçiden itibaren başlar.
+
++ İşveren, çalıştırdığı her işçi için bir özlük dosyası düzenlemekle yükümlüdür.
+- İşverenin yalnızca belirli süreli iş sözleşmesiyle çalışan işçiler için özlük dosyası tutması zorunludur.
+
+@konu Kıdem tazminatı
+@ref 1475 s. İş K. md. 14
++ Kıdem tazminatına hak kazanmak için işçinin aynı işverene bağlı işyerlerinde en az bir yıl çalışmış olması gerekir.
+- Kıdem tazminatına hak kazanmak için en az üç yıl çalışmış olmak gerekir.
+
++ Kıdem tazminatı, iş sözleşmesinin devamı süresince her geçen tam yıl için otuz günlük ücret tutarında ödenir; bir yıldan artan süreler için de aynı oran üzerinden ödeme yapılır.
+- Kıdem tazminatı her tam yıl için on beş günlük ücret tutarında ödenir.
+
++ Kadın işçinin evlendiği tarihten itibaren bir yıl içinde kendi arzusuyla işten ayrılması hâlinde kıdem tazminatı ödenir.
+- Evlenen kadın işçi kendi isteğiyle ayrılırsa kıdem tazminatına hak kazanamaz.
+
++ Muvazzaf askerlik hizmeti nedeniyle işten ayrılan işçiye kıdem tazminatı ödenir.
+- Askerlik nedeniyle işten ayrılan işçiye kıdem tazminatı ödenmez.
+
++ Kıdem tazminatının yıllık tutarı, en yüksek devlet memuruna bir hizmet yılı için ödenecek azami emeklilik ikramiyesini geçemez.
+- Kıdem tazminatı için herhangi bir üst sınır öngörülmemiştir.
+
++ Kıdem tazminatının zamanında ödenmemesi hâlinde, ödemede geciken süre için mevduata uygulanan en yüksek faiz ödenir.
+- Kıdem tazminatının geç ödenmesi hâlinde faiz istenemez.
+
+@konu Fesih ve iş güvencesi
+@ref İş K. md. 29
+#kume
+? İş Kanunu'na göre aşağıdakilerden hangisi toplu işçi çıkarmada bildirim yapılacak yerlerden biri değildir?
+?+ İş Kanunu'na göre toplu işçi çıkarma aşağıdakilerden hangisine bildirilir?
+= İşyeri sendika temsilcileri
+= İlgili bölge müdürlüğü
+= Türkiye İş Kurumu
+~ Vergi dairesi
+~ Belediye
+~ Ticaret ve sanayi odası
+~ Ticaret il müdürlüğü
+~ Noterlik
+
+@konu Kapsam ve tanımlar
+@ref İş K. md. 4
+#kume
+? İş Kanunu'na göre aşağıdakilerden hangisi Kanun'un uygulanmadığı iş ve iş ilişkilerinden biri değildir?
+?+ İş Kanunu'na göre aşağıdakilerden hangisinde Kanun hükümleri uygulanmaz?
+= Deniz ve hava taşıma işleri
+= Ev hizmetleri
+= Sporcular
+= Rehabilite edilenler
+= Çıraklar
+= Elli veya daha az işçi çalıştırılan tarım ve orman işleri
+~ Kıyılarda gemilerden karaya ve karadan gemilere yapılan yükleme ve boşaltma işleri
+~ Havacılığın yer tesislerinde yürütülen işler
+~ Tarım işletmelerinde yapılan yapı işleri
+~ Halkın faydalanmasına açık park ve bahçe işleri
+~ Kara taşıma işleri
+
+@konu Kıdem tazminatı
+@ref 1475 s. İş K. md. 14
+#kume
+? En az bir yıl kıdemi bulunan işçi bakımından aşağıdakilerden hangisi kıdem tazminatına hak kazandıran hâllerden biri değildir?
+?+ En az bir yıl kıdemi bulunan işçi bakımından aşağıdakilerden hangisi kıdem tazminatına hak kazandırır?
+= İşçinin muvazzaf askerlik nedeniyle işten ayrılması
+= Kadın işçinin evlendiği tarihten itibaren bir yıl içinde kendi isteğiyle ayrılması
+= İşçinin ölümü
+= İşverenin iş sözleşmesini ekonomik nedenle (geçerli nedenle) feshetmesi
+= İşçinin, ücretinin ödenmemesi nedeniyle sözleşmeyi haklı nedenle feshetmesi
+~ İşçinin hırsızlık yaptığı gerekçesiyle sözleşmenin işverence haklı nedenle feshedilmesi
+~ İşçinin haklı bir neden olmaksızın istifa etmesi
+~ İşçinin başka bir işyerinde daha yüksek ücretle çalışmak için ayrılması
+~ İşçinin işverene sataşması nedeniyle sözleşmenin işverence derhâl feshedilmesi
+
+@konu Özel koruma ve yükümlülükler
+@ref İş K. md. 74
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Emziren kadın işçilere bir yaşından küçük çocuklarını emzirmeleri için günde toplam …… süt izni verilir.
+= bir buçuk saat
+~ yarım saat | bir saat | iki saat | üç saat
+
+@konu İş sözleşmesi
+@ref İş K. md. 15
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Deneme süresi en çok iki ay olarak belirlenebilir; toplu iş sözleşmeleriyle deneme süresi …… kadar uzatılabilir.
+= dört aya
+~ üç aya | altı aya | beş aya | bir yıla
+
+@konu Çalışma süreleri
+@ref İş K. md. 41
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Fazla çalışmanın toplam süresi bir yılda …… fazla olamaz.
+= iki yüz yetmiş saatten
+~ iki yüz saatten | üç yüz saatten | yüz seksen saatten | iki yüz kırk saatten
+
+@konu Çalışma süreleri
+@ref İş K. md. 63
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Genel bakımdan çalışma süresi haftada en çok …… saattir.
+= kırk beş
+~ kırk | elli | kırk sekiz | otuz yedi buçuk
+
+@konu Ücret
+@ref İş K. md. 34
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Ödeme gününden itibaren …… içinde mücbir bir neden dışında ücreti ödenmeyen işçi, iş görme borcunu yerine getirmekten kaçınabilir.
+= yirmi gün
+~ on gün | otuz gün | kırk beş gün | altmış gün
+
+@konu İş sözleşmesi
+@ref İş K. md. 22
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Çalışma koşullarındaki esaslı değişiklik, işçi tarafından …… içinde yazılı olarak kabul edilmezse işçiyi bağlamaz.
+= altı iş günü
+~ üç iş günü | on iş günü | bir ay | otuz gün
+
+@konu Özel koruma ve yükümlülükler
+@ref İş K. md. 30
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İşverenler, elli veya daha fazla işçi çalıştırdıkları özel sektör işyerlerinde yüzde …… oranında engelli işçi çalıştırmakla yükümlüdür.
+= üç
+~ iki | dört | beş | altı
+
+@konu Fesih ve iş güvencesi
+@ref İş K. md. 20
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Feshin geçersizliği iddiasıyla dava açmadan önce, fesih bildiriminin tebliğinden itibaren …… içinde arabulucuya başvurulması zorunludur.
+= bir ay
+~ on gün | iki hafta | iki ay | altı iş günü
+
+@konu Çalışma süreleri
+@ref İş K. md. 64
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Telafi çalışması, günlük en çok çalışma süresini aşmamak koşuluyla günde …… fazla olamaz.
+= üç saatten
+~ iki saatten | bir saatten | dört saatten | beş saatten
+
+@konu Yıllık ücretli izin
+@ref İş K. md. 53
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Hizmet süresi beş yıldan fazla on beş yıldan az olan işçilere verilecek yıllık ücretli izin süresi …… az olamaz.
+= yirmi günden
+~ on dört günden | on sekiz günden | yirmi altı günden | yirmi dört günden
+
+@konu Fesih ve iş güvencesi
+@ref İş K. md. 18
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İş güvencesinden yararlanmak için işyerinde otuz veya daha fazla işçi çalışması ve işçinin en az …… kıdeminin bulunması gerekir.
+= altı aylık
+~ bir yıllık | üç aylık | iki yıllık | dört aylık
+
+@konu Fesih ve iş güvencesi
+@ref İş K. md. 21
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İşçi işe başlatılmazsa işveren, en az dört aylık ve en çok …… ücreti tutarında işe başlatmama tazminatı öder.
+= sekiz aylık
+~ altı aylık | on iki aylık | on aylık | beş aylık
+
+@konu Çalışma süreleri
+@ref İş K. md. 68
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Ara dinlenmesi, yedi buçuk saatten fazla süreli işlerde …… olarak verilir.
+= bir saat
+~ yarım saat | on beş dakika | bir buçuk saat | iki saat
+
+@konu Kıdem tazminatı
+@ref 1475 s. İş K. md. 14
+#sayi
+? 1475 sayılı İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kıdem tazminatı, iş sözleşmesinin devamı süresince her geçen tam yıl için …… ücret tutarında ödenir.
+= otuz günlük
+~ on beş günlük | yirmi günlük | kırk beş günlük | altmış günlük
+
+@konu Haklı nedenle fesih
+@ref İş K. md. 26
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Ahlak ve iyi niyet kurallarına uymayan hâllere dayanan haklı fesih yetkisi, eylemin öğrenildiği günden başlayarak …… geçtikten sonra kullanılamaz.
+= altı iş günü
+~ üç iş günü | on iş günü | otuz gün | bir ay
+
+@konu Kapsam ve tanımlar
+@ref İş K. md. 3
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İşyerini kuran veya devralan işveren, işyerini …… içinde bildirmekle yükümlüdür.
+= bir ay
+~ on beş gün | üç ay | bir yıl | altı ay
+
+@konu İş sözleşmesi
+@ref İş K. md. 8
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yazılı sözleşme yapılmayan hâllerde işveren işçiye en geç …… içinde çalışma koşullarını gösteren yazılı bir belge verir.
+= iki ay
+~ bir ay | üç ay | on beş gün | altı ay
+
+@konu İş sözleşmesi
+@ref İş K. md. 14
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Çağrı üzerine çalışmada haftalık çalışma süresi belirlenmemişse haftalık …… kararlaştırılmış sayılır.
+= yirmi saat
+~ on saat | otuz saat | kırk beş saat | on beş saat
+
+@konu Kapsam ve tanımlar
+@ref İş K. md. 5
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Eşit davranma borcuna aykırılıkta işçi …… ücreti tutarında uygun bir tazminat isteyebilir.
+= dört aya kadar
+~ iki aya kadar | altı aya kadar | on iki aya kadar | sekiz aya kadar
+
+@konu Fesih ve iş güvencesi
+@ref İş K. md. 17
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Fesih hakkının kötüye kullanılması hâlinde işçiye bildirim süresine ait ücretin …… tutarında tazminat ödenir.
+= üç katı
+~ iki katı | dört katı | yarısı | beş katı
+
+@konu Fesih ve iş güvencesi
+@ref İş K. md. 20
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Arabuluculukta anlaşma sağlanamazsa son tutanağın düzenlendiği tarihten itibaren …… içinde iş mahkemesinde dava açılabilir.
+= iki hafta
+~ bir hafta | bir ay | on gün | üç hafta
+
+@konu Fesih ve iş güvencesi
+@ref İş K. md. 21
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İşe iade kararı kesinleşen işçi, kararın tebliğinden itibaren …… içinde işe başlamak için işverene başvurmalıdır.
+= on iş günü
+~ beş iş günü | bir ay | altı iş günü | on beş gün
+
+@konu Çalışma süreleri
+@ref İş K. md. 69
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İşçilerin gece çalışmaları …… geçemez.
+= yedi buçuk saati
+~ sekiz saati | altı saati | dokuz saati | on bir saati
+
+@konu Çalışma süreleri
+@ref İş K. md. 63
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denkleştirme esasının uygulandığı hâllerde dahi günlük çalışma süresi …… aşamaz.
+= on bir saati
+~ dokuz saati | on saati | on iki saati | on dört saati
+
+@konu Ücret
+@ref İş K. md. 35
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İşçilerin aylık ücretlerinin …… fazlası haczedilemez.
+= dörtte birinden
+~ yarısından | üçte birinden | beşte birinden | onda birinden
+
+@konu Ücret
+@ref İş K. md. 38
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Ücret kesme cezası bir ayda …… fazla olamaz.
+= iki gündelikten
+~ bir gündelikten | üç gündelikten | beş gündelikten | yedi gündelikten
+
+@konu Yıllık ücretli izin
+@ref İş K. md. 56
+#sayi
+? İş Kanunu'na göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yıllık iznini başka bir yerde geçirecek işçiye gidiş ve dönüşte toplam …… kadar ücretsiz yol izni verilir.
+= dört güne
+~ iki güne | üç güne | yedi güne | on güne
+
+@k Sosyal Güvenlik
+@konu Sigorta kolları ve tanımlar
+@ref 5510 s. K. md. 3
++ Kısa vadeli sigorta kolları; iş kazası ve meslek hastalığı, hastalık ve analık sigortasıdır.
+- Kısa vadeli sigorta kolları; malullük, yaşlılık ve ölüm sigortasıdır.
+
++ Uzun vadeli sigorta kolları; malullük, yaşlılık ve ölüm sigortasıdır.
+- İşsizlik sigortası uzun vadeli sigorta kollarındandır.
+
++ İşsizlik sigortası 5510 sayılı Kanun'da değil, 4447 sayılı İşsizlik Sigortası Kanunu'nda düzenlenmiştir.
+- İşsizlik sigortası 5510 sayılı Kanun'daki kısa vadeli sigorta kollarındandır.
+
++ Ücret; 4/1-(a) ve (c) kapsamındaki sigortalılara saatlik, günlük, haftalık, aylık veya yıllık olarak para ile ödenen ve süreklilik niteliği taşıyan brüt tutardır.
+- 5510 sayılı Kanun'a göre ücret, sigortalıya ödenen net tutardır.
+
+@konu Sigortalılık statüleri
+@ref 5510 s. K. md. 4-5
++ Hizmet akdiyle bir veya birden fazla işveren tarafından çalıştırılanlar 4/1-(a) kapsamında sigortalı sayılır.
+- Kendi adına ve hesabına bağımsız çalışanlar 4/1-(a) kapsamında sigortalı sayılır.
+
++ Ticari kazanç veya serbest meslek kazancı nedeniyle gelir vergisi mükellefi olanlar ile gelir vergisinden muaf olup esnaf ve sanatkâr siciline kayıtlı olanlar 4/1-(b) kapsamında sigortalıdır.
+- Gelir vergisinden muaf olup esnaf ve sanatkâr siciline kayıtlı olanlar 4/1-(a) kapsamında sigortalıdır.
+
++ Limited şirket ortakları ile anonim şirketlerin yönetim kurulu üyesi olan ortakları 4/1-(b) kapsamında sigortalı sayılır.
+- Limited şirket ortakları 4/1-(a) kapsamında sigortalı sayılır.
+
++ Köy ve mahalle muhtarları 4/1-(b) kapsamında sigortalı sayılır.
+- Köy ve mahalle muhtarları 4/1-(c) kapsamında sigortalı sayılır.
+
++ Kamu idarelerinde kadro veya pozisyonlarda çalışanlar 4/1-(c) kapsamında sigortalı sayılır.
+- Kamu idarelerinde kadrolu çalışan memurlar 4/1-(b) kapsamında sigortalı sayılır.
+
++ Aday çırak, çırak ve işletmelerde mesleki eğitim gören öğrenciler hakkında iş kazası ve meslek hastalığı ile hastalık sigortası hükümleri uygulanır.
+- Çıraklar hakkında 5510 sayılı Kanun'un hiçbir sigorta kolu uygulanmaz.
+
++ Yükseköğrenimleri sırasında zorunlu staja tabi tutulan öğrenciler hakkında iş kazası ve meslek hastalığı sigortası uygulanır.
+- Zorunlu staja tabi yükseköğrenim öğrencileri hakkında malullük, yaşlılık ve ölüm sigortası uygulanır.
+
+@konu Sigortalı sayılmayanlar
+@ref 5510 s. K. md. 6
++ İşverenin işyerinde ücretsiz çalışan eşi sigortalı sayılmaz.
+- İşverenin işyerinde ücretsiz çalışan eşi zorunlu olarak 4/1-(a) sigortalısı sayılır.
+
++ Aynı konutta birlikte yaşayan üçüncü derece dahil hısımlar arasında, dışarıdan başka kimse katılmaksızın konut içinde yapılan işlerde çalışanlar sigortalı sayılmaz.
+- Aile içinde, dışarıdan kimse katılmaksızın konutta yapılan işlerde çalışan hısımlar 4/1-(a) sigortalısıdır.
+
++ Askerlik hizmetini er ve erbaş olarak yapmakta olanlar ile yedek subay okulu öğrencileri sigortalı sayılmaz.
+- Yedek subay okulu öğrencileri 4/1-(c) kapsamında sigortalı sayılır.
+
++ Gençlik ve spor faaliyetlerinde süreklilik arz etmeyecek şekilde görevlendirilenler sigortalı sayılmaz.
+- Spor faaliyetlerinde süreklilik arz etmeyen görevlendirmelerde bulunanlar 4/1-(a) kapsamında zorunlu sigortalıdır.
+
+@konu Bildirimler
+@ref 5510 s. K. md. 7-13
++ 4/1-(a) kapsamında çalışan kişi, işverence Kuruma bildirilmemiş olsa bile çalışmaya başlamakla sigortalı olur.
+- Sigortalılık, ancak işverenin Kuruma bildirimde bulunmasıyla kazanılır; bildirilmeyen çalışan sigortalı sayılmaz.
+
++ Sigortalılık haklarından vazgeçilemez.
+- Sigortalı, işverenle yapacağı yazılı anlaşmayla sigortalılık haklarından vazgeçebilir.
+
++ 4/1-(a) kapsamındaki sigortalılık, sigortalının çalışmaya başlamasıyla başlar.
+- 4/1-(a) kapsamındaki sigortalılık, işverenin bildirgeyi verdiği ayın sonunda başlar.
+
++ İşveren, 4/1-(a) kapsamındaki sigortalıyı sigortalılık başlangıcından önce sigortalı işe giriş bildirgesiyle Sosyal Güvenlik Kurumuna bildirmekle yükümlüdür.
+- İşveren, sigortalıyı işe başladıktan sonraki üç ay içinde bildirmekle yükümlüdür.
+
++ İnşaat, balıkçılık ve tarım işyerlerinde sigortalılık başlangıcından önce bildirilemeyen sigortalı en geç çalışmaya başladığı gün bildirilir.
+- İnşaat işyerlerinde sigortalı, çalışmaya başladıktan bir ay sonra bildirilebilir.
+
++ İlk defa işyeri bildirgesi verilecek işyerlerinde çalışmaya başlayan sigortalılar, sigortalı çalıştırmaya başlanılan tarihten itibaren bir ay içinde bildirilirse süresinde bildirilmiş sayılır.
+- İlk defa işyeri bildirgesi verilecek işyerlerinde sigortalılar bir yıl içinde bildirilebilir.
+
++ İşveren, sigortalı çalıştırmaya başladığı tarihte işyeri bildirgesini Kuruma vermekle yükümlüdür.
+- İşyeri bildirgesi, sigortalı çalıştırmaya başlanmasından itibaren altı ay içinde verilir.
+
++ 4/1-(a) kapsamındaki sigortalılık hizmet akdinin sona erdiği tarihte sona erer; işveren bu durumu sigortalı işten ayrılış bildirgesiyle ayrılışı izleyen on gün içinde Kuruma bildirir.
+- İşten ayrılan sigortalının bildirimi, ayrılış tarihinden itibaren üç ay içinde yapılabilir.
+
++ Ticari kazanç nedeniyle gelir vergisi mükellefi olanların 4/1-(b) kapsamındaki sigortalılığı, vergi mükellefiyetinin başladığı tarihten itibaren başlar.
+- Ticari kazanç mükelleflerinin 4/1-(b) sigortalılığı, Kuruma ilk prim ödemesinin yapıldığı tarihte başlar.
+
+@konu İş kazası ve meslek hastalığı
+@ref 5510 s. K. md. 13-14, 19
++ Sigortalının işyerinde bulunduğu sırada veya işveren tarafından sağlanan bir taşıtla işin yapıldığı yere gidiş gelişi sırasında meydana gelen olay iş kazasıdır.
+- İşveren tarafından sağlanan servis aracıyla işe gidiş sırasında meydana gelen kaza iş kazası sayılmaz.
+
++ Emziren kadın sigortalının, iş mevzuatı gereğince çocuğuna süt vermek için ayrılan zamanlarda meydana gelen olay iş kazasıdır.
+- Süt izni sırasında meydana gelen olay iş kazası sayılmaz.
+
++ Sigortalının, işveren tarafından görevli olarak işyeri dışında başka bir yere gönderilmesi nedeniyle asıl işini yapmaksızın geçen zamanlarda meydana gelen olay iş kazasıdır.
+- Görevli olarak başka bir yere gönderilen sigortalının asıl işini yapmadığı zamanlarda uğradığı kaza iş kazası sayılmaz.
+
++ İş kazası, işveren tarafından olaydan sonraki üç iş günü içinde Sosyal Güvenlik Kurumuna bildirilir.
+- İş kazası, işveren tarafından olaydan sonraki otuz gün içinde Kuruma bildirilir.
+
++ Meslek hastalığı, sigortalının çalıştığı veya yaptığı işin niteliğinden dolayı tekrarlanan bir sebeple veya işin yürütüm şartları yüzünden uğradığı geçici veya sürekli hastalık, bedensel veya ruhsal engellilik hâlidir.
+- Meslek hastalığı, sigortalının işyeri dışında tek bir olay sonucu uğradığı ani bedensel zarardır.
+
++ İş kazası veya meslek hastalığı sonucu meslekte kazanma gücünü en az yüzde on oranında kaybeden sigortalıya sürekli iş göremezlik geliri bağlanır.
+- Sürekli iş göremezlik geliri, meslekte kazanma gücünün en az yüzde altmış oranında kaybedilmesi hâlinde bağlanır.
+
++ Sürekli tam iş göremezlik hâlinde sigortalıya aylık kazancının yüzde yetmişi oranında gelir bağlanır; kısmi iş göremezlikte bu tutar meslekte kazanma gücü kayıp oranıyla çarpılır.
+- Sürekli tam iş göremezlik hâlinde sigortalıya aylık kazancının yüzde ellisi oranında gelir bağlanır.
+
+@konu Kısa vadeli sigorta hakları
+@ref 5510 s. K. md. 15-18
++ İş kazası ve meslek hastalığı hâlinde geçici iş göremezliğin her günü için geçici iş göremezlik ödeneği verilir.
+- İş kazasında geçici iş göremezlik ödeneği ancak iş göremezliğin onuncu gününden itibaren ödenir.
+
++ Hastalık hâlinde geçici iş göremezlik ödeneği, iş göremezliğin üçüncü gününden başlamak üzere ve iş göremezliğin başladığı tarihten önceki bir yıl içinde en az doksan gün kısa vadeli sigorta primi bildirilmiş olması şartıyla verilir.
+- Hastalık hâlinde geçici iş göremezlik ödeneği, hiçbir prim şartı aranmaksızın ilk günden itibaren ödenir.
+
++ Geçici iş göremezlik ödeneği, yatarak tedavilerde günlük kazancın yarısı, ayakta tedavilerde üçte ikisidir.
+- Geçici iş göremezlik ödeneği, tedavi türüne bakılmaksızın günlük kazancın tamamıdır.
+
++ 4/1-(b) kapsamındaki sigortalılara hastalık sigortasından geçici iş göremezlik ödeneği verilmez.
+- 4/1-(b) kapsamındaki sigortalılara hastalık hâlinde ilk günden itibaren geçici iş göremezlik ödeneği verilir.
+
++ Analık sigortasından sağlanan haklar arasında geçici iş göremezlik ödeneği ve emzirme ödeneği yer alır.
+- Emzirme ödeneği ölüm sigortası kapsamında sağlanır.
+
++ İş kazası veya meslek hastalığı sonucu ölen sigortalının hak sahiplerine gelir bağlanır ve cenaze ödeneği verilir.
+- İş kazası sonucu ölen sigortalının hak sahiplerine gelir bağlanmaz.
+
+@konu Uzun vadeli sigorta hakları
+@ref 5510 s. K. md. 25-41, 50
++ Çalışma gücünün veya meslekte kazanma gücünün en az yüzde altmışını kaybettiği Kurum Sağlık Kurulunca tespit edilen sigortalı malul sayılır.
+- Çalışma gücünün en az yüzde kırkını kaybeden sigortalı malul sayılır.
+
++ Malullük aylığı için sigortalının en az on yıldan beri sigortalı olması ve toplam en az 1800 gün malullük, yaşlılık ve ölüm sigortası primi bildirilmiş olması gerekir.
+- Malullük aylığı için en az beş yıldan beri sigortalı olmak ve 900 gün prim bildirilmiş olması yeterlidir.
+
++ Başkasının sürekli bakımına muhtaç derecede malul olan sigortalı için sigortalılık süresi aranmaksızın 1800 gün prim bildirilmiş olması yeterlidir.
+- Başkasının sürekli bakımına muhtaç malullerde prim gün sayısı şartı aranmaz.
+
++ Ölüm aylığı için en az 1800 gün malullük, yaşlılık ve ölüm sigortası primi bildirilmiş olması veya 4/1-(a) sigortalıları için borçlanma süreleri hariç en az beş yıldan beri sigortalı olup toplam 900 gün prim bildirilmiş olması gerekir.
+- Ölüm aylığı için 4/1-(b) sigortalılarında da beş yıllık sigortalılık ve 900 gün prim yeterlidir.
+
++ Er veya erbaş olarak silah altında geçen süreler borçlanılabilir.
+- Askerlik süreleri hiçbir şekilde borçlanılamaz.
+
++ İsteğe bağlı sigortalı olabilmek için Türkiye'de ikamet etmek ve on sekiz yaşını doldurmuş olmak gerekir.
+- İsteğe bağlı sigortalı olabilmek için yirmi beş yaşını doldurmuş olmak gerekir.
+
+@konu Prim ve sorumluluk
+@ref 5510 s. K. md. 12, 60, 81-93
++ Kurumca bağlanan gelir ve aylıklar, nafaka borçları ve Kurumun alacakları dışında haczedilemez ve başkasına devredilemez.
+- Kurumca bağlanan gelir ve aylıkların tamamı her türlü borç için haczedilebilir.
+
++ Türkiye'de ikamet eden ve başka bir kapsamda genel sağlık sigortalısı ya da bakmakla yükümlü olunan kişi sayılmayan vatandaşlar genel sağlık sigortalısı sayılır.
+- Genel sağlık sigortası yalnızca hizmet akdiyle çalışanları kapsar.
+
++ Kurumun prim ve diğer alacakları on yıllık zamanaşımına tabidir.
+- Kurumun prim alacakları beş yıllık zamanaşımına tabidir.
+
++ 4/1-(a) kapsamındaki sigortalılara ait primler, ait olduğu ayı izleyen ayın sonuna kadar işverence ödenir.
+- 4/1-(a) kapsamındaki sigortalıların primleri ait olduğu yılın sonunda toplu olarak ödenir.
+
++ 4/1-(a) kapsamındaki sigortalılar için kısa vadeli sigorta kolları priminin tamamını işveren öder.
+- Kısa vadeli sigorta kolları primi işçi ve işveren tarafından yarı yarıya ödenir.
+
++ Asıl işveren, 5510 sayılı Kanun'un işverene yüklediği yükümlülüklerden alt işverenle birlikte sorumludur.
+- Alt işverenin sigortalılarına ilişkin yükümlülüklerden yalnızca alt işveren sorumludur.
+
++ İşveren vekili, işverenin 5510 sayılı Kanun'dan doğan yükümlülüklerinden işverenle birlikte müteselsilen sorumludur.
+- İşveren vekili, işverenin Kanun'dan doğan yükümlülüklerinden hiçbir şekilde sorumlu tutulamaz.
+
+@konu Sigorta kolları ve tanımlar
+@ref 5510 s. K. md. 3
+#kume
+?+ 5510 sayılı Kanun'a göre aşağıdakilerden hangisi kısa vadeli sigorta kollarındandır?
+= Analık sigortası
+= Hastalık sigortası
+= İş kazası ve meslek hastalığı sigortası
+~ Malullük sigortası
+~ Yaşlılık sigortası
+~ Ölüm sigortası
+~ İşsizlik sigortası
+~ Bireysel emeklilik
+
+@konu Sigorta kolları ve tanımlar
+@ref 5510 s. K. md. 3
+#kume
+?+ 5510 sayılı Kanun'a göre aşağıdakilerden hangisi uzun vadeli sigorta kollarındandır?
+= Malullük sigortası
+= Yaşlılık sigortası
+= Ölüm sigortası
+~ Analık sigortası
+~ Hastalık sigortası
+~ İş kazası ve meslek hastalığı sigortası
+~ İşsizlik sigortası
+~ Ücret garanti fonu
+
+@konu Sigortalı sayılmayanlar
+@ref 5510 s. K. md. 6
+#kume
+? 5510 sayılı Kanun'a göre aşağıdakilerden hangisi sigortalı sayılmayanlardan biri değildir?
+?+ 5510 sayılı Kanun'a göre aşağıdakilerden hangisi sigortalı sayılmaz?
+= İşverenin işyerinde ücretsiz çalışan eşi
+= Askerlik hizmetini er ve erbaş olarak yapanlar ile yedek subay okulu öğrencileri
+= Gençlik ve spor faaliyetlerinde süreklilik arz etmeyecek şekilde görevlendirilenler
+= Aynı konutta yaşayan üçüncü derece dahil hısımlar arasında konut içinde yapılan işlerde çalışanlar
+~ Köy ve mahalle muhtarları
+~ Limited şirket ortakları
+~ Kamu idarelerinde kadrolu çalışanlar
+~ Hizmet akdiyle çalışan genel müdür
+
+@konu Kısa vadeli sigorta hakları
+@ref 5510 s. K. md. 16-18
+#kume
+? 5510 sayılı Kanun'a göre aşağıdakilerden hangisi kısa vadeli sigorta kollarından sağlanan haklardan biri değildir?
+?+ 5510 sayılı Kanun'a göre aşağıdakilerden hangisi kısa vadeli sigorta kollarından sağlanan haklardandır?
+= Geçici iş göremezlik ödeneği
+= Sürekli iş göremezlik geliri
+= Emzirme ödeneği
+= İş kazası sonucu ölen sigortalının hak sahiplerine gelir bağlanması
+= İş kazası sonucu ölen sigortalı için cenaze ödeneği
+~ Malullük aylığı
+~ Yaşlılık aylığı
+~ İşsizlik ödeneği
+~ Kıdem tazminatı
+
+@konu İş kazası ve meslek hastalığı
+@ref 5510 s. K. md. 13
+#kume
+? 5510 sayılı Kanun'a göre aşağıdakilerden hangisi iş kazası sayılan hâllerden biri değildir?
+= Sigortalının işyerinde bulunduğu sırada meydana gelen olay
+= Sigortalının işverence sağlanan taşıtla işe gidiş gelişi sırasında meydana gelen olay
+= Emziren kadın sigortalının süt izni sırasında meydana gelen olay
+= Görevli olarak işyeri dışına gönderilen sigortalının asıl işini yapmaksızın geçen zamanda meydana gelen olay
+= İşverence yürütülen iş nedeniyle sigortalının işyeri dışında bulunduğu sırada meydana gelen olay
+~ Sigortalının yıllık izinde iken tatil yerinde uğradığı kaza
+~ Sigortalının hafta tatilinde evinde uğradığı kaza
+~ Sigortalının işten ayrıldıktan bir ay sonra geçirdiği trafik kazası
+
+@konu Sigortalılık statüleri
+@ref 5510 s. K. md. 4
+#kume
+? 5510 sayılı Kanun'a göre aşağıdakilerden hangisi 4/1-(b) kapsamında sigortalı değildir?
+?+ 5510 sayılı Kanun'a göre aşağıdakilerden hangisi 4/1-(b) kapsamında sigortalıdır?
+= Limited şirket ortağı
+= Anonim şirketin yönetim kurulu üyesi olan ortağı
+= Köy muhtarı
+= Serbest meslek kazancı nedeniyle gelir vergisi mükellefi olan avukat
+= Gelir vergisinden muaf olup esnaf ve sanatkâr siciline kayıtlı esnaf
+~ Hizmet akdiyle çalışan işçi
+~ Kamu idaresinde kadrolu memur
+~ Hizmet akdiyle çalışan, pay sahibi olmayan genel müdür
+~ Yedek subay okulu öğrencisi
+
+@konu İş kazası ve meslek hastalığı
+@ref 5510 s. K. md. 13
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İş kazası, işveren tarafından olaydan sonraki …… içinde Sosyal Güvenlik Kurumuna bildirilir.
+= üç iş günü
+~ bir gün | on gün | bir ay | yedi gün
+
+@konu Prim ve sorumluluk
+@ref 5510 s. K. md. 93
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kurumun prim ve diğer alacakları …… zamanaşımına tabidir.
+= on yıllık
+~ beş yıllık | iki yıllık | yirmi yıllık | üç yıllık
+
+@konu Bildirimler
+@ref 5510 s. K. md. 8
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İlk defa işyeri bildirgesi verilecek işyerlerinde çalışmaya başlayan sigortalılar, sigortalı çalıştırmaya başlanılan tarihten itibaren …… içinde bildirilirse süresinde bildirilmiş sayılır.
+= bir ay
+~ on gün | on beş gün | üç ay | iki ay
+
+@konu Uzun vadeli sigorta hakları
+@ref 5510 s. K. md. 25
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Malul sayılabilmek için çalışma gücünün veya meslekte kazanma gücünün en az yüzde …… kaybedilmiş olması gerekir.
+= altmışının
+~ kırkının | ellisinin | yetmişinin | otuzunun
+
+@konu Kısa vadeli sigorta hakları
+@ref 5510 s. K. md. 18
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Hastalık hâlinde geçici iş göremezlik ödeneği, iş göremezliğin başladığı tarihten önceki bir yıl içinde en az …… kısa vadeli sigorta primi bildirilmiş olması şartıyla verilir.
+= doksan gün
+~ altmış gün | yüz yirmi gün | otuz gün | yüz seksen gün
+
+@konu Bildirimler
+@ref 5510 s. K. md. 9
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İşveren, işten ayrılan sigortalıyı ayrılış tarihini izleyen …… içinde Kuruma bildirir.
+= on gün
+~ beş gün | on beş gün | otuz gün | üç iş günü
+
+@konu İş kazası ve meslek hastalığı
+@ref 5510 s. K. md. 19
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sürekli tam iş göremezlik hâlinde sigortalıya aylık kazancının yüzde …… oranında gelir bağlanır.
+= yetmişi
+~ ellisi | altmışı | sekseni | yüzü
+
+@konu İş kazası ve meslek hastalığı
+@ref 5510 s. K. md. 19
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İş kazası veya meslek hastalığı sonucu meslekte kazanma gücünü en az yüzde …… oranında kaybeden sigortalıya sürekli iş göremezlik geliri bağlanır.
+= on
+~ beş | yirmi | yirmi beş | altmış
+
+@konu Uzun vadeli sigorta hakları
+@ref 5510 s. K. md. 26
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Malullük aylığı için sigortalının en az …… sigortalı olması ve toplam en az 1800 gün prim bildirilmiş olması gerekir.
+= on yıldan beri
+~ beş yıldan beri | yedi yıldan beri | on beş yıldan beri | üç yıldan beri
+
+@konu Kısa vadeli sigorta hakları
+@ref 5510 s. K. md. 18
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Geçici iş göremezlik ödeneği, ayakta tedavilerde günlük kazancın …… kadardır.
+= üçte ikisi
+~ yarısı | tamamı | dörtte üçü | üçte biri
+
+@konu Kısa vadeli sigorta hakları
+@ref 5510 s. K. md. 18
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Hastalık hâlinde geçici iş göremezlik ödeneği, iş göremezliğin …… gününden başlamak üzere verilir.
+= üçüncü
+~ birinci | ikinci | beşinci | onuncu
+
+@konu Uzun vadeli sigorta hakları
+@ref 5510 s. K. md. 32
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Ölüm aylığı için 4/1-(a) sigortalılarında borçlanma süreleri hariç en az beş yıldan beri sigortalı olup toplam …… prim bildirilmiş olması yeterlidir.
+= 900 gün
+~ 1800 gün | 600 gün | 1260 gün | 3600 gün
+
+@konu Uzun vadeli sigorta hakları
+@ref 5510 s. K. md. 32
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Ölüm aylığı için genel kural olarak en az …… malullük, yaşlılık ve ölüm sigortası primi bildirilmiş olmalıdır.
+= 1800 gün
+~ 900 gün | 3600 gün | 5400 gün | 7200 gün
+
+@konu Bildirimler
+@ref 5510 s. K. md. 8
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İnşaat, balıkçılık ve tarım işyerlerinde sigortalılık başlangıcından önce bildirilemeyen sigortalı en geç …… bildirilir.
+= çalışmaya başladığı gün
+~ çalışmaya başladığı günü izleyen gün | çalışmaya başladığı haftanın sonunda | çalışmaya başladığı ayın sonunda | çalışmaya başladığı tarihten itibaren on gün içinde
+
+@konu Uzun vadeli sigorta hakları
+@ref 5510 s. K. md. 50
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İsteğe bağlı sigortalı olabilmek için Türkiye'de ikamet etmek ve …… yaşını doldurmuş olmak gerekir.
+= on sekiz
+~ on beş | yirmi bir | yirmi beş | on altı
+
+@konu Kısa vadeli sigorta hakları
+@ref 5510 s. K. md. 18
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Geçici iş göremezlik ödeneği, yatarak tedavilerde günlük kazancın …… kadardır.
+= yarısı
+~ üçte ikisi | tamamı | dörtte biri | üçte biri
+
+@konu Prim ve sorumluluk
+@ref 5510 s. K. md. 88
+#sayi
+? 5510 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> 4/1-(a) kapsamındaki sigortalılara ait primler, ait olduğu ayı izleyen …… kadar işverence ödenir.
+= ayın sonuna
+~ ayın on beşine | yılın sonuna | üçüncü ayın sonuna | ayın onuna
+
+@k İdari Yargılama
+@konu İdari dava türleri
+@ref 2577 s. İYUK md. 2-5, 12-13
++ İdari dava türleri; iptal davaları, tam yargı davaları ve kamu hizmetleriyle ilgili imtiyaz şartlaşma ve sözleşmelerinden doğan uyuşmazlıklarda açılan idari davalardır.
+- İdari dava türleri yalnızca iptal davaları ve tespit davalarıdır.
+
++ İptal davaları, idari işlemlerin yetki, şekil, sebep, konu ve maksat yönlerinden biriyle hukuka aykırı olduğundan menfaati ihlal edilenler tarafından açılan davalardır.
+- İptal davası yalnızca idari eylemlerden doğan zararların tazmini için açılır.
+
++ Tam yargı davaları, idari eylem ve işlemlerden dolayı kişisel hakları doğrudan muhtel olanlar tarafından açılan davalardır.
+- Tam yargı davaları, kişisel hakları ihlal edilmeyenler tarafından da kamu yararı gerekçesiyle açılabilir.
+
++ İdari davalar Danıştaya, idare ve vergi mahkemelerine hitaben yazılmış imzalı dilekçelerle açılır.
+- İdari davalar, ilgili idareye yapılan sözlü başvuruyla açılır.
+
++ Her idari işlem aleyhine ayrı ayrı dava açılır; ancak aralarında maddi veya hukuki yönden bağlılık ya da sebep-sonuç ilişkisi bulunan birden fazla işleme karşı bir dilekçeyle de dava açılabilir.
+- Birden fazla idari işleme karşı, aralarında bağlılık bulunsa bile tek dilekçeyle dava açılamaz.
+
++ İlgililer haklarındaki idari işlemden dolayı doğrudan tam yargı davası açabilecekleri gibi, önce iptal davası açıp bu davanın kararının tebliği üzerine dava açma süresi içinde tam yargı davası da açabilir.
+- İptal davası açılmışsa aynı işlem nedeniyle sonradan tam yargı davası açılamaz.
+
++ İdari eylemlerden hakları ihlal edilenler, dava açmadan önce eylemi öğrendikleri tarihten itibaren bir yıl ve her hâlde eylem tarihinden itibaren beş yıl içinde ilgili idareye başvurmalıdır.
+- İdari eylemlerden doğan zararlar için idareye başvurmadan doğrudan tam yargı davası açılır.
+
+@konu Dava açma süreleri
+@ref 2577 s. İYUK md. 7-11, 20/A-20/B
++ Dava açma süresi, özel kanunlarda ayrı süre gösterilmeyen hâllerde Danıştayda ve idare mahkemelerinde altmış gün, vergi mahkemelerinde otuz gündür.
+- Dava açma süresi Danıştay, idare ve vergi mahkemelerinde otuz gündür.
+
++ Dava açma süreleri, idari uyuşmazlıklarda yazılı bildirim tarihini izleyen günden başlar.
+- Dava açma süresi, idari işlemin yapıldığı tarihte işlemeye başlar.
+
++ İlanı gereken düzenleyici işlemlerde dava açma süresi ilan tarihini izleyen günden başlar.
+- Düzenleyici işlemlerde dava açma süresi, işlemin hazırlandığı tarihten başlar.
+
++ Sürenin son günü resmî tatile rastlarsa süre, tatili izleyen ilk iş günü bitimine kadar uzar.
+- Sürenin son günü tatile rastlarsa süre uzamaz; tatilden önceki son iş gününde sona erer.
+
++ İdari yargıda adli tatil 20 Temmuz'da başlar ve 31 Ağustos'ta sona erer; sürelerin bitimi adli tatile rastlarsa süreler tatilin sona erdiği günü izleyen tarihten itibaren yedi gün uzamış sayılır.
+- Sürelerin bitimi adli tatile rastlarsa süreler tatilin bitiminden itibaren otuz gün uzar.
+
++ İlgililer, haklarında idari davaya konu olabilecek bir işlem veya eylemin yapılması için idari makamlara başvurabilir; otuz gün içinde cevap verilmezse istek reddedilmiş sayılır.
+- İdareye yapılan başvuruya altmış gün içinde cevap verilmezse istek kabul edilmiş sayılır.
+
++ İdari dava açılmadan önce üst makama başvurulması, işlemeye başlamış olan dava açma süresini durdurur; isteğin reddi hâlinde süre yeniden işler ve başvuru tarihine kadar geçen süre de hesaba katılır.
+- Üst makama başvurulması dava açma süresini etkilemez.
+
++ İvedi yargılama usulüne tabi davalarda (ihale işlemleri, acele kamulaştırma vb.) dava açma süresi otuz gündür.
+- İhale işlemlerine karşı dava açma süresi altmış gündür.
+
++ Milli Eğitim Bakanlığı ile ÖSYM tarafından yapılan merkezi ve ortak sınavlara, bunlara ilişkin işlemlere ve sınav sonuçlarına karşı dava açma süresi on gündür.
+- Merkezi sınavlara ilişkin işlemlere karşı dava açma süresi altmış gündür.
+
+@konu Görev ve yetki
+@ref 2577 s. İYUK md. 2, 32-37
++ İdari yargı yetkisi, idari eylem ve işlemlerin hukuka uygunluğunun denetimiyle sınırlıdır; idari yargı mercileri yerindelik denetimi yapamaz.
+- İdari yargı mercileri, idari işlemlerin yerindeliğini de denetleyerek idarenin takdir yetkisini kullanabilir.
+
++ İdari davalarda yetkili mahkeme, kural olarak dava konusu idari işlemi yapan idari merciin bulunduğu yer idare mahkemesidir.
+- İdari davalarda yetkili mahkeme, her durumda davacının yerleşim yeri idare mahkemesidir.
+
++ Vergi davalarında yetkili mahkeme, kural olarak uyuşmazlık konusu vergiyi tarh eden veya tahakkuk ettiren dairenin bulunduğu yer vergi mahkemesidir.
+- Vergi davalarında yetkili mahkeme, mükellefin dilediği herhangi bir vergi mahkemesidir.
+
++ Kamu görevlilerinin özlük işlerinden doğan davalarda yetkili mahkeme, kural olarak ilgilinin görev yaptığı yer idare mahkemesidir.
+- Kamu görevlilerinin özlük işlerinden doğan davalar her durumda Ankara idare mahkemelerinde görülür.
+
+@konu İlk inceleme ve yargılama
+@ref 2577 s. İYUK md. 1, 6, 14-20
++ Dava, dilekçenin deftere kaydının yapıldığı tarihte açılmış sayılır.
+- Dava, dilekçenin hâkim tarafından incelendiği tarihte açılmış sayılır.
+
++ Dava dilekçeleri, idari dava daire veya mahkemesi bulunmayan yerlerde asliye hukuk hâkimliklerine, yabancı ülkelerde Türk konsolosluklarına da verilebilir.
+- İdari dava dilekçeleri yalnızca davanın görüleceği idare veya vergi mahkemesine verilebilir.
+
++ İlk inceleme, dilekçenin alındığı tarihten itibaren en geç on beş gün içinde sonuçlandırılır.
+- İlk inceleme, dilekçenin alındığı tarihten itibaren altı ay içinde yapılır.
+
++ Dilekçeler üzerine yapılacak ilk incelemede görev ve yetki, idari merci tecavüzü, ehliyet, idari davaya konu olacak kesin ve yürütülmesi gereken bir işlem olup olmadığı, süre aşımı ve husumet hususlarına bakılır.
+- İlk incelemede davanın ivedilikle sonuçlandırılması gerekip gerekmediği de incelenir.
+
++ İdari yargıda mahkeme, bakmakta olduğu davalara ait her türlü incelemeyi kendiliğinden yapar (re'sen araştırma ilkesi).
+- İdari yargılamada hâkim yalnızca tarafların sunduğu delillerle bağlıdır; re'sen araştırma yapamaz.
+
++ İdari yargıda kural olarak yazılı yargılama usulü uygulanır ve inceleme evrak üzerinde yapılır.
+- İdari yargıda kural olarak sözlü yargılama usulü uygulanır.
+
++ Harç veya posta ücreti verilmeden ya da eksik verilerek dava açılmışsa otuz gün içinde tamamlanması tebliğ edilir; süresinde tamamlanmazsa davanın açılmamış sayılmasına karar verilir.
+- Posta ücretini süresinde tamamlamayan davacının davası esastan reddedilir.
+
++ Davanın hasım gösterilmeden veya yanlış hasım gösterilerek açılması hâlinde dava dilekçesinin tespit edilecek gerçek hasma tebliğine karar verilir.
+- Husumetin yanlış idareye yöneltildiği anlaşılırsa dava esastan reddedilir.
+
++ Dilekçenin kanunda öngörülen şartlara uygun olmaması nedeniyle reddine karar verilirse, otuz gün içinde kanuna uygun şekilde yeniden dava açılabilir.
+- Dilekçe ret kararı üzerine aynı konuda yeniden dava açılamaz.
+
++ Taraflar, yapılacak tebliğlere karşı tebliğ tarihinden itibaren otuz gün içinde cevap verebilir.
+- Dava dilekçesine karşı savunma süresi yedi gündür.
+
+@konu Yürütmenin durdurulması ve kararların uygulanması
+@ref 2577 s. İYUK md. 27-28
++ Danıştayda veya idari mahkemelerde dava açılması, dava konusu idari işlemin yürütmesini durdurmaz.
+- İdari dava açılması, dava konusu işlemin yürütmesini kendiliğinden durdurur.
+
++ Yürütmenin durdurulmasına, idari işlemin uygulanması hâlinde telafisi güç veya imkânsız zararların doğması ve idari işlemin açıkça hukuka aykırı olması şartlarının birlikte gerçekleşmesi durumunda karar verilebilir.
+- Yürütmenin durdurulması için idari işlemin hukuka aykırı olması yeterlidir; zarar şartı aranmaz.
+
++ Yürütmenin durdurulması istemi hakkında verilen kararlara karşı tebliğden itibaren yedi gün içinde bir defaya mahsus olmak üzere itiraz edilebilir.
+- Yürütmenin durdurulması kararlarına karşı otuz gün içinde temyiz yoluna gidilir.
+
++ İdare, yargı kararlarının gereğini gecikmeksizin yerine getirmek zorundadır; bu süre kararın idareye tebliğinden itibaren otuz günü geçemez.
+- İdare, yargı kararlarını tebliğden itibaren altmış gün içinde uygulamakla yükümlüdür.
+
+@konu Kanun yolları
+@ref 2577 s. İYUK md. 45-55
++ İdare ve vergi mahkemelerinin kararlarına karşı bölge idare mahkemesine istinaf yoluyla başvurulabilir.
+- İdare mahkemesi kararlarına karşı yalnızca doğrudan Danıştaya temyiz yoluyla başvurulabilir.
+
++ İstinaf ve temyiz başvurusu, kararın tebliğinden itibaren otuz gün içinde yapılır.
+- İstinaf başvurusu kararın tebliğinden itibaren yedi gün içinde yapılır.
+
++ İdari yargılama hukukunda kanun yolları istinaf, temyiz, kanun yararına temyiz ve yargılamanın yenilenmesidir.
+- Şikâyet, idari yargı kararlarına karşı başvurulabilecek kanun yollarındandır.
+
++ Temyiz incelemesi sonucunda görev ve yetki dışında bir işe bakılmış olması, hukuka aykırı karar verilmesi veya usul hükümlerine uyulmamış olması hâllerinde karar bozulur.
+- Temyiz incelemesinde karar yalnızca usul hükümlerine uyulmaması hâlinde bozulabilir.
+
++ Kanun yararına bozma kararı, kesinleşmiş kararın hukuki sonuçlarını kaldırmaz.
+- Kanun yararına bozma kararı, kesinleşmiş kararın taraflar bakımından hukuki sonuçlarını ortadan kaldırır.
+
++ Kararın verilmesine esas olan belgelerin sahteliğinin anlaşılması yargılamanın yenilenmesi sebeplerindendir.
+- Yargılamanın yenilenmesi yalnızca kanun yararına bozma kararı üzerine istenebilir.
+
+@konu İlk inceleme ve yargılama
+@ref 2577 s. İYUK md. 14
+#kume
+? İYUK'a göre aşağıdakilerden hangisi ilk inceleme konularından biri değildir?
+?+ İYUK'a göre aşağıdakilerden hangisi ilk inceleme konularındandır?
+= Görev ve yetki
+= İdari merci tecavüzü
+= Ehliyet
+= Süre aşımı
+= Husumet
+= Kesin ve yürütülmesi gereken bir işlem olup olmadığı
+~ İvedilik
+~ Davanın esası
+~ Davacının mali durumu
+~ Kamu yararı
+
+@konu Kanun yolları
+@ref 2577 s. İYUK md. 45-55
+#kume
+? İYUK'a göre aşağıdakilerden hangisi idari yargıda kanun yollarından biri değildir?
+?+ İYUK'a göre aşağıdakilerden hangisi idari yargıda kanun yollarındandır?
+= İstinaf
+= Temyiz
+= Kanun yararına temyiz
+= Yargılamanın yenilenmesi
+~ Şikâyet
+~ Uzlaşma
+~ Arabuluculuk
+~ İhtiyati haciz
+
+@konu İdari dava türleri
+@ref 2577 s. İYUK md. 2
+#kume
+? İYUK'a göre aşağıdakilerden hangisi idari dava türlerinden biri değildir?
+?+ İYUK'a göre aşağıdakilerden hangisi idari dava türlerindendir?
+= İptal davası
+= Tam yargı davası
+= Kamu hizmetlerine ilişkin imtiyaz sözleşmelerinden doğan uyuşmazlıklarda açılan dava
+~ Menfi tespit davası
+~ Tenkis davası
+~ Ortaklığın giderilmesi davası
+~ İtirazın iptali davası
+
+@konu Dava açma süreleri
+@ref 2577 s. İYUK md. 7
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Dava açma süresi, özel kanunlarda ayrı süre gösterilmeyen hâllerde vergi mahkemelerinde …… gündür.
+= otuz
+~ altmış | on beş | doksan | yedi
+
+@konu Yürütmenin durdurulması ve kararların uygulanması
+@ref 2577 s. İYUK md. 27
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yürütmenin durdurulması istemi hakkında verilen kararlara karşı tebliğden itibaren …… içinde bir defaya mahsus olmak üzere itiraz edilebilir.
+= yedi gün
+~ on gün | on beş gün | otuz gün | üç gün
+
+@konu Yürütmenin durdurulması ve kararların uygulanması
+@ref 2577 s. İYUK md. 28
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İdare, yargı kararlarının gereğini gecikmeksizin yerine getirir; bu süre kararın idareye tebliğinden itibaren …… geçemez.
+= otuz günü
+~ on beş günü | altmış günü | yedi günü | doksan günü
+
+@konu Dava açma süreleri
+@ref 2577 s. İYUK md. 20/B
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Milli Eğitim Bakanlığı ile ÖSYM tarafından yapılan merkezi ve ortak sınavlara karşı dava açma süresi …… gündür.
+= on
+~ yedi | on beş | otuz | altmış
+
+@konu Dava açma süreleri
+@ref 2577 s. İYUK md. 10
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İdareye yapılan başvuruya …… içinde cevap verilmezse istek reddedilmiş sayılır.
+= otuz gün
+~ on beş gün | altmış gün | doksan gün | yedi gün
+
+@konu İdari dava türleri
+@ref 2577 s. İYUK md. 13
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İdari eylemlerden hakları ihlal edilenler, eylemi öğrendikleri tarihten itibaren bir yıl ve her hâlde eylem tarihinden itibaren …… içinde idareye başvurmalıdır.
+= beş yıl
+~ iki yıl | üç yıl | on yıl | altı ay
+
+@konu Dava açma süreleri
+@ref 2577 s. İYUK md. 7
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Dava açma süresi, özel kanunlarda ayrı süre gösterilmeyen hâllerde Danıştayda ve idare mahkemelerinde …… gündür.
+= altmış
+~ otuz | doksan | kırk beş | yüz yirmi
+
+@konu Dava açma süreleri
+@ref 2577 s. İYUK md. 20/A
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İvedi yargılama usulüne tabi davalarda dava açma süresi …… gündür.
+= otuz
+~ on | altmış | on beş | yedi
+
+@konu Kanun yolları
+@ref 2577 s. İYUK md. 45-46
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İstinaf ve temyiz başvurusu, kararın tebliğinden itibaren …… içinde yapılır.
+= otuz gün
+~ on beş gün | yedi gün | altmış gün | on gün
+
+@konu İlk inceleme ve yargılama
+@ref 2577 s. İYUK md. 15
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Dilekçenin kanuna aykırılık nedeniyle reddi hâlinde, …… içinde kanuna uygun şekilde yeniden dava açılabilir.
+= otuz gün
+~ on gün | on beş gün | altmış gün | yedi gün
+
+@konu Dava açma süreleri
+@ref 2577 s. İYUK md. 8, 61
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İdari yargıda adli tatil 20 Temmuz'da başlar ve …… sona erer.
+= 31 Ağustos'ta
+~ 1 Eylül'de | 15 Eylül'de | 31 Temmuz'da | 15 Ağustos'ta
+
+@konu İlk inceleme ve yargılama
+@ref 2577 s. İYUK md. 16
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Taraflar, yapılacak tebliğlere karşı tebliğ tarihinden itibaren …… içinde cevap verebilir.
+= otuz gün
+~ on beş gün | yedi gün | altmış gün | on gün
+
+@konu İlk inceleme ve yargılama
+@ref 2577 s. İYUK md. 6
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Harç veya posta ücreti eksik ödenerek dava açılmışsa, eksikliğin …… içinde tamamlanması tebliğ edilir.
+= otuz gün
+~ on beş gün | yedi gün | altmış gün | on gün
+
+@konu Dava açma süreleri
+@ref 2577 s. İYUK md. 8, 61
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sürelerin bitimi adli tatile rastlarsa süreler, tatilin sona erdiği günü izleyen tarihten itibaren …… uzamış sayılır.
+= yedi gün
+~ on gün | on beş gün | otuz gün | üç gün
+
+@konu Dava açma süreleri
+@ref 2577 s. İYUK md. 7
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İdari uyuşmazlıklarda dava açma süresi, yazılı bildirim tarihini …… başlar.
+= izleyen günden
+~ izleyen haftadan | izleyen ayın başından | izleyen iş gününden | izleyen on beşinci günden
+
+@konu Yürütmenin durdurulması ve kararların uygulanması
+@ref 2577 s. İYUK md. 27
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yürütmenin durdurulmasına, telafisi güç veya imkânsız zararların doğması ve idari işlemin …… hukuka aykırı olması şartlarının birlikte gerçekleşmesi durumunda karar verilebilir.
+= açıkça
+~ kısmen | muhtemelen | dolaylı olarak | şeklen
+
+@konu İdari dava türleri
+@ref 2577 s. İYUK md. 2
+#sayi
+? İYUK'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İptal davaları, idari işlemlerin yetki, şekil, sebep, konu ve …… yönlerinden biriyle hukuka aykırı olduğu iddiasıyla açılır.
+= maksat
+~ menfaat | ehliyet | süre | husumet

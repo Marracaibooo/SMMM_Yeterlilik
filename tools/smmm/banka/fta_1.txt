@@ -1,0 +1,342 @@
+// Finansal Tablolar ve Analizi bilgi bankası — oran analizi, dikey/yatay/trend analiz, nakit akış (TMS 7), fon akım (MSUGT), TMS 1. Derleme: 01.12.2026.
+
+@k Likidite oranları
+@konu Likidite oranları
+@ref Finansal analiz — likidite oranları
++ Cari oran, dönen varlıkların kısa vadeli yabancı kaynaklara bölünmesiyle bulunur.
+- Cari oran, kısa vadeli yabancı kaynakların dönen varlıklara bölünmesiyle bulunur.
+
++ Likidite (asit-test) oranında dönen varlıklardan stoklar ile paraya çevrilmesi güç diğer kalemler düşülür.
+- Likidite (asit-test) oranında stoklar da dönen varlıklara dahil edilir.
+
++ Nakit oranı, hazır değerler ile menkul kıymetlerin kısa vadeli yabancı kaynaklara oranıdır.
+- Nakit oranı, ticari alacakların kısa vadeli yabancı kaynaklara oranıdır.
+
++ Net işletme sermayesi, dönen varlıklardan kısa vadeli yabancı kaynakların düşülmesiyle bulunur.
+- Net işletme sermayesi dönen varlıklar toplamına eşittir.
+
++ Brüt (toplam) işletme sermayesi dönen varlıklar toplamıdır.
+- Brüt işletme sermayesi, dönen varlıklardan stokların düşülmesiyle bulunur.
+
++ Net işletme sermayesi negatif ise cari oran 1'in altındadır.
+- Net işletme sermayesi negatif ise cari oran 1'in üzerindedir.
+
++ Geleneksel ölçülere göre cari oranın 2, likidite oranının 1 civarında olması yeterli kabul edilir.
+- Geleneksel ölçülere göre likidite oranının en az 2 olması gerekir.
+
++ Stokların dönen varlıklar içindeki payının artması, cari oran değişmese bile likidite oranını düşürür.
+- Stokların dönen varlıklar içindeki payının artması likidite oranını yükseltir.
+
++ Cari oran 1'den büyükken kısa vadeli bir borcun nakitle ödenmesi cari oranı yükseltir.
+- Cari oran 1'den büyükken kısa vadeli bir borcun nakitle ödenmesi cari oranı düşürür.
+
+#kume
+?+ Aşağıdakilerden hangisi likidite oranlarındandır?
+= Cari oran
+= Likidite (asit-test) oranı
+= Nakit oranı
+~ Kaldıraç oranı
+~ Alacak devir hızı
+~ Özkaynak kârlılığı
+~ Faiz karşılama oranı
+~ Aktif devir hızı
+
+@k Faaliyet oranları
+@konu Faaliyet oranları
+@ref Finansal analiz — faaliyet (devir) oranları
++ Stok devir hızı, satılan malın maliyetinin ortalama stoka bölünmesiyle bulunur.
+- Stok devir hızı, net satışların dönem sonu nakit mevcuduna bölünmesiyle bulunur.
+
++ Stok devir süresi, dönemin gün sayısının (yıl için 360) stok devir hızına bölünmesiyle bulunur.
+- Stok devir süresi, stok devir hızının 360 ile çarpılmasıyla bulunur.
+
++ Alacak devir hızı, kredili net satışların ortalama ticari alacaklara bölünmesiyle bulunur.
+- Alacak devir hızı, satışların maliyetinin ortalama ticari borçlara bölünmesiyle bulunur.
+
++ Alacakların ortalama tahsil süresinin uzaması, satış vadelerinin uzadığına veya tahsilat performansının kötüleştiğine işaret eder.
+- Alacak tahsil süresinin uzaması tahsilat performansının iyileştiğini gösterir.
+
++ Ortalama borç ödeme süresinin uzaması, işletmenin satıcı kredisinden daha uzun süre yararlandığını ve finansman ihtiyacının azaldığını gösterir.
+- Borç ödeme süresinin uzaması her durumda işletmenin finansman ihtiyacını artırır.
+
++ Faaliyet (işletme) dönemi, stokların ortalama kalış süresi ile alacakların ortalama tahsil süresinin toplamıdır.
+- Faaliyet dönemi, borç ödeme süresi ile stok devir süresinin toplamıdır.
+
++ Nakit dönüşüm süresi, faaliyet döneminden ortalama borç ödeme süresinin düşülmesiyle bulunur.
+- Nakit dönüşüm süresi, faaliyet dönemine borç ödeme süresinin eklenmesiyle bulunur.
+
++ Yarı mamul stok devir hızında üretim maliyeti, ilk madde stok devir hızında kullanılan ilk madde ve malzeme tutarı esas alınır.
+- İlk madde ve malzeme stok devir hızında net satışlar esas alınır.
+
++ Aktif devir hızı, net satışların ortalama veya dönem sonu toplam aktife bölünmesiyle bulunur.
+- Aktif devir hızı, toplam aktifin dönem net kârına bölünmesiyle bulunur.
+
+#kume
+?+ Aşağıdakilerden hangisi faaliyet (devir) oranlarındandır?
+= Stok devir hızı
+= Alacak devir hızı
+= Aktif devir hızı
+= Borç devir hızı
+~ Kaldıraç oranı
+~ Cari oran
+~ Özkaynak kârlılığı
+~ Faiz karşılama oranı
+~ Nakit oranı
+
+@k Finansal yapı oranları
+@konu Finansal yapı oranları
+@ref Finansal analiz — finansal yapı oranları
++ Kaldıraç oranı, toplam yabancı kaynakların aktif (pasif) toplamına oranıdır.
+- Kaldıraç oranı, özkaynakların aktif toplamına oranıdır.
+
++ Kaldıraç oranı ile özkaynakların aktif toplamına oranının toplamı %100'dür.
+- Kaldıraç oranı ile özkaynak oranının toplamı her zaman %50'dir.
+
++ Devamlı sermaye, uzun vadeli yabancı kaynaklar ile özkaynakların toplamıdır.
+- Devamlı sermaye, kısa vadeli yabancı kaynaklar ile özkaynakların toplamıdır.
+
++ Kaldıraç oranının yükselmesi işletmenin finansal riskinin arttığını gösterir.
+- Kaldıraç oranının yükselmesi işletmenin finansal riskini azaltır.
+
++ Duran varlıkların devamlı sermayeye oranının 1'den büyük olması, duran varlıkların bir kısmının kısa vadeli kaynaklarla finanse edildiğini gösterir.
+- Duran varlıkların devamlı sermayeye oranı 1'den büyükse duran varlıkların tamamı uzun vadeli kaynaklarla finanse edilmiştir.
+
++ Faiz karşılama oranı, faiz ve vergi öncesi kârın faiz giderlerine bölünmesiyle bulunur.
+- Faiz karşılama oranı, faiz giderlerinin net satışlara bölünmesiyle bulunur.
+
++ Maddi duran varlıkların özkaynaklara oranının 1'den küçük olması, maddi duran varlıkların özkaynaklarla karşılandığını gösterir.
+- Maddi duran varlıkların özkaynaklara oranının 1'den küçük olması, maddi duran varlıkların tamamen borçla finanse edildiğini gösterir.
+
+#kume
+?+ Aşağıdakilerden hangisi finansal yapı oranlarındandır?
+= Kaldıraç oranı
+= Özkaynakların aktif toplamına oranı
+= Faiz karşılama oranı
+= Duran varlıkların devamlı sermayeye oranı
+~ Cari oran
+~ Stok devir hızı
+~ Net kâr marjı
+~ Alacak tahsil süresi
+~ Nakit oranı
+
+@k Kârlılık oranları
+@konu Kârlılık oranları
+@ref Finansal analiz — kârlılık oranları
++ Brüt kâr marjı, brüt satış kârının net satışlara oranıdır.
+- Brüt kâr marjı, brüt satış kârının toplam aktife oranıdır.
+
++ Faaliyet kârı marjı, faaliyet kârının net satışlara oranıdır.
+- Faaliyet kârı marjı, faaliyet giderlerinin brüt satış kârına oranıdır.
+
++ Özkaynak kârlılığı, dönem net kârının özkaynaklara oranıdır.
+- Özkaynak kârlılığı, dönem net kârının toplam aktife oranıdır.
+
++ Du Pont analizine göre aktif kârlılığı, net kâr marjı ile aktif devir hızının çarpımına eşittir.
+- Du Pont analizine göre aktif kârlılığı, net kâr marjının aktif devir hızına bölünmesiyle bulunur.
+
++ Borçlanmanın maliyeti aktif kârlılığından düşükse borçlanma (pozitif finansal kaldıraç) özkaynak kârlılığını artırır.
+- Borçlanma maliyeti aktif kârlılığından yüksekken borçlanmak özkaynak kârlılığını artırır.
+
++ Net satışlardaki artış oranının satışların maliyetindeki artış oranından yüksek olması brüt kâr marjını iyileştirir.
+- Net satışlar satışların maliyetinden daha hızlı artarsa brüt kâr marjı düşer.
+
+#kume
+?+ Aşağıdakilerden hangisi kârlılık oranlarındandır?
+= Brüt kâr marjı
+= Net kâr marjı
+= Aktif kârlılığı
+= Özkaynak kârlılığı
+~ Cari oran
+~ Kaldıraç oranı
+~ Stok devir süresi
+~ Nakit oranı
+~ Alacak devir hızı
+
+@k Dikey analiz
+@konu Dikey analiz
+@ref Finansal analiz — dikey (yüzde) analiz
++ Dikey (yüzde) analizde gelir tablosu kalemleri net satışlara, bilanço kalemleri aktif veya pasif toplamına oranlanır.
+- Dikey analizde gelir tablosu kalemleri dönem net kârına oranlanır.
+
++ Dikey analiz statik bir analizdir; tek bir dönemin finansal tablosundaki kalemlerin toplam içindeki payını inceler.
+- Dikey analiz, birden fazla dönemin karşılaştırılmasına dayanan dinamik bir analizdir.
+
++ Gelir tablosunun dikey analizinde net satışlar 100 kabul edildiğinde brüt satışların yüzdesi 100'ün üzerinde çıkar.
+- Gelir tablosunun dikey analizinde brüt satışlar her zaman 100 kabul edilir.
+
++ Yüzde (ortak boyutlu) tablolar, farklı büyüklükteki işletmelerin karşılaştırılmasını kolaylaştırır.
+- Yüzde tablolar yalnızca aynı büyüklükteki işletmeler için kullanılabilir.
+
+@k Yatay ve trend analizi
+@konu Yatay ve trend analizi
+@ref Finansal analiz — yatay ve trend analizi
++ Yatay (karşılaştırmalı) analizde kalemlerin bir dönemden diğerine mutlak ve yüzde değişimleri incelenir.
+- Yatay analizde tek bir dönemin kalemleri toplama oranlanır.
+
++ Trend analizinde bir yıl baz (100) alınır ve diğer yılların tutarları baz yıla oranlanarak eğilim yüzdeleri hesaplanır.
+- Trend analizinde her yıl bir önceki yıla göre değişim yüzdesi hesaplanır.
+
++ Trend analizinde baz yıl olarak olağan faaliyetlerin sürdüğü, normal bir yıl seçilmelidir.
+- Trend analizinde baz yıl olarak en olağandışı yıl seçilmelidir.
+
++ Baz yıl tutarı sıfır veya negatif olan kalemler için trend yüzdesi anlamlı biçimde hesaplanamaz.
+- Baz yıl tutarı negatif olan kalemlerde trend yüzdesi her zaman anlamlıdır.
+
++ Yatay analiz ve trend analizi dinamik analiz türleridir.
+- Trend analizi statik bir analiz türüdür.
+
+@k Nakit akış ve fon akım
+@konu Nakit akış tablosu (TMS 7)
+@ref TMS 7
++ TMS 7'ye göre nakit akışları işletme, yatırım ve finansman faaliyetleri olarak sınıflandırılır.
+- TMS 7'ye göre nakit akışları yalnızca işletme ve finansman faaliyetleri olarak sınıflandırılır.
+
++ Nakit benzerleri; kısa vadeli, kolayca nakde çevrilebilen ve değer değişikliği riski önemsiz yatırımlardır; genellikle edinim tarihinden itibaren vadesi üç ay veya daha kısa olanlar bu kapsamdadır.
+- Vadesi bir yıl olan tüm menkul kıymetler nakit benzeri sayılır.
+
++ Maddi duran varlık alımı için yapılan ödemeler yatırım faaliyetlerinden nakit akışlarıdır.
+- Maddi duran varlık alımı için yapılan ödemeler işletme faaliyetlerinden nakit akışlarıdır.
+
++ Pay ihracından elde edilen nakit ve alınan krediler finansman faaliyetlerinden nakit akışlarıdır.
+- Pay ihracından elde edilen nakit yatırım faaliyetlerinden nakit akışıdır.
+
++ İşletme faaliyetlerinden nakit akışları doğrudan veya dolaylı yöntemle raporlanabilir; TMS 7 doğrudan yöntemin kullanılmasını teşvik eder.
+- TMS 7 yalnızca dolaylı yöntemin kullanılmasına izin verir.
+
++ Dolaylı yöntemde amortisman gibi nakit çıkışı gerektirmeyen giderler net kâra eklenir.
+- Dolaylı yöntemde amortisman giderleri net kârdan düşülür.
+
++ Dolaylı yöntemde ticari alacaklardaki artış net kârdan düşülür, ticari borçlardaki artış net kâra eklenir.
+- Dolaylı yöntemde ticari alacaklardaki artış net kâra eklenir.
+
++ Gelir vergisi ödemeleri, finansman ve yatırım faaliyetleriyle özdeşleştirilemedikçe işletme faaliyetlerinden nakit akışı olarak sınıflandırılır.
+- Gelir vergisi ödemeleri her durumda finansman faaliyetlerinden nakit akışıdır.
+
+#kume
+? TMS 7'ye göre aşağıdakilerden hangisi yatırım faaliyetlerinden nakit akışlarına örnek değildir?
+?+ TMS 7'ye göre aşağıdakilerden hangisi yatırım faaliyetlerinden nakit akışlarına örnektir?
+= Maddi duran varlık alımı için yapılan ödemeler
+= Maddi duran varlık satışından elde edilen tahsilatlar
+= Başka işletmelerin özkaynak araçlarının edinimi için yapılan ödemeler
+= Üçüncü kişilere verilen avans ve borçlar (finansal kuruluşlar dışında)
+= Maddi olmayan duran varlık alımları
+~ Pay ihracından elde edilen nakit
+~ Banka kredisinin geri ödenmesi
+~ Müşterilerden yapılan tahsilatlar
+~ Tedarikçilere yapılan ödemeler
+~ Çalışanlara yapılan ödemeler
+
+#kume
+? TMS 7'ye göre aşağıdakilerden hangisi finansman faaliyetlerinden nakit akışlarına örnek değildir?
+?+ TMS 7'ye göre aşağıdakilerden hangisi finansman faaliyetlerinden nakit akışlarına örnektir?
+= Pay ihracından elde edilen nakit
+= Tahvil ve bono ihracından elde edilen nakit
+= Borçlanılan tutarların geri ödenmesi
+= Kiracının kira yükümlülüğü için yaptığı anapara ödemeleri
+= İşletmenin kendi paylarını geri almak için yaptığı ödemeler
+~ Maddi duran varlık satışından elde edilen tahsilatlar
+~ Müşterilerden yapılan tahsilatlar
+~ Başka işletmelerin paylarının satın alınması
+~ Tedarikçilere yapılan ödemeler
+
+@konu Fon akım tablosu
+@ref MSUGT
++ MSUGT'ye göre fon akım tablosu, işletmenin dönem içindeki fon kaynaklarını ve bu kaynakların kullanıldığı yerleri gösterir.
+- Fon akım tablosu yalnızca kasa giriş ve çıkışlarını gösterir.
+
++ Dönem kârı, amortismanlar, duran varlık satışları ve uzun vadeli borçlanmalar fon kaynaklarıdır; duran varlık alımları ve kâr dağıtımları fon kullanımlarıdır.
+- Duran varlık alımları fon kaynağıdır.
+
+@k Finansal tablolar
+@konu Finansal tabloların sunuluşu (TMS 1)
+@ref TMS 1
++ TMS 1'e göre tam bir finansal tablolar seti; finansal durum tablosu, kâr veya zarar ve diğer kapsamlı gelir tablosu, özkaynak değişim tablosu, nakit akış tablosu ve dipnotlardan oluşur.
+- TMS 1'e göre üretim maliyeti tablosu tam finansal tablo setinin bir unsurudur.
+
++ Toplam kapsamlı gelir, ortakların ortak sıfatıyla gerçekleştirdikleri işlemler dışındaki işlemler ve diğer olaylar sonucunda özkaynakta bir dönem boyunca meydana gelen değişimdir.
+- Toplam kapsamlı gelir, ortakların sermaye artırımları sonucunda özkaynakta meydana gelen değişimdir.
+
++ Diğer kapsamlı gelir, kâr veya zararda muhasebeleştirilmeyen gelir ve gider kalemlerini (ör. yeniden değerleme artışları) içerir.
+- Diğer kapsamlı gelir, olağan faaliyetlerden elde edilen hasılatı ifade eder.
+
++ TMS 1'e göre yönetim işletmenin sürekliliğini değerlendirirken raporlama döneminin sonundan itibaren en az on iki aylık dönemi dikkate alır.
+- TMS 1'e göre süreklilik değerlendirmesinde en az beş yıllık dönem esas alınır.
+
++ Özkaynak değişim tablosu, her özkaynak kalemi için dönem başı ve dönem sonu tutarları arasındaki mutabakatı ve dönemin toplam kapsamlı gelirini gösterir.
+- Özkaynak değişim tablosu yalnızca dönem net kârını gösterir.
+
+@konu MSUGT mali tabloları
+@ref MSUGT
++ MSUGT'ye göre temel mali tablolar bilanço ve gelir tablosudur.
+- MSUGT'ye göre nakit akım tablosu temel mali tablolardandır.
+
++ MSUGT'ye göre ek mali tablolar; satışların maliyeti tablosu, fon akım tablosu, nakit akım tablosu, kâr dağıtım tablosu ve özkaynak değişim tablosudur.
+- MSUGT'ye göre bilanço ek mali tablolardandır.
+
++ Kâr dağıtım tablosu, dönem kârının vergi ve yasal yükümlülükler, yedekler ve ortaklara dağıtılan kâr payları arasındaki dağılımını gösterir.
+- Kâr dağıtım tablosu, nakit giriş ve çıkışlarını faaliyet türlerine göre gösterir.
+
++ Finansal analiz yöntem bakımından statik (dikey) ve dinamik (yatay, trend) analiz; analizi yapanlar bakımından iç ve dış analiz olarak sınıflandırılabilir.
+- Trend analizi statik analiz türüdür.
+
+@konu Finansal tabloların sunuluşu (TMS 1)
+@ref TMS 1
+#kume
+? TMS 1'e göre aşağıdakilerden hangisi tam bir finansal tablolar setinde yer almaz?
+?+ TMS 1'e göre aşağıdakilerden hangisi tam bir finansal tablolar setinde yer alır?
+= Finansal durum tablosu
+= Kâr veya zarar ve diğer kapsamlı gelir tablosu
+= Özkaynak değişim tablosu
+= Nakit akış tablosu
+= Dipnotlar
+~ Üretim maliyeti tablosu
+~ Satışların maliyeti tablosu
+~ Fon akım tablosu
+~ Kâr dağıtım tablosu
+~ Bütçe tablosu
+
+#tanim
+? TMS 1'de {t} olarak tanımlanan kavram aşağıdakilerden hangisidir?
+= Toplam kapsamlı gelir :: ortakların ortak sıfatıyla gerçekleştirdikleri işlemler dışındaki işlemler sonucunda özkaynakta bir dönem boyunca meydana gelen değişim
+= Diğer kapsamlı gelir :: diğer TFRS'lerin gerektirdiği veya izin verdiği şekilde kâr veya zararda muhasebeleştirilmeyen gelir ve gider kalemleri
+= Kâr veya zarar :: diğer kapsamlı gelir kalemleri hariç toplam gelirlerden giderlerin düşülmesiyle bulunan tutar
+= Ortaklarla yapılan işlemler :: ortakların ortak sıfatıyla yaptıkları sermaye katkıları ve kâr payı dağıtımları gibi işlemler
+~ Nakit akışları
+~ Finansal durum tablosu
+
+@k Finansal tablolar
+@konu MSUGT mali tabloları
+@ref MSUGT
+#kume
+? MSUGT'ye göre aşağıdakilerden hangisi ek mali tablolardan biri değildir?
+?+ MSUGT'ye göre aşağıdakilerden hangisi ek mali tablolardandır?
+= Satışların maliyeti tablosu
+= Fon akım tablosu
+= Nakit akım tablosu
+= Kâr dağıtım tablosu
+= Özkaynak değişim tablosu
+~ Bilanço
+~ Gelir tablosu
+~ Yevmiye defteri
+~ Envanter defteri
+
+@k Finansal tablolar
+@konu Finansal tabloların sunuluşu (TMS 1)
+@ref TMS 1
++ TMS 1'e göre varlıklar ve yükümlülükler dönen/duran ve kısa/uzun vadeli ayrımıyla sunulur; likiditeye dayalı sunum daha güvenilir ve ihtiyaca uygun bilgi sağlıyorsa likidite sırası kullanılabilir.
+- TMS 1'e göre varlıkların likidite sırasına göre sunulması hiçbir durumda mümkün değildir.
+
++ TMS 1'e göre giderler kâr veya zarar tablosunda niteliklerine (çeşit esası) ya da işletme içindeki fonksiyonlarına göre sınıflandırılarak sunulabilir.
+- TMS 1'e göre giderler yalnızca niteliklerine göre sınıflandırılabilir.
+
++ TMS 1'e göre hiçbir gelir veya gider kalemi kâr veya zarar tablosunda ya da dipnotlarda olağandışı kalem olarak sunulamaz.
+- TMS 1'e göre olağandışı kalemler kâr veya zarar tablosunda ayrı başlık altında sunulmalıdır.
+
++ TMS 1'e göre raporlama döneminden sonraki 12 ay içinde ödenecek yükümlülükler kısa vadeli olarak sınıflandırılır.
+- TMS 1'e göre 24 ay içinde ödenecek yükümlülükler kısa vadeli olarak sınıflandırılır.
+
++ TMS 1'e göre önemli bir kalem sınıfı ayrı sunulur; önemli olmayan kalemler benzer nitelikteki kalemlerle birleştirilebilir.
+- TMS 1'e göre önemsiz kalemler de her durumda ayrı satırlarda sunulmalıdır.
+
++ Finansal tabloların amacı; kullanıcıların ekonomik kararlarında yararlı olacak finansal durum, finansal performans ve nakit akışları bilgisini sunmaktır.
+- Finansal tabloların tek amacı vergi matrahının belirlenmesidir.

@@ -1,0 +1,75 @@
+# Yanlış cevaplardaki "Anlamadım" düğmesi için baştan anlatımları Claude API ile bir kez üretir ve depoya kaydeder
+# (src/basit/<ders>.json). Uygulama bu dosyaları içinde taşır; çalışırken internete bağlanmaz.
+# Çalıştırma: GitHub > Actions > "Baştan anlatım üret" > Run workflow.
+#   1) Önce "sinir" 20 ile pilot çalıştır; çalıştırma sayfasındaki özette örnekleri ve gerçek maliyeti gör.
+#   2) Beğenirsen "sinir" 0 ile hepsini üret (Sonnet 5.5 ile toplam ≈ 25–35 $; çoğu toplu iş 1 saatte biter).
+#   Süre yetmezse iş tools/ai/bekleyen.json'a yazılır; aynı iş akışını yeniden çalıştırmak kaldığı yerden sürdürür.
+# Gerekli sır (Settings > Secrets and variables > Actions): ANTHROPIC_API_KEY (console.anthropic.com > API keys)
+name: Baştan anlatım üret
+
+on:
+  workflow_dispatch:
+    inputs:
+      sinir:
+        description: 'Kaç yeni soru? (pilot 20, hepsi için 0)'
+        required: true
+        default: '20'
+      dersler:
+        description: 'Dersler (boş = hepsi; ör. vergi,denetim)'
+        required: false
+        default: ''
+      model:
+        description: 'Model'
+        type: choice
+        options: [claude-sonnet-5-5, claude-haiku-5-5, claude-opus-5-5]
+        default: claude-sonnet-5-5
+      sadece_tahmin:
+        description: 'Yalnız maliyet tahmini (API çağrısı yapılmaz)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: basit-anlatim
+  cancel-in-progress: false
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Tahmin
+        if: ${{ inputs.sadece_tahmin }}
+        env:
+          SINIR: ${{ inputs.sinir }}
+          DERSLER: ${{ inputs.dersler }}
+          MODEL: ${{ inputs.model }}
+        run: |
+          python3 tools/ai/basit_uret.py tahmin --sinir "$SINIR" --dersler "$DERSLER" --model "$MODEL" > tahmin.txt
+          cat tahmin.txt
+          { echo '```'; cat tahmin.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Üret ve doğrula
+        if: ${{ !inputs.sadece_tahmin }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SINIR: ${{ inputs.sinir }}
+          DERSLER: ${{ inputs.dersler }}
+          MODEL: ${{ inputs.model }}
+        run: python3 tools/ai/basit_uret.py calistir --sinir "$SINIR" --dersler "$DERSLER" --model "$MODEL" --bekle 19200
+
+      - name: Depoya kaydet
+        if: ${{ always() && !inputs.sadece_tahmin }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p src/basit
+          git add -A src/basit tools/ai
+          if git diff --cached --quiet; then echo "Kaydedilecek değişiklik yok."; exit 0; fi
+          git commit -m "Baştan anlatımlar güncellendi"
+          git pull --rebase
+          git push

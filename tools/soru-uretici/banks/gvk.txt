@@ -1,0 +1,169 @@
+@ GVK | Mükellefiyet ve gelirin unsurları | Gelir vergisinde mükellefiyet ve gelirin unsurlarına
++ Türkiye'de yerleşmiş olan gerçek kişiler tam mükelleftir ve Türkiye içinde ve dışında elde ettikleri kazanç ve iratların tamamı üzerinden vergilendirilir.
++ Bir takvim yılı içinde Türkiye'de devamlı olarak 6 aydan fazla oturanlar Türkiye'de yerleşmiş sayılır; geçici ayrılmalar oturma süresini kesmez.
++ Belli ve geçici görevler için gelen uzmanlar ile tahsil, tedavi, istirahat veya seyahat amacıyla Türkiye'ye gelenler 6 aydan fazla kalsalar bile Türkiye'de yerleşmiş sayılmaz.
++ Merkezi Türkiye'de bulunan teşekküllere bağlı olup bunların işleri dolayısıyla yabancı memlekette oturan Türk vatandaşları tam mükelleftir.
++ Gelir, bir gerçek kişinin bir takvim yılı içinde elde ettiği kazanç ve iratların safi tutarıdır.
++ Gelirin unsurları ticari, zirai ve serbest meslek kazançları, ücretler, gayrimenkul sermaye iratları, menkul sermaye iratları ile diğer kazanç ve iratlardır.
++ Serbest meslek kazancı tahsil esasına göre tespit edilir.
++ Dar mükellef gerçek kişiler yalnızca Türkiye'de elde ettikleri kazanç ve iratlar üzerinden vergilendirilir.
+- Bir takvim yılı içinde Türkiye'de devamlı olarak 3 aydan fazla oturanlar Türkiye'de yerleşmiş sayılır. => Yerleşme için 6 aydan fazla oturmak gerekir.
+- Tedavi amacıyla Türkiye'ye gelip 7 ay kalan bir yabancı Türkiye'de yerleşmiş sayılır. => Tedavi, tahsil, istirahat ve seyahat amacıyla gelenler süreye bakılmaksızın yerleşmiş sayılmaz.
+- Dar mükellef gerçek kişiler Türkiye içinde ve dışında elde ettikleri kazançların tamamı üzerinden vergilendirilir. => Dar mükellefler yalnızca Türkiye'de elde edilen kazançlar üzerinden vergilendirilir.
+- Gelire giren kazanç ve iratlar beş unsurdan oluşur. => Gelirin yedi unsuru vardır.
+- Serbest meslek kazancı tahakkuk esasına göre tespit edilir. => Serbest meslek kazancında tahsil esası geçerlidir.
+
+# Aşağıdakilerden hangisi Gelir Vergisi Kanunu'na göre gelirin unsurlarından biri değildir?
+#R Aşağıdakilerden hangisi Gelir Vergisi Kanunu'na göre gelirin unsurlarından biridir?
+* Ticari kazanç
+* Zirai kazanç
+* Ücret
+* Serbest meslek kazancı
+* Gayrimenkul sermaye iradı
+* Menkul sermaye iradı
+* Diğer kazanç ve iratlar
+x Miras yoluyla intikal eden mal => Veraset yoluyla intikaller veraset ve intikal vergisinin konusudur.
+x Piyango ikramiyesi => Piyango ikramiyeleri ivazsız intikal sayılır ve veraset ve intikal vergisine tabidir.
+x Bağış yoluyla edinilen para => Bağışlar ivazsız intikaldir; veraset ve intikal vergisine tabidir.
+
+@ GVK | Ticari kazanç ve giderler | Gelir Vergisi Kanunu'na göre ticari kazancın tespitine ve giderlere
++ İşle ilgili olmak şartıyla sözleşme veya ilam gereğince ödenen zarar, ziyan ve tazminatlar ticari kazancın tespitinde gider yazılabilir.
++ Teşebbüs sahibinin, eşinin ve küçük çocuklarının işletmeden çektikleri para ve ayınlar gider yazılamaz.
++ Teşebbüs sahibine, eşine ve küçük çocuklarına işletmeden ödenen aylık, ücret, ikramiye ve tazminatlar gider yazılamaz.
++ Teşebbüs sahibinin işletmeye koyduğu sermaye için yürütülen faizler gider yazılamaz.
++ Her türlü para ve vergi cezaları ile teşebbüs sahibinin suçlarından doğan tazminatlar gider yazılamaz.
++ Bilanço esasında ticari kazanç, dönem sonu ve dönem başı öz sermaye farkına çekilen değerlerin eklenmesi ve ilave edilen değerlerin düşülmesiyle bulunur.
++ Otomobil kiralama işi yapmayan mükelleflerde binek otomobillerine ilişkin giderlerin ve amortismanların %70'i indirilebilir.
++ İşletmede kullanılan mallar için ödenen emlak vergisi gibi vergi, resim ve harçlar gider yazılabilir.
+- Teşebbüs sahibinin işletmeye koyduğu sermaye için hesaplanan faiz gider yazılabilir. => Bu faizler gider yazılamaz (GVK 41/3).
+- Teşebbüs sahibinin eşine işletmeden ödenen ücret ticari kazançtan indirilebilir. => GVK 41/2 uyarınca indirilemez.
+- Otomobil kiralama işi yapmayan mükelleflerde binek otomobillerine ilişkin giderlerin tamamı indirilebilir. => Bu giderlerin %70'i indirilebilir.
+- İşle ilgili olarak sözleşme gereği ödenen tazminatlar ticari kazançtan indirilemez. => İşle ilgili sözleşme veya ilam gereği ödenen tazminatlar indirilebilir.
+- Bilanço esasında işletmeye ilave edilen değerler öz sermaye farkına eklenir, çekilen değerler düşülür. => Çekilen değerler eklenir, ilave edilen değerler düşülür.
+
+# Aşağıdakilerden hangisi ticari kazancın tespitinde indirilebilecek giderlerden biri değildir?
+#R Aşağıdakilerden hangisi ticari kazancın tespitinde indirilebilecek giderlerden biridir?
+* İşle ilgili kira giderleri
+* İşçilere ödenen ücretler
+* İşle ilgili seyahat giderleri
+* İşletmeye ait iktisadi kıymetlerin amortismanı
+* İşle ilgili sözleşme gereği ödenen tazminatlar
+* İşletmeye ait bina için ödenen emlak vergisi
+x Teşebbüs sahibinin işletmeye koyduğu sermaye için hesaplanan faiz => GVK 41/3 uyarınca gider yazılamaz.
+x Teşebbüs sahibinin eşine ödenen ücret => GVK 41/2 uyarınca gider yazılamaz.
+x Vergi cezaları => Her türlü para ve vergi cezaları gider yazılamaz.
+x Teşebbüs sahibinin işletmeden çektiği para => GVK 41/1 uyarınca gider yazılamaz.
+
+@ GVK | Ücret | Gelir Vergisi Kanunu'na göre ücretlerin vergilendirilmesine
++ Ücret, işverene tabi ve belirli bir işyerine bağlı olarak çalışanlara hizmet karşılığında verilen para ve ayınlar ile para ile temsil edilebilen menfaatlerdir.
++ Ücretlerde gelirin elde edilmesi, ücretin nakden veya hesaben ödenmesine bağlıdır.
++ Tek işverenden alınan stopajlı ücretler, tarifenin dördüncü gelir dilimindeki tutarı (2026: 5.300.000 TL) aşmadıkça beyan edilmez.
++ Birden fazla işverenden ücret alanlar, birinciden sonraki işverenlerden aldıkları ücretlerin toplamı ikinci dilim tutarını (2026: 400.000 TL) aşarsa ücretlerin tamamını beyan eder.
++ Asgari ücrete isabet eden kazanç tutarı gelir vergisinden istisnadır.
++ 2026 yılında ücret gelirlerine uygulanan tarifenin üçüncü dilimi 1.500.000 TL'ye kadardır; ücret dışı gelirlerde bu dilim 1.000.000 TL'dir.
+- Tek işverenden alınan stopajlı ücretler, tutarı ne olursa olsun beyan edilmez. => Dördüncü dilim tutarını (2026: 5.300.000 TL) aşan ücretler beyan edilir.
+- Birden fazla işverenden ücret alanlar her durumda yıllık beyanname vermek zorundadır. => İkinci ve sonraki işverenlerden alınanlar ikinci dilimi, toplam ücret dördüncü dilimi aşmazsa beyan gerekmez.
+- Ücretlerde gelir, tahakkuk ettiği anda elde edilmiş sayılır. => Ücret ödendiğinde (nakden veya hesaben) elde edilmiş sayılır.
+- 2026 yılında ücret ve ücret dışı gelirlere aynı tarife uygulanır. => İlk iki dilim aynıdır; üçüncü dilimden itibaren ücret gelirleri tarifesi farklıdır.
+
+@ GVK | Serbest meslek ve telif kazançları | Serbest meslek kazançları ve telif kazancı istisnasına
++ Serbest meslek faaliyeti, sermayeden ziyade şahsi mesaiye, ilmi veya mesleki bilgiye dayanan işlerin işverene tabi olmaksızın kendi nam ve hesabına yapılmasıdır.
++ Serbest meslek erbabı mesleki faaliyetine ilişkin tahsilatları için serbest meslek makbuzu düzenler.
++ Gerçek kişilerin serbest meslek kazançları üzerinden %15 oranında geçici vergi ödenir.
++ Müellif, mütercim, heykeltıraş, hattat, ressam, bestekâr, bilgisayar programcısı ve mucitlerin eserlerinin satışından elde ettikleri hasılat, şartları sağlandığında istisnadır.
++ Telif kazancı istisnası, elde edilen kazanç tarifenin dördüncü dilimindeki tutarı (2026: 5.300.000 TL) aşarsa uygulanmaz.
++ Telif ödemelerinden yapılan %17 oranındaki stopaj, istisna kapsamında kalan kazanç için nihai vergidir.
+- Telif kazancı istisnası, kazancın tutarı ne olursa olsun devam eder. => Kazanç dördüncü dilim tutarını aşarsa istisna uygulanmaz.
+- Serbest meslek erbabı işletme hesabı defteri tutar. => Serbest meslek erbabı serbest meslek kazanç defteri tutar.
+- Serbest meslek kazancında geçici vergi oranı %25'tir. => Gerçek kişilerde geçici vergi oranı %15'tir.
+- Telif ödemelerinde stopaj oranı %20'dir. => GVK 18 kapsamındaki ödemelerde stopaj oranı %17'dir.
+
+@ GVK | Gayrimenkul sermaye iradı | Gayrimenkul sermaye iratlarının vergilendirilmesine
++ 2025 yılı konut kira geliri istisnası 47.000 TL'dir ve yalnızca konut olarak kiraya verilen mallar için uygulanır.
++ İşyeri kira gelirleri için istisna uygulanmaz.
++ Ticari, zirai veya mesleki kazancını yıllık beyannameyle bildirmek zorunda olanlar konut kira istisnasından yararlanamaz.
++ Götürü gider usulünü seçen mükellefler iki yıl geçmedikçe gerçek gider usulüne dönemez.
++ Götürü gider usulünde indirilecek gider, kira hasılatının %15'idir.
++ Mal ve hakların sahipleri, mülkiyetinde bulunanlar, zilyetler, irtifak ve intifa hakkı sahipleri ile kiracılar gayrimenkul sermaye iradının mükellefidir.
++ Kiracısı şirket olan işyerlerinin kira gelirlerinden %20 oranında stopaj yapılır.
+- Konut kira istisnası işyeri olarak kiraya verilen gayrimenkuller için de uygulanır. => İstisna yalnızca konut kira gelirlerine uygulanır.
+- Götürü gider usulünü seçen mükellef ertesi yıl gerçek gider usulüne dönebilir. => İki yıl geçmedikçe gerçek gidere dönülemez.
+- Götürü gider oranı kira hasılatının %25'idir. => Götürü gider oranı %15'tir.
+- Ticari kazancını yıllık beyannameyle bildiren mükellefler de konut kira istisnasından yararlanır. => Bu mükellefler konut kira istisnasından yararlanamaz.
+- Kiracısı şirket olan işyeri kira gelirlerinde stopaj oranı %10'dur. => İşyeri kiralarında stopaj oranı %20'dir.
+
+@ GVK | Menkul sermaye iradı | Menkul sermaye iratlarının vergilendirilmesine
++ Tam mükellef kurumlardan elde edilen kâr paylarının yarısı gelir vergisinden istisnadır.
++ Kâr payları üzerinden yapılan stopajın tamamı, beyanname üzerinden hesaplanan vergiden mahsup edilir.
++ Bankalardan elde edilen mevduat faizlerinde stopaj nihai vergidir; bu faizler beyan edilmez.
++ Tevkifata ve istisnaya konu olmayan menkul ve gayrimenkul sermaye iratları toplamı 2026 için 22.000 TL'yi aşarsa tamamı beyan edilir.
++ Kâr payının sermayeye eklenmesi kâr dağıtımı sayılmaz.
++ İstisna sonrası kâr payı ile diğer stopajlı menkul ve gayrimenkul sermaye iratlarının toplamı ikinci dilim tutarını aşarsa bunlar beyan edilir.
+- Tam mükellef kurumlardan elde edilen kâr paylarının tamamı gelir vergisinden istisnadır. => Kâr paylarının yarısı istisnadır.
+- Kâr payında yarı istisna uygulandığı için stopajın yalnızca yarısı mahsup edilir. => Stopajın tamamı mahsup edilir.
+- 86/1-d'deki 22.000 TL'lik tutar bir istisnadır; yalnızca aşan kısım beyan edilir. => Bu tutar bir haddir; aşılırsa gelirin tamamı beyan edilir.
+- Mevduat faizleri, tutarı ne olursa olsun yıllık beyannameye dahil edilir. => Mevduat faizlerinde stopaj nihaidir; beyan edilmez.
+
+# Aşağıdakilerden hangisi menkul sermaye iradı değildir?
+#R Aşağıdakilerden hangisi menkul sermaye iradıdır?
+* Hisse senedi kâr payı
+* Mevduat faizi
+* Repo geliri
+* Tahvil faizi
+* Yatırım fonu katılma payı kâr payı
+* Ticari olmayan alacak faizi
+x İşyeri kira geliri => Gayrimenkul sermaye iradıdır.
+x Konut kira geliri => Gayrimenkul sermaye iradıdır.
+x Telif hakkının kiraya verilmesinden elde edilen gelir => Hakların kiralanması gayrimenkul sermaye iradıdır.
+x Hisse senedi alım-satım kazancı => Diğer kazanç ve iratlar içinde değer artışı kazancıdır.
+
+@ GVK | Değer artışı ve arızi kazançlar | Değer artışı kazançları ve arızi kazançlara
++ Konutun iktisap tarihinden itibaren 5 yıl içinde elden çıkarılmasından doğan kazanç değer artışı kazancıdır.
++ Miras veya bağış gibi ivazsız yollarla edinilen malların elden çıkarılmasından doğan kazançlar değer artışı kazancı sayılmaz.
++ Değer artışı kazancında maliyet bedeli, Yİ-ÜFE artışı %10 ve üzerinde ise elden çıkarılan aydan önceki aya kadar endekslenir.
++ Değer artışı kazancı istisnası 2026 yılı için 150.000 TL'dir.
++ Arızi ticari ve arızi serbest meslek kazançlarına ilişkin istisna 2026 yılı için 350.000 TL'dir.
++ Değer artışı kazancında istisna tutarı aşılırsa yalnızca aşan kısım beyan edilir.
+- Miras yoluyla edinilen bir dairenin 2 yıl içinde satışından doğan kazanç değer artışı kazancıdır. => İvazsız edinilen malların satışı değer artışı kazancı sayılmaz.
+- Değer artışı kazancında Yİ-ÜFE artışı ne olursa olsun maliyet bedeli endekslenir. => Endeksleme için artışın %10 veya üzerinde olması gerekir.
+- Değer artışı kazancı istisna tutarını aşarsa kazancın tamamı beyan edilir. => Yalnızca istisnayı aşan kısım beyan edilir.
+- Değer artışı kazancı istisnası 2026 yılı için 350.000 TL'dir. => 2026 için 150.000 TL'dir; 350.000 TL arızi kazanç istisnasıdır.
+
+@ GVK | Beyan, indirimler ve ödeme | Gelir vergisinde beyan, beyandan indirimler ve ödemeye
++ Yıllık gelir vergisi beyannamesi izleyen yılın Mart ayının 1'inden 31'i akşamına kadar verilir.
++ Yıllık beyanname üzerine tahakkuk eden gelir vergisi Mart ve Temmuz aylarında iki eşit taksitte ödenir.
++ Gerçek kişilerde geçici vergi oranı %15'tir.
++ Beyan edilen gelirin %10'unu aşmamak üzere Türkiye'de yapılan belgeli eğitim ve sağlık harcamaları beyannamede indirilebilir.
++ Şahıs sigorta primleri, beyan edilen gelirin %15'ini ve yıllık asgari ücret tutarını aşmamak şartıyla indirilebilir; hayat sigortası primlerinin %50'si dikkate alınır.
++ Yurt dışında elde edilen kazançlar için orada ödenen vergiler, Türkiye'de o kazanca isabet eden vergiyle sınırlı olarak mahsup edilir.
++ Uyumlu mükelleflere hesaplanan gelir vergisinin %5'i oranında, 2026 için 12.000.000 TL'yi aşmamak üzere indirim uygulanır.
++ Genç girişimci istisnası işe başlama tarihi itibarıyla 18 yaşını doldurmuş, 29 yaşını doldurmamış olanlara üç vergilendirme dönemi boyunca uygulanır.
++ Genç girişimci istisnası her yıl tarifenin ikinci dilimindeki tutara (2026: 400.000 TL) kadar uygulanır.
+- Yıllık gelir vergisi beyannamesi izleyen yılın Nisan ayında verilir. => Beyanname Mart ayının 1-31'i arasında verilir.
+- Yıllık beyanname üzerine tahakkuk eden gelir vergisi Mart ve Haziran aylarında ödenir. => Ödeme Mart ve Temmuz aylarında yapılır.
+- Gerçek kişilerde geçici vergi oranı %25'tir. => Gerçek kişilerde oran %15'tir.
+- Eğitim ve sağlık harcamaları beyan edilen gelirin %20'sine kadar indirilebilir. => Sınır beyan edilen gelirin %10'udur.
+- Yurt dışında ödenen vergilerin tamamı, Türkiye'de hesaplanan vergiden sınırsız olarak mahsup edilir. => Mahsup, o kazanca isabet eden Türk vergisiyle sınırlıdır.
+- Uyumlu mükellef indirimi hesaplanan verginin %10'udur. => İndirim hesaplanan verginin %5'idir.
+- Genç girişimci istisnası beş vergilendirme dönemi boyunca uygulanır. => İstisna üç vergilendirme dönemi uygulanır.
+- Genç girişimci istisnası, işe başlama tarihinde 35 yaşını doldurmamış olanlara uygulanır. => Yaş şartı 18-29'dur (29 yaşını doldurmamış olmak).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

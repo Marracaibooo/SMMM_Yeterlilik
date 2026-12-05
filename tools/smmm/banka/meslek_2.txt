@@ -1,0 +1,1025 @@
+// Meslek Hukuku bilgi bankası — 2. bölüm: Etik ilkeler, Haksız rekabet ve reklam, Staj-sınav-sürekli mesleki geliştirme. Derleme: 01.12.2026.
+// Kaynak: SMMM ve YMM'lerin Mesleki Faaliyetlerinde Uyacakları Etik İlkeler Hakkında Yönetmelik ve Ek-1; Haksız Rekabet ve Reklam Yasağı Yönetmeliği (2025 eki dahil);
+// SMMM Staj Yönetmeliği ve YMM-SMMM Sınav Yönetmeliği (24.02.2025 değişiklikleri dahil); TÜRMOB Sürekli Mesleki Geliştirme Eğitimi Yönetmeliği; 2026/1-2 test kitapçıkları.
+
+@k Etik İlkeler
+@konu Temel etik ilkeler
+@ref Etik Yön. Ek-1 md. 1-17
+@c 2026/1, 2026/2
++ Temel etik ilkeler; dürüstlük, tarafsızlık, mesleki yeterlilik ve özen, gizlilik ile mesleki davranıştır.
+- Kurumsal itibar, temel etik ilkeler arasında sayılmıştır.
+- Temel etik ilkeler dürüstlük, gizlilik ve rekabet olmak üzere üç tanedir.
+
++ Dürüstlük, meslek mensubunun tüm mesleki ve iş ilişkilerinde doğru ve dürüst olmasıdır.
+- Dürüstlük, meslek mensubunun teknik ve mesleki standartlara uygun olarak özenle hareket etmesidir.
+
++ Tarafsızlık, meslek mensubunun yanlı davranışlar, çıkar çatışmaları veya başkalarının haksız baskılarının mesleki kararlarını etkilemesine izin vermemesidir.
+- Tarafsızlık, meslek mensubunun mesleki ilişkileri sonucunda elde ettiği bilgileri açıklamamasıdır.
+
++ Mesleki yeterlilik ve özen; mesleki bilgi ve becerinin gerekli düzeyde sürdürülmesini ve teknik ve mesleki standartlara uygun olarak özenle hareket edilmesini gerektirir.
+- Mesleki yeterlilik ve özen, meslek mensubunun yalnızca mesleğe girişte yeterli bilgiye sahip olmasını ifade eder.
+
++ Gizlilik, mesleki ve iş ilişkileri sonucunda elde edilen bilgilerin yasal veya mesleki bir hak ya da görev olmadıkça açıklanmaması ve kişisel ya da üçüncü kişilerin çıkarı için kullanılmamasıdır.
+- Gizlilik ilkesi, elde edilen bilgilerin açıklanmamasını gerektirir; ancak bu bilgilerin meslek mensubunun kişisel çıkarı için kullanılmasını engellemez.
+
++ Mesleki davranış, ilgili kanun ve düzenlemelere uyulması ve mesleğin itibarını zedeleyecek davranışlardan kaçınılmasıdır.
+- Mesleki davranış ilkesi, meslek mensubunun yalnızca vergi mevzuatına uymasını ifade eder.
+
++ Mesleki yeterlilik iki aşamadan oluşur: mesleki yeterliliğin elde edilmesi ve korunması.
+- Mesleki yeterlilik, ruhsat alındıktan sonra güncellenmesi gerekmeyen bir defalık kazanımdır.
+
++ Gizlilik yükümlülüğü, meslek mensubu ile müşteri veya işveren arasındaki ilişki sona erdikten sonra da devam eder.
+- Gizlilik yükümlülüğü, müşteri ile ilişkinin sona ermesiyle birlikte ortadan kalkar.
+
++ Müşteri veya işverenin izin vermesi hâlinde bilgilerin açıklanması gizlilik ilkesine aykırı değildir.
+- Müşteri izin verse bile meslek mensubu bilgileri hiçbir koşulda açıklayamaz.
+
++ Yasal süreçte belge sağlamak veya kanuna aykırılıkları ilgili kamu otoritesine bildirmek gibi kanunun gerektirdiği hâllerde bilgilerin açıklanması uygundur.
+- Kanuna aykırılıkların ilgili kamu otoritesine bildirilmesi her durumda gizlilik ilkesinin ihlali sayılır.
+
++ Mesleki davranış ilkesi gereği meslek mensubu, kendisini tanıtırken abartılı iddialarda bulunmamalı ve diğer meslek mensupları hakkında küçültücü atıflar yapmamalıdır.
+- Meslek mensubu, diğer meslek mensuplarının çalışmalarıyla doğrulanmamış karşılaştırmalar yaparak kendini tanıtabilir.
+
++ Etik çatışmanın çözümünde meslek mensubu önce ilgili verileri ve seçenekleri değerlendirir; çözüm bulunamazsa uygun kişilere veya meslek odasına danışır, yine çözülemezse işten çekilir.
+- Etik bir çatışma ortaya çıktığında meslek mensubu ilk iş olarak derhâl işten çekilmek zorundadır.
+
++ Etik ilkeler, bağımsız çalışan meslek mensuplarının yanı sıra bağımlı çalışan meslek mensuplarını da kapsar.
+- Etik ilkeler yalnızca bağımsız çalışan meslek mensuplarını bağlar.
+
++ Etik Kurulu, TÜRMOB yönetim kurulu tarafından meslek mensupları arasından atanır.
+- Etik Kurulu üyeleri Hazine ve Maliye Bakanlığınca atanır.
+
++ Uluslararası Muhasebeciler Federasyonu (IFAC) tarafından uluslararası etik standartlarda yapılan değişiklikler TÜRMOB tarafından meslek mensuplarına duyurulur.
+
+@konu Tehditler
+@ref Etik Yön. Ek-1 md. 3, 21-26
+@c 2026/1, 2026/2
++ Temel etik ilkelere yönelik tehditler; kişisel çıkar, yeniden değerlendirme (kendi kendini denetleme), taraf tutma, yakınlık ve yıldırma tehditleridir.
+- Kurumsal itibar tehdidi, temel etik ilkelere yönelik beş ana tehditten biridir.
+- Gizlilik tehdidi, temel etik ilkelere yönelik beş ana tehditten biridir.
+
++ Kişisel çıkar tehdidi, meslek mensubunun veya yakın ailesinin finansal ya da diğer çıkarları nedeniyle ortaya çıkar.
+- Kişisel çıkar tehdidi, meslek mensubunun daha önce kendi yaptığı işi yeniden değerlendirmesi gerektiğinde ortaya çıkar.
+
++ Yeniden değerlendirme tehdidi, meslek mensubunun daha önce kendisinin verdiği bir kararı veya yaptığı bir işi yeniden değerlendirmesi gerektiğinde ortaya çıkar.
+- Yeniden değerlendirme tehdidi, meslek mensubunun gerçek veya hissedilen baskılar nedeniyle tarafsız davranamamasıdır.
+
++ Taraf tutma tehdidi, meslek mensubunun müşterisinin veya işvereninin görüşünü tarafsızlığını tehlikeye atacak ölçüde savunmasından kaynaklanır.
+- Taraf tutma tehdidi, meslek mensubunun müşteriden önemli bir hediye kabul etmesinden kaynaklanır.
+
++ Yakınlık tehdidi, meslek mensubunun müşteri veya işverenle uzun ya da yakın ilişkisi nedeniyle onların çıkarlarına fazlaca sempati duymasından kaynaklanır.
+- Yakınlık tehdidi, meslek mensubunun görevden alınma tehdidiyle karşılaşmasından kaynaklanır.
+
++ Yıldırma tehdidi, meslek mensubunun gerçek veya hissedilen tehditler nedeniyle tarafsız davranmaktan alıkonulmasıdır.
+- Yıldırma tehdidi, meslek mensubunun müşteride finansal çıkarı bulunmasından kaynaklanır.
+
++ Tek bir müşteriden alınacak toplam ücrete aşırı bağımlılık kişisel çıkar tehdidine örnektir.
+- Tek bir müşteriden alınacak ücrete aşırı bağımlılık yakınlık tehdidine örnektir.
+
++ Müşteriyi kaybetme olasılığını dikkate almak kişisel çıkar tehdidine örnektir.
+- Müşteriyi kaybetme olasılığını dikkate almak yakınlık tehdidine örnektir.
+
++ Müşteride finansal çıkarı bulunmak veya müşteri ile ortak bir finansal çıkarı paylaşmak kişisel çıkar tehdidine örnektir.
+- Müşteride finansal çıkar bulunması yıldırma tehdidine örnektir.
+
++ Güvence sağlama sözleşmesine ilişkin şarta bağlı ücret kişisel çıkar tehdidine örnektir.
+- Güvence sağlama sözleşmesine ilişkin şarta bağlı ücret yıldırma tehdidine örnektir.
+
++ Değeri önemsiz olanlar dışında müşteriden hediye veya ayrıcalıklı muamele kabul etmek yakınlık tehdidine örnektir.
+- Değeri önemsiz olmayan hediye kabulü taraf tutma tehdidine örnektir.
+
++ Muhasebe sistemlerinin tasarımına veya kurulmasına katıldıktan sonra bu sistemlerin işleyişi hakkında rapor vermek yeniden değerlendirme tehdidine örnektir.
+- Tasarımına katıldığı sistem hakkında rapor vermek yıldırma tehdidine örnektir.
+
++ Sözleşme konusu kayıtların oluşturulmasında kullanılan ilk verileri hazırlamış olmak yeniden değerlendirme tehdidine örnektir.
+- Sözleşme konusu kayıtların ilk verilerini hazırlamış olmak taraf tutma tehdidine örnektir.
+
++ Güvence ekibi üyesinin yakın zamanda müşterinin yöneticisi veya üst düzey çalışanı olması yeniden değerlendirme tehdidine örnektir.
+- Güvence ekibi üyesinin yakın zamanda müşterinin yöneticisi olması yıldırma tehdidine örnektir.
+
++ Denetim müşterisi olan halka açık bir işletmenin paylarının tanıtımını yapmak taraf tutma tehdidine örnektir.
+- Denetim müşterisinin paylarının tanıtımını yapmak yeniden değerlendirme tehdidine örnektir.
+
++ Üçüncü kişilerle olan hukuki uyuşmazlıklarda güvence müşterisi adına savunuculuk yapmak taraf tutma tehdidine örnektir.
+- Müşteri adına hukuki uyuşmazlıkta savunuculuk yapmak yıldırma tehdidine örnektir.
+
++ Firmanın eski ortağının müşteride yönetici olması yakınlık tehdidine örnektir.
+- Firmanın eski ortağının müşteride yönetici olması yıldırma tehdidine örnektir.
+
++ Üst düzey personelin güvence müşterisi ile uzun süreli ilişkisi yakınlık tehdidine örnektir.
+- Üst düzey personelin müşteriyle uzun süreli ilişkisi kişisel çıkar tehdidi değil, taraf tutma tehdididir.
+
++ Müşteri işiyle ilgili olarak görevden alınma veya değiştirilme tehdidiyle karşılaşmak yıldırma tehdidine örnektir.
+- Görevden alınma veya değiştirilme tehdidiyle karşılaşmak yakınlık tehdidine örnektir.
+
++ Ücretin düşürülmesi amacıyla yapılacak işin kapsamını uygunsuz şekilde daraltma yönünde baskıyla karşılaşmak yıldırma tehdidine örnektir.
+- Ücretin düşürülmesi için işin kapsamını daraltma baskısı yeniden değerlendirme tehdidine örnektir.
+
+@konu Önlemler
+@ref Etik Yön. Ek-1 md. 4, 27-32
+@c 2026/1
++ Tehditleri ortadan kaldıran veya kabul edilebilir düzeye indiren önlemler iki gruptur: meslek, mevzuat veya düzenlemelerle oluşturulan önlemler ve iş çevresinden sağlanan önlemler.
+- Önlemler yalnızca firma düzeyinde alınan önlemlerden oluşur.
+
++ Mesleğe giriş için öngörülen eğitim, staj ve deneyim şartları meslek, mevzuat veya düzenlemelerle oluşturulan önlemlerdendir.
+- Mesleğe giriş için öngörülen eğitim, staj ve deneyim şartları iş çevresinden sağlanan önlemlerdendir.
+
++ Sürekli mesleki gelişim gereksinimleri meslek, mevzuat veya düzenlemelerle oluşturulan önlemlerdendir.
+- Sürekli mesleki gelişim gereksinimleri iş çevresinden sağlanan önlemlerdendir.
+
++ Kurumsal yönetim düzenlemeleri meslek, mevzuat veya düzenlemelerle oluşturulan önlemlerdendir.
+- Kurumsal yönetim düzenlemeleri sözleşmeye özgü önlemlerdendir.
+
++ Mesleki standartlar ile mesleki veya düzenleyici izleme ve disiplin prosedürleri meslek, mevzuat veya düzenlemelerle oluşturulan önlemlerdendir.
+- Mesleki izleme ve disiplin prosedürleri iş çevresinden sağlanan önlemlerdendir.
+
++ Meslek mensubunun hazırladığı rapor ve bilgilerin yasal yetkiye sahip üçüncü kişilerce dış incelemesi meslek, mevzuat veya düzenlemelerle oluşturulan önlemlerdendir.
+
++ Tek bir müşteriden elde edilen gelire bağımlılığın izlenmesi firma düzeyindeki önlemlerdendir.
+- Tek bir müşteriden elde edilen gelire bağımlılığın izlenmesi mevzuatla oluşturulan önlemlerdendir.
+
++ Sözleşmede görev almayan başka bir meslek mensubunun yapılan işi gözden geçirmesi sözleşmeye özgü önlemlerdendir.
+- Sözleşmede görev almayan bir meslek mensubunun işi gözden geçirmesi, mevzuatla oluşturulan önlemlerdendir.
+
++ Güvence ekibindeki üst düzey personelin rotasyonu sözleşmeye özgü önlemlerdendir.
+- Güvence ekibindeki üst düzey personelin rotasyonu mevzuatla oluşturulan önlemlerdendir.
+
++ İşin bir bölümünün başka bir firmaya yaptırılması sözleşmeye özgü önlemlerdendir.
+- İşin bir bölümünün başka bir firmaya yaptırılması meslek, mevzuat veya düzenlemelerle oluşturulan önlemlerdendir.
+
++ Tehdit önemliyse ve önlemlerle kabul edilebilir düzeye indirilemiyorsa meslek mensubu işi kabul etmez veya ilişkiyi sona erdirir.
+- Tehdit önemli olsa bile meslek mensubu, müşterinin yazılı onayını alarak işe devam edebilir.
+
+@konu Gizlilik, ücret ve diğer konular
+@c -
+@ref Etik Yön. Ek-1 md. 33-61
++ Ücretler serbestçe belirlenir; ancak Birlik tarafından ilan edilen asgari ücret düzeyinin altında olamaz.
+- Etik ilkelere göre ücretler tamamen serbest olup asgari bir sınırla bağlı değildir.
+
++ Hizmetin gerektirdiği düzeyin çok altında ücret teklif edilmesi mesleki yeterlilik ve özen ilkesine yönelik kişisel çıkar tehdidi oluşturabilir.
+- Çok düşük ücret teklif edilmesi etik ilkeler bakımından herhangi bir tehdit oluşturmaz.
+
++ Şarta bağlı ücret, hizmetin veya işlemin sonucuna bağlı olarak sonradan hesaplanan ücrettir.
+- Şarta bağlı ücret, sözleşme imzalanırken sabit olarak belirlenen ve sonuçtan etkilenmeyen ücrettir.
+
++ Müşteri gönderme karşılığında komisyon alınması veya ödenmesi yasaktır.
+- Müşteri gönderme karşılığında komisyon alınması, sözleşmede açıkça yazılmak kaydıyla serbesttir.
+
++ Bağımsızlık; fikren bağımsızlık ve görünüşte bağımsızlık olmak üzere iki unsurdan oluşur.
+- Bağımsızlık yalnızca fikren bağımsızlığı ifade eder; görünüşteki bağımsızlık dikkate alınmaz.
+
++ Görünüşte bağımsızlık, makul ve bilgili üçüncü kişilerin meslek mensubunun dürüstlüğünün, tarafsızlığının veya mesleki şüpheciliğinin zedelendiği sonucuna varmasına yol açacak durumlardan kaçınılmasıdır.
+- Görünüşte bağımsızlık, meslek mensubunun kendi iç değerlendirmesine göre bağımsız olduğuna inanmasıdır.
+
++ Çıkar çatışmalarında tarafların bilgilendirilip onaylarının alınması, ayrı ekiplerle çalışılması, bilgiye erişimin kısıtlanması ve gizlilik anlaşmaları önlem olarak uygulanabilir.
+- Çıkar çatışmaları için önlem öngörülmemiştir; bu durumda meslek mensubu her zaman işten çekilmek zorundadır.
+
++ Müşteri olmayan bir işletmeye ikincil görüş verilirken tehditler değerlendirilir ve mevcut meslek mensubuyla görüşülmesi gibi önlemler alınır.
+
++ Şarta bağlı ücretlerde önceden yazılı anlaşma yapılması, durumun açıklanması ve kalite kontrol politikaları önlem olarak uygulanabilir.
+
++ Düşük ücret teklifinden kaynaklanan tehdide karşı ücret esaslarının müşteriye açıklanması ve işe yeterli zaman ile nitelikli personel ayrılması önlem olarak uygulanabilir.
+
++ Müşteri kabulünde müşterinin sahipleri, yönetimi ve faaliyetleri ile ilgili kuşkulu noktalar değerlendirilir; yasa dışı faaliyet veya kara para aklama söz konusuysa iş kabul edilmez.
+- Müşteri kabulünde müşterinin sahipleri ve faaliyetlerinin değerlendirilmesine gerek yoktur.
+
++ Mesleki atamalarda değişiklik hâlinde yeni meslek mensubu, mevcut meslek mensubuyla iletişim kurar.
+- Mesleki atamalarda değişiklik hâlinde yeni meslek mensubunun mevcut meslek mensubuyla iletişim kurması yasaktır.
+
++ Hediye ve ağırlama tekliflerinin kabul edilip edilmeyeceği teklifin değerine ve amacına bağlıdır; tehdit önemliyse ve azaltılamıyorsa teklif kabul edilmez.
+- Değeri ne olursa olsun müşteriden gelen hediye ve ağırlama teklifleri kabul edilebilir.
+
++ Meslek mensubu, yasal izin olmadıkça müşteri varlıklarını emanet olarak alamaz.
+- Meslek mensubu, müşterinin talebi üzerine müşteri paralarını her durumda emanet olarak alabilir.
+
++ Güvence sağlama sözleşmesinde sözleşme dönemi, ekibin hizmete başlamasından güvence raporunun yayımlanmasına kadar olan dönemdir.
+- Güvence sağlama sözleşmesinde sözleşme dönemi, yalnızca saha çalışmasının yapıldığı günleri kapsar.
+
++ Bağımlı çalışan meslek mensubunun muhasebe politikası konusundaki bir anlaşmazlık nedeniyle işten çıkarılma tehdidiyle karşılaşması yıldırma tehdidine örnektir.
+- Bağımlı çalışan meslek mensubunun işten çıkarılma tehdidiyle karşılaşması yakınlık tehdidine örnektir.
+
++ Bağımlı çalışan meslek mensubunun şirket varlıklarını kişisel amaçla kullanması kişisel çıkar tehdidine örnektir.
+- Bağımlı çalışan meslek mensubunun şirket varlıklarını kişisel amaçla kullanması taraf tutma tehdidine örnektir.
+
++ Bağımlı çalışan meslek mensubunun, yanıltıcı olmamak kaydıyla işletmeyi olumlu gösteren ifadeler kullanması genellikle taraf tutma tehdidi oluşturmaz.
+
++ Bağımlı çalışanlar için iş çevresi önlemleri arasında işverenin gözetim yapıları, etik ve davranış programları, güçlü iç kontrol ve disiplin süreçleri yer alır.
+
++ Bağımlı çalışan meslek mensubu yanıltıcı bilgi hazırlaması yönünde baskı görürse üst yöneticilere danışır; durum sürekli ve önemliyse ilgili otoriteye bildirimde bulunmayı ve gerekirse istifayı değerlendirir.
+- Bağımlı çalışan meslek mensubu, işvereninin talebi hâlinde yanıltıcı finansal bilgi hazırlamakla yükümlüdür.
+
++ Bağımlı çalışan meslek mensubu yalnızca yeterli eğitim ve deneyime sahip olduğu görevleri üstlenir.
+- Bağımlı çalışan meslek mensubu, yeterli bilgi ve deneyimi olmasa da işvereninin verdiği her görevi üstlenmek zorundadır.
+
+@konu Temel etik ilkeler
+@ref Etik Yön. Ek-1 md. 1
+@c 2026/2
+#tanim
+? Etik İlkeler Hakkında Yönetmelik'e göre {t} hangi temel etik ilkeyi ifade eder?
+= Dürüstlük :: tüm mesleki ve iş ilişkilerinde doğru ve dürüst olmak
+= Tarafsızlık :: yanlı davranışlar, çıkar çatışmaları veya başkalarının haksız baskılarının mesleki kararları etkilemesine izin vermemek
+= Mesleki yeterlilik ve özen :: mesleki bilgi ve beceriyi gerekli düzeyde sürdürmek ve teknik ve mesleki standartlara uygun olarak özenle hareket etmek
+= Gizlilik :: mesleki ilişkiler sonucunda elde edilen bilgileri yasal veya mesleki bir hak ya da görev olmadıkça açıklamamak
+= Mesleki davranış :: ilgili kanun ve düzenlemelere uymak ve mesleğin itibarını zedeleyecek davranışlardan kaçınmak
+~ Bağımsızlık
+~ Kurumsal itibar
+~ Şeffaflık
+~ Hesap verebilirlik
+
+@konu Tehditler
+@ref Etik Yön. Ek-1 md. 3
+@c 2026/1, 2026/2
+#tanim
+? Etik İlkeler Hakkında Yönetmelik'e göre {t} hangi tehdit türünü ifade eder?
+= Kişisel çıkar tehdidi :: meslek mensubunun veya yakın ailesinin finansal ya da diğer çıkarları nedeniyle ortaya çıkan tehdit
+= Yeniden değerlendirme tehdidi :: meslek mensubunun daha önce kendisinin verdiği bir kararı veya yaptığı işi yeniden değerlendirmesi gerektiğinde ortaya çıkan tehdit
+= Taraf tutma tehdidi :: müşterinin veya işverenin görüşünü tarafsızlığı tehlikeye atacak ölçüde savunmaktan kaynaklanan tehdit
+= Yakınlık tehdidi :: müşteri veya işverenle uzun ya da yakın ilişki nedeniyle onların çıkarlarına fazlaca sempati duyulmasından kaynaklanan tehdit
+= Yıldırma tehdidi :: gerçek veya hissedilen tehditler nedeniyle meslek mensubunun tarafsız davranmaktan alıkonulması
+~ Kurumsal itibar tehdidi
+~ Gizlilik tehdidi
+~ Rekabet tehdidi
+
+@konu Tehditler
+@ref Etik Yön. Ek-1 md. 3
+@c 2026/1, 2026/2
+#kume
+? Etik İlkeler Hakkında Yönetmelik'e göre aşağıdakilerden hangisi temel etik ilkelere yönelik beş ana tehditten biri değildir?
+?+ Etik İlkeler Hakkında Yönetmelik'e göre aşağıdakilerden hangisi temel etik ilkelere yönelik beş ana tehditten biridir?
+= Kişisel çıkar
+= Yeniden değerlendirme
+= Taraf tutma
+= Yakınlık
+= Yıldırma
+~ Gizlilik
+~ Kurumsal itibar
+~ Mesleki davranış
+~ Rekabet
+~ Dürüstlük
+
+@konu Temel etik ilkeler
+@ref Etik Yön. Ek-1 md. 1
+@c 2026/1
+#kume
+? Etik İlkeler Hakkında Yönetmelik'e göre aşağıdakilerden hangisi tüm meslek mensuplarının uymak zorunda olduğu temel etik ilkelerden biri değildir?
+?+ Etik İlkeler Hakkında Yönetmelik'e göre aşağıdakilerden hangisi tüm meslek mensuplarının uymak zorunda olduğu temel etik ilkelerden biridir?
+= Dürüstlük
+= Tarafsızlık
+= Mesleki yeterlilik ve özen
+= Gizlilik
+= Mesleki davranış
+~ Kurumsal itibar
+~ Yakınlık
+~ Taraf tutma
+~ Kâr maksimizasyonu
+~ Rekabetçilik
+
+@konu Tehditler
+@ref Etik Yön. Ek-1 md. 21
+@c 2026/1
+#kume
+? Etik İlkeler Hakkında Yönetmelik Ek-1'e göre aşağıdakilerden hangisi bağımsız çalışan meslek mensupları için kişisel çıkar tehdidine örnek değildir?
+?+ Etik İlkeler Hakkında Yönetmelik Ek-1'e göre aşağıdakilerden hangisi bağımsız çalışan meslek mensupları için kişisel çıkar tehdidine örnektir?
+= Müşteride finansal çıkarı bulunmak veya müşteriyle ortak finansal çıkar paylaşmak
+= Tek bir müşteriden alınacak toplam ücrete aşırı bağımlılık
+= Müşteriyi kaybetme olasılığını dikkate almak
+= Güvence sağlama sözleşmesine ilişkin şarta bağlı ücretler
+= Müşteriyle yakın iş ilişkisi bulunması
+= Müşteri tarafından istihdam edilme olasılığı
+~ Değeri önemsiz olanlar hariç müşteriden hediye veya ayrıcalıklı muamele kabul etmek
+~ Görevden alınma tehdidiyle karşılaşmak
+~ Müşteri adına hukuki uyuşmazlıkta savunuculuk yapmak
+~ Tasarımına katıldığı sistem hakkında rapor vermek
+~ Firmanın eski ortağının müşteride yönetici olması
+
+@konu Tehditler
+@ref Etik Yön. Ek-1 md. 24
+@c 2026/1
+#kume
+? Etik İlkeler Hakkında Yönetmelik Ek-1'e göre aşağıdakilerden hangisi yakınlık tehdidine örnek değildir?
+?+ Etik İlkeler Hakkında Yönetmelik Ek-1'e göre aşağıdakilerden hangisi yakınlık tehdidine örnektir?
+= Değeri önemsiz olanlar hariç müşteriden hediye veya ayrıcalıklı muamele kabul etmek
+= Firmanın eski ortağının müşteride yönetici olması
+= Üst düzey personelin güvence müşterisiyle uzun süreli ilişkisi
+= Ekip üyesinin müşterinin yöneticisiyle yakın aile ilişkisinin bulunması
+~ Müşteride finansal çıkarı bulunmak
+~ Güvence sözleşmesine ilişkin şarta bağlı ücret
+~ Görevden alınma tehdidiyle karşılaşmak
+~ Tasarımına katıldığı sistem hakkında rapor vermek
+~ Denetim müşterisinin paylarının tanıtımını yapmak
+
+@konu Tehditler
+@c -
+@ref Etik Yön. Ek-1 md. 22
+#kume
+? Etik İlkeler Hakkında Yönetmelik Ek-1'e göre aşağıdakilerden hangisi yeniden değerlendirme tehdidine örnek değildir?
+?+ Etik İlkeler Hakkında Yönetmelik Ek-1'e göre aşağıdakilerden hangisi yeniden değerlendirme tehdidine örnektir?
+= Tasarımına veya kurulmasına katıldığı sistemin işleyişi hakkında rapor vermek
+= Sözleşme konusu kayıtların oluşturulmasında kullanılan ilk verileri hazırlamış olmak
+= Güvence ekibi üyesinin yakın zamanda müşterinin yöneticisi olması
+= Güvence konusunu doğrudan etkileyen bir hizmeti müşteriye sunmuş olmak
+~ Müşteriden önemli bir hediye kabul etmek
+~ Tek bir müşteriye aşırı ücret bağımlılığı
+~ Görevden alınma tehdidiyle karşılaşmak
+~ Müşteri adına hukuki uyuşmazlıkta savunuculuk yapmak
+~ Ücretin düşürülmesi için işin kapsamını daraltma baskısı
+
+@konu Tehditler
+@c -
+@ref Etik Yön. Ek-1 md. 23, 25
+#kume
+?+ Etik İlkeler Hakkında Yönetmelik Ek-1'e göre aşağıdakilerden hangisi yıldırma tehdidine örnektir?
+= Müşteri işiyle ilgili olarak görevden alınma veya değiştirilme tehdidiyle karşılaşmak
+= Ücretin düşürülmesi için işin kapsamını uygunsuz şekilde daraltma baskısıyla karşılaşmak
+~ Müşteri adına hukuki uyuşmazlıkta savunuculuk yapmak
+~ Denetim müşterisinin paylarının tanıtımını yapmak
+~ Müşteride finansal çıkarı bulunmak
+~ Müşteriden önemli bir hediye kabul etmek
+~ İlk verileri kendisi hazırladığı kayıtlar hakkında rapor vermek
+
+@konu Önlemler
+@ref Etik Yön. Ek-1 md. 4, 28
+@c 2026/1
+#kume
+? Etik İlkeler Hakkında Yönetmelik Ek-1'e göre aşağıdakilerden hangisi meslek, mevzuat veya düzenlemelerle oluşturulan önlemlerden biri değildir?
+?+ Etik İlkeler Hakkında Yönetmelik Ek-1'e göre aşağıdakilerden hangisi meslek, mevzuat veya düzenlemelerle oluşturulan önlemlerden biridir?
+= Mesleğe giriş için eğitim, staj ve deneyim şartları
+= Sürekli mesleki gelişim gereksinimleri
+= Kurumsal yönetim düzenlemeleri
+= Mesleki standartlar
+= Mesleki veya düzenleyici izleme ve disiplin prosedürleri
+= Yasal yetkiye sahip üçüncü kişilerce yapılan dış inceleme
+~ İş çevresinden sağlanan önlemler
+~ Güvence ekibindeki üst düzey personelin rotasyonu
+~ İşin bir bölümünün başka bir firmaya yaptırılması
+~ Tek bir müşteriden elde edilen gelire bağımlılığın izlenmesi
+~ Sözleşmede görev almayan bir meslek mensubunun işi gözden geçirmesi
+
+@konu Önlemler
+@c -
+@ref Etik Yön. Ek-1 md. 30
+#kume
+?+ Etik İlkeler Hakkında Yönetmelik Ek-1'e göre aşağıdakilerden hangisi sözleşmeye özgü önlemlerdendir?
+= Sözleşmede görev almayan bir meslek mensubunun işi gözden geçirmesi
+= Bağımsız bir üçüncü kişiye danışılması
+= Güvence ekibindeki üst düzey personelin rotasyonu
+= İşin bir bölümünün başka bir firmaya yaptırılması
+= Etik konuların yönetişimden sorumlu kişilerle tartışılması
+~ Sürekli mesleki gelişim gereksinimleri
+~ Mesleki standartlar
+~ Kurumsal yönetim düzenlemeleri
+~ Mesleki veya düzenleyici disiplin prosedürleri
+~ Mesleğe giriş için eğitim ve deneyim şartları
+
+@konu Temel etik ilkeler
+@c -
+@ref Etik Yön. Ek-1 md. 14
+#kume
+?+ Etik İlkeler Hakkında Yönetmelik Ek-1'e göre gizli bilginin açıklanması aşağıdaki durumlardan hangisinde uygundur?
+= Müşterinin bilginin açıklanmasına izin vermesi
+= Yasal süreçte belge sağlanması gerekmesi
+= Kanuna aykırılıkların ilgili kamu otoritesine bildirilmesi
+= Meslek odasının kalite incelemesine bilgi verilmesi
+~ Bilginin meslek mensubunun kişisel yatırım kararlarında kullanılması
+~ Yeni müşteri kazanmak amacıyla referans olarak paylaşılması
+~ Müşteriyle ilişkinin sona ermesi
+~ Bilginin rakip bir firmaya aktarılması
+~ Basın mensuplarının bilgi talep etmesi
+
+@k Haksız Rekabet ve Reklam
+@konu Haksız rekabet hâlleri
+@ref HRRY md. 4-11
+@c 2026/2
++ Haksız rekabet; meslek mensuplarının birbirleriyle ve iş sahipleriyle olan ilişkilerini etkileyen aldatıcı veya diğer şekillerdeki dürüstlük kurallarına aykırı davranışlar veya mesleki uygulamalardır.
+- Haksız rekabet yalnızca meslek mensuplarının ücret uygulamalarından kaynaklanan aykırılıkları kapsar.
+
++ Haksız Rekabet ve Reklam Yasağı Yönetmeliği'nde iş sahibi, meslek mensubu ile yazılı sözleşme imzalamış gerçek veya tüzel kişidir.
+- Haksız Rekabet ve Reklam Yasağı Yönetmeliği'nde iş sahibi, meslek mensubuyla yalnızca sözlü anlaşma yapmış kişileri de kapsar.
+
++ Muhasebe ve denetim standartlarına uymamak ve mesleki faaliyetlerin yürütülmesinde gereken mesleki özeni göstermemek haksız rekabet oluşturur.
+- Muhasebe standartlarına uymamak haksız rekabet değil, yalnızca vergi mevzuatına aykırılık oluşturur.
+
++ Başka bir meslek mensubuyla sözleşmesi bulunan iş sahiplerini sözleşme yapmak amacıyla mevcut sözleşmeye aykırı davranmaya veya sözleşmeyi feshetmeye yöneltmek haksız rekabettir.
+
++ Ruhsatı iptal edildiği veya faaliyeti geçici olarak durdurulduğu hâlde mesleki faaliyete doğrudan devam etmek haksız rekabettir.
+- Faaliyeti geçici olarak durdurulan meslek mensubunun bu süre içinde mesleki faaliyete devam etmesi haksız rekabet sayılmaz.
+
++ Meslek ruhsatını kiralamak veya çeşitli menfaatler sağlayarak meslek mensubu olmayan kişilere faaliyette bulunma imkânı sağlamak haksız rekabettir.
+- Meslek ruhsatının kiralanması, "ücret ve diğer mali nitelikteki uygulamalar ile haksız rekabet" başlığı altında düzenlenmiştir.
+
++ Mesleki faaliyetten men edilmiş kişileri çalıştırmak veya bu kişilerle mesleki işbirliği yapmak haksız rekabettir.
+- Mesleki faaliyetten men edilmiş kişilerle mesleki işbirliği yapılması haksız rekabet sayılmaz.
+
++ Üçüncü kişileri yanıltacak şekilde gerçeğe aykırı belge düzenlemek ve onaylamak haksız rekabettir.
+- Üçüncü kişileri yanıltacak şekilde gerçeğe aykırı belge düzenlemek, reklam yoluyla haksız rekabet olarak düzenlenmiştir.
+
++ Başka bir meslek mensubunun çalışanlarına, yükümlülüklerine aykırı davranmaya yöneltecek şekilde menfaat sağlamak veya önermek haksız rekabettir.
+
++ Başka bir meslek mensubunun çalışanlarını iş sırlarını ele geçirmeye veya açıklamaya yöneltmek haksız rekabettir.
+
++ Bağımlı çalışan meslek mensubunun aynı anda birden fazla işletmede sorumluluk üstlenmesi haksız rekabettir.
+- Bağımlı çalışan meslek mensubunun aynı anda birden fazla işletmede sorumluluk üstlenmesi haksız rekabet sayılmaz.
+
++ Mevzuatın emredici kurallarına aykırı davranarak meslek mensupları karşısında haksız avantaj elde etmek haksız rekabettir.
+
++ Devir teslimin gerçekleşmediğinin odaya bildirilmesi hâli hariç, işin sona ermesinde e-Birlik yazılımı üzerinden 30 gün içinde defter teslim tutanağı düzenlememek haksız rekabettir.
+- İşin sona ermesinde defter teslim tutanağının 90 gün içinde düzenlenmesi yeterlidir.
+
++ Meslek mensubu, istihdam ettiği personelin gerçekleştirdiği haksız rekabet eylemlerinden de bağlı olduğu odaya ve zarar görenlere karşı sorumludur.
+- Meslek mensubu, çalıştırdığı personelin haksız rekabet eylemlerinden sorumlu tutulamaz.
+
++ Haksız rekabet nedeniyle zarar gören veya zarar görme tehlikesi bulunan meslek mensubu odaya şikâyette bulunabilir ve/veya Türk Ticaret Kanunu hükümlerine göre dava açabilir.
+- Haksız rekabetten zarar gören meslek mensubu yalnızca odaya şikâyette bulunabilir; dava açamaz.
+
++ Odalar, haksız rekabetin tespiti, men'i ve sonuçlarının ortadan kaldırılması davalarını açmaya yetkilidir.
+- Haksız rekabete ilişkin davaları yalnızca zarar gören meslek mensubu açabilir; odaların dava açma yetkisi yoktur.
+
+@konu Ücret ve reklam yoluyla haksız rekabet
+@ref HRRY md. 7-8
+@c 2026/1
++ Asgari ücret tarifesinin altında ücret talep etmek veya ücretsiz hizmet vermek, ücret ve diğer mali nitelikteki uygulamalarla haksız rekabettir.
+- Ücretsiz hizmet vermek, mesleki dayanışmanın gereği olarak haksız rekabet sayılmaz.
+
++ Bir meslek mensubuna olan ücret borcunu ödememiş iş sahibine hizmet vermek, ücret ve diğer mali nitelikteki uygulamalarla haksız rekabettir.
+- Ücret borcunu ödememiş iş sahibine hizmet vermek, reklam yoluyla haksız rekabet olarak düzenlenmiştir.
+
++ Alınan ücrete karşılık olmak üzere gerçeğe aykırı serbest meslek makbuzu düzenlemek, ücret ve diğer mali nitelikteki uygulamalarla haksız rekabettir.
+- Alınan ücrete karşılık gerçeğe aykırı serbest meslek makbuzu düzenlemek yalnızca vergi mevzuatını ilgilendirir; haksız rekabet sayılmaz.
+
++ Üçüncü kişilere ücret veya herhangi bir menfaat sağlamak suretiyle iş almak, ücret ve diğer mali nitelikteki uygulamalarla haksız rekabettir.
+
++ İş sahiplerine ait veya iş sahiplerinden elde edilen bilgileri kullanarak ekonomik çıkar sağlamak, ücret ve diğer mali nitelikteki uygulamalarla haksız rekabettir.
+- İş sahiplerinden elde edilen bilgileri kullanarak ekonomik çıkar sağlamak, reklam yoluyla haksız rekabet olarak düzenlenmiştir.
+
++ Çalışanlara iş mevzuatında öngörülen ücret ve sosyal hakları vermemek veya maliyetleri düşürmek için yasal zorunlulukları yerine getirmemek haksız rekabettir.
+- Çalışanlara yasal ücret ve sosyal hakların verilmemesi haksız rekabet değil, yalnızca iş hukuku ihlalidir.
+
++ Meslek mensuplarının dürüstlüğü, güvenirliği ve tarafsızlığı hakkında yanlış ve asılsız beyanlarda bulunmak reklam yoluyla haksız rekabettir.
+- Meslek mensuplarının dürüstlüğü hakkında asılsız beyanlarda bulunmak, ücret ve diğer mali nitelikteki uygulamalar ile haksız rekabet başlığında düzenlenmiştir.
+
++ Meslek mensuplarının hizmetlerini ve faaliyetlerini yanlış, yanıltıcı veya yersiz açıklamalarla kötülemek reklam yoluyla haksız rekabettir.
+
++ Meslek mensupları hakkında asılsız ihbar ve şikâyette bulunmak reklam yoluyla haksız rekabettir.
+
++ Kendisi, hizmetleri ve faaliyetleri hakkında gerçek dışı veya yanıltıcı açıklamalarda bulunmak reklam yoluyla haksız rekabettir.
+
++ Sahip olmadığı meslek unvanını kullanmak reklam yoluyla haksız rekabettir.
+
+@konu Reklam kuralları
+@ref HRRY md. 12-23
+@c 2026/2
++ Meslek mensupları iş elde etmek amacıyla doğrudan veya dolaylı reklam yapamaz.
+- Meslek mensupları, yanıltıcı olmamak kaydıyla iş elde etmek amacıyla reklam yapabilir.
+
++ Meslek mensupları, objektif olmak ve meslekleriyle ilgili bulunmak şartıyla kendi çalışmaları ve kişilikleri hakkında açıklama yapabilir.
+- Meslek mensupları kendi çalışmaları hakkında hiçbir şekilde açıklama yapamaz.
+
++ Meslek mensupları seminer ve eğitim programları düzenleyebilir; ancak bunları basın ve yayın yoluyla üçüncü kişilere duyuramaz.
+- Meslek mensupları düzenledikleri seminerleri televizyon ve gazete ilanlarıyla kamuoyuna duyurabilir.
+
++ Basın ve yayın organlarının meslek mensuplarının görüşlerine yer vermesi reklam sayılmaz.
+- Basın ve yayın organlarının meslek mensubunun görüşlerine yer vermesi reklam yasağının ihlali sayılır.
+
++ Meslek mensupları mesleki konulardaki kitap ve makalelerinde meslek ve akademik unvanlarını kullanabilir.
+- Meslek mensupları mesleki konulardaki kitap ve makalelerinde meslek ve akademik unvanlarını kullanamaz.
+
++ Meslek mensupları kitap ve makalelerinde firmalarının adını kullanamaz ve yayıncılık yapamaz.
+- Meslek mensupları kitaplarında firmalarının adını ve logosunu kullanarak yayıncılık yapabilir.
+
++ Meslek mensupları personel temini amacıyla iş ilanı verebilir.
+- Meslek mensuplarının personel temini için iş ilanı vermesi reklam yasağına aykırıdır.
+
++ Antetli kâğıt ve kartvizitlerde geçmişte veya hâlen sahip olunan kamu, siyasi veya oda görevleri belirtilemez.
+- Kartvizitlerde oda yönetim kurulu üyeliği gibi görevlerin belirtilmesi serbesttir.
+
++ Muhasebecilik ve mali müşavirlik hizmetleri marka olarak tescil ettirilemez.
+- Meslek mensupları sundukları hizmetleri marka olarak tescil ettirebilir.
+
++ Meslek mensupları telefon rehberlerinin meslekler bölümünde, alfabetik sırayla ve ayırt edici bir işaret kullanmaksızın yer alabilir.
+- Meslek mensupları telefon rehberlerinde ayırt edici renk ve çerçeveli ilan verebilir.
+
++ Meslek mensupları büro açılışlarını basın ve yayın organlarında ilan edemez.
+- Meslek mensupları büro açılışlarını yerel gazetelerde ilan edebilir.
+
++ Ortaklık bürolarının tabelalarında ortaklık bürosunun adı gösterilir.
+
++ Ortaklık bürolarının antetli kâğıt ve kartvizitlerinde büronun adı ile birlikte ortakların adları da yer alır.
+
++ Meslek mensupları internet sitesi açabilir; sitede yer alabilecek bilgiler yönetmelikte belirlenmiştir.
+- Meslek mensuplarının internet sitesi açması reklam yasağı nedeniyle tamamen yasaktır.
+
++ Mevcut mesleki ilişkileri bulunan kişilere gönderilen sirküler ve bilgilendirme yazıları reklam sayılmaz.
+- Mevcut müşterilere gönderilen bilgilendirme sirküleri reklam yasağının ihlalidir.
+
++ Meslek mensupları, üçüncü kişilerin kendileri adına reklam niteliğinde faaliyette bulunmasını önlemek için gerekli tedbirleri almakla yükümlüdür.
+- Üçüncü kişilerin meslek mensubu adına yaptığı reklamlardan meslek mensubu hiçbir şekilde sorumlu değildir.
+
+@konu Haksız rekabetle mücadele
+@c -
+@ref HRRY md. 24-32
++ Haksız rekabet ve reklam yasağı hükümlerine uyumu izlemek üzere odalar ve Birlik bünyesinde, yönetim kurullarına bağlı haksız rekabetle mücadele kurulları oluşturulur.
+- Haksız rekabetle mücadele kurulu, Birliğin dört organından biridir.
+
++ Oda haksız rekabetle mücadele kurulu, oda yönetim kurulunca en az üç yıl kıdemli meslek mensupları arasından atanan en az üç üyeden oluşur.
+- Oda haksız rekabetle mücadele kurulu üyeleri oda genel kurulunca seçilir.
+
++ Birlik haksız rekabetle mücadele kurulu, Birlik yönetim kurulunca en az beş yıl kıdemli meslek mensupları arasından atanan en az beş üyeden oluşur.
+- Birlik haksız rekabetle mücadele kurulu, Birlik genel kurulunca seçilen üç üyeden oluşur.
+
++ Haksız rekabetle mücadele kurulu üyelerinin görev süresi, kendilerini atayan yönetim kurulunun görev süresi ile sınırlıdır.
+- Haksız rekabetle mücadele kurulu üyeleri, atayan yönetim kurulunun görev süresinden bağımsız olarak beş yıl için atanır.
+
++ Haksız rekabet veya reklam yasağına aykırılık tespit edildiğinde oda, re'sen veya şikâyet üzerine disiplin soruşturması başlatır.
+- Haksız rekabet tespit edildiğinde oda yalnızca şikâyet üzerine işlem yapabilir; re'sen soruşturma başlatamaz.
+
+@konu Haksız rekabet hâlleri
+@ref HRRY md. 6
+@c 2026/2
+#kume
+? Haksız Rekabet ve Reklam Yasağı Yönetmeliği'ne göre aşağıdakilerden hangisi "meslek mensupları arasında ve iş sahipleriyle ilişkilerde haksız rekabet" olarak sayılan hâllerden biri değildir?
+?+ Haksız Rekabet ve Reklam Yasağı Yönetmeliği'ne göre aşağıdakilerden hangisi "meslek mensupları arasında ve iş sahipleriyle ilişkilerde haksız rekabet" olarak sayılan hâllerden biridir?
+= Muhasebe ve denetim standartlarına uymamak
+= Başka meslek mensubuyla sözleşmeli iş sahiplerini sözleşmeyi feshetmeye yöneltmek
+= Meslek ruhsatını kiralamak
+= Üçüncü kişileri yanıltacak şekilde gerçeğe aykırı belge düzenlemek ve onaylamak
+= Bağımlı çalışan meslek mensubunun aynı anda birden fazla işletmede sorumluluk üstlenmesi
+= Başka meslek mensubunun çalışanlarını iş sırlarını ele geçirmeye yöneltmek
+~ İş sahiplerinden elde edilen bilgileri kullanarak ekonomik çıkar sağlamak
+~ Ücret borcunu ödememiş iş sahibine hizmet vermek
+~ Meslek mensupları hakkında asılsız ihbar ve şikâyette bulunmak
+~ Asgari ücret tarifesinin altında ücret talep etmek
+~ Kendisi hakkında yanıltıcı açıklamalarda bulunmak
+
+@konu Ücret ve reklam yoluyla haksız rekabet
+@ref HRRY md. 7
+@c 2026/1
+#kume
+? Haksız Rekabet ve Reklam Yasağı Yönetmeliği'ne göre aşağıdakilerden hangisi "ücret ve diğer mali nitelikteki uygulamalar ile haksız rekabet" olarak sayılan hâllerden biri değildir?
+?+ Haksız Rekabet ve Reklam Yasağı Yönetmeliği'ne göre aşağıdakilerden hangisi "ücret ve diğer mali nitelikteki uygulamalar ile haksız rekabet" olarak sayılan hâllerden biridir?
+= Asgari ücret tarifesinin altında ücret talep etmek veya ücretsiz hizmet vermek
+= Bir meslek mensubuna olan ücret borcunu ödememiş iş sahibine hizmet vermek
+= Alınan ücrete karşılık gerçeğe aykırı serbest meslek makbuzu düzenlemek
+= Üçüncü kişilere menfaat sağlayarak iş almak
+= İş sahiplerinden elde edilen bilgileri kullanarak ekonomik çıkar sağlamak
+= Çalışanlara iş mevzuatında öngörülen ücret ve sosyal hakları vermemek
+~ Meslek ruhsatını kiralamak veya meslek mensubu olmayanlara faaliyet imkânı sağlamak
+~ Üçüncü kişileri yanıltacak şekilde gerçeğe aykırı belge düzenlemek
+~ Meslek mensupları hakkında asılsız ihbar ve şikâyette bulunmak
+~ Kendisi hakkında gerçek dışı açıklamalarda bulunmak
+~ Muhasebe ve denetim standartlarına uymamak
+
+@konu Ücret ve reklam yoluyla haksız rekabet
+@ref HRRY md. 8
+@c 2026/1
+#kume
+? Haksız Rekabet ve Reklam Yasağı Yönetmeliği'ne göre aşağıdakilerden hangisi "reklam yoluyla haksız rekabet" olarak sayılan hâllerden biri değildir?
+?+ Haksız Rekabet ve Reklam Yasağı Yönetmeliği'ne göre aşağıdakilerden hangisi "reklam yoluyla haksız rekabet" olarak sayılan hâllerden biridir?
+= Meslek mensuplarının dürüstlüğü ve tarafsızlığı hakkında asılsız beyanlarda bulunmak
+= Meslek mensuplarının hizmetlerini yanıltıcı veya yersiz açıklamalarla kötülemek
+= Meslek mensupları hakkında asılsız ihbar ve şikâyette bulunmak
+= Kendisi ve hizmetleri hakkında gerçek dışı veya yanıltıcı açıklamalarda bulunmak
+= Sahip olmadığı meslek unvanını kullanmak
+~ Üçüncü kişileri yanıltacak şekilde gerçeğe aykırı belge düzenlemek ve onaylamak
+~ Ücret borcunu ödememiş iş sahibine hizmet vermek
+~ Asgari ücret tarifesinin altında ücret talep etmek
+~ Bağımlı çalışanın birden fazla işletmede sorumluluk üstlenmesi
+~ Meslek ruhsatını kiralamak
+
+@konu Reklam kuralları
+@ref HRRY md. 13-22
+@c 2026/2
+#kume
+?+ Haksız Rekabet ve Reklam Yasağı Yönetmeliği'ne göre meslek mensupları aşağıdakilerden hangisini yapabilir?
+= Personel temini için iş ilanı vermek
+= Mesleki konulardaki kitaplarında meslek ve akademik unvanını kullanmak
+= Mevcut müşterilerine bilgilendirme sirküleri göndermek
+= Kendi çalışmaları hakkında objektif ve mesleki açıklama yapmak
+~ Büro açılışını gazetede ilan etmek
+~ Düzenlediği seminerleri televizyon reklamıyla duyurmak
+~ Hizmetlerini marka olarak tescil ettirmek
+~ Kartvizitinde oda yönetim kurulu üyeliğini belirtmek
+~ Telefon rehberinde ayırt edici renkli ilan vermek
+~ Kitaplarında firmasının adını kullanarak yayıncılık yapmak
+
+@konu Haksız rekabet hâlleri
+@c -
+@ref HRRY md. 6
+#sayi
+? Haksız Rekabet ve Reklam Yasağı Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Devir teslimin gerçekleşmediğinin odaya bildirilmesi hâli hariç, işin sona ermesinde e-Birlik yazılımı üzerinden …… içinde defter teslim tutanağı düzenlememek haksız rekabettir.
+= 30 gün
+~ 7 gün | 15 gün | 45 gün | 60 gün | 90 gün | 6 ay
+
+@konu Haksız rekabetle mücadele
+@c -
+@ref HRRY md. 25
+#sayi
+? Haksız Rekabet ve Reklam Yasağı Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Oda haksız rekabetle mücadele kurulu, oda yönetim kurulunca en az …… kıdemli meslek mensupları arasından atanan en az üç üyeden oluşur.
+= üç yıl
+~ bir yıl | iki yıl | beş yıl | yedi yıl | on yıl
+
+@konu Haksız rekabetle mücadele
+@c -
+@ref HRRY md. 26
+#sayi
+? Haksız Rekabet ve Reklam Yasağı Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Birlik haksız rekabetle mücadele kurulu, Birlik yönetim kurulunca en az beş yıl kıdemli meslek mensupları arasından atanan en az …… üyeden oluşur.
+= beş
+~ üç | yedi | dokuz | on bir | dört
+
+@k Staj, Sınav ve SMG
+@konu Staj
+@ref Staj Yön. md. 4-28
+@c 2026/2
++ Serbest muhasebeci mali müşavir adayları için staj süresi üç yıldır.
+- Serbest muhasebeci mali müşavir adayları için staj süresi iki yıldır.
+
++ Staja başlayabilmek için staja giriş sınavından en az 60 puan almak gerekir.
+- Staja başlayabilmek için staja giriş sınavından en az 50 puan almak yeterlidir.
+- Staja başlayabilmek için staja giriş sınavından en az 70 puan almak gerekir.
+
++ Staj, bağımsız çalışan serbest muhasebeci mali müşavir veya yeminli mali müşavir yanında ya da bunların şirketlerinde yapılır.
+- Staj yalnızca yeminli mali müşavirlerin yanında yapılabilir.
+
++ Staj kesintisiz yapılır; mücbir sebep, yurt dışı eğitim ve yurt dışı çalışma hariç toplamda en fazla bir yıl ara verilebilir.
+- Stajda toplam iki yıla kadar ara verilebilir.
+
++ Yanında staj yapılan meslek mensubunun ölümü veya mesleği bırakması gibi nedenlerle yeni bir meslek mensubu bulunamazsa staj durdurulur ve durdurma süresi bir yıllık ara verme süresinden sayılır.
+- Stajın durdurulduğu süre, stajda ara verme süresine dahil edilmez.
+
++ Yapılan denetimlerde bir yıl içinde üç kez mücbir sebep olmaksızın staj yerinde bulunmayan adayın stajı iptal edilir.
+- Denetimde bir kez staj yerinde bulunmayan adayın stajı derhâl iptal edilir.
+
++ Birlik tarafından akredite edilen yabancı dil programlarında geçen süreler en fazla üç ay staj süresinden sayılır.
+- Birlik tarafından akredite edilen yabancı dil programlarında geçen sürelerin bir yılı staj süresinden sayılır.
+
++ İlgili alanlarda tezli yüksek lisans yapanların bu süreleri en fazla bir yıl staj süresinden sayılır.
+- Tezli yüksek lisans süreleri en fazla iki yıl staj süresinden sayılır.
+
++ Tezsiz yüksek lisans ve uzaktan öğretim yoluyla yüksek lisans yapanların bu süreleri en fazla altı ay staj süresinden sayılır.
+- Tezsiz yüksek lisans süreleri staj süresinden hiç sayılmaz.
+
++ Doktora yapanların bu süreleri en fazla on sekiz ay staj süresinden sayılır; bunlar yabancı dil ve yüksek lisans haklarından ayrıca yararlanamaz.
+- Doktora süresi en fazla iki yıl staj süresinden sayılır ve yüksek lisans süresi buna ayrıca eklenir.
+
++ TESMER'in düzenlediği kurs ve seminerlerde geçen süreler altı ayı geçmemek üzere staj süresinden sayılır.
+
++ Staj eğitim programına katılmayan veya bu programda başarısız olan adayın stajı iptal edilir.
+
++ Staj tezkiyesi 100 tam puan üzerinden verilir ve 80 ve üzeri puan olumlu sayılır.
+- Staj tezkiyesinde 50 ve üzeri puan olumlu sayılır.
+
++ Tezkiye, üç aydan az olmamak üzere ilgili yönergede belirlenen süreler için düzenlenir.
+- Staj tezkiyesi yalnızca staj bitiminde bir kez düzenlenir.
+
++ Aday meslek mensubu, yanında staj yaptığı meslek mensubu dışındaki meslek mensupları adına çalışamaz ve kendi adına meslek mensuplarının yapabileceği işleri yapamaz.
+- Aday meslek mensubu, staj süresince kendi adına defter tutma işi yapabilir.
+
++ Aday meslek mensubunun ücretini yanında staj yaptığı meslek mensubu öder.
+- Stajyerin ücretini TESMER öder.
+
++ Staj iptali kararına karşı tebliğden itibaren 15 gün içinde Birliğe itiraz edilebilir.
+
++ SMMM sınavına başvurabilmek için stajın, sınav başvurusunun son gününe kadar süre yönünden tamamlanmış olması gerekir.
+
++ Staj eğitim programlarını TÜRMOB bünyesindeki Temel Eğitim ve Staj Merkezi (TESMER) hazırlar.
+- Staj eğitim programları her oda tarafından ayrı ayrı belirlenir.
+
++ Staja giriş sınavını Birlik yapar veya üniversitelere ya da ÖSYM gibi kurumlara yaptırabilir.
+
+@konu Sınav
+@ref Sınav Yön. md. 7-22
+@c 2026/1, 2026/2
++ Serbest muhasebeci mali müşavirlik ve yeminli mali müşavirlik sınavları Birlik tarafından yapılır; Birlik sınavların tamamı veya bir bölümü için ÖSYM'den veya üniversitelerden hizmet alabilir.
+- Serbest muhasebeci mali müşavirlik sınavları doğrudan Hazine ve Maliye Bakanlığı tarafından yapılır.
+
++ Serbest muhasebeci mali müşavirlik ve yeminli mali müşavirlik sınavları yılda üç kez yapılır.
+- Serbest muhasebeci mali müşavirlik sınavları yılda bir kez yapılır.
+
++ Sınav günleri ve yerleri sınavdan en az bir ay önce Resmî Gazete'de ve Birlik ile odaların internet sitelerinde ilan edilir.
+- Sınav günleri sınavdan en az bir hafta önce yalnızca odaların internet sitelerinde ilan edilir.
+
++ SMMM sınavı; finansal muhasebe, finansal tablolar ve analizi, maliyet muhasebesi, muhasebe denetimi, vergi mevzuatı ve uygulaması, hukuk, meslek hukuku ve sermaye piyasası mevzuatı konularından yapılır.
+- SMMM sınav konuları arasında revizyon ve vergi tekniği de yer alır.
+
++ SMMM sınavında klasik yazılı, test veya ikisinin birlikte kullanılmasına Birlik yönetim kurulu karar verir.
+- SMMM sınavının şekli kanunla klasik yazılı sınav olarak belirlenmiştir ve değiştirilemez.
+
++ SMMM sınavına girebilmek için stajın tamamlanmış ve staj değerlendirme notunun 100 üzerinden en az 80 olması gerekir.
+- SMMM sınavına girebilmek için staj değerlendirme notunun 100 üzerinden en az 50 olması yeterlidir.
+
++ SMMM sınavında başarılı sayılmak için her konudan 100 tam puan üzerinden en az 50 puan almak ve konuların aritmetik ortalamasının en az 60 olması gerekir.
+- SMMM sınavında başarılı sayılmak için her konudan en az 60 puan almak ve ortalamanın en az 70 olması gerekir.
+- SMMM sınavında ortalaması 60 olan aday, bir konudan 50'nin altında puan alsa bile başarılı sayılır.
+
++ SMMM sınavında başarı ortalaması hesaplanırken staj tezkiye not ortalaması ayrı bir ders gibi ortalamaya dahil edilir.
+- SMMM sınavında staj tezkiye notu başarı ortalamasına dahil edilmez.
+
++ Yeminli mali müşavirlik sınavında başarılı sayılmak için her konudan en az 50 puan alınması ve not ortalamasının en az 65 olması gerekir.
+- Yeminli mali müşavirlik sınavında başarı için ortalamanın en az 60 olması yeterlidir.
+
++ Yeminli mali müşavirlik sınav konuları arasında revizyon, vergi tekniği, finansal yönetim ile dış ticaret ve kambiyo mevzuatı yer alır.
+- Yeminli mali müşavirlik sınav konuları, SMMM sınav konularıyla tamamen aynıdır.
+
++ İlk sınavda tüm konulardan başvuru zorunludur; sonraki sınavlarda istenen konulardan başvurulabilir.
+- İlk sınavda aday dilediği konulardan başvurabilir; tüm konulara girmesi zorunlu değildir.
+
++ Sınavda başarısız olanlar, ilk sınav tarihinden itibaren iki yıl içinde yılda üç kez açılan tüm sınavlara girebilir.
+- Sınavda başarısız olanlar, ilk sınav tarihinden itibaren beş yıl içinde açılan sınavlara girebilir.
+
++ 2025 değişikliğiyle SMMM sınavına girme süresi üç yıldan iki yıla indirilmiş; değişiklik tarihinde staj dosyası açtırmış ve staja giriş sınavını kazanmış olanlar için üç yıllık süre uygulanmaya devam etmiştir.
+- 2025 değişikliğiyle SMMM sınavına girme süresi iki yıldan beş yıla uzatılmıştır.
+
++ Sınav haklarını süresinde kullanmayanlar veya bu süre içinde başarısız olanlar altı ay süreyle meslek sınavlarına alınamaz.
+- Sınav haklarını kullanıp başarısız olanlar üç yıl süreyle meslek sınavlarına alınamaz.
+
++ Altı aylık bekleme süresinin sonunda isteyenler bütün konuları kapsayacak şekilde yeniden sınava girebilir.
+
++ Sınav sonuçları, sınav bitiminden itibaren iki ay içinde Birlik ve odaların internet sitelerinde ilan edilir.
+
++ Sınav sonuçlarına, sonuçların açıklandığı tarihten itibaren 7 gün içinde elektronik sistem üzerinden Birliğe itiraz edilir.
+- Sınav sonuçlarına, sonuçların açıklandığı tarihten itibaren 30 gün içinde itiraz edilir.
+
++ Sınav sonuçlarına yapılan itirazlar en geç 30 gün içinde incelenerek karara bağlanır.
+
++ Kopya çeken veya kopya verenlerin sınavı geçersiz sayılır ve bunlar bir yıl süreyle sınavlara alınmaz.
+- Kopya çeken adaylar üç yıl süreyle sınavlara alınmaz.
+
++ Sınav soruları önceden duyulmuşsa sınav tüm adaylar için iptal edilir.
+
++ Gerçeğe aykırı beyanla sınava girdiği tespit edilenler hakkında Cumhuriyet Savcılığına suç duyurusunda bulunulur.
+
++ Sınava ilişkin belgeler Birlik tarafından beş yıl saklanır.
+- Sınava ilişkin belgeler, sonuçların ilanından bir ay sonra imha edilir.
+
+@konu Sürekli mesleki geliştirme
+@ref SMG Yön. md. 9-24
+@c 2026/1, 2026/2
++ Meslek mensupları yılda en az 30, her üç yılda en az 120 kredilik sürekli mesleki geliştirme eğitimi almak zorundadır.
+- Meslek mensupları yılda en az 15, üç yılda en az 45 kredilik sürekli mesleki geliştirme eğitimi almak zorundadır.
+- Meslek mensupları yılda en az 30, her üç yılda en az 90 kredilik sürekli mesleki geliştirme eğitimi almak zorundadır.
+
++ Sürekli mesleki geliştirme eğitimlerinin yılda en az 15 kredilik ve üç yılda en az 60 kredilik kısmının doğrulanabilir eğitimlerden sağlanması gerekir.
+- Sürekli mesleki geliştirme kredilerinin tamamının doğrulanabilir eğitimlerden sağlanması zorunludur.
+
++ Üç yıllık dönemde "Mesleki Çalışma Standartları ve Etik İlkeler" konusundan en az 3 kredi, "Denetim; Denetim ve Güvence Standartları" konusundan en az 2 kredi alınmalıdır.
+- Etik ilkeler konusunda eğitim alma zorunluluğu bulunmamaktadır.
+
++ Sürekli mesleki geliştirme eğitimine katılım, meslek ruhsatının alındığı yılı izleyen yılın ilk gününden başlayarak meslekle ilişiğin kesildiği güne kadar zorunludur.
+- Sürekli mesleki geliştirme yükümlülüğü, ruhsat alındıktan beş yıl sonra başlar.
+
++ Her bir ders saati 50 dakikadır ve en az %80 katılım bir doğrulanabilir eğitim kredisi sağlar.
+- Bir doğrulanabilir eğitim kredisi için ders saatinin tamamına katılım zorunludur.
+
++ Yüz yüze ve uzaktan eğitimlerde bir gün için en fazla 7 kredi elde edilebilir.
+- Yüz yüze ve uzaktan eğitimlerde bir günde elde edilebilecek kredi için sınır yoktur.
+
++ Üç yıllık dönemde 60 kredinin üzerinde alınan doğrulanabilir eğitim kredileri izleyen üç yıllık döneme devredilmez.
+- Üç yıllık dönemde 60 kredinin üzerinde alınan doğrulanabilir krediler izleyen döneme devredilir.
+
++ Doğrulanabilir eğitimler dışındaki diğer faaliyetlerden üç yıllık dönemde en fazla 60 kredi sayılır.
+- Doğrulanabilir eğitimler dışındaki diğer faaliyetlerden elde edilebilecek kredi için üst sınır yoktur.
+
++ Sürekli mesleki geliştirme eğitimleri uzaktan eğitim, yüz yüze eğitim ve diğer faaliyetler şeklinde yürütülür.
+
++ Sürekli mesleki geliştirme yükümlülüğünü yerine getirmeyen meslek mensubunun büro tescil belgesi vize edilmez.
+
++ Ruhsatlı olup çalışmayan meslek mensuplarında yükümlülük faaliyete başlanılan yıl başlar; ilk yıl için 30 kredi şartı aranmaz ve bu yılın yükümlülüğü izleyen iki yılda tamamlanır.
+
++ Sürekli mesleki geliştirme eğitimleri, TÜRMOB bünyesindeki Sürekli Mesleki Geliştirme Eğitimi Merkezi (SÜRGEM) tarafından planlanır ve yürütülür.
+- Sürekli mesleki geliştirme eğitimlerini Hazine ve Maliye Bakanlığı planlar ve yürütür.
+
+@konu Sınav
+@c -
+@ref Sınav Yön. md. 14
+#kume
+? Sınav Yönetmeliği'ne göre aşağıdakilerden hangisi serbest muhasebeci mali müşavirlik sınav konularından biri değildir?
+?+ Sınav Yönetmeliği'ne göre aşağıdakilerden hangisi serbest muhasebeci mali müşavirlik sınav konularından biridir?
+= Finansal Tablolar ve Analizi
+= Maliyet Muhasebesi
+= Muhasebe Denetimi
+= Muhasebecilik ve Mali Müşavirlik Meslek Hukuku
+= Sermaye Piyasası Mevzuatı
+= Vergi Mevzuatı ve Uygulaması
+~ Revizyon
+~ Vergi Tekniği
+~ Finansal Yönetim
+~ Dış Ticaret ve Kambiyo Mevzuatı
+~ Yönetim Muhasebesi
+
+@konu Staj
+@ref Staj Yön. md. 9
+@c 2026/2
+#tanim
+? Staj Yönetmeliği'ne göre {t} staj süresinden en fazla ne kadarı sayılır?
+= 3 ay :: Birlik tarafından akredite edilen yabancı dil programlarında geçen sürelerin
+= 1 yıl :: ilgili alanlarda tezli yüksek lisans yapanların bu öğrenimde geçen sürelerinin
+= 6 ay :: tezsiz veya uzaktan öğretim yoluyla yüksek lisans yapanların bu öğrenimde geçen sürelerinin
+= 18 ay :: doktora yapanların bu öğrenimde geçen sürelerinin
+~ 2 yıl
+~ 9 ay
+~ 1 ay
+
+@konu Staj
+@c -
+@ref Staj Yön. md. 4, 10
+#tanim
+? Staj ve sürekli eğitim mevzuatına göre {t} aşağıdakilerden hangisidir?
+= Aday meslek mensubu :: Kanundaki şartları taşıyan ve bir meslek mensubunun yanında veya gözetim ve denetiminde mesleki çalışmalar yapan kişi
+= TESMER :: TÜRMOB bünyesinde staj ve temel eğitim programlarını hazırlayan, uygulayan ve denetleyen merkez
+= SÜRGEM :: meslek mensuplarının sürekli mesleki geliştirme eğitimlerini planlayan, programlayan ve yürüten TÜRMOB merkezi
+= Tezkiye :: yanında staj yapılan meslek mensubunun adayın staj dönemine ilişkin 100 puan üzerinden verdiği değerlendirme
+= Staja giriş sınavı :: staja başlamak isteyenlerin temel bilgi ve formasyonunun ölçüldüğü, Birlikçe yapılan veya yaptırılan sınav
+~ Mesleki yeterlilik sınavı
+~ Haksız Rekabetle Mücadele Kurulu
+~ Meslek kütüğü
+
+@konu Staj
+@c -
+@ref Staj Yön. md. 8
+#sayi
+? Staj Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Stajda mücbir sebep, yurt dışı eğitim ve yurt dışı çalışma hariç toplamda en fazla …… ara verilebilir.
+= bir yıl
+~ üç ay | altı ay | iki yıl | on sekiz ay | dokuz ay | üç yıl
+
+@konu Staj
+@c -
+@ref Staj Yön. md. 7
+#sayi
+? Staj Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Staja başlayabilmek için staja giriş sınavından en az …… puan almak gerekir.
+= 60
+~ 40 | 50 | 65 | 70 | 75 | 80
+
+@konu Staj
+@c -
+@ref Staj Yön. md. 16
+#sayi
+? Staj Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yapılan denetimlerde bir yıl içinde …… mücbir sebep olmaksızın staj yerinde bulunmayan adayın stajı iptal edilir.
+= üç kez
+~ bir kez | iki kez | dört kez | beş kez | altı kez
+
+@konu Staj
+@c -
+@ref Staj Yön. md. 27
+#sayi
+? Staj Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Staj tezkiyesi 100 tam puan üzerinden verilir ve …… puan olumlu sayılır.
+= 80 ve üzeri
+~ 50 ve üzeri | 60 ve üzeri | 65 ve üzeri | 70 ve üzeri | 75 ve üzeri | 85 ve üzeri
+
+@konu Staj
+@c -
+@ref Staj Yön. md. 9
+#sayi
+? Staj Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> TESMER'in düzenlediği kurs ve seminerlerde geçen süreler …… geçmemek üzere staj süresinden sayılır.
+= altı ayı
+~ bir ayı | üç ayı | dokuz ayı | bir yılı | on sekiz ayı
+
+@konu Staj
+@c -
+@ref Staj Yön. md. 24
+#sayi
+? Staj Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Staj iptali kararına karşı tebliğden itibaren …… içinde Birliğe itiraz edilebilir.
+= 15 gün
+~ 7 gün | 10 gün | 30 gün | 45 gün | 60 gün | 3 ay
+
+@konu Sınav
+@c -
+@ref Sınav Yön. md. 8
+#sayi
+? Sınav Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Serbest muhasebeci mali müşavirlik ve yeminli mali müşavirlik sınavları yılda …… yapılır.
+= üç kez
+~ bir kez | iki kez | dört kez | altı kez | beş kez
+
+@konu Sınav
+@c -
+@ref Sınav Yön. md. 8
+#sayi
+? Sınav Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sınav günleri ve yerleri sınavdan en az …… önce Resmî Gazete'de ve Birlik ile odaların internet sitelerinde ilan edilir.
+= bir ay
+~ bir hafta | on gün | on beş gün | iki ay | üç ay | altı ay
+
+@konu Sınav
+@c -
+@ref Sınav Yön. md. 9
+#sayi
+? Sınav Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> SMMM sınavına girebilmek için staj değerlendirme notunun 100 üzerinden en az …… olması gerekir.
+= 80
+~ 50 | 60 | 65 | 70 | 75 | 85
+
+@konu Sınav
+@ref Sınav Yön. md. 16
+@c 2026/2
+#sayi
+? Sınav Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> SMMM sınavında başarılı sayılmak için …… gerekir; staj tezkiye not ortalaması da ayrı bir ders gibi ortalamaya dahil edilir.
+= her konudan en az 50 puan alınması ve aritmetik ortalamanın en az 60 olması
+~ her konudan en az 50 puan alınması ve aritmetik ortalamanın en az 50 olması | her konudan en az 60 puan alınması ve aritmetik ortalamanın en az 60 olması | her konudan en az 40 puan alınması ve aritmetik ortalamanın en az 60 olması | her konudan en az 50 puan alınması ve aritmetik ortalamanın en az 70 olması | her konudan en az 45 puan alınması ve aritmetik ortalamanın en az 65 olması | her konudan en az 60 puan alınması ve aritmetik ortalamanın en az 70 olması
+
+@konu Sınav
+@ref Sınav Yön. md. 21
+@c 2026/1
+#sayi
+? Sınav Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sınavda başarısız olanlar, ilk sınav tarihinden itibaren …… girebilir; bu sürede başarısız olanlar altı ay süreyle meslek sınavlarına alınamaz.
+= iki yıl içinde yılda üç kez açılan tüm sınavlara
+~ bir yıl içinde yılda üç kez açılan tüm sınavlara | üç yıl içinde yılda iki kez açılan tüm sınavlara | iki yıl içinde yılda iki kez açılan tüm sınavlara | üç yıl içinde yılda üç kez açılan tüm sınavlara | beş yıl içinde açılan tüm sınavlara | bir yıl içinde açılan ilk iki sınava
+
+@konu Sınav
+@ref Sınav Yön. md. 21
+@c 2026/1
+#sayi
+? Sınav Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sınav haklarını süresinde kullanmayanlar veya bu süre içinde başarısız olanlar …… süreyle meslek sınavlarına alınamaz.
+= altı ay
+~ üç ay | bir yıl | iki yıl | on iki ay | dokuz ay | üç yıl
+
+@konu Sınav
+@c -
+@ref Sınav Yön. md. 17
+#sayi
+? Sınav Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sınav sonuçları, sınav bitiminden itibaren …… içinde Birlik ve odaların internet sitelerinde ilan edilir.
+= iki ay
+~ on beş gün | bir ay | üç ay | dört ay | altı ay | kırk beş gün
+
+@konu Sınav
+@c -
+@ref Sınav Yön. md. 20
+#sayi
+? Sınav Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sınav sonuçlarına, sonuçların açıklandığı tarihten itibaren …… içinde elektronik sistem üzerinden Birliğe itiraz edilir.
+= 7 gün
+~ 3 gün | 10 gün | 15 gün | 30 gün | 45 gün | 60 gün
+
+@konu Sınav
+@c -
+@ref Sınav Yön. md. 19
+#sayi
+? Sınav Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kopya çeken veya kopya verenlerin sınavı geçersiz sayılır ve bunlar …… süreyle sınavlara alınmaz.
+= bir yıl
+~ altı ay | iki yıl | üç yıl | beş yıl | üç ay | dört yıl
+
+@konu Sürekli mesleki geliştirme
+@ref SMG Yön. md. 11
+@c 2026/2
+#sayi
+? Sürekli Mesleki Geliştirme Eğitimi Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Meslek mensupları …… sürekli mesleki geliştirme eğitimi almak zorundadır.
+= yılda en az 30, her üç yılda en az 120 kredilik
+~ yılda en az 15, her üç yılda en az 30 kredilik | yılda en az 15, her üç yılda en az 45 kredilik | yılda en az 30, her üç yılda en az 60 kredilik | yılda en az 30, her üç yılda en az 90 kredilik | yılda en az 20, her üç yılda en az 60 kredilik | yılda en az 40, her üç yılda en az 120 kredilik
+
+@konu Sürekli mesleki geliştirme
+@c -
+@ref SMG Yön. md. 11
+#sayi
+? Sürekli Mesleki Geliştirme Eğitimi Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sürekli mesleki geliştirme eğitimlerinin …… doğrulanabilir eğitimlerden sağlanması gerekir.
+= yılda en az 15 kredilik ve üç yılda en az 60 kredilik kısmının
+~ yılda en az 10 kredilik ve üç yılda en az 30 kredilik kısmının | yılda en az 20 kredilik ve üç yılda en az 60 kredilik kısmının | yılda en az 15 kredilik ve üç yılda en az 45 kredilik kısmının | yılda en az 30 kredilik ve üç yılda en az 90 kredilik kısmının | tamamının | yılda en az 25 kredilik ve üç yılda en az 75 kredilik kısmının
+
+@konu Sürekli mesleki geliştirme
+@c -
+@ref SMG Yön. md. 11
+#sayi
+? Sürekli Mesleki Geliştirme Eğitimi Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Üç yıllık dönemde "Mesleki Çalışma Standartları ve Etik İlkeler" konusundan en az …… alınmalıdır.
+= 3 kredi, "Denetim; Denetim ve Güvence Standartları" konusundan en az 2 kredi
+~ 2 kredi, "Denetim; Denetim ve Güvence Standartları" konusundan en az 3 kredi | 5 kredi, "Denetim; Denetim ve Güvence Standartları" konusundan en az 5 kredi | 1 kredi, "Denetim; Denetim ve Güvence Standartları" konusundan en az 1 kredi | 6 kredi, "Denetim; Denetim ve Güvence Standartları" konusundan en az 4 kredi | 10 kredi, "Denetim; Denetim ve Güvence Standartları" konusundan en az 5 kredi
+
+@konu Sürekli mesleki geliştirme
+@c -
+@ref SMG Yön. md. 12
+#sayi
+? Sürekli Mesleki Geliştirme Eğitimi Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yüz yüze ve uzaktan eğitimlerde bir gün için en fazla …… kredi elde edilebilir.
+= 7
+~ 4 | 5 | 6 | 8 | 10 | 12
+
+@konu Sürekli mesleki geliştirme
+@c -
+@ref SMG Yön. md. 12
+#sayi
+? Sürekli Mesleki Geliştirme Eğitimi Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Her biri …… olan ders saatine en az %80 katılım bir doğrulanabilir eğitim kredisi sağlar.
+= 50 dakika
+~ 30 dakika | 40 dakika | 45 dakika | 60 dakika | 90 dakika
+
+@konu Sınav
+@c -
+@ref Sınav Yön. md. 16
+#sayi
+? Sınav Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yeminli mali müşavirlik sınavında başarılı sayılmak için her konudan en az 50 puan alınması ve not ortalamasının en az …… olması gerekir.
+= 65
+~ 50 | 55 | 60 | 70 | 75 | 80

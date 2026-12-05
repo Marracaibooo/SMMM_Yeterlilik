@@ -1,0 +1,1517 @@
+// Meslek Hukuku bilgi bankası — 1. bölüm: Meslek ve ruhsat, Oda ve Birlik, Çalışma usul ve esasları (ücret dahil), Disiplin. Derleme: 01.12.2026.
+// Kaynak: 3568 sayılı Kanun; SMMM Odaları, TÜRMOB, Çalışma Usul ve Esasları (24.02.2025 ve 14.01.2026 değişiklikleri dahil), Ücretlerin Esasları ve Disiplin yönetmelikleri;
+// 2026/1 ve 2026/2 Meslek Hukuku test kitapçıkları. Kaynaklarda tutarsız ya da doğrulanamayan ayrıntılar (yedek üye sayıları, iç süreler) bilinçli olarak dışarıda bırakıldı.
+
+@k Meslek ve Ruhsat
+@konu Mesleğin konusu ve unvanlar
+@c -
+@ref 3568 md. 1-3
++ 3568 sayılı Kanun'un amacı; işletmelerde faaliyet ve işlemlerin sağlıklı ve güvenilir şekilde işleyişini sağlamak, mali tabloları ilgililerin istifadesine tarafsız şekilde sunmak ve yüksek mesleki standartları gerçekleştirmektir.
+- 3568 sayılı Kanun'un tek amacı, vergi beyannamelerinin meslek mensuplarınca imzalanmasını zorunlu kılmaktır.
+
++ Türkiye Serbest Muhasebeci Mali Müşavirler ve Yeminli Mali Müşavirler Odaları Birliğinin kısa adı TÜRMOB'dur.
+- Türkiye Serbest Muhasebeci Mali Müşavirler ve Yeminli Mali Müşavirler Odaları Birliğinin kısa adı TESMER'dir.
+
++ İşletmelerin defterlerini tutmak, bilanço, kâr-zarar tablosu ve beyannamelerini düzenlemek serbest muhasebeci mali müşavirlik mesleğinin konusuna girer.
+- Defter tutmak ve beyanname düzenlemek yalnızca yeminli mali müşavirlerin yapabileceği işlerdendir.
+
++ Muhasebe sistemlerini kurmak, geliştirmek ve işletmecilik, muhasebe, finansman ve mali mevzuat konularında danışmanlık yapmak serbest muhasebeci mali müşavirlik mesleğinin konusuna girer.
+- Muhasebe sistemi kurmak ve geliştirmek, serbest muhasebeci mali müşavirlerin yapamayacağı işler arasında sayılmıştır.
+
++ İnceleme, tahlil ve denetim yapmak; mali tablolar ve beyannameler hakkında yazılı görüş ve rapor düzenlemek, bilirkişilik ve benzeri işleri yapmak serbest muhasebeci mali müşavirlik mesleğinin konusuna girer.
+- Serbest muhasebeci mali müşavirler inceleme, tahlil ve denetim yapamaz; yalnızca defter tutabilir.
+
++ Yeminli mali müşavirler, serbest muhasebeci mali müşavirlerin yapabildiği danışmanlık ile inceleme, tahlil ve denetim işlerine ek olarak tasdik işlemi yapar.
+- Tasdik yetkisi yeminli mali müşavirlere değil, serbest muhasebeci mali müşavirlere aittir.
+
++ Yeminli mali müşavirler muhasebe ile ilgili defter tutamaz, muhasebe bürosu açamaz ve muhasebe bürolarına ortak olamaz.
+- Yeminli mali müşavirler, tasdik etmedikleri işletmelerin defterlerini tutabilir ve muhasebe bürosu açabilir.
+
++ Kanuna göre yetkili olmayanların serbest muhasebeci mali müşavir ve yeminli mali müşavir unvanlarını veya bu unvanları çağrıştıran unvan ve işaretleri kullanması yasaktır.
+- Meslek unvanlarını çağrıştıran işaretler, ruhsat sahibi olmayan kişilerce de serbestçe kullanılabilir.
+
++ Meslek unvanlarının yetkisiz kullanıldığını tespit eden odalar, durumu Cumhuriyet Savcılığına bildirir.
+- Meslek unvanlarının yetkisiz kullanıldığını tespit eden odalar, durumu yalnızca ilgili vergi dairesine bildirir.
+
++ Meslek mensupları, mesleki faaliyette bulunabilmek için bölgelerindeki odaya kaydolmak zorundadır.
+- Meslek mensupları, ruhsat almalarıyla birlikte odaya kaydolmaksızın mesleki faaliyette bulunabilir.
+
++ Meslek ruhsatnameleri Birlik tarafından verilir.
+- Meslek ruhsatnameleri, meslek mensubunun bağlı olduğu vergi dairesince verilir.
+
+@konu Genel ve özel şartlar
+@ref 3568 md. 4-5
+@c 2026/1, 2026/2
++ Türkiye Cumhuriyeti vatandaşı olmak, meslek mensubu olabilmek için aranan genel şartlardandır.
+- Türkiye Cumhuriyeti vatandaşı olmak, yalnızca yeminli mali müşavirler için aranan özel bir şarttır.
+
++ Medeni hakları kullanma ehliyetine sahip bulunmak, meslek mensubu olabilmek için aranan genel şartlardandır.
+- Medeni hakları kullanma ehliyetine sahip bulunmak, serbest muhasebeci mali müşavir olabilmenin özel şartlarındandır.
+
++ Kamu haklarından mahrum bulunmamak, meslek mensubu olabilmek için aranan genel şartlardandır.
+- Kamu haklarından mahrum bulunmamak, 3568 sayılı Kanun'da sayılan özel şartlardandır.
+
++ Ceza veya disiplin soruşturması sonucunda memuriyetten çıkarılmış olmamak, meslek mensubu olabilmek için aranan genel şartlardandır.
+- Disiplin soruşturması sonucunda memuriyetten çıkarılmış olmak, meslek mensubu olmaya engel değildir.
+
++ Meslek şeref ve haysiyetine uymayan durumları bulunmamak, meslek mensubu olabilmek için aranan genel şartlardandır.
+- Meslek şeref ve haysiyetine uymayan durumları bulunmamak şartı yalnızca yeminli mali müşavirler için aranır.
+
++ Serbest muhasebeci mali müşavirlik sınavını kazanmış olmak genel şart değil, serbest muhasebeci mali müşavir olabilmenin özel şartlarındandır.
+- Serbest muhasebeci mali müşavirlik sınavını kazanmış olmak, 3568 sayılı Kanun'da sayılan genel şartlardandır.
+
++ Serbest muhasebeci mali müşavir olabilmek için genel şartlara ek olarak en az üç yıl staj yapmış olmak gerekir.
+- Serbest muhasebeci mali müşavir olabilmek için en az iki yıl staj yapmış olmak yeterlidir.
+
++ Serbest muhasebeci mali müşavir olabilmek için Kanunda sayılan alanlarda en az lisans düzeyinde öğrenim görmüş olmak gerekir.
+- Serbest muhasebeci mali müşavir olabilmek için ön lisans diploması yeterlidir.
+
++ Serbest muhasebeci mali müşavir olabilmek için sınavı kazandıktan sonra serbest muhasebeci mali müşavirlik ruhsatını almış olmak gerekir.
+- Sınavı kazanan aday, ruhsat almaksızın serbest muhasebeci mali müşavir unvanını kullanabilir.
+
+@konu Yeminli mali müşavirlik
+@c -
+@ref 3568 md. 2, 9, 12
++ Yeminli mali müşavir olabilmek için en az on yıl serbest muhasebeci mali müşavirlik yapmış olmak gerekir.
+- Yeminli mali müşavir olabilmek için en az beş yıl serbest muhasebeci mali müşavirlik yapmış olmak yeterlidir.
+
++ Yeminli mali müşavir olabilmek için yeminli mali müşavirlik sınavını vermiş ve yeminli mali müşavir ruhsatını almış olmak gerekir.
+- Yeminli mali müşavir olabilmek için sınav şartı aranmaz; on yıllık serbest muhasebeci mali müşavirlik kıdemi yeterlidir.
+
++ Yeminli mali müşavirler, tasdik ettikleri belgelerin gerçeğe aykırı olması nedeniyle ziyaa uğratılan vergi ve cezalardan, tasdik kapsamıyla sınırlı olarak mükellefle birlikte müteselsilen sorumludur.
+- Yeminli mali müşavirler, tasdik ettikleri belgeler nedeniyle ziyaa uğratılan vergilerden hiçbir şekilde sorumlu tutulamaz.
+
+@ref Çalışma Yön. md. 30, 39-40, 60
++ Yeminli mali müşavirler; kendilerinin, eşlerinin, usul ve füruunun ve üçüncü derece dahil kan ve kayın hısımlarının işlerini tasdik edemez.
+- Yeminli mali müşavirlerin tasdik yasağı yalnızca birinci derece kan hısımlarının işlerini kapsar.
+
++ Serbest muhasebeci mali müşavirler ile yeminli mali müşavirlerin birlikte kurdukları şirketlerde tasdik hizmeti verilemez.
+- Serbest muhasebeci mali müşavirler ile yeminli mali müşavirlerin birlikte kurdukları şirketler tasdik hizmeti verebilir.
+
++ Yeminli mali müşavir mühürleri Birlik tarafından verilir.
+- Yeminli mali müşavir mühürleri, mükellefin bağlı olduğu vergi dairesince verilir.
+
++ "İlgili mevzuata uygundur" ibaresi yalnızca yeminli mali müşavir tasdikini içeren raporlarda kullanılabilir.
+- "İlgili mevzuata uygundur" ibaresi, serbest muhasebeci mali müşavirlerin düzenlediği tüm denetim raporlarında kullanılabilir.
+
+@konu Kütük, ruhsat ve kimlik
+@c -
+@ref Çalışma Yön. md. 11-16, 35-37, 61-62
++ Odalarda, kayıtlı bütün meslek mensuplarını gösteren meslek kütüğü ile mesleki faaliyette bulunanların kaydedildiği çalışanlar listesi tutulur.
+- Odalarda yalnızca çalışanlar listesi tutulur; mesleki faaliyette bulunmayan meslek mensupları odaya kaydolamaz.
+
++ Mesleki faaliyette bulunmayan meslek mensupları, ikametgâhlarının bulunduğu bölgenin odasına kaydolur.
+- Mesleki faaliyette bulunmayan meslek mensupları, istedikleri herhangi bir odaya kaydolabilir.
+
++ Odaya kayıt başvurusunda, alınmasının üzerinden 30 gün geçmemiş adli sicil belgesi istenir.
+- Odaya kayıt başvurusunda, alınmasının üzerinden altı ay geçmemiş adli sicil belgesi yeterlidir.
+
++ Odaya kayıt başvurusunda yeminli mali müşavirlerden ayrıca yemin belgesi istenir.
+- Odaya kayıt başvurusunda yemin belgesi, serbest muhasebeci mali müşavirler dahil bütün meslek mensuplarından istenir.
+
++ Meslek mensuplarının kimlik kartları Birlik tarafından tek tip olarak düzenlenir; başka oda bölgesine nakil veya isim değişikliğinde yeni kimlik verilir.
+- Meslek mensuplarının kimlik kartlarını her oda kendi belirlediği biçimde düzenler.
+
++ Ruhsatın iptali, meslekten çıkarılma veya ayrılma hâllerinde meslek mensubu kimlik, kaşe, mühür ve ruhsatını 30 gün içinde tutanak karşılığında odaya iade eder.
+- Ruhsatın iptali hâlinde meslek mensubu kimlik, kaşe, mühür ve ruhsatını 90 gün içinde odaya iade eder.
+
++ Meslek mensubunun ölümü hâlinde kimlik, kaşe, mühür ve ruhsatın iadesi mirasçılar tarafından 4 ay içinde yapılır.
+- Meslek mensubunun ölümü hâlinde mirasçılar kimlik, kaşe, mühür ve ruhsatı 15 gün içinde odaya iade etmek zorundadır.
+
++ Başka bir oda bölgesine nakleden veya adı ya da soyadı değişen meslek mensubu, değişiklik tarihinden sonraki 30 gün içinde ruhsatını değiştirmekle yükümlüdür.
+- Başka bir oda bölgesine nakleden meslek mensubunun ruhsatını değiştirmesi gerekmez; odaya bilgi vermesi yeterlidir.
+
++ Çalışanlar listesinden silinme kararlarına karşı tebliğden itibaren 15 gün içinde Birliğe itiraz edilebilir.
+- Çalışanlar listesinden silinme kararlarına karşı tebliğden itibaren 60 gün içinde Hazine ve Maliye Bakanlığına itiraz edilir.
+
++ Faaliyetini bıraktığını yazılı olarak bildiren, bürosunu kapatan veya oda bölgesi dışına nakleden meslek mensubu çalışanlar listesinden silinir.
+- Bürosunu kapatan meslek mensubu, faaliyete devam etmese bile çalışanlar listesinde kalmaya devam eder.
+
++ Mesleki faaliyette bulunmayan meslek mensupları meslek kütüğünde kayıtlı kalır, ancak meslek unvanını ve tasdik yetkisini kullanarak faaliyette bulunamaz.
+- Mesleki faaliyette bulunmayan meslek mensuplarının kaydı meslek kütüğünden de silinir.
+
++ Çalışanlar listesinden silinmeyi gerektiren nedenin ortadan kalktığını belgeleyen meslek mensubu, oda yönetim kurulu kararıyla yeniden listeye kaydedilir.
+- Çalışanlar listesinden silinen meslek mensubu, silinme nedeni ortadan kalksa bile yeniden listeye kaydedilemez.
+
+@konu Genel ve özel şartlar
+@ref 3568 md. 4
+@c 2026/1
+#kume
+? 3568 sayılı Kanun'a göre aşağıdakilerden hangisi meslek mensubu olabilmek için aranan genel şartlardan biri değildir?
+?+ 3568 sayılı Kanun'a göre aşağıdakilerden hangisi meslek mensubu olabilmek için aranan genel şartlardan biridir?
+= Türkiye Cumhuriyeti vatandaşı olmak
+= Medeni hakları kullanma ehliyetine sahip bulunmak
+= Kamu haklarından mahrum bulunmamak
+= Ceza veya disiplin soruşturması sonucunda memuriyetten çıkarılmış olmamak
+= Meslek şeref ve haysiyetine uymayan durumları bulunmamak
+~ Serbest muhasebeci mali müşavirlik sınavını kazanmış olmak
+~ En az üç yıl staj yapmış olmak
+~ Kanunda sayılan alanlarda lisans diploması almış olmak
+~ Serbest muhasebeci mali müşavirlik ruhsatını almış olmak
+~ Staja giriş sınavında başarılı olmak
+
+@konu Genel ve özel şartlar
+@ref 3568 md. 5
+@c 2026/2
+#kume
+? 3568 sayılı Kanun'a göre aşağıdakilerden hangisi serbest muhasebeci mali müşavir olabilmek için aranan özel şartlardan biri değildir?
+?+ 3568 sayılı Kanun'a göre aşağıdakilerden hangisi serbest muhasebeci mali müşavir olabilmek için aranan özel şartlardan biridir?
+= En az üç yıl staj yapmış olmak
+= Kanunda sayılan alanlarda en az lisans düzeyinde öğrenim görmüş olmak
+= Serbest muhasebeci mali müşavirlik sınavını kazanmış olmak
+= Serbest muhasebeci mali müşavirlik ruhsatını almış olmak
+~ Medeni hakları kullanma ehliyetine sahip bulunmak
+~ Kamu haklarından mahrum bulunmamak
+~ Türkiye Cumhuriyeti vatandaşı olmak
+~ Meslek şeref ve haysiyetine uymayan durumları bulunmamak
+~ En az on yıl mesleki deneyime sahip olmak
+
+@konu Mesleğin konusu ve unvanlar
+@c -
+@ref 3568 md. 2
+#kume
+?+ 3568 sayılı Kanun'a göre aşağıdaki işlerden hangisini yalnızca yeminli mali müşavirler yapabilir?
+= Tasdik
+~ Defter tutma
+~ Beyanname düzenleme
+~ Muhasebe sistemi kurma
+~ Mali mevzuat konusunda danışmanlık
+~ İnceleme, tahlil ve denetim
+~ Bilirkişilik
+
+@konu Yeminli mali müşavirlik
+@c -
+@ref 3568 md. 2
+#kume
+?+ 3568 sayılı Kanun'a göre yeminli mali müşavirler aşağıdakilerden hangisini yapamaz?
+= Muhasebe ile ilgili defter tutmak
+= Muhasebe bürosu açmak
+= Muhasebe bürolarına ortak olmak
+~ Tasdik işlemi yapmak
+~ İnceleme, tahlil ve denetim yapmak
+~ Mali mevzuat konusunda danışmanlık yapmak
+~ Bilirkişilik yapmak
+~ Mali tablolar hakkında yazılı görüş vermek
+
+@konu Yeminli mali müşavirlik
+@c -
+@ref 3568 md. 9
+#sayi
+? 3568 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yeminli mali müşavir olabilmek için en az …… serbest muhasebeci mali müşavirlik yapmış olmak gerekir.
+= on yıl
+~ beş yıl | yedi yıl | üç yıl | on iki yıl | on beş yıl | sekiz yıl
+
+@konu Genel ve özel şartlar
+@c -
+@ref 3568 md. 5
+#sayi
+? 3568 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Serbest muhasebeci mali müşavir olabilmek için genel şartlara ek olarak en az …… staj yapmış olmak gerekir.
+= üç yıl
+~ iki yıl | dört yıl | bir yıl | beş yıl | on sekiz ay | iki buçuk yıl
+
+@konu Yeminli mali müşavirlik
+@c -
+@ref Çalışma Yön. md. 39
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yeminli mali müşavirler; kendilerinin, eşlerinin, usul ve füruunun ve …… dahil kan ve kayın hısımlarının işlerini tasdik edemez.
+= üçüncü derece
+~ birinci derece | ikinci derece | dördüncü derece | beşinci derece | altıncı derece
+
+@konu Kütük, ruhsat ve kimlik
+@c -
+@ref Çalışma Yön. md. 62
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Ruhsatın iptali, meslekten çıkarılma veya ayrılma hâllerinde meslek mensubu kimlik, kaşe, mühür ve ruhsatını …… içinde tutanak karşılığında odaya iade eder.
+= 30 gün
+~ 7 gün | 10 gün | 15 gün | 60 gün | 90 gün | 6 ay
+
+@konu Kütük, ruhsat ve kimlik
+@c -
+@ref Çalışma Yön. md. 62
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Meslek mensubunun ölümü hâlinde kimlik, kaşe, mühür ve ruhsat, mirasçılar tarafından …… içinde odaya iade edilir.
+= 4 ay
+~ 15 gün | 1 ay | 2 ay | 6 ay | 1 yıl | 3 ay
+
+@konu Kütük, ruhsat ve kimlik
+@c -
+@ref Çalışma Yön. md. 62
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Başka bir oda bölgesine nakleden veya adı ya da soyadı değişen meslek mensubu, değişiklik tarihinden sonraki …… içinde ruhsatını değiştirmekle yükümlüdür.
+= 30 gün
+~ 7 gün | 15 gün | 45 gün | 60 gün | 3 ay | 6 ay
+
+@konu Kütük, ruhsat ve kimlik
+@c -
+@ref Çalışma Yön. md. 11
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Odaya kayıt başvurusunda, alınmasının üzerinden …… geçmemiş adli sicil belgesi istenir.
+= 30 gün
+~ 7 gün | 15 gün | 3 ay | 6 ay | 1 yıl | 60 gün
+
+@konu Kütük, ruhsat ve kimlik
+@c -
+@ref Çalışma Yön. md. 36
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Çalışanlar listesinden silinme kararlarına karşı tebliğden itibaren …… içinde Birliğe itiraz edilebilir.
+= 15 gün
+~ 7 gün | 10 gün | 30 gün | 45 gün | 60 gün | 3 ay
+
+@k Oda ve Birlik
+@konu Odaların kuruluşu ve organları
+@ref Oda Yön. md. 5-6
+@c 2026/1, 2026/2
++ Bölgesi içinde kendi mesleği konusunda en az 250 meslek mensubu bulunan il merkezlerinde oda kurulur.
+- Bölgesi içinde en az 100 meslek mensubu bulunan il merkezlerinde oda kurulur.
+- Bölgesi içinde en az 25 meslek mensubu bulunan il merkezlerinde oda kurulur.
+
++ Büyükşehir belediyesi sınırları içindeki ilçeler hariç, bölgesi içinde 250 meslek mensubu bulunan ilçelerde de oda kurulabilir.
+- Büyükşehir belediyesi sınırları içindeki ilçelerde, üye sayısı şartı sağlanırsa ayrı bir oda kurulabilir.
+
++ İlçelerde oda kurulabilmesi için o ilçedeki en az 100 meslek mensubunun yazılı başvurusu aranır.
+- İlçelerde oda kurulabilmesi için o ilçedeki meslek mensuplarının yarısından fazlasının yazılı başvurusu aranır.
+- İlçelerde oda kurulabilmesi için o ilçedeki en az 50 meslek mensubunun yazılı başvurusu yeterlidir.
+
++ Odalar, kuruluşlarını Birlik yönetim kurulu aracılığıyla Maliye Bakanlığına bildirmekle tüzel kişilik kazanır.
+- Odalar, kuruluş kararlarının Resmî Gazete'de yayımlanmasıyla tüzel kişilik kazanır.
+- Odalar, kuruluşlarını bulundukları ilin valiliğine bildirmekle tüzel kişilik kazanır.
+
++ Yeterli sayıda meslek mensubu bulunmayan ve oda kurulamayan yerlerin en yakın odaya bağlanmasına veya bölge odaları kurulmasına Birlikçe karar verilir.
+- Oda kurulamayan yerlerin hangi odaya bağlanacağına o yerin valiliği karar verir.
+
++ Odaların organları genel kurul, yönetim kurulu, disiplin kurulu ve denetleme kuruludur.
+- Danışma kurulu da odaların organları arasında sayılmıştır.
+- Haksız rekabetle mücadele kurulu, odaların dört organından biridir.
+
+@ref 3568; TÜRMOB Yön. md. 5
++ Odalar ve Birlik, kamu kurumu niteliğinde meslek kuruluşlarıdır.
+- Odalar, dernekler mevzuatına tabi özel hukuk tüzel kişileridir.
+
++ Odalar ve Birlik kuruluş amaçları dışında faaliyette bulunamaz.
+- Odalar, genel kurul kararıyla kuruluş amaçları dışındaki ticari faaliyetlerde bulunabilir.
+
+@konu Oda genel kurulu
+@ref Oda Yön. md. 7-9
+@c 2026/2
++ Genel kurul, odanın en yüksek organı olup odaya kayıtlı bütün meslek mensuplarının katılmasıyla oluşur.
+- Oda genel kurulu, oda yönetim kurulunun belirlediği delegelerden oluşur.
+
++ SMMM odalarında stajyerler genel kurula katılıp oy kullanamaz.
+- Staj yapan aday meslek mensupları oda genel kurulunda oy kullanabilir.
+
++ Oda genel kurulunun ilk toplantısı mayıs ayı içinde yapılmak zorundadır; ilk toplantıda çoğunluk sağlanamazsa ikinci toplantı haziran ayında da yapılabilir.
+- Oda genel kurulunun ilk toplantısı nisan ayında da yapılabilir.
+
++ Oda genel kurulu üç yılda bir mayıs ayı içinde, başkanın daveti üzerine toplanır.
+- Oda genel kurulu üç yılda bir eylül ayında toplanır.
+- Oda genel kurulu iki yılda bir mayıs ayında toplanır.
+- Oda genel kurulu her yıl nisan ayında toplanır.
+
++ Oda genel kurulu üye tam sayısının salt çoğunluğu ile toplanır; ilk toplantıda çoğunluk sağlanamazsa ikinci toplantıda çoğunluk aranmaz.
+- Oda genel kurulunun ikinci toplantısında da üye tam sayısının salt çoğunluğu aranır.
+
++ Oda genel kurulunun ikinci toplantısına katılan üye sayısı; yönetim, disiplin ve denetleme kurulları asıl üyeleri toplamının iki katından az olamaz.
+- Oda genel kurulunun ikinci toplantısına katılan üye sayısı, yalnızca yönetim kurulu asıl üye sayısının iki katından az olamaz.
+
++ Oda genel kurulu toplantılarında kararlar hazır bulunanların salt çoğunluğu ile alınır.
+- Oda genel kurulu toplantılarında kararlar üye tam sayısının üçte iki çoğunluğu ile alınır.
+
++ Genel kurul toplantısının yeri, günü, saati ve gündemi ile çoğunluk sağlanamazsa yapılacak ikinci toplantıya ilişkin bilgiler ilk toplantıdan en az 10 gün önce ilan edilir.
+- Genel kurul toplantısına ilişkin bilgilerin ilk toplantıdan en az 30 gün önce ilan edilmesi gerekir.
+
++ Üyelerin beşte birinin gündemi belirten yazılı talebi üzerine başkan, genel kurulu en geç 15 gün içinde toplantıya çağırmak zorundadır.
+- Üyelerin olağanüstü toplantı talebi üzerine başkan, genel kurulu en geç 60 gün içinde toplantıya çağırır.
+
++ Genel kurulda ilk iş olarak bir başkan, bir başkanvekili ve iki kâtip üyeden oluşan başkanlık divanı seçilir.
+- Oda genel kurulunun başkanlık divanına oda yönetim kurulu başkanı kendiliğinden başkanlık eder.
+
++ Oda yönetim kurulu başkanı ile yönetim ve denetleme kurulu üyeleri başkanlık divanına seçilemez.
+- Oda yönetim kurulu başkanı, genel kurulun başkanlık divanına başkan olarak seçilebilir.
+
++ Yönetim, disiplin ve denetleme kurulu üyeleri ile Birlik temsilcilerini seçmek oda genel kurulunun görevidir.
+- Oda disiplin kurulu üyeleri oda yönetim kurulu tarafından atanır.
+
++ Yıllık bütçeyi ve kesin hesapları onaylamak ile yönetim kurulunu ibra etmek oda genel kurulunun görevlerindendir.
+- Oda yönetim kurulunun ibrası Birlik yönetim kurulu tarafından yapılır.
+
++ Odaya giriş ücreti ve yıllık aidatları oda genel kurulu belirler.
+- Odaya giriş ücreti ve yıllık aidatları oda yönetim kurulu kesin olarak belirler.
+- Odaya giriş ücreti ve yıllık aidatları oda denetleme kurulu belirler.
+
++ Odanın taşınmaz alım ve satımı için yönetim kuruluna yetki vermek oda genel kurulunun görevidir.
+- Oda yönetim kurulu, genel kuruldan yetki almaksızın odanın taşınmazlarını satabilir.
+
++ Meslek mensuplarınca uyulması zorunlu mesleki kararlar alınması konusunda Birliğe teklifte bulunmak oda genel kurulunun görevidir.
+- Oda genel kurulu, meslek mensuplarınca uyulması zorunlu mesleki kararları doğrudan kendisi alır ve yürürlüğe koyar.
+
++ Oda genel kurulu seçimlerine esas üye listesi, toplantıdan en az 15 gün önce ilçe seçim kuruluna verilir.
+- Oda genel kurulu seçimlerine esas üye listesi, toplantı günü sandık kuruluna teslim edilir.
+
+@konu Oda yönetim kurulu
+@ref Oda Yön. md. 10-14
+@c 2026/1
++ Oda yönetim kurulu, genel kurulca kendi üyeleri arasından üç yıl için seçilir.
+- Oda yönetim kurulu, genel kurulca iki yıl için seçilir.
+- Oda yönetim kurulu, genel kurulca dört yıl için seçilir.
+
++ Üye sayısı 1.000'in altında olan odalarda yönetim kurulu 5 asıl ve 5 yedek üyeden oluşur.
+- Üye sayısı 1.000'in altında olan odalarda yönetim kurulu 3 asıl ve 3 yedek üyeden oluşur.
+
++ Üye sayısı 1.000 ile 5.000 arasında olan odalarda yönetim kurulu 7 asıl ve 7 yedek üyeden oluşur.
+- Üye sayısı 1.000 ile 5.000 arasında olan odalarda yönetim kurulu 9 asıl ve 9 yedek üyeden oluşur.
+- Üye sayısı 1.000 ile 5.000 arasında olan odalarda yönetim kurulu 7 asıl ve 5 yedek üyeden oluşur.
+
++ Üye sayısı 5.000'i aşan odalarda yönetim kurulu 9 asıl ve 9 yedek üyeden oluşur.
+- Üye sayısı 5.000'i aşan odalarda yönetim kurulu 11 asıl ve 11 yedek üyeden oluşur.
+
++ Oda yönetim kurulu, kendi üyeleri arasından gizli oyla bir başkan, bir başkan yardımcısı, bir muhasip ve oda sekreterini seçer.
+- Oda başkanı, yönetim kurulu üyeleri arasından değil, doğrudan genel kurul tarafından ayrı bir oylamayla seçilir.
+
++ Odanın hukuki temsilcisi yönetim kurulu başkanıdır.
+- Odanın hukuki temsilcisi oda sekreteridir.
+
++ Yönetim kurulunu toplantıya çağırmak, toplantılara başkanlık etmek ve odanın sevk ve idaresini sağlamak oda yönetim kurulu başkanının görevlerindendir.
+- Oda yönetim kurulunu toplantıya çağırma yetkisi yalnızca oda denetleme kuruluna aittir.
+
++ Yönetim kurulu üyeliğine seçilebilmek için kayıtlı olunan odada en az üç yıl kıdemli olmak ve fiilen mesleki faaliyette bulunmak gerekir.
+- Yönetim kurulu üyeliğine seçilebilmek için kayıtlı olunan odada en az beş yıl kıdemli olmak gerekir.
+
++ Üye sayısı yüzden az olan odalarda yönetim kurulu üyeliği için üç yıllık kıdem şartı aranmaz.
+- Üç yıllık kıdem şartı, üye sayısı ne olursa olsun bütün odalarda yönetim kurulu üyeleri için aranır.
+
++ Odalarda üst üste iki seçim döneminde iki defa yönetim kurulu başkanlığına seçilmiş olanlar, aradan iki seçim dönemi geçmedikçe yönetim kurulu üyeliğine seçilemez.
+- Üst üste iki dönem oda başkanlığı yapan meslek mensubu, aradan bir seçim dönemi geçtikten sonra yeniden başkan seçilebilir.
+
++ Yönetim kurulunun toplu olarak görevden ayrılması veya asıl üye sayısının yarıdan aşağı düşmesi ve yedeklerin de kalmaması hâlinde genel kurul olağanüstü toplantıya çağrılır ve düşen kurulların süresini tamamlamak üzere seçim yapılır.
+- Yönetim kurulunun toplu olarak görevden ayrılması hâlinde yeni yönetim kurulu üyelerini Birlik yönetim kurulu atar.
+
++ Yönetim kurulu asıl üyeleri arasında boşalma olursa yedeklerden sırasıyla en fazla oy alanlar getirilir.
+- Yönetim kurulunda boşalan her asıl üyelik için genel kurulun olağanüstü toplanması zorunludur.
+
++ Odaya giriş ücreti ve yıllık aidat tarifesini hazırlayıp genel kurula sunmak oda yönetim kurulunun görevidir.
+- Giriş ücreti ve aidat tarifesini hazırlayıp genel kurula sunmak oda denetleme kurulunun görevidir.
+
++ Kanun ve yönetmeliklere aykırı davranışları görülen meslek mensupları hakkında disiplin soruşturması açılması için olayı disiplin kuruluna sevk etmek oda yönetim kurulunun görevidir.
+- Meslek mensuplarını disiplin kuruluna sevk etme yetkisi oda denetleme kuruluna aittir.
+
++ Hakem ve bilirkişi listelerini hazırlamak oda yönetim kurulunun görevlerindendir.
+
++ Oda görevlilerinin atanması, işten çıkarılması, terfi ve cezalandırılması oda yönetim kurulunca yapılır.
+- Oda görevlilerinin atanması ve işten çıkarılması oda genel kurulunun görevidir.
+
+@konu Oda disiplin ve denetleme kurulları
+@c -
+@ref Oda Yön. md. 19-21
++ Oda disiplin kurulu, üye sayısı 50'ye kadar olan odalarda 3, 50'den fazla olan odalarda 5 asıl üyeden oluşur.
+- Oda disiplin kurulu, üye sayısından bağımsız olarak her odada 7 asıl üyeden oluşur.
+
++ Disiplin kurulu asıl üye sayısı 3 olan odalarda 1, 5 olan odalarda 3 yedek üye seçilir.
+- Oda disiplin kurulunun yedek üye sayısı her durumda asıl üye sayısına eşittir.
+
++ Oda disiplin kurulu üyeleri, kayıtlı olduğu odada en az üç yıl kıdemli ve fiilen mesleki faaliyette bulunan meslek mensupları arasından üç yıl için seçilir.
+- Oda disiplin kurulu üyeleri, en az on yıl kıdemli meslek mensupları arasından beş yıl için seçilir.
+
++ Üye sayısı yüzden az olan odalarda disiplin kurulu üyeliği için üç yıllık kıdem şartı aranmaz.
+- Üye sayısı yüzden az olan odalarda disiplin kurulu üyeleri için beş yıllık kıdem şartı aranır.
+
++ Oda denetleme kurulu üç asıl üyeden oluşur ve üyeleri üç yıl için seçilir.
+- Oda denetleme kurulu yedi asıl üyeden oluşur.
+
++ Oda denetleme kurulu, odanın işlem ve hesaplarını denetler ve sonucu genel kurula rapor eder.
+- Oda denetleme kurulu, meslek mensuplarına disiplin cezası vermeye yetkilidir.
+
++ Meslek mensuplarına disiplin cezası verme yetkisi oda disiplin kuruluna aittir.
+- Disiplin cezalarını oda yönetim kurulu verir; disiplin kurulu yalnızca görüş bildirir.
+
+@konu Oda gelirleri ve bütçe
+@ref Oda Yön. md. 15-16
+@c 2026/1
++ Odaya giriş ücretleri, yıllık üye aidatları, yardım ve bağışlar ile mesleki eğitime yönelik kurs ücretleri oda gelirleri arasındadır.
+- Ruhsatname ücretleri oda gelirleri arasında yer alır.
+- Yeminli mali müşavirlik mühür ücretleri oda gelirleri arasında yer alır.
+
++ Giriş ücreti; her üyeden, ortaklık büroları ve şirketlerden kayıt sırasında alınır.
+- Giriş ücreti yalnızca ortaklık büroları ve şirketlerden alınır; gerçek kişi üyelerden alınmaz.
+
++ Oda bütçesinde, bütçenin yüzde onu tutarında yedek ödenek ayrılır.
+- Oda bütçesinde yedek ödenek ayrılamaz.
+
++ Oda bütçesi izleyen yılın 1 Ocak tarihinden itibaren yürürlüğe girer; zamanında yapılamazsa önceki yıl bütçesinin on ikide biri esas alınarak geçici bütçelerle işlem yapılır.
+- Oda bütçesi zamanında yapılamazsa yeni bütçe kabul edilinceye kadar hiçbir harcama yapılamaz.
+
+@konu TÜRMOB ve genel kurulu
+@ref TÜRMOB Yön. md. 6-17
+@c 2026/1, 2026/2
++ TÜRMOB; serbest muhasebeci mali müşavirler odaları ile yeminli mali müşavirler odalarının katılımıyla kurulan, tüzel kişiliğe sahip, kamu kurumu niteliğinde bir meslek kuruluşudur.
+- TÜRMOB, Hazine ve Maliye Bakanlığına bağlı bir genel müdürlüktür.
+
++ Birliğin organları genel kurul, yönetim kurulu, disiplin kurulu ve denetleme kuruludur.
+- Haksız Rekabet Kurulu, Birliğin organları arasında sayılmıştır.
+- Etik Kurulu, Birliğin dört organından biridir.
+
++ Birlik genel kurulu, odaların kendi üyeleri arasından seçtikleri delegeler ile Birlik yönetim kurulu üyelerinden oluşur.
+- Birlik genel kurulu, ülkedeki bütün meslek mensuplarının katılımıyla toplanır.
+
++ Her oda, üye sayısına bağlı olmaksızın seçeceği üç temsilciye ek olarak üyelerinin yetmiş beşte biri oranında temsilci seçer.
+- Her oda, üye sayısına bakılmaksızın Birlik genel kuruluna yalnızca bir temsilci gönderir.
+- Her oda, üyelerinin yüzde biri oranında temsilci seçer; ayrıca sabit temsilci hakkı yoktur.
+
++ Birlik genel kurulu üç yılda bir eylül ayında, Birlik yönetim kurulu başkanının daveti üzerine toplanır.
+- Birlik genel kurulu üç yılda bir mayıs ayında toplanır.
+- Birlik genel kurulu her yıl eylül ayında toplanır.
+
++ Birlik genel kurulunun ikinci toplantısına katılan üye sayısı, Birlik yönetim ve denetleme kurulları asıl üyeleri toplamının iki katından az olamaz.
+- Birlik genel kurulunun ikinci toplantısında da üye tam sayısının salt çoğunluğu aranır.
+
++ Birlik yönetim, disiplin ve denetleme kurulu üyelerini seçmek Birlik genel kurulunun görevidir.
+- Birlik disiplin kurulu üyeleri Hazine ve Maliye Bakanlığınca atanır.
+
++ Birlik yönetim kurulunca hazırlanan yönetmelik ve raporları incelemek ve onaylamak Birlik genel kurulunun görevidir.
+
++ Meslek mensuplarınca uyulması mecburi mesleki kararlar almak Birlik genel kurulunun görevleri arasındadır.
+- Uyulması mecburi mesleki kararları oda yönetim kurulları alır.
+
++ Birlik bütçesini hazırlamak Birlik yönetim kurulunun, onaylamak ise Birlik genel kurulunun görevidir.
+- Birlik bütçesini Birlik genel kurulu hazırlar, Hazine ve Maliye Bakanlığı onaylar.
+
++ Birlik yönetim kurulu, üye aidatlarına ilişkin listeleri ve asgari ücret tarifelerini Hazine ve Maliye Bakanlığının tasdikine sunar.
+
++ Birlik genel kurulu; yönetim veya denetleme kurulunun gerekli gördüğü hâllerde ya da üyelerin beşte birinin yazılı talebi üzerine olağanüstü toplantıya çağrılır.
+- Birlik genel kurulu yalnızca Hazine ve Maliye Bakanlığının talebi üzerine olağanüstü toplanabilir.
+
++ Birlik genel kurul toplantısı, tirajı yüz binin üzerinde olan bir gazetede ilan edilir ve toplantı tarihine kadar Birliğin resmî internet sitesinde duyurulur.
+
++ Mesleki standartları oluşturmak ve geliştirmek ile Kanuna göre çıkarılacak yönetmelikleri hazırlamak Birliğin görevleri arasındadır.
+- Kanuna göre çıkarılacak meslek yönetmeliklerini odalar ayrı ayrı hazırlar.
+
++ Ulusal ve uluslararası mesleki kuruluşlara üye olmak Birliğin görevleri arasındadır.
+
+@konu TÜRMOB kurulları
+@ref TÜRMOB Yön. md. 21-40
+@c 2026/2
++ Birlik yönetim kurulu, üç yıl için seçilen dokuz asıl ve dokuz yedek üyeden oluşur.
+- Birlik yönetim kurulu, yedi asıl ve yedi yedek üyeden oluşur.
+- Birlik yönetim kurulu, dokuz asıl ve yedi yedek üyeden oluşur.
+
++ Birlik yönetim kurulu asıl üyelerinden beşinin yeminli mali müşavir olması zorunludur.
+- Birlik yönetim kurulunun bütün üyelerinin yeminli mali müşavir olması zorunludur.
+
++ Birlik yönetim kurulu başkanı, en az beş yıl yeminli mali müşavirlik yapmış olanlar arasından seçilir.
+- Birlik yönetim kurulu başkanının serbest muhasebeci mali müşavir olması zorunludur.
+- Birlik yönetim kurulu başkanı, en az on yıl yeminli mali müşavirlik yapmış olanlar arasından seçilir.
+
++ Üst üste iki seçim döneminde iki defa Birlik yönetim kurulu başkanlığına seçilmiş olanlar, aradan iki seçim dönemi geçmedikçe Birlik yönetim kurulu üyeliğine seçilemez.
+- Birlik yönetim kurulu başkanlığında görev süresi sınırı yoktur; aynı kişi art arda sınırsız sayıda seçilebilir.
+
++ Birlik disiplin kurulu beş asıl ve beş yedek üyeden oluşur ve asıl üyelerinin üçünün yeminli mali müşavir olması zorunludur.
+- Birlik disiplin kurulu üç asıl ve üç yedek üyeden oluşur.
+
++ Birlik disiplin kurulu, oda disiplin kurulu kararlarına karşı yapılan itirazları inceler.
+- Oda disiplin kurulu kararlarına karşı itirazlar Birlik denetleme kuruluna yapılır.
+
++ Birlik denetleme kurulu üç asıl ve üç yedek üyeden oluşur ve üyelerinden en az birinin yeminli mali müşavir olması zorunludur.
+- Birlik denetleme kurulunun bütün üyelerinin yeminli mali müşavir olması zorunludur.
+
++ Birlik denetleme kurulu, Birliğin işlem ve hesaplarını denetler ve genel kurula rapor verir.
+- Birliğin işlem ve hesaplarını Birlik disiplin kurulu denetler.
+
+@konu TÜRMOB gelirleri
+@ref TÜRMOB Yön. md. 8-9
+@c 2026/1
++ Birliğe dahil odaların brüt gelirlerinin yüzde onunu geçmemek üzere alınacak paylar Birlik gelirleri arasındadır.
+- Birliğe dahil odaların net gelirlerinin yüzde onunu geçmemek üzere alınacak paylar Birlik gelirleri arasındadır.
+- Birliğe dahil odaların brüt gelirlerinin yüzde yirmisini geçmemek üzere alınacak paylar Birlik gelirleri arasındadır.
+
++ Ruhsatname ücretleri ile yeminli mali müşavirlik mühür ücretleri Birlik gelirleri arasındadır.
+- Ruhsatname ücretleri, meslek mensubunun kayıtlı olduğu odanın gelirleri arasında yer alır.
+
++ Birliğe ait mal gelirleri ile kurs ve eğitim gelirleri Birlik gelirlerindendir.
+
++ Mühür ve ruhsatname ücretleri, mühür ve ruhsatname verilmeden önce tahsil edilir.
+- Ruhsatname ücreti, ruhsat verildikten sonra bir yıl içinde taksitle ödenir.
+
++ Odalar, üç ay içinde tahsil ettikleri gelirlerden Birlik payına isabet eden tutarı izleyen ayın on beşinci günü akşamına kadar Birliğe öder.
+- Odalar, Birlik paylarını her yıl bir defa, izleyen yılın ocak ayı sonuna kadar öder.
+
+@konu Odaların kuruluşu ve organları
+@ref Oda Yön. md. 6
+@c 2026/1
+#kume
+? SMMM Odaları Yönetmeliği'ne göre aşağıdakilerden hangisi odaların organlarından biri değildir?
+?+ SMMM Odaları Yönetmeliği'ne göre aşağıdakilerden hangisi odaların organlarından biridir?
+= Genel kurul
+= Yönetim kurulu
+= Disiplin kurulu
+= Denetleme kurulu
+~ Danışma kurulu
+~ Haksız rekabetle mücadele kurulu
+~ Etik kurulu
+~ Oda meclisi
+~ Meslek komitesi
+~ Yüksek disiplin kurulu
+
+@konu TÜRMOB ve genel kurulu
+@ref TÜRMOB Yön. md. 10
+@c 2026/2
+#kume
+? TÜRMOB Yönetmeliği'ne göre aşağıdakilerden hangisi Birliğin organlarından biri değildir?
+?+ TÜRMOB Yönetmeliği'ne göre aşağıdakilerden hangisi Birliğin organlarından biridir?
+= Genel kurul
+= Yönetim kurulu
+= Disiplin kurulu
+= Denetleme kurulu
+~ Haksız Rekabet Kurulu
+~ Etik Kurulu
+~ Danışma kurulu
+~ Temel Eğitim ve Staj Merkezi
+~ Sürekli Mesleki Geliştirme Eğitimi Merkezi
+
+@konu Oda gelirleri ve bütçe
+@ref Oda Yön. md. 16
+@c 2026/1
+#kume
+? SMMM Odaları Yönetmeliği'ne göre aşağıdakilerden hangisi odaların gelirlerinden biri değildir?
+?+ SMMM Odaları Yönetmeliği'ne göre aşağıdakilerden hangisi odaların gelirlerinden biridir?
+= Odaya giriş ücretleri
+= Yıllık üye aidatları
+= Yardım ve bağışlar
+= Mesleki eğitime yönelik kurs ücretleri
+~ Ruhsatname ücretleri
+~ Yeminli mali müşavirlik mühür ücretleri
+~ Odaların brüt gelirlerinden alınan Birlik payları
+~ Meslek mensuplarına kesilen para cezaları
+~ Vergi dairelerinden alınan beyanname payları
+
+@konu TÜRMOB gelirleri
+@ref TÜRMOB Yön. md. 8
+@c 2026/1
+#kume
+? TÜRMOB Yönetmeliği'ne göre aşağıdakilerden hangisi Birliğin gelirlerinden biri değildir?
+?+ TÜRMOB Yönetmeliği'ne göre aşağıdakilerden hangisi Birliğin gelirlerinden biridir?
+= Birliğe ait mal gelirleri
+= Kurs ve eğitim gelirleri
+= Yeminli mali müşavirlik mühür ücretleri
+= Ruhsatname ücretleri
+= Odaların brüt gelirlerinin yüzde onunu geçmemek üzere alınacak paylar
+= Bağış ve yardımlar
+~ Odaların net gelirlerinin yüzde onunu geçmemek üzere alınacak paylar
+~ Meslek mensuplarından doğrudan alınan yıllık üye aidatları
+~ Odaya giriş ücretleri
+~ Meslek mensuplarına kesilen disiplin para cezaları
+~ Odaların brüt gelirlerinin yüzde yirmisini geçmemek üzere alınacak paylar
+
+@konu Oda genel kurulu
+@ref Oda Yön. md. 8
+@c 2026/2
+#kume
+? SMMM Odaları Yönetmeliği'ne göre aşağıdakilerden hangisi oda genel kurulunun görevlerinden biri değildir?
+?+ SMMM Odaları Yönetmeliği'ne göre aşağıdakilerden hangisi oda genel kurulunun görevlerinden biridir?
+= Yönetim, disiplin ve denetleme kurulu üyelerini seçmek
+= Birlik genel kurulu temsilcilerini seçmek
+= Yıllık bütçeyi ve kesin hesapları onaylamak
+= Yönetim kurulunu ibra etmek
+= Taşınmaz alım ve satımı için yönetim kuruluna yetki vermek
+= Odaya giriş ücreti ve yıllık aidatları belirlemek
+~ Oda görevlilerini atamak ve işten çıkarmak
+~ Hakem ve bilirkişi listelerini hazırlamak
+~ Disiplin soruşturması için olayı disiplin kuruluna sevk etmek
+~ Meslek mensuplarına disiplin cezası vermek
+~ Odanın işlem ve hesaplarını denetlemek
+
+@konu Oda yönetim kurulu
+@c -
+@ref Oda Yön. md. 12
+#kume
+? SMMM Odaları Yönetmeliği'ne göre aşağıdakilerden hangisi oda yönetim kurulunun görevlerinden biri değildir?
+?+ SMMM Odaları Yönetmeliği'ne göre aşağıdakilerden hangisi oda yönetim kurulunun görevlerinden biridir?
+= Bütçe teklifini hazırlayıp genel kurulun onayına sunmak
+= Oda görevlilerini atamak, işten çıkarmak ve terfi ettirmek
+= Disiplin soruşturması için olayı disiplin kuruluna sevk etmek
+= Hakem ve bilirkişi listelerini hazırlamak
+= Giriş ücreti ve aidat tarifesini hazırlayıp genel kurula sunmak
+= Asgari ücret tarifesi önerisini Birliğe göndermek
+~ Yönetim kurulunu ibra etmek
+~ Meslek mensuplarına disiplin cezası vermek
+~ Birlik genel kurulu temsilcilerini seçmek
+~ Odanın işlem ve hesaplarını denetleyip genel kurula rapor vermek
+~ Odaya giriş ücreti ve yıllık aidatları kesin olarak belirlemek
+
+@konu TÜRMOB ve genel kurulu
+@ref TÜRMOB Yön. md. 12
+@c 2026/1
+#kume
+?+ TÜRMOB Yönetmeliği'ne göre aşağıdakilerden hangisi Birlik genel kurulunun görevlerinden biridir?
+= Meslek mensuplarınca uyulması mecburi mesleki kararlar almak
+= Birlik yönetim, disiplin ve denetleme kurulu üyelerini seçmek
+= Birlik yönetim kurulunca hazırlanan yönetmelik ve raporları incelemek ve onaylamak
+~ Birlik bütçesini hazırlamak
+~ Oda disiplin kurulu kararlarına karşı yapılan itirazları incelemek
+~ Birliğin işlem ve hesaplarını denetlemek
+~ Odaya giriş ücreti ve yıllık aidatları belirlemek
+~ Oda yönetim kurulu üyelerini seçmek
+
+@konu Odaların kuruluşu ve organları
+@ref Oda Yön. md. 5
+@c 2026/1
+#sayi
+? SMMM Odaları Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Bölgesi içinde kendi mesleği konusunda en az …… meslek mensubu bulunan il merkezlerinde oda kurulur.
+= 250
+~ 100 | 125 | 150 | 200 | 25 | 500
+
+@konu Odaların kuruluşu ve organları
+@ref Oda Yön. md. 5
+@c 2026/2
+#sayi
+? SMMM Odaları Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İlçelerde oda kurulabilmesi için o ilçedeki en az …… meslek mensubunun yazılı başvurusu aranır.
+= 100
+~ 50 | 75 | 125 | 250 | 150 | 25
+
+@konu Oda genel kurulu
+@ref Oda Yön. md. 9
+@c 2026/2
+#sayi
+? SMMM Odaları Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Oda genel kurulu …… başkanın daveti üzerine toplanır.
+= üç yılda bir mayıs ayı içinde
+~ iki yılda bir mayıs ayı içinde | iki yılda bir eylül ayı içinde | üç yılda bir nisan ayı içinde | üç yılda bir eylül ayı içinde | her yıl mayıs ayı içinde | dört yılda bir ekim ayı içinde
+
+@konu Oda genel kurulu
+@c -
+@ref Oda Yön. md. 9
+#sayi
+? SMMM Odaları Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Genel kurul toplantısının yeri, günü, saati ve gündemi ilk toplantıdan en az …… önce ilan edilir.
+= 10 gün
+~ 3 gün | 5 gün | 15 gün | 30 gün | 45 gün | 2 ay
+
+@konu Oda genel kurulu
+@c -
+@ref Oda Yön. md. 9
+#sayi
+? SMMM Odaları Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Üyelerin beşte birinin gündemi belirten yazılı talebi üzerine başkan, genel kurulu en geç …… içinde toplantıya çağırmak zorundadır.
+= 15 gün
+~ 3 gün | 7 gün | 30 gün | 45 gün | 60 gün | 3 ay
+
+@konu Oda genel kurulu
+@c -
+@ref Oda Yön. md. 9
+#sayi
+? SMMM Odaları Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Oda genel kurulunun ikinci toplantısına katılan üye sayısı; yönetim, disiplin ve denetleme kurulları asıl üyeleri toplamının …… az olamaz.
+= iki katından
+~ yarısından | üç katından | dört katından | beş katından | on katından
+
+@konu Oda yönetim kurulu
+@ref Oda Yön. md. 10
+@c 2026/1
+#sayi
+? SMMM Odaları Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Üye sayısı 1.000 ile 5.000 arasında olan odalarda yönetim kurulu …… üyeden oluşur.
+= 7 asıl ve 7 yedek
+~ 5 asıl ve 5 yedek | 9 asıl ve 9 yedek | 7 asıl ve 5 yedek | 9 asıl ve 7 yedek | 11 asıl ve 11 yedek | 3 asıl ve 3 yedek
+
+@konu Oda yönetim kurulu
+@c -
+@ref Oda Yön. md. 10
+#sayi
+? SMMM Odaları Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Üye sayısı 5.000'i aşan odalarda yönetim kurulu …… üyeden oluşur.
+= 9 asıl ve 9 yedek
+~ 7 asıl ve 7 yedek | 11 asıl ve 11 yedek | 9 asıl ve 7 yedek | 5 asıl ve 5 yedek | 13 asıl ve 13 yedek
+
+@konu Oda yönetim kurulu
+@c -
+@ref Oda Yön. md. 10
+#sayi
+? SMMM Odaları Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Oda yönetim kurulu, genel kurulca kendi üyeleri arasından …… için seçilir.
+= üç yıl
+~ bir yıl | iki yıl | dört yıl | beş yıl | altı yıl
+
+@konu Oda yönetim kurulu
+@c -
+@ref Oda Yön. md. 11
+#sayi
+? SMMM Odaları Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Üye sayısı …… az olan odalarda yönetim kurulu üyeliği için üç yıllık kıdem şartı aranmaz.
+= yüzden
+~ elliden | iki yüz elliden | beş yüzden | binden | yetmiş beşten
+
+@konu Oda disiplin ve denetleme kurulları
+@c -
+@ref Oda Yön. md. 19
+#sayi
+? SMMM Odaları Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Oda disiplin kurulu, üye sayısı …… kadar olan odalarda 3, daha fazla olan odalarda 5 asıl üyeden oluşur.
+= 50'ye
+~ 100'e | 250'ye | 500'e | 1.000'e | 75'e | 25'e
+
+@konu TÜRMOB ve genel kurulu
+@c -
+@ref TÜRMOB Yön. md. 13
+#sayi
+? TÜRMOB Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Birlik genel kurulu …… Birlik yönetim kurulu başkanının daveti üzerine toplanır.
+= üç yılda bir eylül ayında
+~ üç yılda bir mayıs ayında | iki yılda bir eylül ayında | her yıl eylül ayında | dört yılda bir ekim ayında | üç yılda bir haziran ayında | iki yılda bir mayıs ayında
+
+@konu TÜRMOB ve genel kurulu
+@c -
+@ref TÜRMOB Yön. md. 11
+#sayi
+? TÜRMOB Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Her oda, üye sayısına bağlı olmaksızın seçeceği üç temsilciye ek olarak üyelerinin …… oranında temsilci seçer.
+= yetmiş beşte biri
+~ yüzde biri | ellide biri | yirmi beşte biri | iki yüzde biri | onda biri | beşte biri
+
+@konu TÜRMOB kurulları
+@ref TÜRMOB Yön. md. 21
+@c 2026/2
+#sayi
+? TÜRMOB Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Birlik yönetim kurulu, üç yıl için seçilen …… üyeden oluşur.
+= dokuz asıl ve dokuz yedek
+~ yedi asıl ve yedi yedek | dokuz asıl ve yedi yedek | yedi asıl ve beş yedek | beş asıl ve beş yedek | on bir asıl ve on bir yedek
+
+@konu TÜRMOB kurulları
+@c -
+@ref TÜRMOB Yön. md. 22
+#sayi
+? TÜRMOB Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Birlik yönetim kurulu başkanı, en az …… yeminli mali müşavirlik yapmış olanlar arasından seçilir.
+= beş yıl
+~ üç yıl | yedi yıl | on yıl | iki yıl | on beş yıl
+
+@konu TÜRMOB kurulları
+@c -
+@ref TÜRMOB Yön. md. 34
+#sayi
+? TÜRMOB Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Birlik disiplin kurulu …… üyeden oluşur ve asıl üyelerinin üçünün yeminli mali müşavir olması zorunludur.
+= beş asıl ve beş yedek
+~ üç asıl ve üç yedek | yedi asıl ve yedi yedek | dokuz asıl ve dokuz yedek | beş asıl ve üç yedek | üç asıl ve bir yedek
+
+@konu TÜRMOB gelirleri
+@ref TÜRMOB Yön. md. 8
+@c 2026/1
+#sayi
+? TÜRMOB Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Birliğe dahil odaların …… geçmemek üzere alınacak paylar Birlik gelirleri arasındadır.
+= brüt gelirlerinin yüzde onunu
+~ net gelirlerinin yüzde onunu | brüt gelirlerinin yüzde yirmisini | net gelirlerinin yüzde yirmisini | brüt gelirlerinin yüzde beşini | net gelirlerinin yüzde beşini | brüt gelirlerinin yüzde on beşini
+
+@konu TÜRMOB gelirleri
+@c -
+@ref TÜRMOB Yön. md. 9
+#sayi
+? TÜRMOB Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Odalar, üç ay içinde tahsil ettikleri gelirlerden Birlik payına isabet eden tutarı …… Birliğe öder.
+= izleyen ayın on beşinci günü akşamına kadar
+~ izleyen ayın son günü akşamına kadar | izleyen yılın ocak ayı sonuna kadar | dönemin son günü akşamına kadar | izleyen ayın beşinci günü akşamına kadar | izleyen üç aylık dönem sonuna kadar | izleyen ayın yirminci günü akşamına kadar
+
+@k Çalışma Esasları
+@konu Genel mesleki standartlar
+@c -
+@ref Çalışma Yön. md. 4-9
++ Meslek mensupları, meslek unvanının gerektirdiği saygınlık ve güvene layık bir şekilde davranmak zorundadır.
+
++ Meslek mensuplarının mesleki eğitimleri Birlik ve odalar tarafından yürütülür.
+- Meslek mensuplarının mesleki eğitimlerini Hazine ve Maliye Bakanlığı yürütür.
+
++ Meslek mensupları, mesleki faaliyetleri sırasında öğrendikleri sırları meslekten ayrılmış olsalar bile açıklayamaz.
+- Meslek mensubunun sır saklama yükümlülüğü, iş sahibiyle sözleşmenin sona ermesiyle birlikte biter.
+
++ Sır saklama yükümlülüğü, meslek mensubunun yanında çalışan stajyer ve personeli de kapsar.
+- Sır saklama yükümlülüğü yalnızca meslek mensubunu bağlar; yanında çalışan stajyer ve personeli bağlamaz.
+
++ Tanıklık yapılması sır saklama yükümlülüğüne aykırılık oluşturmaz; adli veya idari her türlü inceleme ve soruşturma da bu yükümlülüğün dışındadır.
+- Meslek mensubunun mahkemede tanıklık yapması, sır saklama yükümlülüğünün ihlali sayılır.
+
++ Meslek mensupları; topluma ve devlete, iş sahiplerine ve meslektaşlarına karşı sorumludur.
+
++ Meslek mensupları işlerini kendi sorumlulukları altında yapar ve bağımsızlıklarını şüpheye düşürecek ilişkilerden kaçınır.
+- Meslek mensupları, iş sahibinin talimatı doğrultusunda bağımsızlıklarından feragat edebilir.
+
+@konu Büro, tabela ve ortaklıklar
+@ref Çalışma Yön. md. 13-16, 30
+@c 2026/2
++ Her meslek mensubu mesleki faaliyetine başlamadan önce bağlı olduğu odanın bilgisi dahilinde işyeri açmak zorundadır.
+- Meslek mensubunun işyeri açma zorunluluğu yoktur; mesleki faaliyet işyeri olmaksızın da yürütülebilir.
+
++ İşyeri açılış ve kapanışları en geç otuz gün içinde odaya bildirilir.
+- İşyeri açılış ve kapanışları en geç on beş gün içinde odaya bildirilir.
+- İşyeri açılış ve kapanışları en geç yedi gün içinde odaya bildirilir.
+
++ Meslek mensupları ile bunların kurdukları ortaklık büroları ve şirketler hiçbir şekilde irtibat bürosu açamaz.
+- Meslek mensupları, odaya bildirmek kaydıyla başka illerde irtibat bürosu açabilir.
+
++ İşyeri adres değişiklikleri otuz gün içinde odaya bildirilir.
+- İşyeri adres değişikliklerinin odaya bildirilmesi zorunlu değildir.
+
++ Büro tescil belgesinin odaya kayıttan itibaren üç ay içinde alınması ve iki yılda bir vize ettirilmesi gerekir.
+- Büro tescil belgesi her yıl yenilenir.
+- Büro tescil belgesinin odaya kayıttan itibaren bir yıl içinde alınması yeterlidir.
+
++ Bir meslek mensubunun birden fazla bürosu olamaz; birlikte çalışan meslek mensupları ayrı ayrı büro edinemez.
+- Meslek mensupları aynı il sınırları içinde birden fazla büro açabilir.
+
++ Tabela kullanılması zorunlu değildir; kullanılacaksa mavi zemin üzerine beyaz yazı ve tescilli Mm logosu kullanılır.
+- Meslek mensuplarının büro girişine ışıklı tabela asması zorunludur.
+
++ Bina cephelerinde, balkon veya pencerelerde yalnızca bir tabela kullanılabilir.
+- Meslek mensupları büro binasının her cephesine ayrı tabela asabilir.
+
++ Tabelada oda ve Birlik amblemi, meslek unvanı, ad ve soyad, adres, telefon, internet adresi ve e-posta adresi yer alabilir.
+- Tabelada müşterilerin unvanlarına ve verilen hizmetlerin fiyatlarına yer verilebilir.
+
++ Ortaklık bürosu ancak aynı unvana sahip meslek mensupları arasında kurulabilir.
+- Serbest muhasebeci mali müşavirler ile yeminli mali müşavirler birlikte ortaklık bürosu kurabilir.
+
++ Meslek mensuplarının kurdukları şirketlerin ortakları, şirketin tescilini izleyen 30 gün içinde ortaklık durumlarını kayıtlı oldukları odaya bildirir.
+- Şirket ortakları, ortaklık durumlarını şirketin tescilini izleyen altı ay içinde odaya bildirir.
+
++ Mirasla geçen şirket payları en geç bir yıl içinde tasfiye edilir; bu süre içinde mirasçılar meslek mensubu sayılmaz.
+- Meslek mensubu olmayan mirasçılar, şirket ortaklığını süre sınırı olmaksızın sürdürebilir.
+
++ Meslek mensuplarının kurdukları şirketlerin unvanlarında meslek unvanının açıkça gösterilmesi zorunludur.
+
++ Ortaklık bürolarında ve şirketlerde mesleki konularda temsil yetkisi yalnızca meslek mensubu ortaklara aittir.
+- Meslek mensubu olmayan şirket çalışanları da şirketi mesleki konularda temsil edebilir.
+
++ Çalışanlar listesine kayıtlı olmayan meslek mensupları ortaklık bürosu kuramaz.
+- Çalışanlar listesine kayıtlı olmayan meslek mensupları da ortaklık bürosu kurabilir.
+
++ Ortaklık bürosu veya şirket kurulması hâlinde de işyeri açılması zorunludur.
+
++ Meslek mensuplarının ortaklık büroları ve şirketleri aracılığıyla yaptıkları mesleki işler ticari faaliyet sayılmaz.
+- Meslek mensuplarının şirketleri aracılığıyla yürüttükleri mesleki hizmetler ticari faaliyet sayılır.
+
+@konu İş kabulü ve sözleşme
+@ref Çalışma Yön. md. 22-28
+@c 2026/1, 2026/2
++ Meslek mensupları yalnızca mesleki faaliyetleri için gerekli yardımcıları çalıştırabilir; bunlar arasında ruhsatlı meslek mensuplarına ve stajyerlere öncelik verilir.
+
++ Mesleki faaliyetten men edilmiş kişiler meslek mensuplarının yanında çalıştırılamaz.
+- Meslekten çıkarılmış kişiler, meslek mensubunun yanında muhasebe personeli olarak çalıştırılabilir.
+
++ Meslek mensubunun yanından ayrılanlar ile staj sonrası ruhsat alanlar, iki yıl süreyle eski işverenlerinin müşterilerine onların muvafakati olmaksızın hizmet veremez.
+- Meslek mensubunun yanından ayrılanlar, bir yıl geçtikten sonra eski işverenlerinin müşterilerine muvafakat aranmaksızın hizmet verebilir.
+- Staj sonrası ruhsat alan meslek mensubu, staj yaptığı yerin müşterilerine ruhsat aldığı günden itibaren serbestçe hizmet verebilir.
+
++ Meslek mensubu, kendisine teklif edilen bir işi kabul etmeden önce iş sahibinin önceki meslek mensubundan bilgi alır.
+
++ Defter tutma, sürekli danışmanlık, inceleme, tahlil ve denetim ile bunlara ilişkin raporlar ve yeminli mali müşavir tasdik işlemleri için yazılı sözleşme yapılması zorunludur.
+- Yazılı sözleşme yalnızca yeminli mali müşavir tasdik işlemleri için zorunludur; defter tutma işleri sözlü anlaşmayla yürütülebilir.
+
++ Sözleşmede tarafların açık adresleri, vergi daireleri ve vergi kimlik numaraları yer almak zorundadır.
+- Sözleşmede tarafların vergi kimlik numaralarına yer verilmesi zorunlu değildir.
+
++ Sözleşmede yapılacak işlerin amacı ve kapsamı, tarafların karşılıklı hak ve yükümlülükleri, ücret tutarı ve ödeme şekli ile sözleşmenin yeri, tarihi ve süresi yer alır.
+- Önceki meslek mensubunun adı ve adresi, sözleşmenin asgari unsurlarından biridir.
+
++ Sözleşme haklı bir nedene dayanarak veya karşılıklı anlaşma ile feshedilebilir.
+- Sözleşme, meslek mensubu tarafından hiçbir gerekçe gösterilmeksizin her zaman tek taraflı olarak feshedilebilir.
+
++ Ücretin ödenmemesi ve meslek mensubuna güvenilir olmayan belge verilmesi, sözleşmenin feshi için haklı neden sayılır.
+- Ücretin ödenmemesi, sözleşmenin feshi için haklı neden sayılmaz.
+
++ Sözleşmenin sona ermesi hâlinde iş sahibine ait defter ve belgeler bir ay içinde devir teslim tutanağıyla iade edilir.
+- Sözleşmenin sona ermesi hâlinde defter ve belgeler üç ay içinde iade edilir.
+- Sözleşmenin sona ermesi hâlinde defter ve belgeler on beş gün içinde iade edilir.
+
++ Meslek mensupları, her iş sahibi için düzenli bir müşteri dosyası tutar.
+
+@konu Ücret esasları
+@ref Ücret Yön. md. 7-21
+@c 2026/2
++ Meslek mensubu ücretleri, asgari ücret tarifesinin altında kalmamak üzere meslek mensubu ile iş sahibi arasında serbestçe kararlaştırılır.
+- Meslek mensubu ücretleri, asgari ücret tarifesine bağlı kalınmaksızın tamamen serbestçe kararlaştırılır.
+
++ Meslek mensupları ücretsiz iş yapamaz.
+- Meslek mensupları, iş sahibinin talebi hâlinde ücretsiz hizmet verebilir.
+
++ Ücret sözleşmesinin yazılı şekilde yapılması ve belli bir meblağı kapsaması şarttır.
+- Ücret sözleşmesi sözlü olarak da yapılabilir.
+- Ücret sözleşmesinde belli bir meblağın gösterilmesi zorunlu değildir.
+
++ Ücret sözleşmesine, yapılan hizmet karşılığında meslek mensubuna ortaklık payı verileceğine dair hüküm konulamaz.
+- Ücret sözleşmesinde, hizmet karşılığı meslek mensubuna şirket ortaklık payı verilmesi kararlaştırılabilir.
+
++ Ücret sözleşmesinin sözlü yapıldığının belirlenmesi durumunda meslek mensubu hakkında disiplin cezası uygulanır.
+- Sözlü yapılan ücret sözleşmesi geçerli olup meslek mensubu hakkında herhangi bir yaptırım uygulanmaz.
+
++ Yabancı firmalarla yapılan sözleşmeler yabancı dilde ve yabancı para cinsinden yapılabilir.
+- Yabancı firmalarla yapılan ücret sözleşmelerinin Türk lirası cinsinden düzenlenmesi zorunludur.
+
++ Ücretin ödenmesinde peşinlik esastır; sözleşmede işin gelişimine göre taksitle ödeme kararlaştırılabilir.
+- Ücret, kural olarak işin tamamlanmasından sonra ödenir.
+
++ Haklı bir neden olmadan işi bırakan meslek mensubu ücrete hak kazanamaz ve peşin aldığı ücret ile avansları iade eder.
+- Haklı neden olmadan işi bırakan meslek mensubu, o güne kadar aldığı ücreti iade etmek zorunda değildir.
+
++ Meslek mensubunun kusuru olmaksızın sözleşme iş sahibi tarafından feshedilirse kararlaştırılan ücretin tamamı ödenir.
+- Meslek mensubunun kusuru olmaksızın iş sahibi sözleşmeyi feshederse ücretin yalnızca yarısı ödenir.
+
++ Peşin ödenmesi gereken ücret veya avans ödenmezse meslek mensubu işe başlamak veya işe devam etmek zorunda değildir.
+
++ Sözleşmede aksine hüküm yoksa kararlaştırılan ücret yalnızca sözleşmede belirtilen işlerin karşılığıdır; sonradan ortaya çıkan işler için ayrıca ücret alınır.
+- Kararlaştırılan ücret, sözleşmede aksine hüküm olmasa bile sonradan ortaya çıkan bütün ilave işleri kapsar.
+
++ İşle ilgili vergi, resim, harç ve masraflar ile yol giderleri iş sahibine aittir.
+- İşle ilgili harç ve yol giderleri, kararlaştırılan ücrete dahil olup meslek mensubuna aittir.
+
++ İş sahibi işe başka meslek mensuplarını da katmak isterse sözleşmeli meslek mensubunun muvafakatini alır; yazılı talepten itibaren bir hafta içinde muvafakat verilmezse sözleşme sona ermiş sayılır.
+- İş sahibi, sözleşmeli meslek mensubunun muvafakati aranmaksızın işe başka meslek mensuplarını katabilir ve ücretin paylaştırılmasını isteyebilir.
+
++ Ücretler kural olarak yüzde olarak belirlenemez; ancak hizmetin niteliği gerektiriyorsa yüzde esası uygulanabilir.
+
++ Meslek mensubu, tarifedeki belgeleri düzenlemek ve işleri yapmakla ücretin tümünü hak eder.
+
++ Bürolarda ücret sözleşmesi, büroyu oluşturan meslek mensuplarından biri tarafından imzalanabilir.
+- Bürolarda ücret sözleşmesinin büroyu oluşturan bütün meslek mensuplarınca birlikte imzalanması zorunludur.
+
++ Meslek mensubu işin bir kısmını iş sahibine ek yük getirmeksizin başka meslek mensuplarına yaptırabilir; bu kısımdan onlarla birlikte müteselsilen sorumludur.
+- Meslek mensubu işin bir kısmını başka meslek mensubuna yaptırırsa o kısım için iş sahibinden ayrıca ücret alabilir.
+
++ İş sahibi, işe katılmasını istediği yeni meslek mensubu nedeniyle sözleşmeli meslek mensubunun ücretinde indirim veya paylaştırma isteyemez.
+
++ Asgari ücret tarifesi Bakanlık onayından sonra Resmî Gazete'de yayımlanarak yürürlüğe girer.
+
+@konu Ticari faaliyet yasağı ve meslek onuru
+@ref Çalışma Yön. md. 42-47
+@c 2026/1
++ Meslek mensupları, Türk Ticaret Kanunu'na göre tacir veya esnaf sayılmalarını gerektirecek bir faaliyette bulunamaz.
+- Meslek mensupları, esnaf sayılmalarını gerektiren küçük ölçekli ticari faaliyetlerde bulunabilir.
+
++ Meslek mensupları kendi mesleki faaliyetleri dışında serbest meslek faaliyetinde bulunamaz.
+- Meslek mensupları, kendi meslekleri dışında başka bir serbest meslek faaliyetini de yürütebilir.
+
++ Meslek mensupları ticari mümessil, ticari vekil ve acente olamaz.
+- Meslek mensupları ticari vekil olarak çalışabilir.
+
++ Meslek mensupları adi ve kollektif şirketlerde ortak, komandit şirketlerde komandite ortak olamaz.
+- Meslek mensupları kollektif şirketlerde ortak olabilir.
+
++ Meslek mensupları komandit şirketlerde komanditer ortak olabilir.
+- Meslek mensupları komandit şirketlerde komanditer ortak olamaz.
+
++ Meslek mensupları limited şirketlerde müdür, anonim şirketlerde yönetim kurulu başkanı veya üyesi olamaz.
+- Meslek mensupları limited şirketlerde müdür olarak görev alabilir.
+
++ Meslek mensupları limited ve anonim şirketlerde ortak olabilir.
+- Meslek mensupları anonim şirketlerde pay sahibi olamaz.
+
++ Belirlenen koşullar altında anonim şirketlerde bağımsız yönetim kurulu üyeliği ticari faaliyet sayılmaz.
+
++ Hakemlik, tasfiye memurluğu ve iflas idaresi memurluğu ile ilim ve yardım derneklerinde yöneticilik meslek mensuplarının yapabileceği işlerdendir.
+- Meslek mensuplarının tasfiye memurluğu yapması ticari faaliyet yasağı kapsamındadır.
+
++ Öğretim görevi yapmak ve süreklilik arz etmeyecek şekilde gazete ve dergilerde makale yazmak meslek mensuplarınca yapılabilir.
+- Meslek mensuplarının öğretim görevi yapması meslekle bağdaşmayan işler arasında sayılmıştır.
+
++ Yanında çalıştırdığı kişilere karşı uygunsuz davranışlarda bulunmak meslek onuru ile bağdaşmayan hâllerdendir.
+
++ Aşırı içki ve kumar düşkünlüğü ile tanınmak meslek onuru ile bağdaşmayan hâllerdendir.
+
++ Meslektaşlarına, iş sahiplerine veya kanunen yetkili kişilere vermesi gereken bilgileri vermemek veya bilerek yanıltıcı bilgi vermek meslek onuru ile bağdaşmayan hâllerdendir.
+
++ Kanunlara göre yapılması yasak olan işlerden herhangi birini yapmak meslek onuru ile bağdaşmayan hâllerdendir.
+
++ Mesleki etik ve mesleki bağımsızlık kurallarını ihlal etmek meslek onuru ile bağdaşmayan hâllerdendir.
+
++ Çalışanlar listesine kayıtlı meslek mensupları, bir gerçek veya tüzel kişiye hizmet akdi ile bağlı olarak çalışamaz.
+- Çalışanlar listesine kayıtlı meslek mensubu, bürosunu sürdürürken bir şirkette hizmet akdiyle tam zamanlı çalışabilir.
+
+@konu Denetim ve raporlama
+@c -
+@ref Çalışma Yön. md. 48-60
++ Denetim çalışma kâğıtları on yıl süreyle saklanır.
+- Denetim çalışma kâğıtları beş yıl süreyle saklanır.
+
++ Meslek mensupları yaptıkları denetim sonucunda olumlu, şartlı veya olumsuz rapor düzenler.
+- Meslek mensupları denetim sonucunda yalnızca olumlu veya olumsuz rapor düzenleyebilir.
+
++ Denetime başlanmadan önce yazılı bir denetim programı hazırlanır ve çalışma dosyası açılır.
+- Denetim programının yazılı olarak hazırlanması zorunlu değildir.
+
++ Raporlar meslek mensubunca bizzat imzalanır; imzada unvan, kayıtlı olunan oda ve oda sicil numarası belirtilir.
+- Meslek mensubu, raporlarını yanında çalışan stajyere imzalatabilir.
+
+@konu İş kabulü ve sözleşme
+@ref Çalışma Yön. md. 25
+@c 2026/1
+#kume
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdakilerden hangisi sözleşmede bulunması gereken asgari unsurlardan biri değildir?
+?+ Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdakilerden hangisi sözleşmede bulunması gereken asgari unsurlardan biridir?
+= Tarafların açık adresleri
+= Tarafların vergi daireleri ve vergi kimlik numaraları
+= Yapılacak işlerin amacı ve kapsamı
+= Tarafların karşılıklı hak ve yükümlülükleri
+= Ücret tutarı ve ödeme şekli
+= Sözleşmenin yeri, tarihi ve süresi
+~ Önceki meslek mensubunun adresi
+~ İş sahibinin son üç yıllık ciro bilgisi
+~ İş sahibinin banka hesap bilgileri
+~ Tarafların nüfus kayıt örnekleri
+~ Sözleşmenin noter onay tarihi
+
+@konu Ticari faaliyet yasağı ve meslek onuru
+@ref Çalışma Yön. md. 42
+@c 2026/1
+#kume
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdakilerden hangisi meslek ve meslek onuru ile bağdaşmayan hâllerden biri değildir?
+?+ Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdakilerden hangisi meslek ve meslek onuru ile bağdaşmayan hâllerden biridir?
+= Yanında çalıştırdığı kişilere karşı uygunsuz davranışlarda bulunmak
+= Aşırı içki ve kumar düşkünlüğü ile tanınmak
+= Kanunlara göre yapılması yasak olan işlerden herhangi birini yapmak
+= Mesleki etik ve mesleki bağımsızlık kurallarını ihlal etmek
+= Vermesi gereken bilgileri vermemek veya bilerek yanıltıcı bilgi vermek
+~ Hizmet karşılığı alınacak ücretin en az miktarının altında iş kabul etmek
+~ Komandit şirkette komanditer ortak olmak
+~ Süreklilik arz etmeyecek şekilde gazetede makale yazmak
+~ Üniversitede öğretim görevi yapmak
+~ Anonim şirkette pay sahibi olmak
+
+@konu Ticari faaliyet yasağı ve meslek onuru
+@ref Çalışma Yön. md. 43, 47
+@c 2026/1
+#kume
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdakilerden hangisi meslek mensuplarına yasaklanan faaliyetlerden biri değildir?
+?+ Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdakilerden hangisi meslek mensuplarına yasaklanan faaliyetlerden biridir?
+= Limited şirkette müdür olmak
+= Kollektif şirkette ortak olmak
+= Komandit şirkette komandite ortak olmak
+= Ticari mümessil veya acente olmak
+= Anonim şirkette yönetim kurulu başkanı olmak
+= Kendi mesleki faaliyeti dışında serbest meslek faaliyetinde bulunmak
+~ Limited şirkette ortak olmak
+~ Anonim şirkette pay sahibi olmak
+~ Komandit şirkette komanditer ortak olmak
+~ Tasfiye memurluğu yapmak
+~ Öğretim görevi yürütmek
+~ Hakemlik yapmak
+
+@konu İş kabulü ve sözleşme
+@c -
+@ref Çalışma Yön. md. 24
+#kume
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki işlerden hangisi için yazılı sözleşme yapılması zorunlu tutulmamıştır?
+= Defter tutma işleri
+= Sürekli danışmanlık işleri
+= İnceleme, tahlil ve denetim işleri ile bunlara ilişkin raporlar
+= Yeminli mali müşavir tasdik işlemleri
+~ Bir seminerde konuşmacı olarak yer almak
+~ Süreklilik arz etmeyen bir gazete makalesi yazmak
+~ Üniversitede ders vermek
+
+@konu Büro, tabela ve ortaklıklar
+@ref Çalışma Yön. md. 14
+@c 2026/2
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İşyeri açılış ve kapanışları en geç …… içinde odaya bildirilir.
+= 30 gün
+~ 7 gün | 15 gün | 21 gün | 45 gün | 60 gün | 3 ay
+
+@konu Büro, tabela ve ortaklıklar
+@c -
+@ref Çalışma Yön. md. 14
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Büro tescil belgesinin odaya kayıttan itibaren …… içinde alınması gerekir.
+= üç ay
+~ bir ay | iki ay | altı ay | bir yıl | on beş gün | dört ay
+
+@konu Büro, tabela ve ortaklıklar
+@c -
+@ref Çalışma Yön. md. 14
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Büro tescil belgesinin …… vize ettirilmesi gerekir.
+= iki yılda bir
+~ her yıl | üç yılda bir | beş yılda bir | altı ayda bir | dört yılda bir
+
+@konu Büro, tabela ve ortaklıklar
+@c -
+@ref Çalışma Yön. md. 30
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Meslek mensuplarının kurdukları şirketlerin ortakları, şirketin tescilini izleyen …… içinde ortaklık durumlarını kayıtlı oldukları odaya bildirir.
+= 30 gün
+~ 7 gün | 10 gün | 15 gün | 60 gün | 90 gün | 6 ay
+
+@konu Büro, tabela ve ortaklıklar
+@c -
+@ref Çalışma Yön. md. 30
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Meslek mensuplarının kurdukları şirketlerde mirasla geçen paylar en geç …… içinde tasfiye edilir.
+= bir yıl
+~ üç ay | altı ay | iki yıl | üç yıl | beş yıl | dokuz ay
+
+@konu İş kabulü ve sözleşme
+@ref Çalışma Yön. md. 23
+@c 2026/2
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Meslek mensubunun yanından ayrılanlar ile staj sonrası ruhsat alanlar, …… süreyle eski işverenlerinin müşterilerine onların muvafakati olmaksızın hizmet veremez.
+= iki yıl
+~ üç ay | altı ay | bir yıl | üç yıl | beş yıl | on sekiz ay
+
+@konu İş kabulü ve sözleşme
+@ref Çalışma Yön. md. 26
+@c 2026/2
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Sözleşmenin sona ermesi hâlinde iş sahibine ait defter ve belgeler …… içinde devir teslim tutanağıyla iade edilir.
+= bir ay
+~ on beş gün | kırk beş gün | iki ay | üç ay | yedi gün | altı ay
+
+@konu Ücret esasları
+@c -
+@ref Ücret Yön. md. 19
+#sayi
+? Ücretlerin Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İş sahibi işe başka meslek mensuplarını katmak isterse sözleşmeli meslek mensubunun muvafakatini alır; yazılı talepten itibaren …… içinde muvafakat verilmezse sözleşme sona ermiş sayılır.
+= bir hafta
+~ üç gün | on beş gün | bir ay | iki ay | on gün | üç ay
+
+@konu Denetim ve raporlama
+@c -
+@ref Çalışma Yön. md. 56
+#sayi
+? Çalışma Usul ve Esasları Hakkında Yönetmelik'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denetim çalışma kâğıtları …… süreyle saklanır.
+= on yıl
+~ beş yıl | üç yıl | yedi yıl | iki yıl | on beş yıl | yirmi yıl
+
+@k Disiplin
+@konu Disiplin cezaları
+@ref Disiplin Yön. md. 4, 12-13
+@c 2026/2
++ Disiplin cezaları; uyarma, kınama, geçici olarak mesleki faaliyetten alıkoyma, yeminli sıfatını kaldırma ve meslekten çıkarmadır.
+- Disiplin cezaları arasında para cezası da yer alır.
+
++ Uyarma, meslek mensubuna mesleğinin icrasında daha dikkatli davranması gerektiğinin yazı ile bildirilmesidir.
+- Uyarma, meslek mensubuna görevinde ve davranışında kusurlu sayıldığının yazı ile bildirilmesidir.
+
++ Kınama, meslek mensubuna görevinde ve davranışında kusurlu sayıldığının yazı ile bildirilmesidir.
+- Kınama, meslek mensubuna daha dikkatli davranması gerektiğinin sözlü olarak bildirilmesidir.
+
++ Geçici olarak mesleki faaliyetten alıkoyma, mesleki sıfat saklı kalmak şartıyla altı aydan az, bir yıldan çok olmamak üzere mesleki faaliyetten alıkoymadır.
+- Geçici olarak mesleki faaliyetten alıkoyma, üç aydan az, altı aydan çok olmamak üzere mesleki faaliyetten alıkoymadır.
+- Geçici olarak mesleki faaliyetten alıkoyma cezasında mesleki sıfat da kaldırılır.
+
++ Yeminli sıfatını kaldırma cezasında yeminli mali müşavirin yeminli sıfatı kaldırılır ve mührü geri alınır.
+- Yeminli sıfatını kaldırma cezası serbest muhasebeci mali müşavirlere de uygulanabilir.
+
++ Meslekten çıkarma, ruhsatnamenin geri alınması ve bir daha mesleki faaliyette bulunulmasına izin verilmemesidir.
+- Meslekten çıkarma cezası alan kişi, beş yıl geçtikten sonra yeniden ruhsat alabilir.
+
++ Geçici olarak mesleki faaliyetten alıkoyma, yeminli sıfatını kaldırma ve meslekten çıkarma cezaları Resmî Gazete'de ilan edilir.
+- Uyarma ve kınama cezaları da Resmî Gazete'de ilan edilir.
+
++ Geçici olarak mesleki faaliyetten alıkoyma, yeminli sıfatını kaldırma ve meslekten çıkarma cezaları, meslek mensubunun bağlı olduğu oda ile Birliğin internet sitesinde de duyurulur.
+
++ Geçici olarak mesleki faaliyetten alıkoyma, yeminli sıfatını kaldırma ve meslekten çıkarma cezaları Hazine ve Maliye Bakanlığına ve diğer ilgili kurum ve kuruluşlara duyurulur.
+- Kınama cezası, Hazine ve Maliye Bakanlığına ve ilgili kurumlara duyurulması gereken cezalardandır.
+
++ Geçici olarak mesleki faaliyetten alıkoyma ve meslekten çıkarma cezası alanlar yeni iş kabul edemez ve ruhsat ile kaşelerini odaya teslim etmekle yükümlüdür.
+- Geçici olarak mesleki faaliyetten alıkoyma cezası alan meslek mensubu, ceza süresince yeni iş kabul edebilir.
+
+@konu Cezayı gerektiren hâller
+@ref Disiplin Yön. md. 5-9
+@c 2026/1, 2026/2
++ En az iki kez yazı ile istenmesine rağmen oda aidat borcunu haklı bir gerekçe olmaksızın ödememek uyarma cezasını gerektirir.
+- En az iki kez yazı ile istenmesine rağmen oda aidatını ödememek meslekten çıkarma cezasını gerektirir.
+
++ Adres değişikliğini süresinde odaya bildirmemek uyarma cezasını gerektirir.
+- Adres değişikliğini süresinde bildirmemek geçici olarak mesleki faaliyetten alıkoyma cezasını gerektirir.
+
++ Mevzuata aykırı tabela kullanmak uyarma cezasını gerektirir.
+
++ Oda ve Birlik organlarınca istenen belge ve bilgileri vermemek uyarma cezasını gerektirir.
+
++ Sözleşmenin feshinden sonra defter ve belgeleri 30 gün içinde devir teslim tutanağıyla teslim etmemek uyarma cezasını gerektirir.
+
++ Asgari ücret tarifesinin altında iş kabul etmek kınama cezasını gerektirir.
+- Asgari ücret tarifesinin altında iş kabul etmek uyarma cezasını gerektirir.
+- Asgari ücret tarifesinin altında iş kabul etmek meslekten çıkarma cezasını gerektirir.
+
++ Sahip olunmayan unvanların kullanılması kınama cezasını gerektirir.
+- Sahip olunmayan unvanların kullanılması uyarma cezasını gerektirir.
+
++ Reklam yasağına uyulmaması kınama cezasını gerektirir.
+- Reklam yasağına uyulmaması uyarma cezasını gerektirir.
+
++ Büro tescil belgesi alınmaması kınama cezasını gerektirir.
+
++ Yazılı hizmet sözleşmesi yapmadan iş kabul etmek kınama cezasını gerektirir.
+
++ Gerekli özeni göstermeden yasal normlara aykırı beyanname imzalamak kınama cezasını gerektirir.
+
++ Üç yıllık bir dönem içinde üçüncü kez uyarma cezası gerektiren bir eylemde bulunmak kınama cezasını gerektirir.
+- Üç yıllık bir dönem içinde ikinci kez uyarma cezası gerektiren bir eylemde bulunmak, kendiliğinden kınama cezasını gerektirir.
+
++ Ticari faaliyet yasağına uyulmaması geçici olarak mesleki faaliyetten alıkoyma cezasını gerektirir.
+- Ticari faaliyet yasağına uyulmaması uyarma cezasını gerektirir.
+
++ Çalışanlar listesine kayıtlı olduğu hâlde hizmet sözleşmesiyle bağımlı çalışmak geçici olarak mesleki faaliyetten alıkoyma cezasını gerektirir.
+
++ Müşteriden tahsil edilen parayı kendisine veya başkasına mal etmek ya da emaneti inkâr etmek geçici olarak mesleki faaliyetten alıkoyma cezasını gerektirir.
+- Müşteriden tahsil edilen parayı kendisine mal etmek uyarma cezasını gerektirir.
+
++ Mesleği yapmaya yetkili olmayan kişilerle mevzuata aykırı işbirliği yapmak geçici olarak mesleki faaliyetten alıkoyma cezasını gerektirir.
+
++ Üç yıllık bir dönem içinde üçüncü kez kınama cezası gerektiren bir eylemde bulunmak geçici olarak mesleki faaliyetten alıkoyma cezasını gerektirir.
+
++ Kasten vergi ziyaına sebebiyet verdiği mahkeme kararıyla kesinleşen meslek mensubu meslekten çıkarılır.
+- Kasten vergi ziyaına sebebiyet verdiği mahkeme kararıyla kesinleşen meslek mensubuna uyarma cezası verilir.
+
++ Ruhsatnamesini kiraya veren veya başkasına kullandıran meslek mensubu meslekten çıkarılır.
+- Ruhsatnamesini başkasına kullandıran meslek mensubuna kınama cezası verilir.
+
++ Başka meslek mensuplarının ad ve unvanlarını kullanarak beyanname düzenleyen ve imzalayan meslek mensubu meslekten çıkarılır.
+
++ Beş yıllık bir dönem içinde iki kez geçici olarak mesleki faaliyetten alıkoyma cezası aldıktan sonra yine bu cezayı gerektiren bir eylemde bulunan meslek mensubu meslekten çıkarılır.
+- Üç yıllık bir dönem içinde bir kez geçici olarak mesleki faaliyetten alıkoyma cezası almış olmak, sonraki her eylemde meslekten çıkarmayı gerektirir.
+
++ Tasdik yetkisini gerçeğe aykırı olarak kullandığı Maliye Bakanlığınca ilk defa tespit edilen ve rapora bağlanan yeminli mali müşavir hakkında geçici olarak mesleki faaliyetten alıkoyma cezası verilir.
+- Tasdik yetkisini gerçeğe aykırı kullandığı ilk defa tespit edilen yeminli mali müşavirin yeminli sıfatı doğrudan kaldırılır.
+
++ Tasdik yetkisinin gerçeğe aykırı kullanılması tekerrür eder ve bu durum mahkeme kararıyla kesinleşirse yeminli sıfatını kaldırma cezası verilir.
+
+@konu Disiplin süreci ve zamanaşımı
+@c -
+@ref Disiplin Yön. md. 11-30
++ Disiplin kurulu, gerekçesini göstermek suretiyle cezayı bir derece ağır veya bir derece hafif olarak uygulayabilir.
+- Disiplin kurulu, yönetmelikte belirtilen cezayı hiçbir durumda hafifletemez veya ağırlaştıramaz.
+
++ Uyarma cezası, bir derece hafif uygulama yoluyla ortadan kaldırılamaz.
+- Disiplin kurulu, bir derece hafif uygulama yoluyla uyarma cezasını tamamen kaldırabilir.
+
++ Üç yıl içinde aynı veya farklı bir eylemi tekrarlayan meslek mensubuna, yeni eylemi için öncekinden daha ağır ceza verilebilir.
+- Tekerrür hâlinde verilecek ceza, önceki cezadan daha ağır olamaz.
+
++ Disiplin kurulu, çağrıya uyulmaması hâlinde mevcut kanıtlara göre karar verebilir.
+- Çağrıya uymayan meslek mensubu hakkında, savunması alınmadıkça hiçbir şekilde karar verilemez.
+
++ Cezalandırma kararında fiil, aykırılık oluşturan mevzuat, madde ve bent ile tekerrür varsa önceki kararlar açıkça gösterilir.
+
++ Disiplin cezasını gerektiren eylemin işlendiği tarihten itibaren beş yıl geçmişse disiplin soruşturması yapılamaz.
+- Disiplin cezasını gerektiren eylemin üzerinden iki yıl geçmişse disiplin soruşturması yapılamaz.
+- Disiplin cezalarında zamanaşımı uygulanmaz; soruşturma her zaman açılabilir.
+
++ Şikâyet dilekçesinin oda kayıtlarına girmesiyle disiplin zamanaşımı durur.
+
++ Disiplin cezasını gerektiren eylem aynı zamanda suç oluşturuyor ve kanunda daha uzun bir zamanaşımı öngörülmüşse bu süre uygulanır.
+
++ Savunma için meslek mensubuna en az 15 gün süre verilir; süresi içinde savunma yapmayan savunma hakkından vazgeçmiş sayılır.
+- Savunma için meslek mensubuna en az üç gün süre verilmesi yeterlidir.
+
++ Disiplin kurulunda duruşma gizli yapılır ve duruşmanın günü ve saati ilgiliye en az 15 gün önce bildirilir.
+- Disiplin kurulundaki duruşmalar herkese açık olarak yapılır.
+
++ Mali tatil süresince savunma istenemez ve duruşma yapılamaz.
+
++ Ceza kovuşturmasının açılmış olması disiplin işlemlerinin yürütülmesine engel değildir.
+- Aynı eylemden dolayı ceza kovuşturması açılmışsa disiplin işlemi yapılamaz.
+
++ Aynı eylemden dolayı ceza mahkemesinde dava açılmışsa disiplin kovuşturması bu davanın sonuna kadar bekletilebilir.
+
++ Geçici olarak mesleki faaliyetten alıkoyma veya meslekten çıkarmayı gerektiren fiillerde son karara kadar tedbir olarak geçici alıkoyma uygulanabilir.
+- Son karar verilinceye kadar meslek mensubu hakkında hiçbir tedbir uygulanamaz.
+
+@konu İtiraz, kesinleşme ve uygulama
+@ref Disiplin Yön. md. 12, 21, 28-29
+@c 2026/1
++ Oda disiplin kurulu kararlarına karşı ilgililer, bildirim tarihinden itibaren 30 gün içinde Birlik disiplin kuruluna itiraz edebilir.
+- Oda disiplin kurulu kararlarına karşı karar tarihinden itibaren 30 gün içinde itiraz edilebilir.
+- Oda disiplin kurulu kararlarına karşı bildirim tarihinden itibaren 15 gün içinde itiraz edilebilir.
+
++ Oda disiplin kurulu kararlarına itiraz, oda aracılığıyla veya doğrudan Birlik disiplin kuruluna yapılabilir.
+- Oda disiplin kurulu kararlarına itiraz yalnızca Hazine ve Maliye Bakanlığına yapılabilir.
+
++ Süresi içinde itiraz edilmeyen oda disiplin kurulu kararları kendiliğinden kesinleşir.
+
++ Birlik disiplin kurulunun itirazları reddeden kararları Hazine ve Maliye Bakanlığının onayıyla kesinleşir.
+- Birlik disiplin kurulunun itirazı reddeden kararları Birlik yönetim kurulunun onayıyla kesinleşir.
+
++ Kesinleşen disiplin kararlarına karşı ilgililer idari yargı yoluna başvurabilir.
+- Disiplin cezalarına karşı yargı yolu kapalıdır.
+
++ Kesinleşen disiplin cezaları oda yönetim kurulu başkanlığınca uygulanır.
+- Kesinleşen disiplin cezalarını Hazine ve Maliye Bakanlığı uygular.
+
++ Kovuşturmaya yer olmadığı kararına karşı şikâyetçi, bildirimden itibaren 30 gün içinde Birlik disiplin kuruluna itiraz edebilir.
+- Kovuşturmaya yer olmadığı kararına karşı şikâyetçinin itiraz hakkı yoktur.
+
++ Kovuşturmaya yer olmadığı kararına yapılan itiraz üzerine Birlik disiplin kurulunun verdiği karar kesindir; itirazı reddedilen şikâyetçi idari yargıya başvurabilir.
+
+@konu Disiplin cezaları
+@c -
+@ref Disiplin Yön. md. 4
+#tanim
+? Disiplin Yönetmeliği'ne göre {t} hangi disiplin cezasının tanımıdır?
+= Uyarma :: meslek mensubuna mesleğinin icrasında daha dikkatli davranması gerektiğinin yazı ile bildirilmesi
+= Kınama :: meslek mensubuna görevinde ve davranışında kusurlu sayıldığının yazı ile bildirilmesi
+= Geçici olarak mesleki faaliyetten alıkoyma :: mesleki sıfat saklı kalmak şartıyla altı aydan az, bir yıldan çok olmamak üzere mesleki faaliyetten alıkoyma
+= Meslekten çıkarma :: ruhsatnamenin geri alınarak bir daha mesleki faaliyette bulunulmasına izin verilmemesi
+= Yeminli sıfatını kaldırma :: yeminli mali müşavirin yeminli sıfatının kaldırılması ve mührünün geri alınması
+~ Para cezası
+~ Ruhsatın askıya alınması
+~ Oda üyeliğinden geçici çıkarma
+
+@konu Cezayı gerektiren hâller
+@ref Disiplin Yön. md. 5
+@c 2026/1
+#kume
+? Disiplin Yönetmeliği'ne göre aşağıdakilerden hangisi uyarma cezasını gerektiren hâllerden biri değildir?
+?+ Disiplin Yönetmeliği'ne göre aşağıdakilerden hangisi uyarma cezasını gerektirir?
+= En az iki kez yazı ile istenmesine rağmen oda aidatını haklı gerekçe olmaksızın ödememek
+= Adres değişikliğini süresinde odaya bildirmemek
+= Mevzuata aykırı tabela kullanmak
+= Oda ve Birlik organlarınca istenen belge ve bilgileri vermemek
+~ Asgari ücret tarifesinin altında iş kabul etmek
+~ Reklam yasağına uymamak
+~ Büro tescil belgesi almamak
+~ Ticari faaliyet yasağına uymamak
+~ Sahip olunmayan unvanı kullanmak
+~ Ruhsatnameyi kiraya vermek
+
+@konu Cezayı gerektiren hâller
+@ref Disiplin Yön. md. 6
+@c 2026/2
+#kume
+? Disiplin Yönetmeliği'ne göre aşağıdakilerden hangisi kınama cezasını gerektiren hâllerden biri değildir?
+?+ Disiplin Yönetmeliği'ne göre aşağıdakilerden hangisi kınama cezasını gerektirir?
+= Asgari ücret tarifesinin altında iş kabul etmek
+= Sahip olunmayan unvanı kullanmak
+= Reklam yasağına uymamak
+= Büro tescil belgesi almamak
+= Yazılı hizmet sözleşmesi yapmadan iş kabul etmek
+= Üç yıl içinde üçüncü kez uyarma cezasını gerektiren eylemde bulunmak
+~ Oda aidatını iki kez yazıyla istenmesine rağmen ödememek
+~ Adres değişikliğini süresinde bildirmemek
+~ Ticari faaliyet yasağına uymamak
+~ Müşteriden tahsil edilen parayı kendisine mal etmek
+~ Ruhsatnameyi kiraya vermek
+
+@konu Cezayı gerektiren hâller
+@c -
+@ref Disiplin Yön. md. 7
+#kume
+? Disiplin Yönetmeliği'ne göre aşağıdakilerden hangisi geçici olarak mesleki faaliyetten alıkoyma cezasını gerektiren hâllerden biri değildir?
+?+ Disiplin Yönetmeliği'ne göre aşağıdakilerden hangisi geçici olarak mesleki faaliyetten alıkoyma cezasını gerektirir?
+= Ticari faaliyet yasağına uymamak
+= Çalışanlar listesine kayıtlı iken hizmet sözleşmesiyle bağımlı çalışmak
+= Müşteriden tahsil edilen parayı kendisine mal etmek veya emaneti inkâr etmek
+= Üç yıl içinde üçüncü kez kınama cezasını gerektiren eylemde bulunmak
+= Mesleği yapmaya yetkili olmayan kişilerle mevzuata aykırı işbirliği yapmak
+~ Asgari ücret tarifesinin altında iş kabul etmek
+~ Oda aidatını iki kez yazıyla istenmesine rağmen ödememek
+~ Ruhsatnameyi kiraya vermek
+~ Reklam yasağına uymamak
+~ Mevzuata aykırı tabela kullanmak
+
+@konu Cezayı gerektiren hâller
+@c -
+@ref Disiplin Yön. md. 9
+#kume
+?+ Disiplin Yönetmeliği'ne göre aşağıdakilerden hangisi meslekten çıkarma cezasını gerektirir?
+= Ruhsatnameyi kiraya vermek veya başkasına kullandırmak
+= Başka meslek mensuplarının ad ve unvanlarıyla beyanname düzenleyip imzalamak
+= Kasten vergi ziyaına sebebiyet verildiğinin mahkeme kararıyla kesinleşmesi
+= Beş yıl içinde iki kez alıkoyma cezası aldıktan sonra yine alıkoyma gerektiren eylemde bulunmak
+~ Asgari ücret tarifesinin altında iş kabul etmek
+~ Ticari faaliyet yasağına uymamak
+~ Reklam yasağına uymamak
+~ Adres değişikliğini süresinde bildirmemek
+~ Büro tescil belgesi almamak
+
+@konu Disiplin cezaları
+@ref Disiplin Yön. md. 12
+@c 2026/2
+#kume
+?+ Disiplin Yönetmeliği'ne göre aşağıdaki disiplin cezalarından hangisi Resmî Gazete'de ilan edilir?
+= Geçici olarak mesleki faaliyetten alıkoyma
+= Yeminli sıfatını kaldırma
+= Meslekten çıkarma
+~ Uyarma
+~ Kınama
+~ Para cezası
+~ Sözlü ihtar
+
+@konu Disiplin cezaları
+@ref Disiplin Yön. md. 4
+@c 2026/2
+#sayi
+? Disiplin Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Geçici olarak mesleki faaliyetten alıkoyma, mesleki sıfat saklı kalmak şartıyla …… mesleki faaliyetten alıkoymadır.
+= altı aydan az, bir yıldan çok olmamak üzere
+~ bir aydan az, üç aydan çok olmamak üzere | bir aydan az, altı aydan çok olmamak üzere | üç aydan az, altı aydan çok olmamak üzere | bir yıldan az, üç yıldan çok olmamak üzere | üç aydan az, bir yıldan çok olmamak üzere
+
+@konu İtiraz, kesinleşme ve uygulama
+@ref Disiplin Yön. md. 28
+@c 2026/1
+#sayi
+? Disiplin Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Oda disiplin kurulu kararlarına karşı ilgililer, …… Birlik disiplin kuruluna itiraz edebilir.
+= bildirim tarihinden itibaren 30 gün içinde
+~ bildirim tarihinden itibaren 15 gün içinde | bildirim tarihinden itibaren 60 gün içinde | karar tarihinden itibaren 30 gün içinde | karar tarihinden itibaren 45 gün içinde | karar tarihinden itibaren 15 gün içinde | bildirim tarihinden itibaren 7 gün içinde
+
+@konu Disiplin süreci ve zamanaşımı
+@c -
+@ref Disiplin Yön. md. 14
+#sayi
+? Disiplin Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Disiplin cezasını gerektiren eylemin işlendiği tarihten itibaren …… geçmişse disiplin soruşturması yapılamaz.
+= beş yıl
+~ bir yıl | iki yıl | üç yıl | on yıl | yedi yıl | sekiz yıl
+
+@konu Disiplin süreci ve zamanaşımı
+@c -
+@ref Disiplin Yön. savunma hükümleri
+#sayi
+? Disiplin Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Savunma için meslek mensubuna en az …… süre verilir.
+= 15 gün
+~ 3 gün | 5 gün | 7 gün | 30 gün | 45 gün | 10 gün
+
+@konu Cezayı gerektiren hâller
+@c -
+@ref Disiplin Yön. md. 6
+#sayi
+? Disiplin Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> …… içinde üçüncü kez uyarma cezası gerektiren bir eylemde bulunmak kınama cezasını gerektirir.
+= Üç yıllık bir dönem
+~ Bir yıllık bir dönem | İki yıllık bir dönem | Beş yıllık bir dönem | On yıllık bir dönem | Dört yıllık bir dönem
+
+@konu Cezayı gerektiren hâller
+@c -
+@ref Disiplin Yön. md. 9
+#sayi
+? Disiplin Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> …… içinde iki kez geçici olarak mesleki faaliyetten alıkoyma cezası aldıktan sonra yine bu cezayı gerektiren bir eylemde bulunan meslek mensubu meslekten çıkarılır.
+= Beş yıllık bir dönem
+~ Bir yıllık bir dönem | İki yıllık bir dönem | Üç yıllık bir dönem | On yıllık bir dönem | Yedi yıllık bir dönem
+
+@konu Cezayı gerektiren hâller
+@c -
+@ref Disiplin Yön. md. 5
+#sayi
+? Disiplin Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Oda aidat borcunu, …… yazı ile istenmesine rağmen haklı bir gerekçe olmaksızın ödememek uyarma cezasını gerektirir.
+= en az iki kez
+~ en az bir kez | en az üç kez | en az dört kez | en az beş kez | üst üste altı kez

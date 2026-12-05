@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<!-- Simge, açılış ekranı ve mağaza görselleri bu şablondan üretilir (tools/marka/render.py). -->
+<link rel="stylesheet" href="/vergi-app/www/fonts/fonts.css">
+<style>
+html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:transparent}
+.c{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.grad{background:radial-gradient(120% 90% at 22% 12%,#e2466d 0%,#cf2f57 46%,#a91f3e 100%)}
+.flat{background:#cf2f57}
+.dark{background:#141416}
+.lock{display:flex;flex-direction:column;align-items:center;color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:700;line-height:.84}
+.v{font-size:calc(var(--u)*.158);letter-spacing:.09em;margin-right:-.09em}
+.n{font-size:calc(var(--u)*.43);letter-spacing:.005em;margin-top:calc(var(--u)*.03)}
+.opt{display:flex;gap:calc(var(--u)*.034);margin-top:calc(var(--u)*.075)}
+.b{width:calc(var(--u)*.088);height:calc(var(--u)*.088);border-radius:50%;border:calc(var(--u)*.0125) solid currentColor;box-sizing:border-box}
+.b.f{background:currentColor}
+.dark .n{color:#ff6f8f}
+.dark .opt{color:#ff6f8f}
+/* Play öne çıkan görsel */
+.fg{display:flex;align-items:center;gap:52px;color:#fff}
+.fg .t{font-family:'Source Sans 3',sans-serif;max-width:600px}
+.fg h1{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:70px;line-height:.95;margin:0 0 14px;letter-spacing:.01em}
+.fg p{margin:0;font-size:28px;font-weight:600;line-height:1.3;opacity:.95}
+.fg .chip{display:inline-block;margin-top:18px;padding:8px 18px;border:2px solid rgba(255,255,255,.75);border-radius:999px;font-size:24px;font-weight:600}
+</style></head>
+<body>
+<div id="root"></div>
+<script>
+const q = new URLSearchParams(location.search), m = q.get('m') || 'ios', W = innerWidth;
+const lock = u => `<div class="lock" style="--u:${u}px"><div class="v">YETERLİLİK</div><div class="n">SMMM</div><div class="opt"><i class="b"></i><i class="b"></i><i class="b f"></i><i class="b"></i><i class="b"></i></div></div>`;
+const R = document.getElementById('root');
+if (m === 'ios') R.innerHTML = `<div class="c grad">${lock(W * .74)}</div>`;
+if (m === 'fg') R.innerHTML = `<div class="c">${lock(W * .66)}</div>`;  // capacitor-assets ön planı %16,7 içeriden yerleştirir: görsel = görünen alan
+if (m === 'bg') R.innerHTML = `<div class="c grad"></div>`;
+if (m === 'splash') R.innerHTML = `<div class="c flat">${lock(W * .27)}</div>`;
+if (m === 'splash-dark') R.innerHTML = `<div class="c dark">${lock(W * .27)}</div>`;
+if (m === 'feature') R.innerHTML = `<div class="c grad"><div class="fg">${lock(270)}<div class="t"><h1>YETERLİLİK'E HAZIRLANIYORUM</h1><p>SMMM sınavının 8 dersi · 8.000 özgün soru<br>Konu testleri, deneme sınavları ve hap bilgiler</p><span class="chip">İnternetsiz çalışır</span></div></div></div>`;
+document.fonts.ready.then(() => document.body.dataset.ready = '1');
+</script>
+</body></html>

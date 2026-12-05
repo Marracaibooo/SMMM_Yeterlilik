@@ -1,0 +1,125 @@
+@ KDV | Konu ve vergiyi doğuran olay | Katma değer vergisinin konusu ve vergiyi doğuran olaya
++ Türkiye'de ifa edilen ve Türkiye'de faydalanılan bir pazarlama hizmeti, hizmeti alan yurt dışında olsa bile KDV'ye tabidir.
++ İşletmeden vergiye tabi işlemler dışında kullanılmak üzere mal çekilmesi teslim sayılır.
++ Bir şeyi yapmamayı taahhüt etmek KDV bakımından hizmet sayılır.
++ Trampa işleminde tarafların her birinin yaptığı işlem ayrı bir teslim sayılır.
+- İşletmeden çekilen mallar teslim sayılmadığı için bu işlemde KDV hesaplanmaz. => İşletmeden çekme teslim sayılan haldir ve KDV hesaplanır.
+- Bir şeyi yapmamayı taahhüt etmek KDV'nin konusuna girmez. => Bu işlem hizmet sayılır ve KDV'ye tabidir.
+- Hem yurt dışında yapılan hem de yurt dışında faydalanılan bir hizmet KDV'ye tabidir. => Hizmet Türkiye'de yapılmamış ve Türkiye'de faydalanılmamışsa KDV'nin konusuna girmez.
+
+@ KDV | İstisnalar | KDV istisnalarına
++ Mal ihracatında istisna için teslimin yurt dışındaki bir müşteriye yapılması ve malın Türkiye gümrük bölgesinden çıkması gerekir.
++ Mal ihracatı, gümrük beyannamesinin kapandığı tarihin içinde bulunduğu vergilendirme döneminde beyan edilir.
++ Basit usulde vergilendirilen mükelleflerin teslim ve hizmetleri KDV'den istisnadır.
++ Banka ve sigorta muameleleri vergisi kapsamına giren işlemler KDV'den istisnadır.
+- Mal ihracatında, mal gümrük bölgesinden çıkmasa bile faturanın yurt dışındaki müşteri adına düzenlenmesi istisna için yeterlidir. => Malın Türkiye gümrük bölgesinden çıkması şarttır.
+- Basit usulde vergilendirilen mükelleflerin teslimleri %1 oranında KDV'ye tabidir. => Basit usule tabi mükelleflerin teslim ve hizmetleri KDV'den istisnadır.
+- BSMV'ye tabi işlemler ayrıca KDV'ye de tabidir. => BSMV kapsamındaki işlemler KDV'den istisnadır.
+
+@ KDV | Matrah ve oran | KDV matrahı ve oranlarına
++ Altından mamul ziynet eşyası teslimlerinde KDV matrahı, teslim bedelinden külçe altın bedelinin düşülmesiyle bulunur.
++ İthalatta gümrük vergisi ile ithalat sırasında ödenen diğer vergi ve harçlar KDV matrahına dahildir.
++ KDV'nin indirimli oranları %1 ve %10'dur.
+- Altın ziynet eşyası teslimlerinde KDV matrahı, külçe altın bedeli dahil toplam bedeldir. => Özel matrah uygulanır; külçe altın bedeli matrahtan düşülür.
+- İthalatta ödenen gümrük vergisi KDV matrahına dahil edilmez. => Gümrük vergisi ve ithalde ödenen diğer vergi ve harçlar matraha dahildir.
+- KDV'nin indirimli oranları %1 ve %8'dir. => 10.07.2023'ten itibaren indirimli oranlar %1 ve %10'dur.
+
+@ KDV | İndirim ve iade | KDV'de indirim ve iadeye
++ Bir dönemde indirilecek KDV'nin hesaplanan KDV'yi aşan kısmı sonraki döneme devreder.
+- Son kullanma tarihi geçtiği için imha edilen mallara ait yüklenilen KDV indirilebilir. => Doğal afetler dışındaki nedenlerle zayi olan mallara ait KDV indirilemez.
+- İndirilecek KDV'nin hesaplanan KDV'yi aşan kısmı her durumda nakden iade edilir. => Aşan kısım sonraki döneme devreder; iade yalnızca kanunda sayılan hallerde yapılır.
+
+@ KDV | Sorumluluk ve tevkifat | KDV'de vergi sorumluluğu ve tevkifata
++ Güvenlik hizmetlerinde KDV tevkifat oranı 9/10'dur.
++ Servis taşımacılığı hizmetlerinde KDV tevkifat oranı 5/10'dur.
++ Fason olarak yaptırılan tekstil ve konfeksiyon işlerinde KDV tevkifat oranı 7/10'dur.
+- Güvenlik hizmetlerinde KDV tevkifat oranı 5/10'dur. => Güvenlik hizmetlerinde oran 9/10'dur.
+- Servis taşımacılığı hizmetlerinde KDV tevkifat oranı 9/10'dur. => Servis taşımacılığında oran 5/10'dur.
+- Fason tekstil ve konfeksiyon işlerinde KDV tevkifat oranı 4/10'dur. => Bu işlerde oran 7/10'dur.
+
+@ GVK | Ücret | Gelir Vergisi Kanunu'na göre ücretlerin vergilendirilmesine
++ Yönetim kurulu üyelerine ödenen huzur hakları ücret sayılır.
++ İhbar tazminatları ücret sayılır.
+- Yönetim kurulu üyelerine ödenen huzur hakları menkul sermaye iradıdır. => Huzur hakları ücrettir; kurum kârından ayrılan paylar ise menkul sermaye iradıdır.
+
+@ GVK | Gayrimenkul sermaye iradı | Gayrimenkul sermaye iratlarının vergilendirilmesine
++ Mal sahibinin usul, füru ve kardeşlerine bedelsiz olarak bıraktığı birer konut için emsal kira bedeli uygulanmaz.
+- Mal sahibinin kardeşine bedelsiz olarak bıraktığı konut için emsal kira bedeli hesaplanarak beyan edilir. => Usul, füru ve kardeşlere bedelsiz bırakılan birer konut için emsal kira bedeli uygulanmaz.
+
+@ GVK | Menkul sermaye iradı | Menkul sermaye iratlarının vergilendirilmesine
++ Kâr payları üzerinden 22.12.2024'ten itibaren %15 oranında stopaj yapılır.
++ Eurobond faizleri tevkifata tabi olmadığından, tevkifatsız iratlar toplamı beyan sınırını aşarsa beyan edilir.
+- Kâr paylarında stopaj oranı %10'dur. => 22.12.2024'ten itibaren oran %15'tir.
+- Eurobond faizleri stopaja tabi olduğu için tutarı ne olursa olsun beyan edilmez. => Eurobond faizleri tevkifata tabi değildir; tevkifatsız iratlar sınırı aşarsa beyan edilir.
+
+@ GVK | Beyan, indirimler ve ödeme | Gelir vergisinde beyan, beyandan indirimler ve ödemeye
++ AFAD aracılığıyla yapılan ayni ve nakdi bağışların tamamı beyan edilen gelirden indirilebilir.
++ Genel ve özel bütçeli kamu idarelerine yapılan bağışlar beyan edilen gelirin %5'ine (kalkınmada öncelikli yörelerde %10) kadar indirilebilir.
++ Geçmiş yıl zararları en fazla 5 yıl süreyle beyan edilen gelirden indirilebilir.
+- AFAD aracılığıyla yapılan bağışlar beyan edilen gelirin %5'i ile sınırlı olarak indirilebilir. => AFAD'a yapılan bağışların tamamı indirilebilir.
+- Genel ve özel bütçeli kamu idarelerine yapılan bağışların tamamı beyan edilen gelirden indirilebilir. => İndirim beyan edilen gelirin %5'i (kalkınmada öncelikli yörelerde %10) ile sınırlıdır.
+- Gelir vergisinde geçmiş yıl zararları süresiz olarak devredilir. => Zararlar en fazla 5 yıl devredilebilir.
+
+@ VUK | Mükellefiyet ve zamanaşımı | Vergi Usul Kanunu'na göre mükellefiyet ve zamanaşımına
++ Takdir komisyonuna başvurulması tarh zamanaşımını durdurur ve durma süresi 1 yılı geçemez.
+- Takdir komisyonuna başvurulması tarh zamanaşımını keser ve süre yeniden başlar. => Zamanaşımını durdurur; durma 1 yılı aşamaz.
+
+@ VUK | Vergi cezaları | Vergi Usul Kanunu'ndaki vergi cezalarına
++ VUK 359'daki fiillerle vergi ziyaına sebebiyet verilmesi halinde vergi ziyaı cezası üç kat uygulanır.
++ Vergi ziyaı cezasında tekerrür halinde ceza %50 artırılır.
+- VUK 359'daki fiillerle vergi ziyaına sebebiyet verilmesi halinde vergi ziyaı cezası bir kat uygulanır. => Bu durumda ceza üç kat uygulanır.
+- Usulsüzlük cezalarında tekerrür için 5 yıllık süre esas alınır. => Usulsüzlükte süre 2 yıl, vergi ziyaında 5 yıldır.
+
+@ VUK | Uzlaşma, izaha davet ve pişmanlık | Uzlaşma, izaha davet ve pişmanlık müesseselerine
++ 2026 yılında 40.000 TL'yi aşmayan usulsüzlük ve özel usulsüzlük cezaları için uzlaşma talep edilemez; bu cezalarda VUK 376 indirimi %75 uygulanır.
++ İzaha davet üzerine şartları yerine getiren mükellefe vergi ziyaı cezası %20 oranında kesilir.
+- 2026 yılında 40.000 TL'yi aşmayan usulsüzlük cezaları için de tarhiyat sonrası uzlaşma talep edilebilir. => Bu tutarı aşmayan cezalar uzlaşma kapsamı dışındadır; VUK 376 indirimi %75 uygulanır.
+- İzaha davet üzerine şartları yerine getiren mükellefe vergi ziyaı cezası hiç kesilmez. => Ceza %20 oranında kesilir.
+
+@ KVK | Kanunen kabul edilmeyen giderler | Kurumlar vergisinde kanunen kabul edilmeyen giderlere
++ Otomobil kiralama işi yapmayanlarda binek otomobillere ait motorlu taşıtlar vergisi kanunen kabul edilmeyen giderdir.
+- Binek otomobillere ait motorlu taşıtlar vergisinin %70'i gider yazılabilir. => Binek otomobillere ait MTV kanunen kabul edilmeyen giderdir.
+
+@ KVK | Örtülü sermaye ve transfer fiyatlandırması | Örtülü sermaye ve transfer fiyatlandırması yoluyla örtülü kazanç dağıtımına
+- Örtülü sermaye üzerinden ödenen faizler, faizin ödendiği tarihte dağıtılmış kâr payı sayılır. => Hesap döneminin son günü itibarıyla dağıtılmış kâr payı sayılır.
+
+@ KVK | Zarar mahsubu, indirimler ve asgari kurumlar vergisi | Kurumlar vergisinde zarar mahsubu, indirimler ve asgari kurumlar vergisine
+- Asgari kurumlar vergisinin hesabında kanunen kabul edilmeyen giderler dikkate alınmaz. => AKV, KKEG dahil ve indirim-istisnalar düşülmeden önceki kurum kazancı üzerinden hesaplanır.
+
+@ KVK | Tasfiye, birleşme, devir ve bölünme | Kurumlarda tasfiye, birleşme, devir ve bölünmeye
+- Tasfiye sonu beyannamesi tasfiyenin sona ermesinden itibaren 3 ay içinde verilir. => Süre 30 gündür.
+
+@ 6183 | Ödeme emri, haciz ve mal bildirimi | 6183 sayılı Kanun'a göre ödeme emri, haciz ve mal bildirimine
++ Mal bildiriminde bulunan borçlu, sonradan edindiği malları ve gelirlerindeki artışları 15 gün içinde bildirmek zorundadır.
+- Mal bildiriminden sonra edinilen mallar için ayrıca bildirim yükümlülüğü yoktur. => Sonradan edinilen mallar ve gelir artışları 15 gün içinde bildirilir.
+
+@ 6183 | Teminat ve ihtiyati haciz | 6183 sayılı Kanun'a göre teminat, ihtiyati haciz ve ihtiyati tahakkuka
++ İhtiyati haciz, kanunda sayılan hallerden birinin varlığında hiçbir süreyle sınırlı olmaksızın uygulanabilir.
+- İhtiyati haciz yalnızca amme alacağının vadesi geldikten sonra uygulanabilir. => İhtiyati haciz vadeden önce de, hiçbir süreyle sınırlı olmaksızın uygulanabilir.
+
+@ 6183 | Zamanaşımı ve sorumluluk | 6183 sayılı Kanun'a göre tahsil zamanaşımı ve sorumluluğa
++ Amme borçlusunun yabancı memlekette bulunması tahsil zamanaşımını durdurur.
+- Amme borçlusunun yabancı memlekette bulunması tahsil zamanaşımını keser. => Bu durum zamanaşımını kesmez, durdurur.
+
+@ 6183 | Tecil ve taksitlendirme | 6183 sayılı Kanun'a göre tecil ve taksitlendirmeye
+- Tecil edilen amme alacağına gecikme zammı uygulanmaya devam eder. => Tecil edilen alacağa gecikme zammı yerine tecil faizi uygulanır.
+
+@ ÖTV | Konu, vergiyi doğuran olay ve beyan | Özel tüketim vergisine
++ Motorlu taşıt ticareti yapanların satmak amacıyla yaptıkları iktisaplar ilk iktisap sayılmaz.
+- Motorlu taşıt bayisinin satmak üzere aldığı otomobil bayi adına ilk iktisap sayılarak ÖTV'ye tabi tutulur. => Motorlu taşıt ticareti yapanların iktisabı ilk iktisap sayılmaz.
+
+@ MTV | Konu, mükellef ve ödeme | Motorlu taşıtlar vergisine
++ Fahri konsolosluklara ait taşıtlar MTV istisnası kapsamında değildir.
+- Fahri konsolosluklara ait taşıtlar MTV'den istisnadır. => İstisna karşılıklılık esasıyla büyükelçilik ve konsolosluklara aittir; fahri konsolosluklar kapsam dışıdır.
+
+@ Emlak | Konu, oran ve ödeme | Emlak vergisine
++ Yeni inşa edilen binalarda bina vergisi, inşaatın sona erdiği yılı izleyen yıldan itibaren alınır.
+- Yeni inşa edilen binalarda bina vergisi, inşaat ruhsatının alındığı yıldan itibaren alınır. => Vergi, inşaatın sona erdiği yılı izleyen yıldan başlar.
+
+@ VİVK | Konu, mükellef, beyan ve ödeme | Veraset ve intikal vergisine
++ Ölüm yabancı memlekette vuku bulmuş ve mirasçılar başka bir yabancı memlekette ise veraset beyannamesi 8 ay içinde verilir.
+- Ölüm yabancı memlekette vuku bulmuş ve mirasçılar Türkiye'de ise veraset beyannamesi 4 ay içinde verilir. => Bu durumda süre 6 aydır.
+
+@ Damga | Konu, mükellef ve oranlar | Damga vergisine
++ Belli parayı ihtiva eden mukavelenamelerde damga vergisi oranı binde 9,48'dir.
+- Belli parayı ihtiva eden mukavelenamelerde damga vergisi maktu olarak alınır. => Belli parayı ihtiva eden kâğıtlarda vergi nispidir (binde 9,48).

@@ -1,0 +1,43 @@
+# BİR KEZ çalıştırın: Google Play "yükleme anahtarını" (upload.jks) bilgisayarınızda Java kurmadan üretir.
+# Önce iki sır ekleyin: ANDROID_KEYSTORE_PASSWORD (en az 8 karakter) ve ANDROID_KEY_ALIAS (örn. smmm).
+# Çıktıdaki upload.jks dosyasını güvenli bir yerde saklayın; upload.jks.base64.txt içeriğini
+# ANDROID_KEYSTORE_BASE64 sırrına yapıştırın. Çıktı 1 gün sonra GitHub'dan otomatik silinir.
+name: Android yükleme anahtarı oluştur
+
+on:
+  workflow_dispatch:
+
+jobs:
+  anahtar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Anahtar oluştur
+        env:
+          PAROLA: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          TAKMA_AD: ${{ secrets.ANDROID_KEY_ALIAS }}
+        run: |
+          if [ -z "$PAROLA" ] || [ -z "$TAKMA_AD" ]; then
+            echo "::error::Önce ANDROID_KEYSTORE_PASSWORD ve ANDROID_KEY_ALIAS sırlarını ekleyin."
+            exit 1
+          fi
+          if [ ${#PAROLA} -lt 8 ]; then
+            echo "::error::Parola en az 8 karakter olmalı."
+            exit 1
+          fi
+          keytool -genkeypair -keystore upload.jks -storetype PKCS12 -alias "$TAKMA_AD" \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass "$PAROLA" -keypass "$PAROLA" -dname "CN=SMMM Hazirlik, C=TR"
+          base64 -w 0 upload.jks > upload.jks.base64.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-yukleme-anahtari
+          path: |
+            upload.jks
+            upload.jks.base64.txt
+          retention-days: 1

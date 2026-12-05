@@ -1,0 +1,227 @@
+@ GVK | Mükellefiyet ve gelirin unsurları | Gelir vergisi mükellefiyetine
+? Gelir Vergisi Kanunu'na göre gelirin unsurları kaç tanedir?
+= 7
+~ 4 | 5 | 6 | 8
+! GVK 2: ticari, zirai, serbest meslek kazançları; ücret; GMSİ; MSİ; diğer kazanç ve iratlar.
+
+? Türkiye'de yerleşmiş sayılmak için bir takvim yılı içinde Türkiye'de devamlı oturma süresi ne olmalıdır?
+= 6 aydan fazla
+~ 3 aydan fazla | 4 aydan fazla | 9 aydan fazla | 1 yıldan fazla
+! GVK 4; geçici ayrılmalar süreyi kesmez.
+
+? Aşağıdakilerden hangisi Türkiye'de 6 aydan fazla kalsa bile Türkiye'de yerleşmiş sayılmaz?
+= Tedavi amacıyla Türkiye'ye gelen yabancı
+~ Türkiye'de ikametgâhı bulunan kişi | Türkiye'de devamlı 7 ay oturan yabancı iş insanı | Türk kurumuna bağlı olarak yurt dışında oturan Türk vatandaşı | Türkiye'de ikametgâhı olan emekli
+! GVK 5: tahsil, tedavi, istirahat veya seyahat amacıyla gelenler süreye bakılmaksızın yerleşmiş sayılmaz.
+
+@ GVK | Ticari kazanç ve giderler | Ticari kazancın tespitine
+? Ticari kazanç sahibi mükellefin kendisi için ödediği Bağ-Kur primleri gelir vergisi hesabında nasıl dikkate alınır?
+= Ticari kazancın tespitinde gider olarak indirilir
+~ Hiç indirilemez | Yalnızca %50'si indirilir | Beyannamede eğitim harcaması olarak indirilir | Hesaplanan vergiden mahsup edilir
+! 2023/2, 2023/3 ve 2024/1 klasik sınavlarında Bağ-Kur primi safi kazanca ulaşırken düşülmüştür.
+
+? Otomobil kiralama işi yapmayan bir mükellefin binek otomobiline ait giderlerin en fazla ne kadarı gider yazılabilir?
+= %70'i
+~ %30'u | %50'si | %80'i | Tamamı
+! GVK 40/5; kalan %30 kanunen kabul edilmeyen giderdir.
+
+? Bireysel emeklilik sistemine ödenen katkı payları yıllık beyannamede nasıl dikkate alınır?
+= İndirim konusu yapılamaz
+~ Tamamı indirilir | Beyan edilen gelirin %10'una kadar indirilir | Beyan edilen gelirin %15'ine kadar indirilir | Asgari ücretin yıllık tutarına kadar indirilir
+! 2013'ten bu yana BES katkı payları matrahtan indirilmez; devlet katkısı sistemi uygulanır.
+
+? Bilanço esasında ticari kazanç nasıl tespit edilir?
+= Dönem sonu ve dönem başı öz sermaye farkına çekilen değerler eklenir, işletmeye konulan değerler düşülür
+~ Hasılattan yalnızca giderler düşülür | Dönem sonu öz sermaye doğrudan kazanç kabul edilir | Öz sermaye farkına konulan değerler eklenir, çekilenler düşülür | Tahsil edilen hasılattan ödenen giderler düşülür
+! GVK 38.
+
+@ GVK | Ücret | Ücretlerin vergilendirilmesine
+? Huzur hakkı Gelir Vergisi Kanunu'na göre hangi gelir unsuruna girer?
+= Ücret
+~ Serbest meslek kazancı | Menkul sermaye iradı | Diğer kazanç ve iratlar | Ticari kazanç
+! GVK 61: huzur hakları ücret sayılır; tevkifata tabi tutulur (2026/2 testinde soruldu).
+
+? 2025 yılında tek işverenden alınan ve tevkif yoluyla vergilendirilmiş ücretlerin beyan edilmesini gerektiren sınır (dördüncü dilim) kaç TL'dir?
+= 4.300.000 TL
+~ 330.000 TL | 1.200.000 TL | 3.000.000 TL | 5.300.000 TL
+! 2024: 3.000.000 TL; 2025: 4.300.000 TL; 2026: 5.300.000 TL.
+
+? 2024 yılı gelirleri için gelir vergisi tarifesinin ikinci dilim tutarı kaç TL'dir?
+= 230.000 TL
+~ 110.000 TL | 158.000 TL | 330.000 TL | 400.000 TL
+! 2024: 230.000; 2025: 330.000; 2026: 400.000 TL.
+
+? Türk Uluslararası Gemi Siciline kayıtlı gemilerde çalışan personelin ücretleri gelir vergisi açısından nasıl değerlendirilir?
+= Gelir vergisinden istisnadır; beyan edilmez
+~ Tek işveren ücreti olarak 4. dilimi aşarsa beyan edilir | Yarısı istisnadır | %15 stopajla nihai vergilendirilir | İkinci işveren ücreti sayılır ve 2. dilimle karşılaştırılır
+! 4490 sayılı Kanun md. 12 (2025/2 klasik sınavında soruldu).
+
+@ GVK | Serbest meslek ve telif | Serbest meslek kazancı ve telif kazancı istisnasına
+? Serbest meslek kazancında gelirin elde edilmesi hangi esasa bağlıdır?
+= Tahsil esası
+~ Tahakkuk esası | Fatura esası | Sözleşme esası | Kasa esası ile tahakkuk esası birlikte
+! GVK 65-67.
+
+? GVK 18 kapsamındaki telif kazancı istisnasında yıl içinde yapılan tevkifat, istisna kapsamında kalan kazanç için nasıl değerlendirilir?
+= Nihai vergidir; beyannamede mahsup edilmez
+~ Beyannamede mahsup edilir | Talep halinde iade edilir | Geçici vergiden mahsup edilir | Kurumlar vergisinden mahsup edilir
+! 2024/2, 2025/2 ve 2025/3 klasik sınavlarında aynı kural uygulanmıştır.
+
+? GVK 18 kapsamındaki eser satışlarından yapılan tevkifatın oranı yüzde kaçtır?
+= %17
+~ %10 | %15 | %20 | %25
+! GVK 94/2-b.
+
+? Sosyal içerik üreticiliği kazanç istisnasından (GVK 20/B) yararlanmanın temel şartı hangisidir?
+= Hasılatın Türkiye'deki bir bankada açılan özel hesaba aktarılması
+~ Kazancın 2. dilim tutarını aşmaması | İşe başlama tarihinde 29 yaşını doldurmamış olmak | Basit usulde vergilendirilmek | Serbest meslek makbuzu düzenlemek
+! 2025/3 klasik sınavında soruldu; kazanç 4. dilim tutarını aşarsa istisna uygulanmaz.
+
+@ GVK | Gayrimenkul sermaye iradı | Gayrimenkul sermaye iratlarına
+? Ticari kazancını yıllık beyannameyle bildiren bir mükellefin konut kira geliri için hangisi doğrudur?
+= Konut kira istisnasından yararlanamaz; kira gelirini %15 götürü gider düşerek beyan edebilir
+~ İstisnadan yararlanır ve kalanı beyan eder | Konut kirası ticari kazanca eklenir | Kira geliri tamamen beyan dışıdır | Yalnızca gerçek gider yöntemini seçebilir
+! GVK 21/2 (2023/2 ve 2024/3 klasik sınavlarında soruldu).
+
+? Mal sahibinin usul, füru veya kardeşlerinin ikametine bedelsiz olarak bıraktığı konut için emsal kira bedeli uygulanır mı?
+= Uygulanmaz
+~ Uygulanır | Yalnızca kardeşler için uygulanır | Konut büyükşehirde ise uygulanır | Yalnızca usul için uygulanır
+! GVK 73 (2025/1 klasik sınavında soruldu).
+
+? Kiracısı şirket olan bir işyerinin kira gelirinden yapılan stopajın oranı yüzde kaçtır?
+= %20
+~ %10 | %15 | %17 | %25
+! GVK 94/5-a.
+
+? 2024 yılı için tevkifata tabi işyeri kira geliri ve diğer stopajlı iratların beyan sınırı (ikinci dilim) kaç TL'dir?
+= 230.000 TL
+~ 13.000 TL | 33.000 TL | 158.000 TL | 330.000 TL
+! 2025/3 klasik sınav cevap anahtarında bu sınır kullanılmıştır.
+
+? Kira gelirinde götürü gider usulünü seçen mükellef bu usulden en erken ne zaman dönebilir?
+= İki yıl geçtikten sonra
+~ Ertesi yıl | Üç yıl geçtikten sonra | Beş yıl geçtikten sonra | Hiçbir zaman dönemez
+! GVK 74.
+
+@ GVK | Menkul sermaye iradı | Menkul sermaye iratlarına
+? Tam mükellef kurumlardan 2025 yılında elde edilen kâr paylarında, istisna sonrası tutar ve diğer stopajlı iratlar hangi tutarı aşarsa beyan edilir?
+= 330.000 TL
+~ 18.000 TL | 158.000 TL | 230.000 TL | 400.000 TL
+! İkinci dilim tutarı 2025 için 330.000 TL'dir.
+
+? Kâr payları üzerinden 22.12.2024'ten itibaren uygulanan stopaj oranı yüzde kaçtır?
+= %15
+~ %5 | %10 | %17,5 | %20
+! Cumhurbaşkanı kararıyla %10'dan %15'e çıkarılmıştır.
+
+? Tevkifata tabi tutulmamış (%0 tevkifat) Eurobond faiz gelirleri yıllık beyan açısından nasıl değerlendirilir?
+= Tevkifata ve istisnaya konu olmayan sermaye iratları toplamı beyan haddini aşarsa beyan edilir
+~ Hiçbir durumda beyan edilmez | Yarısı istisnadır | Stopaj nihai vergi olduğu için beyan edilmez | Yalnızca ticari kazançla birlikte beyan edilir
+! 2025/1 klasik ve 2026/2 test sınavlarında Eurobond geliri matraha dahil edilmiştir.
+
+? Geçici 67. madde kapsamında tevkifata tabi tutulan repo gelirleri yıllık beyannameye dahil edilir mi?
+= Dahil edilmez; tevkifat nihai vergidir
+~ Dahil edilir | Yarısı dahil edilir | 2. dilimi aşarsa dahil edilir | 4. dilimi aşarsa dahil edilir
+! 2023/2 ve 2025/1 klasik sınav cevaplarında repo ve mevduat geliri beyan dışı bırakılmıştır.
+
+? Bireysel emeklilik sisteminden elde edilen iratlar yıllık beyannameye dahil edilir mi?
+= Dahil edilmez
+~ Tamamı dahil edilir | Yarısı dahil edilir | 2. dilimi aşarsa dahil edilir | Ticari kazançla birlikte dahil edilir
+! 2025/1 klasik sınav cevabı.
+
+? 2024 yılı için tevkifata ve istisnaya konu olmayan menkul ve gayrimenkul sermaye iratlarına ilişkin beyan haddi kaç TL'dir?
+= 13.000 TL
+~ 6.600 TL | 18.000 TL | 22.000 TL | 33.000 TL
+! GVK 86/1-d: 2024: 13.000; 2025: 18.000; 2026: 22.000 TL (2025/3 klasik sınav).
+
+? 2026 yılı için tevkifata ve istisnaya konu olmayan menkul ve gayrimenkul sermaye iratlarına ilişkin beyan haddi kaç TL'dir?
+= 22.000 TL
+~ 13.000 TL | 18.000 TL | 33.000 TL | 47.000 TL
+! GVK 86/1-d; had aşılırsa tamamı beyan edilir.
+
+@ GVK | İstisnalar ve diğer kazançlar | Gelir vergisi istisnalarına ve diğer kazanç ve iratlara
+? Yabancı bir ülkenin sosyal güvenlik kurumundan Türkiye'de yerleşik kişiye ödenen emekli aylığı gelir vergisi açısından nasıl değerlendirilir?
+= Gelir vergisinden istisnadır
+~ Ücret olarak beyan edilir | Diğer kazanç olarak beyan edilir | Menkul sermaye iradı olarak beyan edilir | Yarısı beyan edilir
+! GVK 23 (2024/3 klasik ve 2026/2 test sınavlarında soruldu).
+
+? Miras yoluyla edinilen bir dairenin 1 yıl içinde satılmasından doğan kazanç için hangisi doğrudur?
+= Değer artışı kazancı sayılmaz; vergilendirilmez
+~ Değer artışı kazancıdır ve tamamı beyan edilir | İstisnayı aşan kısmı beyan edilir | Ticari kazanç olarak beyan edilir | Arızi kazanç olarak beyan edilir
+! GVK mük. 80: ivazsız iktisap edilen malların satışı değer artışı sayılmaz (2025/3 klasik sınavı).
+
+? 2025 yılı için değer artışı kazancı istisnası kaç TL'dir?
+= 120.000 TL
+~ 87.000 TL | 150.000 TL | 230.000 TL | 280.000 TL
+! 2026 için 150.000 TL'dir.
+
+? 2025 yılı için arızi kazanç istisnası kaç TL'dir?
+= 280.000 TL
+~ 120.000 TL | 230.000 TL | 330.000 TL | 350.000 TL
+! 2026 için 350.000 TL'dir.
+
+? Genç girişimci kazanç istisnası 2026 yılında en fazla kaç TL'ye kadar uygulanır?
+= 400.000 TL
+~ 230.000 TL | 330.000 TL | 1.000.000 TL | 5.300.000 TL
+! İstisna, her yıl ikinci gelir dilimindeki tutarla sınırlıdır.
+
+@ GVK | Beyan, indirimler ve ödeme | Gelir vergisinde beyan, indirimler ve ödemeye
+? Makbuz karşılığı yapılan genel nitelikli bağış ve yardımlar, kalkınmada öncelikli yöreler dışında, beyan edilen gelirin en fazla ne kadarına kadar indirilebilir?
+= %5'ine
+~ %3'üne | %10'una | %15'ine | Tamamına
+! GVK 89/4; kalkınmada öncelikli yörelerde %10 (2024/3 ve 2025/2 klasik sınavları).
+
+? Cumhurbaşkanınca yardım kampanyası başlatılan afetler için AFAD aracılığıyla makbuz karşılığı yapılan bağışlar beyannamede nasıl indirilir?
+= Tamamı indirilir
+~ Beyan edilen gelirin %5'ine kadar | Beyan edilen gelirin %10'una kadar | Yarısı indirilir | İndirilemez
+! GVK 89/1-10 (2024/2 klasik sınav cevabı).
+
+? Geçmiş yıl zararları gelir vergisinde en fazla kaç yıl nakledilebilir?
+= 5 yıl
+~ 2 yıl | 3 yıl | 4 yıl | Süresiz
+! GVK 88.
+
+? Yıllık beyannamede indirilebilecek eğitim ve sağlık harcamaları için hangisi şart değildir?
+= Harcamanın yurt dışında yapılmış olması
+~ Harcamanın Türkiye'de yapılmış olması | Belgelerin gelir veya kurumlar vergisi mükelleflerinden alınması | Beyan edilen gelirin %10'unu aşmaması | Harcamanın mükellefin kendisi, eşi ve küçük çocukları için yapılmış olması
+! GVK 89/2: yurt dışındaki harcamalar indirilemez.
+
+? Geçici vergi oranı nasıl uygulanır?
+= Gerçek kişilerde %15 sabit oranla
+~ Gelir vergisi tarifesine göre artan oranlı | %20 sabit oranla | %25 sabit oranla | Bir önceki yılın efektif vergi oranıyla
+! 2026/2 testinde geçici verginin artan oranlı tarifeye göre hesaplandığı ifadesi yanlış kabul edilmiştir.
+
+? Uyumlu mükellef indiriminden yararlanmak için beyannamenin verildiği tarih itibarıyla vadesi geçmiş borç toplamı en fazla kaç TL olabilir?
+= 1.000 TL
+~ 0 TL | 5.000 TL | 10.000 TL | 100.000 TL
+! GVK mük. 121: 1.000 TL'yi aşan vadesi geçmiş borç indirime engeldir.
+
+? Uyumlu mükellef indirimi hesaplanan gelir vergisinin yüzde kaçıdır?
+= %5
+~ %2 | %3 | %10 | %15
+! 2026 için üst sınır 12.000.000 TL'dir.
+
+? Yıllık beyanname üzerine hesaplanan gelir vergisinden aşağıdakilerden hangisi mahsup edilmez?
+= İstisna kapsamındaki telif kazancından kesilen %17 vergi
+~ Yıl içinde ödenen geçici vergi | Beyana dahil işyeri kirasından kesilen vergi | Beyana dahil kâr payından kesilen vergi | Belgelenen yurt dışı vergisi (isabet eden vergiyle sınırlı)
+! İstisna kapsamındaki kazanç için kesilen vergi nihaidir.
+
+? Yıllık gelir vergisi beyannamesi hangi süre içinde verilir?
+= İzleyen yılın Mart ayının 1-31'i
+~ İzleyen yılın Şubat ayının 1-28'i | İzleyen yılın Mart ayının 1-25'i | İzleyen yılın Nisan ayının 1-25'i | İzleyen yılın Nisan ayının 1-30'u
+! GVK 92.
+
+? Yıllık beyanname üzerine tahakkuk eden gelir vergisi hangi aylarda ödenir?
+= Mart ve Temmuz
+~ Mart ve Haziran | Mart ve Eylül | Nisan ve Ekim | Mayıs ve Kasım
+! GVK 117.
+
+? 2026 yılı ücret dışı gelirler tarifesinde üçüncü gelir diliminin üst sınırı kaç TL'dir?
+= 1.000.000 TL
+~ 800.000 TL | 1.200.000 TL | 1.500.000 TL | 5.300.000 TL
+! Ücret gelirlerinde üçüncü dilim 1.500.000 TL'ye kadardır.
+
+? 2025 yılı ücret dışı gelirler tarifesinde 4.300.000 TL'yi aşan matrahın 4.300.000 TL'si için hesaplanan vergi kaç TL'dir?
+= 1.410.000 TL
+~ 1.185.000 TL | 1.378.000 TL | 1.505.000 TL | 1.737.500 TL
+! Ücret gelirlerinde bu tutar 1.378.000 TL'dir (2026/2 testinde 2025 tarifesi kullanıldı).

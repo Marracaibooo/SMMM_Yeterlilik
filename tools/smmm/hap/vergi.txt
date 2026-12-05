@@ -1,0 +1,77 @@
+// Vergi Mevzuatı ve Uygulaması – hap bilgiler. Kaynak: tools/soru-uretici/banks (facts_*.txt, kvk.txt, kdv.txt), core.py tarifesi, analiz_vergi.html (27.11.2026).
+
+# Sınav taktiği
+- 20 soru, 45 dakika, hesap makinesi yok. 2026 testlerinde yaklaşık hesaplama %27, kavram %55, süre-oran %18; en çok soru KVK (9/40), GVK (8), KDV (7), VUK (6), 6183 (4).
+- Yıllık beyan sorusunda sıra: **beyan dışı kalanları ayıkla** (nihai stopajlılar, istisnalar, sınır altı ücret) → beyan edilecek gelir → indirimler (bağış %5 sınırı, zarar) → **tarife** → mahsuplar (stopajlar, geçici vergi).
+- Çeldiriciler eski oran ve tutarlarla kurulur: %18 KDV (bugün **%20**), %4,5 gecikme zammı (bugün **%3,7**), ödeme emrinde 7 gün (bugün **15 gün**), %10 kâr payı stopajı (bugün **%15**).
+- 4 yanlış 1 doğruyu götürür; bir şıkkı bile eleyebildiğin soruyu işaretle. Başarı için her dersten en az 50 puan (10 net).
+- Yıllık gelir vergisi hesapları **2025 gelir yılı** hadleriyle (Mart 2026 beyanı), 2026 olayları 2026 tutarlarıyla sorulur.
+
+## Vergi Usul Kanunu
++ **Tarh**: vergiyi hesaplama; **tebliğ**; **tahakkuk**: ödenecek safhaya gelme; **tahsil**: ödeme. Vergi sorumlusu: ödeme bakımından vergi dairesine muhatap olan kişi.
++ Tarh türleri: beyana dayanan, **ikmalen** (önceden tarh edilmiş matraha sonradan belgeyle ilave), **re'sen** (defter-belge ya da kanuni ölçüye dayanılamayınca; VUK 30'a göre inceleme raporundaki fark re'sen takdir edilmiş sayılır), idarece tarh.
++ Tarh zamanaşımı: vergi alacağının doğduğu yılı izleyen yıl başından itibaren **5 yıl**; takdir komisyonuna başvuru zamanaşımını **durdurur** (en çok **1 yıl**). VZC kesme zamanaşımı da 5 yıl.
++ Tebliğ: e-tebligatta elektronik adrese ulaştığı tarihi izleyen **5. günün sonunda**; ilanen tebliğde ilandan **1 ay** sonra; adresi bilinmeyene ilan yoluyla. Mücbir sebep ortadan kalkıncaya kadar süreler işlemez.
++ Hesap hataları (VUK 117): **matrah, vergi miktarı, mükerrerlik**; şahısta hata **vergilendirme hatasıdır**.
++ Defter ve belgeler, ilgili oldukları yılı izleyen yıldan başlayarak **5 yıl** saklanır. Süresinde düzenlenmeyen fatura hiç düzenlenmemiş sayılır; muaf esnaftan alımda **gider pusulası**, çiftçiden alımda **müstahsil makbuzu**.
++ Değerleme: borçlar **mukayyet değer**, alınan sipariş avansı **itibari değer**, hisse senetleri **alış bedeli**; borsa rayici = son muamele gününün ortalama fiyatı. Azalan bakiyeler oranı en çok **%50**; oranları ve ömürleri Hazine ve Maliye Bakanlığı belirler.
++ Cezalar: vergi ziyaı cezası ziyaa uğratılan verginin **1 katı**, VUK 359 fiilleriyle **3 katı**; tekerrürde **%50** artırılır (usulsüzlükte tekerrür süresi kesinleşmeyi izleyen yıldan başlayarak **2 yıl**). Fatura vermemek ve almamak **özel usulsüzlük**. Sahte belge düzenleme **3–8 yıl** hapis.
++ VUK 376: ihbarnameden itibaren **30 gün** içinde başvuruda VZC'de **%50** indirim; 2026'da **40.000 TL**'yi aşmayan usulsüzlük ve özel usulsüzlük cezalarında **%75**. Tarhiyat sonrası uzlaşma için usulsüzlük cezası 2026'da **40.000 TL**'yi aşmalı.
++ Pişmanlık: hiç verilmemiş beyanname, pişmanlık dilekçesinden itibaren **15 gün** içinde verilir; vergi gecikme zammı oranında **pişmanlık zammıyla** ödenir. İzaha davet edilen, o tespitle sınırlı olarak pişmanlıktan yararlanamaz; izaha davette şartları yerine getirene VZC **%20** uygulanır.
+! Takdir komisyonuna sevk zamanaşımını **kesmez**, **durdurur** ve durma toplam 1 yılı geçemez.
+
+## Gelir Vergisi
++ Gelirin **7** unsuru: ticari, zirai, serbest meslek kazancı; ücret; GMSİ; MSİ; diğer kazanç ve iratlar (değer artışı, arızi kazanç). Takvim yılında Türkiye'de **6 aydan fazla** oturan yerleşik sayılır; tahsil, tedavi, istirahat, seyahat amacıyla gelenler süreye bakılmaksızın sayılmaz.
++ 2025 tarifesi (ücret dışı): **158.000**'e kadar %15 · 330.000'in 158.000'i için 23.700, fazlası %20 · 800.000'in 330.000'i için 58.100, fazlası %27 · 4.300.000'ün 800.000'i için 185.000, fazlası %35 · fazlası için 1.410.000 + %40. Ücretlerde 3. dilim **1.200.000** (293.000), 4. dilim sonu 1.378.000.
++ 2026 tarifesi dilim sınırları: **190.000 / 400.000 / 1.000.000** (ücrette 1.500.000) **/ 5.300.000**; oranlar aynı (%15–%40).
++ 2025 beyan sınırları: tek işverenden ücret **4.300.000**; birden fazla işverende ikinci ve sonraki ücretler toplamı **330.000**; stopajlı kâr payı, kira vb. **330.000**; stopajsız MSİ + GMSİ **18.000** (2026'da **22.000**). Konut kira istisnası **47.000**; değer artışı istisnası **120.000**; arızi kazanç istisnası **280.000**.
++ Ticari kazancını beyan eden **konut kira istisnasından yararlanamaz**. Kira götürü gider **%15**; bu usulü seçen **2 yıl** geçmeden dönemez. Usul, füru ve kardeşe bedelsiz bırakılan konutta emsal kira uygulanmaz. Şirkete kiralanan işyerinde stopaj **%20**.
++ Kâr payı stopajı **%15** (22.12.2024'ten itibaren); tam mükellef kurumdan alınan kâr payının yarısı istisnadır. Mevduat faizi, repo ve BES iratlarında stopaj nihaidir, beyana girmez.
++ Bağ-Kur primi ticari kazançta gider; BES katkı payı beyannamede indirilemez; binek otomobil giderlerinin **%70**'i gider yazılabilir. Genel bağış beyan edilen gelirin **%5**'ine kadar (kalkınmada öncelikli yörelerde %10), AFAD kampanyası bağışları tamamen indirilir.
++ Zarar en fazla **5 yıl** nakledilir. Gerçek kişilerde geçici vergi **%15**. Yıllık beyanname **Mart 1–31**'de verilir, vergi **Mart ve Temmuz**'da iki taksitte ödenir.
++ Uyumlu mükellef indirimi hesaplanan verginin **%5**'i (vadesi geçmiş borç 1.000 TL'yi aşmamalı). Serbest meslek kazancında **tahsil esası**. Telif (GVK 18) tevkifatı **%17**, istisna kapsamında nihai vergidir. Huzur hakkı ücrettir. Genç girişimci istisnası 2026'da **400.000** TL'ye kadar.
+! Miras yoluyla edinilen taşınmazın satışı değer artışı kazancı sayılmaz; 5 yıl şartı yalnız satın alınanlar için aranır.
+! Kâr payında beyan sınırı kontrolünde **istisna sonrası (yarısı)** tutar ve diğer stopajlı iratlar **birlikte** 330.000 ile karşılaştırılır; ayrı ayrı bakmak çeldiricidir.
+
+## Kurumlar Vergisi
++ Oran **%25**; bankalar, sigorta ve finansal kiralama şirketlerinde **%30**; 2026'da ihracattan elde edilen kazançta **%20**. Geçici vergi kurumlar vergisi oranında. Beyanname hesap dönemini izleyen **Nisan 1–25**.
++ **Asgari kurumlar vergisi**: indirim ve istisnalardan önceki kurum kazancının **%10**'u (KKEG dahil). Kollektif şirket KV mükellefi değildir; yabancı şirketin Türkiye şubesi dar mükelleftir.
++ Yurt içi iştirak kazancı istisnasında oran şartı yoktur. Yurt dışı iştirakte en az **%10** pay, **1 yıl** kesintisiz elde tutma ve en az **%15** vergi yükü.
++ KVK 5/1-e: en az **2 tam yıl (730 gün)** aktifte kalan iştirak hissesi satış kazancının **%75**'i istisna; 15.07.2023'ten önce edinilen taşınmazlarda oran **%25**. Kazanç satış yılını izleyen **5. yılın** sonuna kadar fonda tutulur, bedel satış yılını izleyen **2. takvim yılı** sonuna kadar tahsil edilir. Emisyon primi kazancının **tamamı** istisnadır.
++ **Finansman gider kısıtlaması**: yabancı kaynakların öz kaynakları **aşan kısmına** isabet eden finansman giderlerinin **%10**'u KKEG; yatırım maliyetine eklenen faizler kapsam dışı.
++ **Örtülü sermaye**: ortak veya ilişkili kişiden borçlanmanın dönem içinde herhangi bir tarihte **dönem başı öz sermayenin 3 katını** aşan kısmı; ilişkisiz bankadan krediler hariç. Faizi dönem sonunda dağıtılmış kâr payı sayılır. İlişkili kişide **3. derece** dahil kan ve kayın hısımları.
++ Binek otomobile ait MTV'nin **tamamı** KKEG. Genel bağış kurum kazancının **%5**'i ile sınırlı. Zarar her yılın beyannamesinde gösterilmek şartıyla 5 yıl mahsup edilir.
++ Kâr payı stopajı **%15**; kârın sermayeye eklenmesi dağıtım sayılmaz. Tasfiye sonu beyanname tasfiyenin bitiminden itibaren **30 gün** içinde; birleşmede devrolan ve devralan **müştereken** beyan verir; tam bölünmede bölünen kurum tasfiyesiz infisah eder.
+! Örtülü sermayede **dönem sonu** öz sermaye çeldiricidir; sınır **dönem başı** öz sermayenin 3 katıdır.
+! FGK oranı tüm finansman giderine değil, yalnız öz kaynağı aşan yabancı kaynağa düşen kısma uygulanır.
+
+## Katma Değer Vergisi
++ Oranlar: genel **%20**, indirimli **%10** ve **%1**. Beyanname ve ödeme izleyen ayın **28'i** akşamına kadar. Vergilendirme dönemi kural olarak aylık.
++ Vergiyi doğuran olay: mal tesliminde teslim, hizmette hizmetin yapılması; önceden fatura düzenlenirse **faturadaki miktarla sınırlı** olarak fatura tarihinde; ithalatta gümrük vergisi ödeme yükümlülüğünün başlaması (gümrük vergisine tabi değilse beyannamenin tescili).
++ Malın işletmeden çekilmesi teslim, hizmetten karşılıksız yararlanma hizmet sayılır. Türkiye'de yapılmayan ve yurt dışında faydalanılan hizmet KDV'nin konusu dışında.
++ Matraha dahil: vade farkı, fiyat farkı, faiz, prim, **ÖTV**, satıcının ambalaj-navlun-sigorta-komisyon giderleri. Faturada gösterilen ve teamüle uygun iskontolar dahil değil. Dönem sonu değerleme kur farkı KDV'nin konusu dışında.
++ İhraç kaydıyla teslimde mal, teslimi izleyen ay başından itibaren **3 ay** içinde ihraç edilir; KDV tecil, ihraçla terkin edilir. Mal ihracatı, gümrük beyannamesinin **kapandığı** dönemde beyan edilir.
++ Tam istisnada yüklenilen KDV indirilir, indirilemeyen iade edilir (ihracatta iade, ihracat bedeli × %20'yi aşamaz). Kısmi istisnada yüklenilen KDV indirilemez, iade edilmez; gider veya maliyettir.
++ İndirim hakkı vergiyi doğuran olayın olduğu yılı **izleyen takvim yılı sonuna** kadar kullanılır. İndirilemeyen KDV: binek otomobil alımı (kiralama işi yapmayan), afet dışı zayi olan mal, KKEG niteliğindeki giderler, değersiz alacağın tahsil edilmeyen KDV'si, imha edilen ilaç.
++ Yurt dışından alınan hizmette KDV'yi alıcı sorumlu sıfatıyla **2 No.lu** beyannameyle öder; ödendiği dönemin 1 No.lu beyannamesinde indirir.
++ Kısmi tevkifat: işgücü temini **9/10**, makine-taşıt bakım onarımı ve fason tekstil **7/10**, servis taşımacılığı **5/10**, yapım işleri **4/10**, ticari reklam **3/10**, yük taşımacılığı **2/10**. 2026'da KDV dahil **12.000 TL**'yi aşmayan işlemde uygulanmaz.
+! "%18 genel oran" eski bilgidir; genel oran **%20**.
+! İndirim süresi "takvim yılı aşılmamak" değil, **izleyen takvim yılı sonuna** kadardır.
+
+## ÖTV, damga, veraset, emlak ve MTV
++ ÖTV (4760): (II) sayılı listedeki kayıt-tescile tabi mallarda **ilk iktisapta bir defa**, tescilden önce ödenir; bayinin tescilsiz alımı ilk iktisap sayılmaz. (I) akaryakıtta **maktu**, 15 günlük dönemler; (III) kolalı gazoz, alkol, tütün; (IV) lüks mallar (kürk vb.). **ÖTV KDV matrahına girer**, KDV ÖTV matrahına girmez. Engelli istisnasıyla alınan taşıt **5 yıl** dolmadan devredilirse vergi aranır.
++ Damga: mükellef kâğıdı **imza edenler**; konusu (1) sayılı tablo. Belli parayı içeren mukavelename **binde 9,48**, kira mukavelesi **binde 1,89**, maaş-ücret-huzur hakkı **binde 7,59**; belli parayı içermeyen kâğıtta **maktu**. Birbirine bağlı işlemlerde en yüksek vergiyi doğuran işlemden tek vergi; resmî daire ile kişi arasındaki kâğıtta vergiyi **kişiler** öder.
++ Veraset: beyan süresi ölüm ve mirasçılar Türkiye'de **4 ay**; biri yurt dışında **6 ay**; ölüm yurt dışında, mirasçılar ölenin bulunduğu ülkede 4 ay, başka yabancı ülkede **8 ay**. İvazsız intikalde **1 ay**. Tarife veraset **%1–10**, ivazsız **%10–30**. Ödeme **3 yılda 6 eşit taksit** (Mayıs ve Kasım).
++ Emlak: bina vergisi büyükşehir dışı meskende **binde 1**, büyükşehirde işyerinde **binde 4**; büyükşehirdeki arsada **binde 6**. Belediye tarh ve tahsil eder; ikinci taksit **Kasım**. Yeni binada mükellefiyet inşaatın bittiği yılı **izleyen yıl** başlar; intifa hakkı varsa mükellef intifa hakkı sahibidir. Tek meskenli emeklide sıfır oran için brüt alan **200 m²**.
++ MTV: **Ocak ve Temmuz**'da iki eşit taksit; mükellef sicilde adına kayıtlı kişi. (I) tarife otomobil, arazi taşıtı; (III) uçak-helikopter. 2018 sonrası tescilli otomobilde tutar **silindir hacmi, yaş ve taşıt değerine** göre. MTV ödenmeden taşıt devredilemez.
+! Veraset süresi sorusunda iki şeyi sor: ölüm nerede, mirasçılar nerede? 4–6–8 ay matrisi buradan çıkar.
+
+## 6183 – Amme alacaklarının tahsili
++ Ödeme emri tebliğinden itibaren **15 gün** içinde borç ödenir veya mal bildiriminde bulunulur; ödeme emrine karşı **15 gün** içinde **vergi mahkemesinde** dava; haksız çıkan borçludan alacak **%10** zamla tahsil edilir.
++ Mal bildiriminden sonra edinilen mallar ve gelir artışları **15 gün** içinde bildirilir.
++ Gecikme zammı 2026'da aylık **%3,7**; oranı **Cumhurbaşkanı** belirler; ay kesirlerinde gün hesabı yapılır. Tecil edilen alacağa **tecil faizi** uygulanır (13.11.2025'ten itibaren yıllık **%39**); tecil süresi en fazla **72 ay**.
++ İhtiyati haciz kararını alacaklı idarenin mahalli **en büyük memuru** alır; sebepler 6183 md. 13'te **sınırlı** sayılmıştır ve süreyle sınırlı değildir. İhtiyati tahakkuk henüz tarh edilmemiş veya vadesi gelmemiş alacaklar içindir. Türkiye'de ikametgâhı olmayan borçludan **teminat** istenir; kefil **müteselsil** kefil sıfatıyla sorumludur, kefaletname noter onaylıdır.
++ Tahsil zamanaşımı: vadenin rastladığı takvim yılı sonundan başlayarak **5 yıl**; kesilen zamanaşımı kesilmeyi izleyen yıl başından yeniden işler; borçlunun yurt dışında bulunması zamanaşımını durdurur.
++ Limited şirket ortakları tahsil edilemeyen amme alacağından **sermaye payları oranında**; payını devreden ortak devirden önceki borçtan devralanla **müteselsilen** sorumludur. Tüzel kişiden tahsil edilemeyen alacak **kanuni temsilcilerin** şahsi varlığından alınır.
++ Haczedilemeyenler arasında borçlunun **mesleği için gerekli alet ve edevatı** vardır; maaşın tamamı haczedilemez. Sürelerde aksine hüküm yoksa **VUK** uygulanır.
+! Ödeme emrinde eski "7 gün" çeldiricidir; bugün **15 gün**. Gecikme zammında eski %4,5 de çeldiricidir.

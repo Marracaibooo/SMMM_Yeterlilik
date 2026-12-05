@@ -1,0 +1,525 @@
+// Maliyet Muhasebesi bilgi bankası — temel kavramlar, maliyet unsurları, gider dağıtımı, sipariş ve safha maliyeti, standart maliyet,
+// 7/A seçeneği (MSUGT/TDHP), maliyet tabloları, ortak ve yan ürünler, maliyet-hacim-kâr analizi. Derleme: 01.12.2026.
+
+@k Temel kavramlar
+@konu Maliyet muhasebesinin amaçları
+@ref Maliyet muhasebesi
++ Maliyet muhasebesinin temel amaçları; mamul ve hizmet maliyetlerini belirlemek, stokları değerlemek, maliyetleri planlamak ve kontrol etmek ve yönetime karar alma sürecinde bilgi sağlamaktır.
+- Maliyet muhasebesinin temel amacı, işletmenin ortaklık yapısına ilişkin karar vermektir.
+
++ Maliyet muhasebesi bilgileri ağırlıklı olarak işletme içi kullanıcılara (yönetime) yöneliktir.
+- Maliyet muhasebesi bilgileri yalnızca vergi idaresine sunulmak üzere üretilir.
+
++ Finansal muhasebe hem işletme içi hem işletme dışı kullanıcılara bilgi sağlar.
+- Finansal muhasebe yalnızca işletme içi kullanıcılara bilgi sağlar.
+
++ Yönetim muhasebesi, finansal ve maliyet muhasebesi verilerini kullanarak planlama, kontrol ve karar alma için bilgi üretir.
+- Yönetim muhasebesi raporlarının biçimi ve içeriği mevzuatla zorunlu olarak belirlenmiştir.
+
+@konu Maliyet kavramları
++ Harcama, bir mal veya hizmetin elde edilmesi için yapılan ödeme ya da girişilen borçtur.
+- Harcama, işletmenin faaliyetleri sonucunda elde ettiği kâr tutarıdır.
+
++ Gider, belirli bir dönemde gelir elde etmek amacıyla tüketilen kaynakların parasal tutarıdır.
+- Gider, aktifte gelecek dönemlere ait varlık olarak kalan harcamadır.
+
++ Maliyet, belirli bir amaca ulaşmak (ör. bir mamulü elde etmek) için katlanılan fedakârlıkların parasal tutarıdır.
+- Maliyet, satış hasılatından giderlerin düşülmesiyle bulunan tutardır.
+
++ Zarar, karşılığında herhangi bir fayda elde edilmeyen kaynak kaybıdır.
+- Zarar, gelir elde etmek amacıyla bilinçli olarak katlanılan fedakârlıktır.
+
++ İlk (asal) maliyet, direkt ilk madde ve malzeme ile direkt işçilik giderlerinin toplamıdır.
+- İlk maliyet, direkt işçilik ile genel üretim giderlerinin toplamıdır.
+
++ Dönüştürme (şekillendirme) maliyeti, direkt işçilik ile genel üretim giderlerinin toplamıdır.
+- Dönüştürme maliyeti, direkt ilk madde ve malzeme ile direkt işçiliğin toplamıdır.
+
++ Değişken maliyetlerin toplamı üretim hacmiyle doğru orantılı değişir; birim değişken maliyet sabit kalır.
+- Değişken maliyetlerde birim maliyet üretim hacmi arttıkça artar.
+
++ Sabit maliyetler belirli bir faaliyet aralığında üretim hacminden bağımsızdır; üretim arttıkça birim sabit maliyet azalır.
+- Birim sabit maliyet üretim hacminden etkilenmez.
+
++ Batık maliyet, geçmişte katlanılmış ve gelecekteki kararlarla değiştirilemeyen maliyettir; alternatiflerin seçiminde dikkate alınmaz.
+- Batık maliyetler karar alternatiflerinin karşılaştırılmasında belirleyici maliyettir.
+
++ Dönem maliyetleri (pazarlama, genel yönetim ve finansman giderleri) mamul maliyetine girmez, oluştuğu dönemde gider yazılır.
+- Genel yönetim giderleri mamul maliyetine dahil edilerek stoklarda taşınır.
+
+@konu Gider yeri ve maliyet taşıyıcı
++ Gider yeri, üretim ve hizmetlerin yapıldığı, maliyetlerin oluştuğu ve izlendiği örgüt birimi veya bölümüdür.
+- Gider yeri, maliyetlerin yüklendiği mamul veya hizmettir.
+
++ Esas üretim gider yerleri, esas faaliyet konusunu oluşturan mamullerin doğrudan üretildiği bölümlerdir.
+- Esas üretim gider yerleri, üretime yardımcı hizmet veren bakım ve enerji bölümleridir.
+
++ Yardımcı hizmet gider yerleri üretime dolaylı hizmet verir; giderleri ikincil dağıtımla esas üretim gider yerlerine aktarılır.
+- Yardımcı hizmet gider yerlerinin giderleri doğrudan dönem gideri yazılır.
+
+@konu Maliyet kavramları
+#tanim
+? Maliyet muhasebesinde {t} aşağıdakilerden hangisidir?
+= Gider yeri :: maliyetlerin oluştuğu ve izlendiği, üretim veya hizmetlerin yapıldığı örgüt birimi
+= Maliyet taşıyıcı :: maliyetlerin yüklendiği mamul, hizmet, sipariş veya faaliyet
+= İlk maliyet :: direkt ilk madde ve malzeme ile direkt işçilik giderlerinin toplamı
+= Dönüştürme maliyeti :: direkt işçilik ile genel üretim giderlerinin toplamı
+= Fırsat maliyeti :: seçilmeyen en iyi alternatiften vazgeçilen getiri
+= Batık maliyet :: geçmişte katlanılmış ve gelecekteki kararlarla değiştirilemeyen maliyet
+= Dönem maliyeti :: mamul maliyetine girmeyen ve oluştuğu dönemde gider yazılan maliyet
+~ Standart maliyet
+~ Kontrol edilebilir maliyet
+
+@k Maliyet unsurları
+@konu Direkt ilk madde ve malzeme
+@ref Maliyet muhasebesi — maliyet unsurları
++ Direkt ilk madde ve malzeme, mamulün bünyesine giren ve mamule doğrudan yüklenebilen maddelerdir.
+- Direkt ilk madde ve malzeme, mamulle doğrudan ilişkilendirilemeyen yardımcı malzemelerdir.
+
++ Mamulle doğrudan ilişkilendirilemeyen ya da tutarı önemsiz olan malzemeler (sarf malzemesi, yağlama yağı vb.) endirekt malzeme olarak genel üretim giderlerine dahil edilir.
+- Sarf malzemesi her durumda direkt ilk madde ve malzeme olarak mamule yüklenir.
+
++ Hareketli ortalama maliyet yönteminde her alım (stok girişi) sonrasında yeni birim maliyet hesaplanır.
+- Hareketli ortalama maliyet yönteminde ortalama maliyet yalnızca dönem sonunda bir kez hesaplanır.
+
++ Kullanılan ilk madde = dönem başı ilk madde stoku + dönem içi alışlar − dönem sonu ilk madde stoku.
+- Kullanılan ilk madde = dönem içi alışlar + dönem sonu stok − dönem başı stok.
+
+@konu Direkt işçilik
++ Direkt işçilik, mamulün üretiminde doğrudan çalışan ve mamule doğrudan yüklenebilen işçilerin ücretleridir.
+- Ustabaşı ve bakım personelinin ücretleri direkt işçilik giderleridir.
+
++ Ustabaşı, bakım-onarım ve depo personelinin ücretleri endirekt işçilik olarak genel üretim giderlerine dahil edilir.
+- Endirekt işçilik giderleri mamul maliyetine hiçbir şekilde girmez.
+
++ Genel iş yoğunluğu nedeniyle yapılan fazla mesainin zam kısmı genel üretim giderlerine yüklenir.
+- Fazla mesai zammı her durumda o saatte üretilen mamule direkt işçilik olarak yüklenir.
+
++ Makine arızası gibi nedenlerle boş geçen sürelere ait işçilik ücretleri genel üretim giderlerine yüklenir.
+- Boş geçen sürelere ait ücretler direkt işçilik olarak mamule yüklenir.
+
+@konu Genel üretim giderleri
++ Genel üretim giderleri; endirekt malzeme, endirekt işçilik ile fabrikaya ait enerji, amortisman, bakım-onarım ve sigorta gibi diğer üretim giderlerinden oluşur.
+- Genel üretim giderleri direkt ilk madde ve direkt işçilik giderlerini de kapsar.
+
++ Satış ve genel yönetim faaliyetlerine ait giderler genel üretim giderlerine dahil edilmez.
+- Genel müdürlük binasının amortismanı genel üretim giderlerine dahil edilir.
+
+#kume
+? Aşağıdakilerden hangisi genel üretim giderleri kapsamında değildir?
+?+ Aşağıdakilerden hangisi genel üretim giderleri kapsamındadır?
+= Fabrika binasının amortismanı
+= Üretimde kullanılan sarf malzemesi
+= Ustabaşının ücreti
+= Fabrika elektrik gideri
+= Üretim makinelerinin bakım-onarım gideri
+= Fabrika binasının sigorta primi
+~ Direkt ilk madde ve malzeme
+~ Üretim işçilerinin ücretleri (direkt işçilik)
+~ Satış personelinin ücretleri
+~ Genel müdürlük binasının kirası
+~ Reklam giderleri
+
+@k Gider dağıtımı
+@konu İkincil dağıtım
+@ref Maliyet muhasebesi — gider dağıtımı
++ Birincil gider dağıtımında genel üretim giderleri, ilgili oldukları tüm gider yerlerine (esas ve yardımcı) dağıtılır.
+- Birincil gider dağıtımında giderler yalnızca esas üretim gider yerlerine dağıtılır.
+
++ İkincil gider dağıtımında yardımcı gider yerlerinde toplanan giderler esas üretim gider yerlerine aktarılır.
+- İkincil gider dağıtımında esas üretim gider yerlerinin giderleri yardımcı gider yerlerine aktarılır.
+
++ Doğrudan dağıtım yönteminde yardımcı gider yerlerinin birbirine verdiği hizmetler dikkate alınmaz.
+- Doğrudan dağıtım yönteminde yardımcı gider yerleri arasındaki karşılıklı hizmetler tam olarak dikkate alınır.
+
++ Kademeli (basamaklı) dağıtımda gideri dağıtılan yardımcı gider yerine daha sonra başka gider yerlerinden dağıtım yapılmaz.
+- Kademeli dağıtımda yardımcı gider yerleri arasındaki karşılıklı hizmetler eşanlı denklemlerle çözülür.
+
++ Karşılıklı (cebirsel) dağıtım yönteminde yardımcı gider yerleri arasındaki karşılıklı hizmetler denklem sistemiyle dikkate alınır.
+- Karşılıklı dağıtım yöntemi yardımcı gider yerleri arasındaki hizmetleri tamamen göz ardı eder.
+
+@konu Yükleme oranları
++ Son (üçüncü) gider dağıtımında esas üretim gider yerlerinde toplanan giderler yükleme oranlarıyla mamullere yüklenir.
+- Son gider dağıtımında giderler mamullerden gider yerlerine aktarılır.
+
++ Yükleme oranı, gider yerinde toplanan genel üretim giderinin seçilen dağıtım ölçüsüne (DİS, makine saati, kg vb.) bölünmesiyle bulunur.
+- Yükleme oranı, toplam satış hasılatının üretim miktarına bölünmesiyle bulunur.
+
++ Makine yoğun üretim yapan gider yerlerinde makine saati, işçilik yoğun gider yerlerinde direkt işçilik saati daha uygun bir dağıtım ölçüsüdür.
+- İşçilik yoğun gider yerlerinde en uygun dağıtım ölçüsü makine saatidir.
+
+@konu Faaliyet tabanlı maliyetleme
++ Faaliyet tabanlı maliyetlemede genel giderler önce faaliyetlere, sonra maliyet etkenleri aracılığıyla mamullere yüklenir.
+- Faaliyet tabanlı maliyetlemede genel giderler doğrudan tek bir direkt işçilik saati oranıyla mamullere yüklenir.
+
++ Maliyet etkeni, bir faaliyetin maliyetinin oluşmasına neden olan ve faaliyet maliyetinin dağıtımında kullanılan ölçüdür.
+- Maliyet etkeni, mamulün satış fiyatını belirleyen piyasa koşuludur.
+
++ Faaliyet tabanlı maliyetleme, ürün çeşitliliğinin ve genel giderlerin yüksek olduğu işletmelerde daha doğru maliyet bilgisi sağlar.
+- Faaliyet tabanlı maliyetleme yalnızca tek ürün üreten işletmelerde uygulanabilir.
+
+@k Maliyet sistemleri
+@konu Sipariş maliyeti
+@ref Maliyet muhasebesi — maliyet sistemleri
++ Sipariş maliyet sisteminde maliyetler her sipariş (iş emri) için ayrı ayrı toplanır.
+- Sipariş maliyet sisteminde maliyetler üretim bölümleri (safhalar) itibarıyla toplanır.
+
++ Sipariş maliyet sistemi, müşteri isteğine göre farklı özellikte ürün üreten işletmeler (matbaa, mobilya, inşaat vb.) için uygundur.
+- Sipariş maliyet sistemi, sürekli ve tek tip kitle üretimi yapan işletmeler için en uygun sistemdir.
+
++ Sipariş maliyet sisteminde genel üretim giderleri genellikle önceden belirlenmiş yükleme oranlarıyla siparişlere yüklenir.
+- Sipariş maliyet sisteminde genel üretim giderleri hiçbir zaman siparişlere yüklenmez.
+
+@konu Safha maliyeti
++ Safha maliyet sistemi, birbirinin aynı mamullerin sürekli üretildiği kitle üretimi yapan işletmelerde uygulanır.
+- Safha maliyet sistemi, her biri farklı özellikteki siparişlerin üretildiği işletmeler için tasarlanmıştır.
+
++ Eşdeğer ürün (birim) miktarı, yarı mamullerin tamamlanma derecesi dikkate alınarak tamamlanmış mamul cinsinden ifade edilmesidir.
+- Eşdeğer ürün miktarı, dönem içinde üretime başlanan birimlerin sayısıdır.
+
++ Eşdeğer ürün birimleri tablosu, fiziki çıktıların eşdeğer ürün miktarlarını hesaplamak için düzenlenir.
+- Eşdeğer ürün birimleri tablosu, satılan mamullerin maliyetini hesaplamak için düzenlenir.
+
++ FIFO yönteminde dönem başı yarı mamul maliyeti ile cari dönem maliyetleri ayrı tutulur; eşdeğer birim hesabına dönem başı yarı mamulleri tamamlamak için yapılan iş katılır.
+- FIFO yönteminde dönem başı yarı mamullerin önceki dönemde tamamlanan kısmı da cari dönem eşdeğer birimlerine eklenir.
+
++ Ağırlıklı ortalama yönteminde dönem başı yarı mamul maliyetleri ile cari dönem maliyetleri birleştirilerek ortalama birim maliyet hesaplanır.
+- Ağırlıklı ortalama yönteminde dönem başı yarı mamul maliyetleri hesaplamaya katılmaz.
+
++ Çok safhalı üretimde önceki safhadan devralınan birimler sonraki safha açısından ilk madde gibi işlem görür ve bu bakımdan %100 tamamlanmış kabul edilir.
+- Çok safhalı üretimde önceki safhadan devralınan birimler sonraki safhada eşdeğer birim hesabına hiç katılmaz.
+
+@k Standart maliyet
+@konu Standart maliyet sapmaları
+@ref Maliyet muhasebesi — standart maliyet sistemi
++ Standart maliyet, belirli koşullar altında bir birim mamul için katlanılması gereken önceden belirlenmiş maliyettir.
+- Standart maliyet, dönem sonunda fiilen gerçekleşen ortalama maliyettir.
+
++ Standart maliyet sisteminin kurulması ve uygulanması bilimsel çalışmalar gerektirdiğinden zor ve maliyetlidir.
+- Standart maliyet sisteminin kurulması kolay ve maliyetsizdir.
+
++ Standart maliyet sistemi maliyet kontrolüne, performans değerlendirmesine ve sapmaların nedenlerinin araştırılmasına olanak sağlar.
+- Standart maliyet sistemi maliyet kontrolünde kullanılamaz.
+
++ Fiilî maliyetin standart maliyetten yüksek olması olumsuz (aleyhte), düşük olması olumlu (lehte) sapmadır.
+- Fiilî maliyetin standart maliyetten yüksek olması olumlu sapmadır.
+
++ İlk madde fiyat sapması genellikle satın alma bölümünün, miktar sapması ise üretim bölümünün sorumluluğundadır.
+- İlk madde miktar sapmasından öncelikle satın alma bölümü sorumludur.
+
++ Tekdüzen Hesap Planı'nda ilk madde fiyat ve miktar farkları 712 ve 713, direkt işçilik ücret ve süre farkları 722 ve 723 hesaplarında izlenir.
+- Direkt işçilik ücret ve süre farkları 712 ve 713 hesaplarında izlenir.
+
++ Genel üretim giderlerinin bütçe, verimlilik ve kapasite farkları 732, 733 ve 734 hesaplarında izlenir.
+- Genel üretim giderleri kapasite farkları 722 hesabında izlenir.
+
++ Kapasite sapması, normal kapasitenin altında veya üstünde çalışılması nedeniyle sabit genel üretim giderlerinin eksik veya fazla yüklenmesinden doğar.
+- Kapasite sapması, değişken genel üretim giderlerinin fiyat değişikliklerinden doğar.
+
+@k 7/A ve tablolar
+@konu 7/A kayıtları
+@ref TDHP 7/A; MSUGT
++ 7/A seçeneğinde giderler fonksiyon esasına göre 710–780 hesaplarında izlenir.
+- 7/A seçeneğinde giderler çeşit esasına göre 790–798 hesaplarında izlenir.
+
++ 7/B seçeneğinde giderler çeşit esasına göre 790–798 hesaplarında izlenir.
+- 7/B seçeneğinde giderler fonksiyon esasına göre 710–770 hesaplarında izlenir.
+
++ Gider hesaplarından yansıtma yapılırken fiilî maliyet sistemi uygulanıyorsa gider hesaplarındaki tüm giderler, önceden saptanmış maliyet sistemi uygulanıyorsa bu sisteme göre saptanan giderler yansıtılır.
+- Önceden saptanmış maliyet sisteminde gider hesaplarındaki fiilî tutarların tamamı yansıtılır.
+
++ 732 Genel Üretim Giderleri Bütçe Farkları hesabında olumlu farklar alacağa, olumsuz farklar borca kaydedilir; dönem sonunda stok ve satış maliyeti hesaplarına aktarılarak kapatılır.
+- 732 Genel Üretim Giderleri Bütçe Farkları hesabında olumlu farklar borca, olumsuz farklar alacağa kaydedilir.
+
++ 78 Finansman Giderleri grubunda, varlık maliyetine eklenmeyen faiz ve benzeri finansman giderleri ile bunların yansıtma ve fark hesapları yer alır.
+- 78 Finansman Giderleri grubunda yalnızca varlıkların maliyetine eklenen faizler izlenir.
+
++ Hizmet işletmelerinde hizmet üretim maliyeti 740 hesabında toplanır ve 741 yansıtma hesabı aracılığıyla 622 Satılan Hizmet Maliyeti hesabına aktarılır.
+- Hizmet üretim maliyeti dönem sonunda doğrudan 152 Mamuller hesabına aktarılır.
+
++ Yansıtma hesapları dönem sonunda ilgili gider hesaplarıyla karşılıklı kapatılır.
+- Yansıtma hesapları dönem sonunda bilançoya aktarılır.
+
+@konu Üretim ve satış maliyeti tabloları
+@ref MSUGT; maliyet muhasebesi
++ Üretilen mamul maliyeti = dönem başı yarı mamul + DİMM + Dİ + GÜG − dönem sonu yarı mamul.
+- Üretilen mamul maliyeti = DİMM + Dİ + GÜG + dönem sonu yarı mamul − dönem başı yarı mamul.
+
++ Satılan mamuller maliyeti = dönem başı mamul stoku + üretilen mamul maliyeti − dönem sonu mamul stoku.
+- Satılan mamuller maliyeti = üretilen mamul maliyeti + dönem sonu mamul stoku − dönem başı mamul stoku.
+
++ Satışların maliyeti tablosu; satılan mamuller, satılan ticari mallar, satılan hizmetler ve diğer satışların maliyetini gösterir.
+- Satıştan iadeler ve satış iskontoları satışların maliyeti tablosunda gösterilir.
+
++ MSUGT'ye göre satışların maliyeti tablosu ek mali tablolardandır.
+- MSUGT'ye göre satışların maliyeti tablosu temel mali tablolardandır.
+
+#kume
+? Aşağıdakilerden hangisi satışların maliyeti tablosunda yer almaz?
+?+ Aşağıdakilerden hangisi satışların maliyeti tablosunda yer alır?
+= Satılan mamuller maliyeti
+= Satılan ticari mallar maliyeti
+= Satılan hizmet maliyeti
+= Diğer satışların maliyeti
+= Direkt ilk madde ve malzeme giderleri
+= Dönem başı mamul stoku
+~ Satıştan iadeler
+~ Satış iskontoları
+~ Pazarlama, satış ve dağıtım giderleri
+~ Finansman giderleri
+
+@konu 7/A kayıtları
+@ref TDHP 7/A
+#kume
+? Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi 7/A seçeneğinde yer alan bir gider hesabı değildir?
+?+ Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi 7/A seçeneğinde yer alan bir gider hesabıdır?
+= 710 Direkt İlk Madde ve Malzeme Giderleri
+= 720 Direkt İşçilik Giderleri
+= 730 Genel Üretim Giderleri
+= 740 Hizmet Üretim Maliyeti
+= 750 Araştırma ve Geliştirme Giderleri
+= 760 Pazarlama, Satış ve Dağıtım Giderleri
+= 770 Genel Yönetim Giderleri
+= 780 Finansman Giderleri
+~ 790 İlk Madde ve Malzeme Giderleri
+~ 796 Amortisman ve Tükenme Payları
+~ 798 Gider Çeşitleri Yansıtma Hesabı
+~ 791 İşçi Ücret ve Giderleri
+
+#tanim
+? Tekdüzen Hesap Planı'na göre {t} hangi hesapta izlenir?
+= 710 Direkt İlk Madde ve Malzeme Giderleri :: üretim için depodan çekilen ve mamule doğrudan yüklenebilen ilk madde
+= 720 Direkt İşçilik Giderleri :: üretim işçilerinin brüt ücretleri
+= 730 Genel Üretim Giderleri :: fabrika binasının amortismanı ve ustabaşının ücreti
+= 740 Hizmet Üretim Maliyeti :: hizmet işletmesinde hizmetin üretimi için katlanılan maliyetler
+= 750 Araştırma ve Geliştirme Giderleri :: yeni ürün ve yöntem geliştirme çalışmalarına ait giderler
+= 760 Pazarlama, Satış ve Dağıtım Giderleri :: satış personelinin ücretleri ve reklam giderleri
+= 770 Genel Yönetim Giderleri :: genel müdürlük personelinin ücretleri
+= 780 Finansman Giderleri :: varlık maliyetine eklenmeyen kredi faizleri
+= 732 Genel Üretim Giderleri Bütçe Farkları :: fiilî genel üretim gideri ile önceden saptanarak yüklenen tutar arasındaki fark
+~ 151 Yarı Mamuller - Üretim
+~ 152 Mamuller
+
+@k Ortak ürünler ve kayıplar
+@konu Ortak ve yan ürünler
+@ref Maliyet muhasebesi — ortak ve yan ürünler
++ Ortak ürünler, aynı üretim sürecinden aynı anda elde edilen ve satış değerleri görece önemli olan ürünlerdir.
+- Ortak ürünler, farklı üretim süreçlerinde ayrı ayrı üretilen ürünlerdir.
+
++ Yan ürün, ana ürünün üretimi sırasında ortaya çıkan ve satış değeri ana ürüne göre önemsiz olan üründür.
+- Yan ürünün satış değeri ana ürünün satış değerinden her zaman yüksektir.
+
++ Ayrılma (bölünme) noktası, ortak ürünlerin birbirinden ayrı olarak tanımlanabildiği noktadır; ortak maliyetler bu noktaya kadar oluşur.
+- Ayrılma noktasından sonra katlanılan ek işlem maliyetleri ortak maliyettir.
+
++ Ortak maliyetler fiziki birimler, satış değeri, net satış (gerçekleşebilir) değeri veya eşdeğer katsayılar yöntemleriyle dağıtılabilir.
+- Ortak maliyetler yalnızca fiziki birimler yöntemiyle dağıtılabilir.
+
++ Net satış değeri yönteminde ayrılma noktasından sonra katlanılan ek işlem maliyetleri satış değerinden düşülür.
+- Net satış değeri yönteminde ek işlem maliyetleri satış değerine eklenir.
+
+@konu Üretim kayıpları
++ Kusurlu mamul, ek işlemlerle birinci kalite mamule dönüştürülebilen mamuldür.
+- Kusurlu mamul, hiçbir işlemle düzeltilemeyen ve yok edilmesi gereken mamuldür.
+
++ Bozuk mamul, kalite standartlarını karşılamayan ve ekonomik olarak düzeltilemeyen, genellikle ikinci kalite olarak düşük fiyatla satılan mamuldür.
+- Bozuk mamul, ek işlemle birinci kalite mamule dönüştürülen mamuldür.
+
++ Normal fire, verimli bir üretim sürecinde kaçınılmaz olarak ortaya çıkan kayıptır ve maliyeti sağlam birimlere yüklenir.
+- Normal fire maliyeti oluştuğu dönemde ayrıca olağandışı zarar olarak yazılır.
+
++ Normal dışı (anormal) fire kontrol edilebilir niteliktedir; maliyeti mamullere yüklenmez, dönem gideri veya zararı olarak yazılır.
+- Anormal fire maliyeti sağlam mamullerin maliyetine eklenir.
+
+#tanim
+? Maliyet muhasebesinde {t} aşağıdakilerden hangisidir?
+= Kusurlu mamul :: ek işlemle birinci kalite mamule dönüştürülebilen mamul
+= Bozuk mamul :: ekonomik olarak düzeltilemeyen ve genellikle ikinci kalite olarak satılan mamul
+= Artık :: üretim sürecinde ortaya çıkan, düşük satış değerli madde kalıntısı (talaş, kırpıntı vb.)
+= Normal fire :: verimli üretim koşullarında kaçınılmaz olarak oluşan ve maliyeti sağlam birimlere yüklenen kayıp
+= Yan ürün :: ana ürünün üretimi sırasında ortaya çıkan, satış değeri ana ürüne göre önemsiz ürün
+~ Ortak ürün
+~ Yarı mamul
+
+@k Maliyet-hacim-kâr
+@konu Maliyet-hacim-kâr
+@ref Maliyet muhasebesi — maliyet-hacim-kâr analizi
++ Maliyet-hacim-kâr analizi, maliyetlerin değişken ve sabit olarak ayrılabileceği varsayımına dayanır.
+- Maliyet-hacim-kâr analizi, giderlerin değişken ve sabit olarak ayrılamayacağı varsayımına dayanır.
+
++ Maliyet-hacim-kâr analizinde ilgili faaliyet aralığında birim satış fiyatı ve birim değişken maliyetin sabit kaldığı varsayılır.
+- Maliyet-hacim-kâr analizinde birim satış fiyatı satış hacmine göre sürekli değişir.
+
++ Çok ürünlü işletmelerde maliyet-hacim-kâr analizi satış karmasının sabit kaldığı varsayımıyla yapılır.
+- Çok ürünlü işletmelerde başabaş analizinde satış karmasının sürekli değiştiği varsayılır.
+
++ Başabaş noktası, toplam gelirlerin toplam maliyetlere eşit olduğu ve kâr veya zararın sıfır olduğu satış düzeyidir.
+- Başabaş noktasında işletme en yüksek kârı elde eder.
+
++ Birim katkı payı, birim satış fiyatından birim değişken maliyetin çıkarılmasıyla bulunur.
+- Birim katkı payı, birim satış fiyatından birim tam maliyetin çıkarılmasıyla bulunur.
+
++ Güvenlik payı, fiilî veya planlanan satışların başabaş satışlarını aştığı tutardır.
+- Güvenlik payı, sabit giderlerin değişken giderlere oranıdır.
+
+@konu Değişken maliyetleme
++ Değişken maliyetleme yönteminde sabit genel üretim giderleri mamul maliyetine dahil edilmez, dönem gideri olarak yazılır.
+- Değişken maliyetleme yönteminde sabit genel üretim giderleri stoklarda taşınır.
+
++ Üretim miktarı satış miktarından fazla ise tam maliyet yöntemine göre hesaplanan kâr, değişken maliyet yöntemine göre hesaplanan kârdan yüksektir.
+- Üretim miktarı satış miktarından fazla ise değişken maliyet yöntemine göre hesaplanan kâr daha yüksektir.
+
++ TMS 2'ye göre stok maliyeti tam maliyet esasına göre belirlenir; değişken maliyetleme dış raporlamada kullanılamaz.
+- TMS 2'ye göre stoklar değişken maliyetleme yöntemine göre değerlenir.
+
+@konu Maliyet-hacim-kâr
+#kume
+? Aşağıdakilerden hangisi maliyet-hacim-kâr analizinin varsayımlarından biri değildir?
+?+ Aşağıdakilerden hangisi maliyet-hacim-kâr analizinin varsayımlarından biridir?
+= Giderler değişken ve sabit olarak ayrılabilir
+= Birim satış fiyatı ilgili faaliyet aralığında sabittir
+= Birim değişken maliyet sabittir
+= Toplam sabit giderler ilgili faaliyet aralığında değişmez
+= Satış karması sabittir
+= Üretim ve satış miktarları eşittir
+~ Giderler değişken ve sabit olarak ayrılamaz
+~ Birim satış fiyatı satış hacmine göre değişir
+~ Sabit giderler üretim hacmiyle doğru orantılı artar
+~ Birim değişken maliyet üretim arttıkça sürekli artar
+
+@k Temel kavramlar
+@konu Maliyet kavramları
+@ref Maliyet muhasebesi
++ Kontrol edilebilir maliyet, belirli bir yönetim kademesinin belirli bir dönemde önemli ölçüde etkileyebildiği maliyettir.
+- Kontrol edilebilir maliyet, hiçbir yönetim kademesinin etkileyemediği maliyettir.
+
++ Yarı değişken (karma) maliyetler hem sabit hem değişken unsur içerir.
+- Yarı değişken maliyetler üretim hacminden tamamen bağımsızdır.
+
++ Direkt maliyetler maliyet taşıyıcıyla doğrudan ve ekonomik biçimde ilişkilendirilebilir; endirekt maliyetler dağıtım anahtarlarıyla yüklenir.
+- Endirekt maliyetler maliyet taşıyıcıya doğrudan izlenebilen maliyetlerdir.
+
++ Mamul maliyeti, mamul satılıncaya kadar stoklarda aktifleştirilir; satıldığında satışların maliyeti olarak gider yazılır.
+- Mamul maliyetleri, mamuller satılmasa da oluştukları dönemde tamamen gider yazılır.
+
++ Maliyet muhasebesi, stok değerlemesi yoluyla bilanço ve gelir tablosunun hazırlanmasına da bilgi sağlar.
+- Maliyet muhasebesinin finansal tablolarla hiçbir ilişkisi yoktur.
+
+@konu Gider sınıflandırması
++ Çeşit esasına göre sınıflandırmada giderler; ilk madde ve malzeme, işçi ücretleri, memur ücretleri, dışarıdan sağlanan fayda ve hizmetler, çeşitli giderler, vergi-resim-harçlar, amortismanlar ve finansman giderleri olarak ayrılır.
+- Çeşit esasına göre sınıflandırmada giderler üretim, pazarlama ve yönetim fonksiyonlarına göre ayrılır.
+
++ Fonksiyon esasına göre sınıflandırmada giderler; üretim, araştırma-geliştirme, pazarlama-satış-dağıtım, genel yönetim ve finansman fonksiyonlarına göre ayrılır.
+- Fonksiyon esasına göre sınıflandırmada giderler yalnızca direkt ve endirekt olarak ayrılır.
+
+@k Maliyet unsurları
+@konu Direkt ilk madde ve malzeme
+@ref Maliyet muhasebesi — maliyet unsurları
++ İlk madde ve malzemenin maliyeti; alış fiyatına nakliye, sigorta ve gümrük gibi alış giderlerinin eklenmesi, iskontoların düşülmesiyle bulunur.
+- İlk madde alış giderleri maliyete eklenmez, doğrudan dönem gideri yazılır.
+
++ FIFO yönteminde üretime verilen ilk madde en eski partilerin maliyetiyle değerlenir.
+- FIFO yönteminde üretime verilen ilk madde en son alınan partinin maliyetiyle değerlenir.
+
++ Fiyatların yükseldiği dönemlerde FIFO yöntemi, üretime verilen ilk maddenin maliyetini ortalama yönteme göre daha düşük gösterir.
+- Fiyatların yükseldiği dönemlerde FIFO yöntemi üretime verilen ilk madde maliyetini en yüksek gösterir.
+
+@konu Direkt işçilik
++ İşçilik maliyetine brüt ücretin yanı sıra işverenin ödediği SGK primi ve işsizlik sigortası payı gibi yan ödemeler de dahildir.
+- İşveren SGK payı işçilik maliyetine dahil edilmez, her durumda finansman gideri sayılır.
+
++ Belirli bir siparişe özgü olarak müşterinin isteği üzerine yapılan fazla mesainin zammı o siparişin maliyetine yüklenebilir.
+- Müşteri isteğiyle belirli bir sipariş için yapılan fazla mesainin zammı hiçbir zaman o siparişe yüklenemez.
+
+@k Gider dağıtımı
+@konu İkincil dağıtım
+@ref Maliyet muhasebesi — gider dağıtımı
++ Birincil dağıtımda kira giderleri için alan (m²), enerji giderleri için kWh, personel giderleri için çalışan sayısı gibi dağıtım anahtarları kullanılır.
+- Birincil dağıtımda tüm giderler için tek dağıtım anahtarı olarak satış hasılatı kullanılır.
+
++ Doğrudan dağıtım yöntemi en basit yöntemdir; ancak yardımcı gider yerleri arasındaki hizmetleri ihmal ettiğinden en az duyarlı yöntemdir.
+- Doğrudan dağıtım yöntemi, yardımcı gider yerleri arasındaki hizmetleri en doğru biçimde yansıtan yöntemdir.
+
+@konu Yükleme oranları
++ Önceden belirlenmiş yükleme oranı, tahmini genel üretim giderlerinin tahmini dağıtım ölçüsü miktarına bölünmesiyle bulunur.
+- Önceden belirlenmiş yükleme oranı, fiilî genel üretim giderlerinin fiilî dağıtım ölçüsüne bölünmesiyle bulunur.
+
++ Fiilî genel üretim gideri yüklenen tutardan fazlaysa eksik yükleme (olumsuz fark), azsa fazla yükleme (olumlu fark) ortaya çıkar.
+- Fiilî genel üretim gideri yüklenen tutardan fazlaysa fazla yükleme ortaya çıkar.
+
+@konu Faaliyet tabanlı maliyetleme
++ Faaliyet tabanlı maliyetlemede faaliyetler birim düzeyi, parti düzeyi, ürün düzeyi ve tesis düzeyi faaliyetler olarak sınıflandırılır.
+- Faaliyet tabanlı maliyetlemede tüm faaliyetler birim düzeyinde kabul edilir.
+
+@k Maliyet sistemleri
+@konu Sipariş maliyeti
+@ref Maliyet muhasebesi — maliyet sistemleri
++ Sipariş maliyet sisteminde her sipariş için açılan sipariş maliyet kartında DİMM, Dİ ve yüklenen GÜG izlenir.
+- Sipariş maliyet kartında yalnızca siparişin satış fiyatı izlenir.
+
+@konu Safha maliyeti
++ Safha maliyet sisteminde maliyetler belirli bir dönem için toplanır ve dönemin eşdeğer birimlerine bölünür.
+- Safha maliyet sisteminde maliyetler yalnızca siparişin tamamlandığı tarihte hesaplanır.
+
++ Dönem başı yarı mamul yoksa FIFO ve ağırlıklı ortalama yöntemleri aynı sonucu verir.
+- Dönem başı yarı mamul olmasa bile FIFO ve ağırlıklı ortalama yöntemleri farklı birim maliyet verir.
+
++ İlk madde üretimin başında tamamen kullanılıyorsa yarı mamuller ilk madde bakımından %100 tamamlanmış kabul edilir.
+- İlk madde üretimin başında kullanılsa bile yarı mamuller ilk madde bakımından dönüştürme derecesi kadar tamamlanmış sayılır.
+
++ Normal fire safha sonunda ortaya çıkıyorsa maliyeti yalnızca tamamlanan mamullere yüklenir.
+- Safha sonunda ortaya çıkan normal fire maliyeti dönem sonu yarı mamullere de yüklenir.
+
+@k Standart maliyet
+@konu Standart maliyet sapmaları
+@ref Maliyet muhasebesi — standart maliyet sistemi
++ İdeal standartlar hiçbir kayıp ve aksaklığın olmadığı en iyi koşulları, normal (ulaşılabilir) standartlar makul kayıpları içeren gerçekleştirilebilir koşulları esas alır.
+- İdeal standartlar makul kayıpları ve aksaklıkları içeren ulaşılabilir standartlardır.
+
++ Miktar (verimlilik) sapması standart fiyatla, fiyat sapması fiilî miktarla hesaplanır.
+- Miktar sapması fiilî fiyatla, fiyat sapması standart miktarla hesaplanır.
+
++ Direkt işçilik ücret sapması (fiilî ücret − standart ücret) × fiilî süre, zaman sapması (fiilî süre − standart süre) × standart ücret formülüyle hesaplanır.
+- Direkt işçilik zaman sapması (fiilî süre − standart süre) × fiilî ücret formülüyle hesaplanır.
+
++ Standart maliyet sisteminde dönem sonunda sapmalar, önemliliklerine göre satılan mamul maliyetine veya stoklar ile satılan mamul maliyetine dağıtılarak kapatılır.
+- Standart maliyet sapmaları dönem sonunda sermaye hesabına aktarılır.
+
+@k 7/A ve tablolar
+@konu 7/A kayıtları
+@ref TDHP 7/A
++ Yansıtma hesapları aracılığıyla üretim maliyetleri 151 Yarı Mamuller - Üretim hesabına aktarılır; tamamlanan mamuller 152 hesabına devredilir.
+- Tamamlanan mamuller 151 hesabından doğrudan 620 hesabına devredilir.
+
++ Araştırma ve geliştirme giderleri 750 hesabında toplanır ve dönem sonunda 751 yansıtma hesabı aracılığıyla 630 hesabına aktarılır.
+- Araştırma ve geliştirme giderleri dönem sonunda 632 Genel Yönetim Giderleri hesabına aktarılır.
+
++ 7/A seçeneğinde gider kaydı, gider yeri ve gider türü bilgilerini içerecek biçimde fonksiyonel gider hesaplarının alt hesaplarında yapılabilir.
+- 7/A seçeneğinde giderler yalnızca dönem sonunda tek kayıtla toplanır; gider yeri bilgisi tutulamaz.
+
+@k Ortak ürünler ve kayıplar
+@konu Ortak ve yan ürünler
+@ref Maliyet muhasebesi — ortak ve yan ürünler
++ Fiziki birimler yönteminde ortak maliyet ürünlerin miktarlarına (kg, litre vb.) göre dağıtılır ve birim maliyetler tüm ürünler için eşit çıkar.
+- Fiziki birimler yönteminde ürünlerin satış fiyatları dağıtımda esas alınır.
+
++ Satış değeri yönteminde ortak maliyet, ürünlerin ayrılma noktasındaki satış değerleri oranında dağıtılır.
+- Satış değeri yönteminde ortak maliyet ürünlerin ağırlıkları oranında dağıtılır.
+
++ Yan ürünün net gerçekleşebilir değeri ana ürün maliyetinden düşülebilir ya da yan ürün satış hasılatı ayrı bir gelir olarak kaydedilebilir.
+- Yan ürünlere ortak maliyetten pay verilmesi her durumda zorunludur.
+
+@k Maliyet-hacim-kâr
+@konu Maliyet-hacim-kâr
+@ref Maliyet muhasebesi — maliyet-hacim-kâr analizi
++ Katkı payı oranı birim katkı payının birim satış fiyatına bölünmesiyle bulunur; başabaş satış tutarı = sabit giderler ÷ katkı payı oranı.
+- Başabaş satış tutarı = sabit giderler ÷ birim değişken maliyet.
+
++ Faaliyet kaldıraç derecesi = toplam katkı payı ÷ faaliyet kârı.
+- Faaliyet kaldıraç derecesi = faaliyet kârı ÷ toplam katkı payı.
+
++ Sabit giderlerin artması başabaş noktasını yükseltir.
+- Sabit giderlerin artması başabaş noktasını düşürür.
+
++ Birim değişken maliyetin azalması birim katkı payını artırır ve başabaş noktasını düşürür.
+- Birim değişken maliyetin azalması başabaş noktasını yükseltir.

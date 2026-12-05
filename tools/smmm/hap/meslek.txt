@@ -1,0 +1,76 @@
+// Meslek Hukuku – hap bilgiler. Kaynak: tools/smmm/banka/meslek_*.txt (01.12.2026), analiz_meslek.html.
+
+# Sınav taktiği
+- 20 soru, 45 dakika. Meslek Hukuku testinde soruların yarısı "hangisi değildir / yanlıştır" türünde liste sorusu, üçte biri süre-sayı sorusu. Listeleri (organlar, gelirler, ilkeler, tehditler, cezalar) ezberlemek en hızlı puandır.
+- Başarı şartı: her dersten en az **50 puan** (20 soruda 10 net) ve ortalama en az **60**; staj tezkiye notu ortalamaya ayrı bir ders gibi katılır.
+- 4 yanlış 1 doğruyu götürür; **bir şıkkı bile eleyebiliyorsan işaretle**, hiç fikrin yoksa boş bırakmak ile rastgele işaretlemek aynı kapıya çıkar.
+- 2026 testlerinde en çok soru Oda ve Birlik bölümünden (11/40) geldi; ardından çalışma esasları (7), etik (6), disiplin (5), staj-sınav (5).
+- Süre sorularında "kimin, hangi işlemden itibaren" sorusunu sor: disiplin itirazı **bildirimden** 30 gün, sınav itirazı **açıklanmadan** 7 gün.
+
+## Meslek ve Ruhsat
++ Genel şartlar: **TC vatandaşı** olmak, medeni hakları kullanma ehliyeti, kamu haklarından mahrum olmamak, memuriyetten çıkarılmamış olmak, meslek şeref ve haysiyetine uymayan durumu bulunmamak…
++ SMMM özel şartları: kanunda sayılan alanlarda en az **lisans** öğrenimi, en az **3 yıl staj**, SMMM sınavını kazanmak, ruhsat almak.
++ YMM olabilmek için en az **10 yıl** SMMM'lik. **Tasdik** yalnızca YMM'lerin işidir; YMM defter tutamaz, muhasebe bürosu açamaz ve bu bürolara ortak olamaz.
++ YMM; kendisinin, eşinin, usul ve füruunun ve **üçüncü derece** dahil kan ve kayın hısımlarının işlerini tasdik edemez.
++ Ruhsat iptali, meslekten çıkarılma veya ayrılmada kimlik, kaşe, mühür ve ruhsat **30 gün** içinde odaya iade edilir; ölümde mirasçılar **4 ay** içinde iade eder.
++ Başka oda bölgesine nakil veya ad-soyad değişikliğinde ruhsat **30 gün** içinde değiştirilir. Odaya kayıtta **30 gün**den eski olmayan adli sicil belgesi istenir. Çalışanlar listesinden silinmeye **15 gün** içinde Birliğe itiraz.
+! "Defter tutma YMM'nin işidir" ya da "YMM muhasebe bürosuna ortak olabilir" şıkları yanlıştır.
+
+## Oda ve Birlik
++ Oda kurulması: bölgesinde en az **250** meslek mensubu bulunan il merkezi; ilçede en az **100** meslek mensubunun yazılı başvurusu. Oda organları: **genel kurul, yönetim kurulu, disiplin kurulu, denetleme kurulu** (danışma kurulu organ değildir).
++ Oda genel kurulu **3 yılda bir mayıs** ayında toplanır; ilan ilk toplantıdan en az **10 gün** önce; üyelerin **beşte birinin** talebiyle başkan **15 gün** içinde toplantıya çağırır. İkinci toplantıda katılım, yönetim + disiplin + denetleme kurulu asıl üyeleri toplamının **iki katından** az olamaz.
++ Oda genel kurulu: yönetim, disiplin ve denetleme kurulu üyelerini ve Birlik genel kurulu temsilcilerini seçer; bütçeyi ve kesin hesapları onaylar.
++ Oda yönetim kurulu **3 yıl** için seçilir: üye sayısı 1.000'e kadar **5**, 1.000–5.000 arası **7 asıl + 7 yedek**, 5.000'i aşarsa **9 asıl + 9 yedek**. **100**'den az üyeli odada 3 yıllık kıdem aranmaz.
++ Oda disiplin kurulu **50 üyeye** kadar 3, fazlasında 5 asıl üye.
++ Oda gelirleri: **giriş ücreti, yıllık aidat, yardım ve bağışlar, kurs ücretleri**. Birlik gelirleri: Birliğe ait mal gelirleri, kurs-eğitim gelirleri, **YMM mühür ücreti, ruhsatname ücreti**, odaların **brüt** gelirinin **%10**'unu geçmeyen pay (3 aylık tahsilattan, izleyen ayın **15**'i akşamına kadar).
++ Birlik genel kurulu **3 yılda bir eylül** ayında toplanır. Her oda **3** temsilciye ek olarak üyelerinin **75'te biri** oranında temsilci seçer. Birlik genel kurulu meslek mensuplarınca uyulması zorunlu mesleki kararlar alır.
++ Birlik yönetim kurulu **9 asıl + 9 yedek** (5'i YMM; başkan en az **5 yıl** YMM), disiplin kurulu **5 + 5** (3'ü YMM), denetleme kurulu **3 + 3** (en az 1 YMM).
+! Gelir ayrımı en sık tuzak: ruhsatname ücreti ve YMM mühür ücreti **Birliğin**, giriş ücreti ve aidat **odanın** gelirleridir. Birlik payı **net** değil **brüt** gelirin %10'u.
+! Genel kurullar: oda **mayıs**, Birlik **eylül**; ikisi de 3 yılda bir.
+
+## Çalışma Esasları
++ İşyeri açılış ve kapanışı en geç **30 gün** içinde odaya bildirilir. Büro tescil belgesi kayıttan itibaren **3 ay** içinde alınır, **2 yılda bir** vize ettirilir.
++ Meslek mensuplarının kurduğu şirketlerde ortaklık durumu tescilden itibaren **30 gün** içinde bildirilir; mirasla geçen paylar en geç **1 yıl** içinde tasfiye edilir.
++ Sözleşmenin asgari unsurları: tarafların açık adresleri, vergi daireleri ve kimlik numaraları, işin amacı ve kapsamı, karşılıklı hak ve yükümlülükler, ücret tutarı ve ödeme şekli, sözleşmenin yeri, tarihi ve süresi. Defter tutma, sürekli danışmanlık, inceleme-denetim işleri için **yazılı sözleşme** gerekir.
++ Sözleşme sona erince defter ve belgeler **1 ay** içinde devir teslim tutanağıyla iade edilir. İş sahibi başka meslek mensubu katmak isterse muvafakat alır; yazılı talepten itibaren **1 hafta** içinde muvafakat verilmezse sözleşme sona ermiş sayılır.
++ Yanından ayrılan ve staj sonrası ruhsat alan kişi **2 yıl** süreyle eski işverenin müşterilerine onların muvafakati olmadan hizmet veremez.
++ Ticari faaliyet yasağı: komandite ortaklık, kollektif şirket ortaklığı, limited şirket müdürlüğü, AŞ yönetim kurulu üyeliği, ticari mümessillik yasak; limited ve anonim şirkette **ortaklık** ile **komanditer** ortaklık serbest.
++ Denetim çalışma kâğıtları **10 yıl** saklanır.
+! "Komanditer ortak olmak yasaktır" şıkkı yanlıştır; yasak olan **komandite** (sınırsız sorumlu) ortaklıktır.
+
+## Disiplin
++ Cezalar: uyarma, kınama, geçici olarak mesleki faaliyetten alıkoyma (**6 aydan az, 1 yıldan çok olmamak üzere**), yeminli sıfatını kaldırma, meslekten çıkarma. Alıkoyma, yeminli sıfatı kaldırma ve meslekten çıkarma **Resmî Gazete'de** ilan edilir.
++ Uyarma: en az **2 kez** yazıyla istenen aidatı haklı gerekçesiz ödememek, adres değişikliğini bildirmemek, mevzuata aykırı tabela…
++ Kınama: asgari ücret tarifesinin altında iş kabul etmek, sahip olunmayan unvanı kullanmak, reklam yasağına uymamak, büro tescil belgesi almamak, yazılı sözleşme yapmamak… **3 yıl** içinde üçüncü uyarmalık eylem de kınama gerektirir.
++ Geçici alıkoyma: ticari faaliyet yasağına uymamak, çalışanlar listesindeyken bağımlı çalışmak… Meslekten çıkarma: ruhsatı kiraya vermek veya kullandırmak, başkasının adıyla beyanname imzalamak… **5 yıl** içinde 2 alıkoymadan sonra yine alıkoymalık eylem → meslekten çıkarma.
++ Eylemden itibaren **5 yıl** geçmişse disiplin soruşturması yapılamaz; savunma için en az **15 gün** verilir.
++ Oda disiplin kurulu kararına **bildirim tarihinden** itibaren **30 gün** içinde Birlik disiplin kuruluna itiraz edilir.
+! Tekerrür kuralları sayı sorusu olarak gelir: 3 yılda 3. uyarma → kınama; 5 yılda 2 alıkoymadan sonra → meslekten çıkarma.
+
+## Etik İlkeler
++ Beş temel etik ilke: **dürüstlük, tarafsızlık, mesleki yeterlilik ve özen, gizlilik, mesleki davranış**.
++ Beş ana tehdit: **kişisel çıkar, yeniden değerlendirme, taraf tutma, yakınlık, yıldırma**.
++ Kişisel çıkar: müşteride finansal çıkar, tek müşteriye aşırı bağımlılık, koşullu ücret… Yeniden değerlendirme: tasarımına katıldığı sistem veya oluşturduğu kayıtlar hakkında rapor vermek. Yıldırma: görevden alınma tehdidi, ücret indirimi için kapsamı daraltma baskısı.
++ Yakınlık: önemsiz olanlar hariç müşteriden **hediye** veya ayrıcalıklı muamele kabul etmek, eski ortağın müşteride yönetici olması, uzun süreli ilişki.
++ Önlemler: meslek, mevzuat veya düzenlemelerle oluşturulanlar (mesleğe giriş eğitimi, staj ve deneyim şartları, sürekli mesleki gelişim, kurumsal yönetim düzenlemeleri, mesleki standartlar…) ve işe özgü olanlar (işi görev almayan bir meslek mensubuna gözden geçirtmek, bağımsız üçüncü kişiye danışmak, ekip değişikliği…).
++ Gizli bilgi; müşterinin izni, yasal süreçte belge sunma zorunluluğu veya kanuna aykırılığın yetkili kamu otoritesine bildirilmesi gibi hâllerde açıklanabilir.
+! İlke ile tehdit karışır: "tarafsızlık" ilkedir, "taraf tutma" tehdittir. Önemsiz olmayan hediye **yakınlık** tehdidi örneğidir.
+
+## Haksız Rekabet ve Reklam
++ Meslek mensupları arası haksız rekabet: muhasebe ve denetim standartlarına uymamak, ruhsat kiralamak, gerçeğe aykırı belge düzenlemek, işin sonunda e-Birlik üzerinden **30 gün** içinde defter teslim tutanağı düzenlememek…
++ Ücret ve mali uygulamalarla haksız rekabet: **asgari ücret tarifesinin altında** ücret istemek veya ücretsiz hizmet vermek, ücret borcu olan müşteriye hizmet vermek, makbuz düzenlememek…
++ Reklam yoluyla haksız rekabet: meslektaşların dürüstlüğü hakkında asılsız beyan, kötüleme, asılsız ihbar…
++ Serbest olanlar: personel için iş ilanı vermek, mesleki kitaplarda meslek ve akademik unvanı kullanmak, mevcut müşterilere bilgilendirme yapmak.
++ Oda haksız rekabetle mücadele kurulu en az **3 yıl** kıdemli en az **3** üye; Birlik kurulu en az **5 yıl** kıdemli en az **5** üye (yönetim kurullarınca atanır).
+! Hangi başlıkta olduğu sorulur: ruhsat kiralama "meslek mensupları arası", ücret borçlu müşteriye hizmet "ücret ve mali uygulamalar", kötüleme "reklam yoluyla" başlığındadır.
+
+## Staj, Sınav ve SMG
++ Staja başlamak için staja giriş sınavından en az **60** puan. Stajda toplam en fazla **1 yıl** ara verilebilir (mücbir sebep, yurt dışı eğitim ve çalışma hariç); TESMER kurs ve seminerleri en fazla **6 ay** staj sayılır.
++ Denetimde bir yılda **3 kez** mazeretsiz staj yerinde bulunmayanın stajı iptal edilir; iptale **15 gün** içinde Birliğe itiraz.
++ Staj tezkiyesi 100 üzerinden; **80 ve üzeri** olumlu. SMMM sınavına girmek için staj değerlendirme notu en az **80**.
++ SMMM ve YMM sınavları yılda **3 kez** yapılır; yer ve günler sınavdan en az **1 ay** önce ilan edilir; sonuçlar **2 ay** içinde ilan edilir; itiraz açıklanmadan itibaren **7 gün** içinde elektronik ortamda Birliğe.
++ SMMM sınavında başarı: **her konudan en az 50**, aritmetik ortalama en az **60** (staj tezkiye notu ayrı ders gibi ortalamaya girer). YMM sınavında her konudan 50, ortalama **65**.
++ Başarısız olan ilk sınav tarihinden itibaren **2 yıl** içinde açılan sınavlara girebilir; bu sürede başarısız olan veya hakkını kullanmayan **6 ay** sınavlara alınmaz. Kopya çeken veya veren **1 yıl** sınava alınmaz.
++ SMMM sınav konuları: finansal muhasebe, finansal tablolar ve analizi, maliyet muhasebesi, muhasebe denetimi, mali mevzuat (vergi), hukuk, sermaye piyasası mevzuatı, meslek hukuku.
++ Sürekli mesleki geliştirme: yılda en az **30**, 3 yılda en az **120** kredi; bunun yılda **15**, 3 yılda **60** kredisi doğrulanabilir eğitimden. 3 yılda etik ve mesleki çalışma standartlarından en az **3**, denetim standartlarından en az **2** kredi. Günde en fazla **7** kredi; **50 dakikalık** ders saatine en az %80 katılım = 1 kredi.
+! Ortalama soruları: 8 dersin puanı + staj tezkiye notu birlikte ortalanır; bir dersin 50'nin altında kalması ortalama 60'ı geçse bile başarısızlıktır.

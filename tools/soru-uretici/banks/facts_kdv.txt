@@ -1,0 +1,160 @@
+@ KDV | Konu ve vergiyi doğuran olay | KDV'nin konusu ve vergiyi doğuran olaya
+? Vergiye tabi hizmetlerden işletme sahibinin, personelinin veya diğer kişilerin karşılıksız yararlanması KDV Kanunu'na göre nasıl değerlendirilir?
+= Hizmet sayılır ve KDV'ye tabidir
+~ Teslim sayılır | KDV'nin konusu dışındadır | Tam istisnadır | Kısmi istisnadır
+! KDVK 5 (2023/3 klasik sınavında soruldu).
+
+? Vergiye tabi malların işletme sahibi tarafından işletmeden çekilmesi KDV açısından nasıl değerlendirilir?
+= Teslim sayılır
+~ Hizmet sayılır | KDV'nin konusu dışındadır | İthalat sayılır | İstisnadır
+! KDVK 3/b.
+
+? Türkiye'de yapılmayan ve yalnızca yurt dışında faydalanılan bir hizmet KDV açısından nasıl değerlendirilir?
+= KDV'nin konusu dışındadır
+~ Genel oranda KDV'ye tabidir | %10 oranında KDV'ye tabidir | Sorumlu sıfatıyla beyan edilir | Kısmi istisnadır
+! KDVK 6/b (2026/1 testinde soruldu).
+
+? Türkiye'de ifa edilen bir pazarlama hizmeti yurt dışındaki bir firmaya verildiğinde KDV açısından hangisi doğrudur?
+= İşlem Türkiye'de yapıldığı için KDV'nin konusuna girer
+~ Her durumda KDV'nin konusu dışındadır | İthalat sayılır | Hizmeti alan sorumlu sıfatıyla beyan eder | Damga vergisine tabidir, KDV'ye tabi değildir
+! KDVK 6 (2026/2 testinde soruldu); şartları varsa hizmet ihracatı istisnası ayrıca değerlendirilir.
+
+? İthalatta KDV'de vergiyi doğuran olay, ithal edilen mal gümrük vergisine tabi değilse ne zaman meydana gelir?
+= Gümrük beyannamesinin tescili ile
+~ Malın gümrüğe gelmesiyle | Faturanın düzenlenmesiyle | Bedelin ödenmesiyle | Malın satılmasıyla
+! KDVK 10/d.
+
+? Mal tesliminden önce fatura düzenlenmesi halinde KDV'de vergiyi doğuran olay ne zaman meydana gelir?
+= Faturada gösterilen miktarla sınırlı olarak fatura düzenlenince
+~ Malın teslim edildiği anda | Bedelin tahsil edildiği anda | Ayın son gününde | Beyanname verildiğinde
+! KDVK 10/a.
+
+@ KDV | İstisnalar | KDV istisnalarına
+? Gümrük beyannamesi ile yapılan mal ihracında ihracat istisnası hangi dönemin KDV beyannamesinde beyan edilir?
+= Gümrük beyannamesinin kapanma tarihini içeren dönemde
+~ Faturanın düzenlendiği dönemde | Malın üretildiği dönemde | Bedelin tahsil edildiği dönemde | Yıl sonu Aralık döneminde
+! 2025/1 klasik sınav cevabı.
+
+? İhraç kaydıyla teslim edilen malın ihraç edilmesi gereken süre nedir?
+= İhracatçıya teslim tarihini izleyen ay başından itibaren 3 ay
+~ Teslim tarihinden itibaren 1 ay | Teslim tarihini izleyen ay başından itibaren 6 ay | Teslim tarihinden itibaren 15 gün | Teslim yılının sonuna kadar
+! KDVK 11/1-c.
+
+? İhraç kaydıyla teslimde tecil edilecek KDV tutarı için hangisi doğrudur?
+= İhraç kaydıyla teslim bedeli üzerinden hesaplanan vergiden fazla olamaz
+~ Dönemin hesaplanan KDV'sinin tamamı tecil edilir | İndirilecek KDV kadar tecil edilir | Teslim bedelinin %18'i tecil edilir | Tecil edilen vergi iade edilir
+! Ödenmesi gereken vergi bundan azsa o tutar tecil edilir.
+
+? Basit usulde vergilendirilen mükelleflerin teslim ve hizmetleri KDV açısından nasıl değerlendirilir?
+= KDV'den istisnadır
+~ Genel oranda KDV'ye tabidir | %1 oranında KDV'ye tabidir | Alıcı tarafından tevkif edilir | %10 oranında KDV'ye tabidir
+! KDVK 17/4-b.
+
+? Banka ve sigorta muameleleri vergisi kapsamına giren işlemler KDV açısından nasıl değerlendirilir?
+= KDV'den istisnadır
+~ Genel oranda KDV'ye tabidir | %10 oranında KDV'ye tabidir | Tam istisnadır ve yüklenilen KDV iade edilir | KDV'ye ve BSMV'ye birlikte tabidir
+! KDVK 17/4-e.
+
+@ KDV | Matrah ve oran | KDV matrahına
+? KDV Kanunu'nun 23. maddesine göre altından mamul ziynet eşyası teslimlerinde matrah nasıl belirlenir?
+= Satış bedelinden külçe altın bedeli düşülerek
+~ Satış bedelinin tamamı üzerinden | Külçe altın bedeli üzerinden | Satış bedelinin yarısı üzerinden | Alış ve satış bedeli toplamı üzerinden
+! KDVK 23/e (2025/2 klasik sınavında soruldu).
+
+? Piyango ve şans oyunlarında KDV'nin özel matrahı nedir?
+= Oyuna katılma bedeli
+~ Dağıtılan ikramiye tutarı | Bilet basım maliyeti | Hasılatın yarısı | Organizatörün net kârı
+! KDVK 23/a.
+
+? Gümrük depolarında ve müzayede mahallerinde yapılan satışlarda KDV matrahı nedir?
+= Kesin satış bedeli
+~ Muhammen bedel | Gümrük kıymeti | Satış bedelinin yarısı | Alış bedeli
+! KDVK 23/d.
+
+? Profesyonel sanatçıların yer aldığı gösteri ve konserlerde KDV matrahı hangisidir?
+= Mahal giriş bedeli ile bu mahallerde yapılan teslim ve hizmet bedelleri
+~ Sanatçıya ödenen ücret | Yalnızca bilet bedelinin yarısı | Salon kira bedeli | Organizasyon maliyeti
+! KDVK 23/c.
+
+? Teslim bedelinin dövizle ifade edildiği bir satışta satıcı lehine sonradan oluşan ve alıcıya fatura edilen kur farkı KDV açısından nasıl değerlendirilir?
+= KDV matrahına dahildir
+~ KDV'nin konusu dışındadır | İstisnadır | Yalnızca yarısı matraha dahildir | Sorumlu sıfatıyla beyan edilir
+! KDVK 24/c; dönem sonu değerleme kur farkı ise KDV konusu değildir.
+
+? KDV'nin genel oranı ile indirimli oranları hangisinde doğru verilmiştir?
+= %20 genel; %10 ve %1 indirimli
+~ %18 genel; %8 ve %1 indirimli | %20 genel; %8 ve %1 indirimli | %20 genel; %10 ve %5 indirimli | %18 genel; %10 ve %1 indirimli
+! 10.07.2023'ten itibaren.
+
+@ KDV | İndirim ve iade | KDV indirimine
+? VUK 322 kapsamında değersiz hale gelen alacaklara ait KDV için hangisi doğrudur?
+= Alıcının ödemediği KDV indirim konusu yapılamaz
+~ Alıcı tarafından ödenmeyen KDV iade edilir | Satıcı bu KDV'yi indirilecek KDV'ye ekler | Değersiz alacak KDV'si tam istisnadır | Satıcı hesaplanan KDV'yi düzeltemez
+! KDVK 30/e (2024/2 klasik sınavında indirilemeyecek KDV listesinde soruldu).
+
+? Son kullanma tarihi geçtiği için imha edilen ilaçlara ait yüklenilen KDV nasıl değerlendirilir?
+= İndirim konusu yapılamaz; indirilmişse düzeltilir
+~ Tamamı indirilir | Yarısı indirilir | İade edilir | Gelecek yıl indirilir
+! KDVK 30/c (2026/1 testindeki dönem KDV hesabında indirilecek KDV'den düşülmüştür).
+
+? İhracat istisnasında iade talep edilmiyorsa KDV beyannamesindeki "yüklenilen KDV" alanı nasıl doldurulur?
+= 0 olarak doldurulur
+~ İhracat bedelinin %20'si yazılır | Hesaplanan KDV yazılır | Devreden KDV yazılır | Boş bırakılamaz, tahmini tutar yazılır
+! 2025/1 klasik sınav cevabı.
+
+@ KDV | Sorumluluk ve tevkifat | KDV sorumluluğu ve tevkifata
+? Yurt dışındaki bir firmadan alınan ve Türkiye'de faydalanılan danışmanlık hizmetinin KDV'si nasıl ödenir?
+= Hizmeti alan, sorumlu sıfatıyla 2 No.lu beyannameyle beyan edip öder
+~ Yurt dışındaki firma 1 No.lu beyannameyle öder | KDV'nin konusu dışındadır | Gümrük idaresine ödenir | Hizmet ihracatı istisnası uygulanır
+! KDVK 9.
+
+? Sorumlu sıfatıyla beyan edilen KDV, hizmeti alanın 1 No.lu beyannamesinde ne zaman indirilebilir?
+= Ödenmesi şartıyla, ödendiği döneme ait beyannamede
+~ Beyan edildiği anda, ödemeye bakılmaksızın | İzleyen yılın Aralık döneminde | Yalnızca iade yoluyla | Hiçbir zaman indirilemez
+! 2026/2 testindeki KDV hesabında sorumlu sıfatıyla ödenen KDV indirilecek KDV'ye eklenmiştir.
+
+? Belirlenmiş alıcılara verilen işgücü temin hizmetinde KDV tevkifat oranı nedir?
+= 9/10
+~ 2/10 | 5/10 | 7/10 | 10/10
+! KDV GUT I/C-2.1.3.
+
+? Fason olarak yaptırılan tekstil ve konfeksiyon işlerinde KDV tevkifat oranı nedir?
+= 7/10
+~ 2/10 | 4/10 | 5/10 | 9/10
+! KDV GUT I/C-2.1.3.
+
+? Servis taşımacılığı hizmetlerinde KDV tevkifat oranı nedir?
+= 5/10
+~ 2/10 | 3/10 | 7/10 | 9/10
+! KDV GUT I/C-2.1.3.
+
+? Yapım işleri ile bu işlerle birlikte ifa edilen mühendislik-mimarlık hizmetlerinde KDV tevkifat oranı nedir?
+= 4/10
+~ 2/10 | 3/10 | 5/10 | 9/10
+! KDV GUT I/C-2.1.3.
+
+? Belirlenmiş alıcılara verilen ticari reklam hizmetlerinde KDV tevkifat oranı nedir?
+= 3/10
+~ 2/10 | 4/10 | 5/10 | 7/10
+! KDV GUT I/C-2.1.3.
+
+? 2026 yılında kısmi KDV tevkifatı uygulanması için işlem bedelinin hangi tutarı aşması gerekir?
+= KDV dahil 12.000 TL
+~ KDV hariç 12.000 TL | KDV dahil 9.900 TL | KDV dahil 6.900 TL | KDV dahil 20.000 TL
+! 2026 fatura düzenleme sınırı 12.000 TL'dir.
+
+@ KDV | Beyan ve ödeme | KDV beyanı ve ödemesine
+? 1 No.lu KDV beyannamesi ne zamana kadar verilir ve vergi ne zamana kadar ödenir?
+= İzleyen ayın 28'i akşamına kadar verilir ve ödenir
+~ İzleyen ayın 24'ünde verilir, 26'sında ödenir | İzleyen ayın 26'sına kadar verilir ve ödenir | İzleyen ayın 20'sine kadar verilir, ay sonuna kadar ödenir | İzleyen ayın 15'ine kadar verilir ve ödenir
+! KDVK 41, 46.
+
+? İthalde alınan KDV ne zaman ödenir?
+= Gümrük vergisiyle birlikte, gümrük vergisinin ödenmesi gereken süre içinde
+~ İzleyen ayın 28'inde | Malın satıldığı ayı izleyen ayın 26'sında | Yıl sonunda | İthalatçının talep ettiği tarihte
+! KDVK 46.
+
+? İhracat istisnası kapsamındaki mal ihracı KDV beyannamesinde hangi bölümde gösterilir?
+= İstisnalar bölümünde, 301 kodlu satırda
+~ Matrah bölümünde genel oranla | Tevkifat bölümünde | Sorumlu sıfatıyla beyan bölümünde | Hiçbir bölümde gösterilmez
+! 2025/1 klasik sınav cevabı.

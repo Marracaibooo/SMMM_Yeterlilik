@@ -1,0 +1,786 @@
+// Muhasebe Denetimi bilgi bankası — 2. bölüm: Etik Kurallar, KYS 1-2, BDS'ler (Türkiye Denetim Standartları)
+
+@k Etik/KYS
+@konu Etik Kurallar: temel ilkeler
+@ref Etik Kurallar
+@c 2026/2
++ Etik Kurallar'daki temel ilkeler dürüstlük, tarafsızlık, mesleki yeterlilik ve özen, sır saklama ve mesleki davranıştır.
+- Etik Kurallar'daki temel ilkeler kârlılık, gizlilik, rekabet ve hesap verebilirliktir.
+
++ Dürüstlük ilkesi; tüm mesleki ve iş ilişkilerinde açık sözlü ve doğru sözlü olmayı, adil davranmayı ve baskı altında dahi uygun şekilde hareket etme gücünü içerir.
+- Dürüstlük ilkesi, denetçinin yalnızca vergi mevzuatına uygun davranmasını ifade eder.
+
++ Denetçi, yanlış veya yanıltıcı bir ifade içerdiğine inandığı rapor ve bilgilerle bilerek ilişkilendirilmemelidir.
+- Denetçi, ücreti ödendiği sürece yanıltıcı bilgiler içeren raporlarla ilişkilendirilebilir.
+
++ Mesleki yeterlilik ve özen ilkesi, mesleki bilgi ve becerinin gerekli seviyede tutulmasını ve standartlara uygun özenle hareket edilmesini gerektirir.
+- Mesleki yeterlilik ve özen ilkesi, yalnızca denetçinin lisans diplomasına sahip olmasını gerektirir.
+
++ Sır saklama yükümlülüğü, mesleki ilişki sona erdikten sonra da devam eder.
+- Sır saklama yükümlülüğü, denetim sözleşmesi sona erdiğinde ortadan kalkar.
+
++ Muhasebe mesleğinin ayırt edici özelliklerinden biri, kamu yararına hareket etme sorumluluğunu üstlenmesidir.
+- Muhasebe mesleğinin temel sorumluluğu yalnızca ücret ödeyen müşterinin çıkarlarını korumaktır.
+
++ Mevzuatın Etik Kurallar'dan daha kısıtlayıcı hükümler içermesi halinde denetçi mevzuata uyar.
+- Mevzuatın Etik Kurallar'dan daha kısıtlayıcı olduğu durumlarda denetçi yalnızca Etik Kurallar'a uyar.
+
+#tanim
+? Bağımsız Denetçiler için Etik Kurallara göre {t} hangi temel ilkeyi ifade eder?
+= Dürüstlük :: tüm mesleki ve iş ilişkilerinde açık sözlü, doğru sözlü ve adil olmak ile baskı altında dahi doğru davranma gücüne sahip olmak
+= Tarafsızlık :: önyargı, çıkar çatışması veya başkalarının aşırı etkisinin mesleki veya ticari yargıları etkilemesine izin vermemek
+= Mesleki yeterlilik ve özen :: mesleki bilgi ve beceriyi gerekli seviyede tutmak ve uygulanabilir standartlara uygun olarak özenle hareket etmek
+= Sır saklama :: mesleki ve iş ilişkileri sonucunda elde edilen bilgilerin gizliliğine saygı göstermek
+= Mesleki davranış :: ilgili mevzuata uymak ve mesleğin itibarını zedeleyecek davranışlardan kaçınmak
+~ Bağımsızlık
+~ Mesleki şüphecilik
+
+@konu Etik Kurallar: tehditler ve bağımsızlık
+@ref Etik Kurallar
++ Temel ilkelere uyumu tehdit eden unsurlar kişisel çıkar, kendi kendini denetleme, savunuculuk, yakınlık ve yıldırma tehditleridir.
+- Etik Kurallar'da tehditler yalnızca kişisel çıkar ve yıldırma tehdidi olarak ikiye ayrılır.
+
++ Kavramsal çerçeve yaklaşımında denetçi, temel ilkelere uyumu tehdit eden unsurları belirler, değerlendirir ve ele alır.
+- Kavramsal çerçeve yaklaşımında denetçi tehditleri yalnızca belgeler; değerlendirme yapmaz.
+
++ Tehditler kabul edilebilir düzeyde değilse denetçi bunları ortadan kaldırır, önlemlerle kabul edilebilir düzeye indirir ya da işi reddeder veya sonlandırır.
+- Tehditler kabul edilebilir düzeyde olmasa da müşteri onay verirse denetçi işe devam eder.
+
++ Bağımsızlık, düşünce bağımsızlığı ve görünüşte bağımsızlık olmak üzere iki unsurdan oluşur.
+- Bağımsızlık yalnızca görünüşte bağımsızlıktan oluşur; düşünce bağımsızlığı aranmaz.
+
++ Bir denetim işi için şarta bağlı (koşullu) ücret alınması kabul edilemez.
+- Bir denetim işi için şarta bağlı ücret alınması, ücret düşükse kabul edilebilir.
+
++ Denetçinin, denetlenen işletmenin finansal tablolarını hazırlayıp ardından bunları denetlemesi kendi kendini denetleme tehdidi yaratır.
+- Denetçinin, denetlenen işletmenin finansal tablolarını hazırlaması yalnızca savunuculuk tehdidi yaratır.
+
++ Denetçinin bir davada denetlenen işletmenin tutumunu desteklemesi savunuculuk tehdidi yaratır.
+- Denetçinin bir davada denetlenen işletmenin tutumunu desteklemesi yakınlık tehdidi yaratır.
+
++ Uzun süreli ilişki veya yakın aile bağları nedeniyle müşteriye karşı aşırı anlayışlı olunması yakınlık tehdidi yaratır.
+- Uzun süreli müşteri ilişkisi hiçbir tehdit yaratmaz.
+
++ Denetçinin gerçek veya algılanan baskılar nedeniyle tarafsız davranmaktan alıkonulması yıldırma tehdididir.
+- Denetçinin işten çıkarılma tehdidiyle baskı altına alınması savunuculuk tehdididir.
+
+#tanim
+? Bağımsız Denetçiler için Etik Kurallara göre {t} durumu hangi tehdit türüne örnektir?
+= Kişisel çıkar tehdidi :: denetim ekibi üyesinin denetlenen işletmede doğrudan mali çıkarının bulunması
+= Kendi kendini denetleme tehdidi :: denetçinin, daha önce kendisinin hazırladığı muhasebe kayıtlarını denetlemesi
+= Savunuculuk tehdidi :: denetçinin bir davada denetlenen işletmenin tutumunu desteklemesi
+= Yakınlık tehdidi :: denetim ekibi üyesinin yakın akrabasının denetlenen işletmede finans müdürü olması
+= Yıldırma tehdidi :: işletme yönetiminin, tartışmalı bir muhasebe uygulaması kabul edilmezse denetçiyi değiştirmekle tehdit etmesi
+~ Önemlilik tehdidi
+~ Örnekleme tehdidi
+
+#tanim
+? Bağımsız Denetçiler için Etik Kurallara göre {t} durumu öncelikle hangi tehdidi yaratır?
+= Kişisel çıkar tehdidi :: denetim kuruluşunun toplam gelirinin önemli bir kısmının tek bir müşteriden elde edilmesi
+= Kendi kendini denetleme tehdidi :: denetçinin, finansal tablolara yansıyan bir değerlemeyi kendisinin yapmış olması
+= Savunuculuk tehdidi :: denetçinin müşterisinin paylarının satışını tanıtması
+= Yakınlık tehdidi :: kıdemli bir denetçinin aynı müşteride uzun yıllar görev yapması
+= Yıldırma tehdidi :: denetçiye, ücret indirimi kabul edilmezse sözleşmenin feshedileceğinin söylenmesi
+~ Tespit riski
+
+@konu Kalite yönetimi (KYS 1)
+@ref KYS 1
+@c 2026/1
++ KYS 1'e göre kalite yönetim sistemi; risk değerlendirme süreci, yönetişim ve liderlik, ilgili etik hükümler, müşteri ilişkilerinin ve işlerin kabulü ve devamı, işin yürütülmesi, kaynaklar, bilgi ve iletişim ile izleme ve iyileştirme süreci bileşenlerinden oluşur.
+- KYS 1'e göre kalite yönetim sistemi yalnızca izleme ve iyileştirme sürecinden oluşur.
+
++ Kalite yönetim sistemine ilişkin nihai sorumluluk ve hesap verebilirlik, firmanın en üst yöneticisine veya yönetici ortaklarına aittir.
+- Kalite yönetim sistemine ilişkin nihai sorumluluk, her denetimin sorumlu denetçisine aittir.
+- Kalite yönetim sistemine ilişkin nihai sorumluluk Kamu Gözetimi Kurumuna aittir.
+
++ Firma kalite hedeflerini belirler, bu hedeflere ilişkin kalite risklerini tespit edip değerlendirir ve bu risklere yönelik karşılıklar tasarlayıp uygular.
+- KYS 1'e göre kalite hedefleri firma tarafından değil, her denetimde müşteri tarafından belirlenir.
+
++ Kalite yönetim sisteminden nihai olarak sorumlu kişi sistemi en az yılda bir defa değerlendirir.
+- Kalite yönetim sistemi yalnızca kalite güvence incelemesi yapılan yıllarda değerlendirilir.
+
++ Borsada işlem gören işletmelerin finansal tablo denetimleri için denetimin kalitesinin gözden geçirilmesi zorunludur.
+- Borsada işlem gören işletmelerin denetimlerinde denetimin kalitesinin gözden geçirilmesi isteğe bağlıdır.
+
++ Denetlenen işletmenin iç kontrol sistemi, denetim firmasının kalite yönetim sisteminin bileşenlerinden biri değildir.
+- Denetlenen işletmenin iç kontrol sistemi, denetim firmasının kalite yönetim sisteminin bileşenlerindendir.
+
+#kume
+? KYS 1'e göre aşağıdakilerden hangisi kalite yönetim sisteminin bileşenlerinden biri değildir?
+?+ KYS 1'e göre aşağıdakilerden hangisi kalite yönetim sisteminin bileşenlerinden biridir?
+= Firmanın risk değerlendirme süreci
+= Yönetişim ve liderlik
+= İlgili etik hükümler
+= Müşteri ilişkilerinin ve belirli işlerin kabulü ve devamı
+= İşin yürütülmesi
+= Kaynaklar
+= Bilgi ve iletişim
+= İzleme ve iyileştirme süreci
+~ Denetlenen işletmenin iç kontrol sistemi
+~ Denetlenen işletmenin risk yönetim komitesi
+~ Mesleki sorumluluk sigortası
+~ Denetim ücreti tarifesi
+
+@konu Denetimin kalitesinin gözden geçirilmesi (KYS 2)
+@ref KYS 2
+@c 2026/2
++ Denetimin kalitesini gözden geçiren kişi denetim ekibinin bir üyesi değildir.
+- Denetimin kalitesini gözden geçiren kişi denetim ekibinin bir üyesidir ve saha çalışmasına katılır.
+
++ Denetimin kalitesinin gözden geçirilmesi, sorumlu denetçinin işin yürütülmesine ve kalitesine ilişkin sorumluluğunu ortadan kaldırmaz.
+- Denetimin kalitesinin gözden geçirilmesi yapıldığında işin kalitesine ilişkin sorumluluk gözden geçirene geçer.
+
++ Denetimin kalitesinin gözden geçirilmesi tamamlanmadan denetim raporu tarihlendirilemez.
+- Denetimin kalitesinin gözden geçirilmesi, denetim raporu yayımlandıktan sonra yapılır.
+
++ Aynı işte sorumlu denetçi olarak görev yapmış bir kişi, ancak iki yıllık soğuma süresi geçtikten sonra o işte kalite gözden geçirici olarak atanabilir.
+- Aynı işte sorumlu denetçi olarak görev yapmış bir kişi, ertesi yıl o işte kalite gözden geçirici olarak atanabilir.
+
++ Kalite gözden geçirici; yeterli yetkinliğe, zamana ve uygun yetkiye sahip olmalı, tarafsızlığını ve ilgili etik hükümlere uyumunu korumalıdır.
+- Kalite gözden geçirici için yetkinlik şartı aranmaz; sorumlu denetçinin belirlediği herhangi bir personel olabilir.
+
++ Kalite gözden geçirici, ekibin yaptığı önemli yargıları ve vardığı sonuçları nesnel olarak değerlendirir.
+- Kalite gözden geçirici, ekibin tüm çalışma kâğıtlarını yeniden hazırlar.
+
+#sayi
+? KYS 2'ye göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Aynı işte sorumlu denetçi olarak görev yapmış bir kişinin o işte kalite gözden geçirici olarak atanabilmesi için en az …… soğuma süresi geçmesi gerekir.
+= iki yıllık
+~ altı aylık | bir yıllık | üç yıllık | beş yıllık
+
+@konu Denetimde kalite yönetimi (BDS 220)
+@ref BDS 220
++ Sorumlu denetçi, denetimde kalitenin yönetilmesi ve sağlanmasından genel olarak sorumludur.
+- Denetimde kalitenin sağlanmasından yalnızca firmanın kalite yönetiminden sorumlu ortağı sorumludur.
+
++ Sorumlu denetçi, denetim boyunca yeterli ve uygun düzeyde işe dahil olmalıdır.
+- Sorumlu denetçinin yalnızca raporun imzalanması aşamasında işe dahil olması yeterlidir.
+
++ Ekip içindeki görüş ayrılıkları denetim raporu tarihinden önce çözülmelidir.
+- Ekip içindeki görüş ayrılıkları denetim raporu yayımlandıktan sonra çözülür.
+
++ Sorumlu denetçi, ekibin yönlendirilmesi, gözetimi ve yapılan işin gözden geçirilmesinin niteliğini ve kapsamını belirler.
+- Ekibin yönlendirilmesi ve gözetimi denetlenen işletmenin iç denetim birimine aittir.
+
+@k Risk
+@konu İşin kabulü ve ön koşullar (BDS 210)
+@ref BDS 210
+@c 2026/1, 2026/2
++ Denetimin ön koşulları, kabul edilebilir bir finansal raporlama çerçevesinin bulunması ve yönetimin sorumluluklarını kabul ettiğinin teyit edilmesidir.
+- Denetimin ön koşulu, işletmenin son üç yıldır olumlu görüş almış olmasıdır.
+
++ Yönetim; finansal tabloların uygulanabilir çerçeveye uygun hazırlanmasından ve önemli yanlışlık içermemesi için gerekli iç kontrolden sorumlu olduğunu kabul etmelidir.
+- Yönetim, iç kontrol sisteminin tasarımına ilişkin sorumluluğun denetçide olduğunu kabul etmelidir.
+
++ Yönetim, denetçiye finansal tablolarla ilgili tüm bilgilere ve ilave bilgilere erişim ile kanıt elde etmek için gerekli kişilere sınırsız erişim sağlamayı kabul etmelidir.
+- Yönetim, denetçinin işletme personeliyle görüşmesini sınırlandırma hakkını saklı tutar.
+
++ Yönetim, denetimin kapsamını görüş bildirmekten kaçınmayla sonuçlanacak şekilde sınırlandırırsa, mevzuat gerektirmedikçe denetçi işi kabul etmez.
+- Yönetim denetimin kapsamını sınırlandırırsa denetçi işi kabul eder ve olumlu görüş verir.
+
++ Denetim sözleşmesinin şartları; denetimin amacı ve kapsamını, denetçinin ve yönetimin sorumluluklarını ve uygulanabilir finansal raporlama çerçevesini içerir.
+- Denetim sözleşmesinde denetçinin sorumluluklarına yer verilmez.
+
++ Tekrarlanan denetimlerde denetçi, sözleşme şartlarının yeniden gözden geçirilmesi gerekip gerekmediğini değerlendirir.
+- Tekrarlanan denetimlerde sözleşme şartları hiçbir durumda değiştirilemez.
+
+#kume
+? BDS 210'a göre aşağıdakilerden hangisi yönetimin denetimin ön koşulu olarak kabul etmesi gereken sorumluluklardan biri değildir?
+= Finansal tabloların uygulanabilir finansal raporlama çerçevesine uygun olarak hazırlanması
+= Önemli yanlışlık içermeyen finansal tabloların hazırlanması için gerekli iç kontrolün sağlanması
+= Denetçiye finansal tablolarla ilgili tüm bilgilere erişim sağlanması
+= Denetçinin talep edeceği ilave bilgilerin sağlanması
+= Denetçinin kanıt elde etmek için gerekli gördüğü kişilere sınırsız erişimin sağlanması
+~ İç kontrol eksikliklerinin yönetime bildirilmesi
+~ İç denetçilerin dış denetçiye yardım etmesi
+~ Önemlilik düzeyinin yönetim tarafından belirlenmesi
+~ Olumlu görüş verileceğinin önceden kabul edilmesi
+
+@konu Planlama (BDS 300)
+@ref BDS 300
++ Denetimin planlanması, genel denetim stratejisinin oluşturulmasını ve bir denetim planı geliştirilmesini içerir.
+- Denetimin planlanması yalnızca denetim ekibinin belirlenmesinden ibarettir.
+
++ Planlama, denetimin başında tamamlanan tek seferlik bir aşama değil, denetim boyunca devam eden ve tekrarlanan bir süreçtir.
+- Planlama denetimin başında tamamlanır ve sonradan değiştirilemez.
+
++ Denetim planı; risk değerlendirme prosedürlerinin, ilave denetim prosedürlerinin ve diğer prosedürlerin niteliğini, zamanlamasını ve kapsamını içerir.
+- Denetim planı yalnızca denetim ücretinin hesaplanmasına ilişkin bilgileri içerir.
+
++ Sorumlu denetçi ve denetim ekibinin diğer kilit üyeleri planlamaya katılır.
+- Denetimin planlanmasına yalnızca ekibin en az tecrübeli üyeleri katılır.
+
+@konu Risk değerlendirmesi (BDS 315)
+@ref BDS 315
++ Risk değerlendirme prosedürleri; yönetim ve işletmedeki diğer kişilere soru sorma, analitik prosedürler ile gözlem ve incelemeyi içerir.
+- Risk değerlendirme prosedürleri yalnızca dış teyit gönderilmesinden oluşur.
+
++ Risk değerlendirme prosedürleri tek başına, denetim görüşüne dayanak oluşturacak yeterli ve uygun denetim kanıtı sağlamaz.
+- Risk değerlendirme prosedürleri tek başına denetim görüşüne dayanak oluşturacak yeterli kanıt sağlar.
+
++ Denetçi; işletmeyi ve çevresini, uygulanabilir finansal raporlama çerçevesini ve işletmenin iç kontrol sistemini anlar.
+- Denetçinin işletmenin iç kontrol sistemini anlaması gerekmez; yalnızca kayıtları inceler.
+
++ İç kontrol sisteminin bileşenleri; kontrol çevresi, işletmenin risk değerlendirme süreci, iç kontrol sistemini izleme süreci, bilgi sistemi ve iletişim ile kontrol faaliyetleridir.
+- İç kontrol sisteminin bileşenleri; bütçe, satış, üretim ve finansman faaliyetleridir.
+
++ Önemli yanlışlık riskleri, finansal tablo düzeyinde ve işlem sınıfları, hesap bakiyeleri ve açıklamalara ilişkin yönetim beyanları düzeyinde belirlenir.
+- Önemli yanlışlık riskleri yalnızca finansal tablo düzeyinde değerlendirilir.
+
++ Doğal risk faktörleri karmaşıklık, sübjektiflik, değişim, belirsizlik ile yönetimin taraflılığına veya hileye açıklıktır.
+- Doğal risk faktörleri yalnızca işletmenin büyüklüğü ve çalışan sayısıdır.
+
++ Doğal risk spektrumunun üst ucuna yakın değerlendirilen riskler önemli risk olarak belirlenir.
+- Önemli riskler, doğal risk spektrumunun alt ucunda yer alan risklerdir.
+
++ Denetim ekibi üyeleri arasında, finansal tabloların önemli yanlışlığa açık olabileceği alanlar tartışılır.
+- Denetim ekibi içinde önemli yanlışlık riskleri tartışılmaz; her denetçi yalnızca kendi alanını değerlendirir.
+
+#kume
+? BDS 315'e göre aşağıdakilerden hangisi iç kontrol sisteminin bileşenlerinden biri değildir?
+?+ BDS 315'e göre aşağıdakilerden hangisi iç kontrol sisteminin bileşenlerinden biridir?
+= Kontrol çevresi
+= İşletmenin risk değerlendirme süreci
+= İşletmenin iç kontrol sistemini izleme süreci
+= Bilgi sistemi ve iletişim
+= Kontrol faaliyetleri
+~ Denetçinin tespit riski
+~ Önemlilik düzeyi
+~ Dış teyit süreci
+~ Denetim örneklemesi
+
+#kume
+? BDS 315'e göre aşağıdakilerden hangisi risk değerlendirme prosedürlerinden biri değildir?
+= Yönetime ve işletmedeki diğer kişilere soru sorma
+= Analitik prosedürler
+= Gözlem
+= İnceleme
+~ Bakiyelerin dış teyit mektuplarıyla doğrulanması
+~ Yazılı açıklama mektubu alınması
+~ Kontrollerin örneklem üzerinde yeniden uygulanması
+~ Hesap bakiyelerinin tamamının yeniden hesaplanması
+
+#kume
+? BDS 315'e göre aşağıdakilerden hangisi doğal risk faktörlerinden biri değildir?
+= Karmaşıklık
+= Sübjektiflik
+= Değişim
+= Belirsizlik
+= Yönetimin taraflılığına veya hileye açıklık
+~ Kontrol riski
+~ Tespit riski
+~ Örnekleme riski
+~ Performans önemliliği
+
+#tanim
+? Türkiye Denetim Standartlarına göre {t} aşağıdakilerden hangisini ifade eder?
+= Denetim riski :: finansal tablolar önemli yanlışlık içerdiğinde denetçinin uygun olmayan bir denetim görüşü verme riski
+= Önemli yanlışlık riski :: finansal tabloların denetimden önce önemli bir yanlışlık içerme riski
+= Doğal risk :: ilgili kontroller dikkate alınmadan önce bir yönetim beyanının önemli olabilecek bir yanlışlığa açık olma olasılığı
+= Kontrol riski :: bir yönetim beyanındaki önemli olabilecek bir yanlışlığın işletmenin iç kontrolü tarafından zamanında önlenememe veya tespit edilip düzeltilememe riski
+= Tespit riski :: denetçinin uyguladığı prosedürlerin, mevcut ve önemli olabilecek bir yanlışlığı tespit edememe riski
+= Örnekleme riski :: örneklem esas alınarak ulaşılan sonucun, kitlenin tamamına aynı prosedür uygulansaydı ulaşılacak sonuçtan farklı olma riski
+~ İş riski
+
+@konu Denetim riski
+@ref BDS 200, BDS 315
+@c 2026/1, 2026/2
++ Denetim riski, önemli yanlışlık riski ile tespit riskinin bir fonksiyonudur.
+- Denetim riski yalnızca kontrol riskinin bir fonksiyonudur.
+
++ Önemli yanlışlık riski, doğal risk ve kontrol riski olmak üzere iki bileşenden oluşur.
+- Önemli yanlışlık riski, tespit riski ve örnekleme riski olmak üzere iki bileşenden oluşur.
+
++ Önemli yanlışlık riski denetimden bağımsız olarak işletmede mevcuttur; tespit riski ise denetçinin prosedürleriyle ilgilidir.
+- Önemli yanlışlık riski denetçinin uyguladığı prosedürlere bağlıdır; tespit riski ise işletmede bağımsız olarak mevcuttur.
+
++ Değerlendirilen önemli yanlışlık riski yükseldikçe kabul edilebilir tespit riski düşer ve daha ikna edici kanıt gerekir.
+- Değerlendirilen önemli yanlışlık riski yükseldikçe kabul edilebilir tespit riski de yükselir.
+
++ Tespit riski, denetimin doğal sınırlılıkları nedeniyle sıfıra indirilemez; ancak azaltılabilir.
+- Tespit riski, tüm kalemlerin incelenmesiyle her durumda sıfıra indirilebilir.
+
++ Tespit riski, uygun şekilde tasarlanan ve uygulanan denetim prosedürleriyle azaltılır.
+- Tespit riski, işletmenin iç kontrollerinin güçlendirilmesiyle azaltılır.
+
++ Riskin değerlendirilmesi kesin bir ölçüm değil, mesleki muhakemeye dayanan bir konudur.
+- Risk değerlendirmesi, mesleki muhakeme gerektirmeyen kesin bir ölçümdür.
+
+@konu Önemlilik (BDS 320, BDS 450)
+@ref BDS 320, BDS 450
+@c 2026/1
++ Yanlışlıklar, tek başına veya toplu olarak kullanıcıların ekonomik kararlarını etkilemesi makul olarak beklenebiliyorsa önemli kabul edilir.
+- Yanlışlıklar yalnızca tutarı vergi öncesi kârın yüzde onunu aştığında önemli kabul edilir.
+
++ Önemliliğin belirlenmesi mesleki muhakemeye dayanır ve kullanıcıların ortak finansal bilgi ihtiyaçlarına ilişkin algıdan etkilenir.
+- Önemlilik standartlarda her işletme için aynı sabit oranla belirlenir.
+
++ Denetçi, finansal tabloların bütünü açısından önemli olmayan yanlışlıkları tespit etmekten sorumlu değildir.
+- Denetçi, tutarı ne kadar küçük olursa olsun tüm yanlışlıkları tespit etmekten sorumludur.
+
++ Performans önemliliği, düzeltilmemiş ve tespit edilmemiş yanlışlıkların toplamının önemliliği aşma olasılığını uygun düzeyde düşük tutmak için önemlilikten daha düşük bir tutar olarak belirlenir.
+- Performans önemliliği, finansal tabloların bütünü için belirlenen önemlilikten daha yüksek bir tutardır.
+
++ Önemlilik düzeyi, denetim sırasında elde edilen yeni bilgiler ışığında revize edilebilir.
+- Planlama aşamasında belirlenen önemlilik düzeyi denetimin sonuna kadar değiştirilemez.
+
++ Açıkça önemsiz olan yanlışlıkların biriktirilmesi gerekmez.
+- Açıkça önemsiz olanlar dahil tespit edilen tüm yanlışlıklar biriktirilir ve raporda tek tek açıklanır.
+
++ Denetçi, açıkça önemsiz olanlar dışındaki tüm yanlışlıkları uygun yönetim kademesine zamanında bildirir ve düzeltilmesini talep eder.
+- Denetçi tespit ettiği yanlışlıkları yönetime bildirmez; doğrudan denetim raporunda açıklar.
+
++ Önemlilik değerlendirilirken, tutar olarak küçük olsa dahi yanlışlığın niteliği de dikkate alınır.
+- Önemlilik değerlendirilirken yalnızca tutar dikkate alınır; niteliksel faktörler önemsizdir.
+
+@konu Değerlendirilmiş risklere karşılık (BDS 330)
+@ref BDS 330
++ Denetçi, değerlendirilen önemli yanlışlık riskinden bağımsız olarak, her önemli işlem sınıfı, hesap bakiyesi ve açıklama için maddi doğrulama prosedürleri tasarlar ve uygular.
+- Önemli yanlışlık riski düşük değerlendirildiğinde önemli hesap bakiyeleri için maddi doğrulama prosedürü uygulanmaz.
+
++ Önemli bir risk için yalnızca maddi doğrulama prosedürleri uygulanacaksa bu prosedürler detay testlerini içermelidir.
+- Önemli riskler için yalnızca maddi analitik prosedürler uygulanması yeterlidir.
+
++ Kontrollerin etkin işlediğine güvenilmesi planlanıyorsa kontrol testleri uygulanır.
+- Kontrollere güvenilmesi planlanmasa da her denetimde tüm kontroller test edilir.
+
++ Önceki denetimlerde test edilen ve değişmeyen kontroller, önemli risklere ilişkin değilse, en az her üç denetimde bir test edilir.
+- Önceki denetimde test edilen kontroller, hiç değişmese de her yıl yeniden test edilmelidir.
+
++ Önemli risklere ilişkin kontrollere güvenilmesi planlanıyorsa bu kontroller cari dönemde test edilir.
+- Önemli risklere ilişkin kontroller için önceki yıllarda elde edilen kanıtlara güvenilebilir.
+
++ Finansal tablo düzeyindeki risklere karşı genel karşılıklar; mesleki şüpheciliğin vurgulanması, daha tecrübeli personel atanması ve öngörülemezlik unsuru eklenmesi gibi önlemleri içerir.
+- Finansal tablo düzeyindeki risklere karşı denetçinin genel karşılığı yalnızca denetim ücretini artırmaktır.
+
+#sayi
+? BDS 330'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Önceki denetimlerde test edilmiş, sonrasında değişmemiş ve önemli bir riske ilişkin olmayan kontroller en az …… test edilir.
+= her üç denetimde bir
+~ her denetimde | her iki denetimde bir | her beş denetimde bir | yalnızca ilk denetimde
+
+@konu Hile (BDS 240)
+@ref BDS 240
+@c 2026/2
++ Hilenin önlenmesi ve tespit edilmesine ilişkin temel sorumluluk, üst yönetimden sorumlu olanlar ile yönetime aittir.
+- Hilenin önlenmesi ve tespit edilmesine ilişkin temel sorumluluk bağımsız denetçiye aittir.
+
++ Hileli finansal raporlama ve varlıkların kötüye kullanılması, denetçiyi ilgilendiren iki tür kasıtlı yanlışlıktır.
+- Denetçiyi ilgilendiren hile türü yalnızca varlıkların kötüye kullanılmasıdır.
+
++ Hile kaynaklı önemli yanlışlığın tespit edilememe riski, hata kaynaklı önemli yanlışlığın tespit edilememe riskinden yüksektir.
+- Hile kaynaklı yanlışlıkların tespit edilememe riski, hata kaynaklı yanlışlıklara göre daha düşüktür.
+
++ Yönetim hilesinin tespit edilememe riski, çalışan hilesine göre daha yüksektir.
+- Çalışan hilesinin tespit edilememe riski, yönetim hilesine göre her zaman daha yüksektir.
+
++ Denetçi, hasılatın finansal tablolara alınmasında hile riski bulunduğu varsayımıyla hareket eder; bu varsayım koşullara göre çürütülebilir.
+- Hasılata ilişkin hile riski varsayımı hiçbir durumda çürütülemez.
+
++ Yönetimin kontrolleri ihlal etme riski her işletmede mevcuttur ve önemli bir risk olarak ele alınır.
+- Yönetimin kontrolleri ihlal etme riski yalnızca halka açık şirketlerde dikkate alınır.
+
++ Yönetimin kontrolleri ihlal etme riskine karşı yevmiye kayıtları test edilir, muhasebe tahminleri taraflılık açısından gözden geçirilir ve olağan dışı önemli işlemler değerlendirilir.
+- Yönetimin kontrolleri ihlal etme riskine karşı yalnızca stok sayımına katılınır.
+
++ Denetçi, yönetimin geçmişteki dürüstlüğüne ilişkin tecrübesine rağmen denetim boyunca mesleki şüpheciliğini korur.
+- Yönetim geçmişte dürüst davranmışsa denetçi hile riskini değerlendirmez.
+
++ Hile risk faktörleri; teşvik veya baskı, fırsat ile tutum veya haklı gösterme unsurlarıyla ilişkilidir.
+- Hile risk faktörleri yalnızca işletmenin büyüklüğüyle ilişkilidir.
+
+#kume
+?+ BDS 240'a göre hile risk faktörleri sınıflandırılırken aşağıdakilerden hangisi kullanılan unsurlardan biridir?
+= Teşvik veya baskı
+= Fırsat
+= Tutum veya haklı gösterme
+~ Önemlilik
+~ Örnekleme
+~ Tespit riski
+~ Mesleki muhakeme
+~ Kalite güvence
+
+@konu Mevzuata uyum (BDS 250)
+@ref BDS 250
++ Mevzuata uyumun sağlanması yönetimin sorumluluğundadır; denetçi tüm mevzuata aykırılıkları tespit etmekten sorumlu değildir.
+- Denetçi, işletmenin tüm mevzuata aykırılıklarını tespit etmekten sorumludur.
+
++ BDS 250 mevzuatı, finansal tablolardaki tutar ve açıklamaları doğrudan etkileyenler ile işletmenin faaliyetleri için temel nitelikte olanlar olarak iki gruba ayırır.
+- BDS 250'ye göre denetçinin dikkate alacağı mevzuat yalnızca vergi mevzuatından oluşur.
+
++ Vergi ve emeklilik mevzuatı, finansal tablolardaki tutarları doğrudan etkileyen mevzuata örnektir.
+- Vergi mevzuatı, finansal tablolardaki tutarları doğrudan etkilemeyen mevzuata örnektir.
+
+@konu İç kontrol eksiklikleri (BDS 265)
+@ref BDS 265
+@c 2026/2
++ İç kontrol eksikliği; bir kontrolün, yanlışlıkları zamanında önleyemeyecek veya tespit edip düzeltemeyecek şekilde tasarlanması, uygulanması veya işlemesi ya da gerekli bir kontrolün hiç bulunmamasıdır.
+- İç kontrol eksikliği yalnızca işletmede iç denetim biriminin bulunmaması durumudur.
+
++ Önemli iç kontrol eksiklikleri, üst yönetimden sorumlu olanlara zamanında ve yazılı olarak bildirilir.
+- Önemli iç kontrol eksiklikleri yalnızca sözlü olarak bildirilir.
+
++ Denetçinin iç kontrolün etkinliği hakkında ayrı bir görüş bildirme yükümlülüğü yoktur.
+- Denetçi, her finansal tablo denetiminde iç kontrolün etkinliği hakkında ayrı bir görüş bildirmek zorundadır.
+
++ Önemli iç kontrol eksikliği, denetçinin mesleki muhakemesine göre üst yönetimden sorumlu olanların dikkatine sunulmayı hak edecek kadar önemli olan eksikliktir.
+- Önemli iç kontrol eksikliği, tutarı önemliliği aşan her yanlışlıktır.
+
++ İşletme bir dış hizmet kuruluşu kullanıyorsa denetçi, bu kuruluşun hizmetlerinin işletmenin iç kontrolünü nasıl etkilediğini anlar.
+- İşletmenin kullandığı dış hizmet kuruluşlarının hizmetleri denetçiyi ilgilendirmez.
+
+@k Kanıt
+@konu Denetim belgelendirmesi (BDS 230)
+@ref BDS 230
++ Denetim belgeleri, işle daha önce ilgisi olmayan deneyimli bir denetçinin uygulanan prosedürleri, elde edilen kanıtları ve varılan sonuçları anlayabileceği şekilde hazırlanır.
+- Denetim belgelerinin yalnızca onu hazırlayan ekip üyesince anlaşılabilir olması yeterlidir.
+
++ Nihai denetim dosyası genellikle denetim raporu tarihinden itibaren 60 günü aşmayan bir süre içinde bir araya getirilir.
+- Nihai denetim dosyası denetim raporu tarihinden itibaren bir yıl içinde bir araya getirilir.
+
++ Nihai denetim dosyası tamamlandıktan sonra, saklama süresi bitmeden denetim belgeleri silinemez veya yok edilemez.
+- Nihai dosya tamamlandıktan sonra gereksiz görülen denetim belgeleri silinebilir.
+
++ Denetim belgeleri zamanında hazırlanır; denetim tamamlandıktan sonra hazırlanan belgeler genellikle daha az güvenilirdir.
+- Denetim belgelerinin denetim tamamlandıktan sonra toplu olarak hazırlanması tercih edilir.
+
+#sayi
+? BDS 230'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Nihai denetim dosyasının bir araya getirilmesi için uygun süre, genellikle denetim raporu tarihinden itibaren …… aşmayan bir süredir.
+= 60 günü
+~ 10 günü | 30 günü | 90 günü | 180 günü
+
+@konu Denetim kanıtının yeterliliği ve uygunluğu (BDS 500)
+@ref BDS 500
+@c 2026/1
++ Yeterlilik, denetim kanıtının miktarının; uygunluk ise ilgililik ve güvenilirlikten oluşan niteliğinin ölçüsüdür.
+- Yeterlilik kanıtın niteliğini, uygunluk ise kanıtın miktarını ifade eder.
+
++ Daha fazla denetim kanıtı elde edilmesi, kanıtın düşük kalitesini telafi etmeyebilir.
+- Düşük kaliteli kanıtın yetersizliği her durumda daha fazla kanıt toplanarak telafi edilir.
+
++ Değerlendirilen riskler yükseldikçe daha fazla denetim kanıtı gerekebilir.
+- Değerlendirilen riskler yükseldikçe daha az denetim kanıtı yeterli olur.
+
++ İşletme dışındaki bağımsız kaynaklardan elde edilen kanıt genellikle daha güvenilirdir.
+- İşletme içinden elde edilen kanıt, dış kaynaklardan elde edilen kanıta göre her zaman daha güvenilirdir.
+
++ Denetçinin doğrudan elde ettiği kanıt, dolaylı olarak veya çıkarım yoluyla elde edilen kanıttan daha güvenilirdir.
+- Çıkarım yoluyla elde edilen kanıt, denetçinin doğrudan elde ettiği kanıttan daha güvenilirdir.
+
++ Belge niteliğindeki kanıt, sözlü olarak elde edilen kanıttan daha güvenilirdir.
+- Sözlü açıklamalar, aynı konuya ilişkin yazılı belgelerden daha güvenilirdir.
+
++ Asıl belgelerden elde edilen kanıt, fotokopi veya fakslardan elde edilen kanıttan daha güvenilirdir.
+- Fotokopi belgeler, asıl belgelerle aynı güvenilirliğe sahiptir.
+
++ İç kontrollerin etkin olması, işletme içinden elde edilen kanıtın güvenilirliğini artırır.
+- İç kontrollerin etkinliği işletme içi kanıtın güvenilirliğini etkilemez.
+
++ Soru sorma tek başına, yönetim beyanı düzeyinde önemli yanlışlığın bulunmadığına ilişkin yeterli kanıt sağlamaz.
+- Yönetime soru sorulması tek başına yeterli ve uygun denetim kanıtı sağlar.
+
+#kume
+? BDS 500'e göre aşağıdakilerden hangisi denetim kanıtı elde etmek için uygulanan prosedürlerden biri değildir?
+?+ BDS 500'e göre aşağıdakilerden hangisi denetim kanıtı elde etmek için uygulanan prosedürlerden biridir?
+= İnceleme
+= Gözlem
+= Dış teyit
+= Yeniden hesaplama
+= Yeniden uygulama
+= Analitik prosedürler
+= Soru sorma
+~ Önemlilik belirleme
+~ Sözleşme imzalama
+~ Ücret teklifi verme
+~ Şeffaflık raporu yayımlama
+
+#tanim
+? BDS 500'e göre {t} hangi denetim prosedürünü ifade eder?
+= Gözlem :: başkaları tarafından yürütülen bir süreç veya prosedürün denetçi tarafından izlenmesi
+= Yeniden hesaplama :: belge veya kayıtların matematiksel doğruluğunun kontrol edilmesi
+= Yeniden uygulama :: işletmenin iç kontrolünün parçası olan prosedür veya kontrollerin denetçi tarafından bağımsız olarak uygulanması
+= Dış teyit :: üçüncü bir taraftan denetçiye doğrudan yazılı yanıt şeklinde elde edilen kanıt
+= Analitik prosedürler :: finansal ve finansal olmayan veriler arasındaki makul ilişkilerin analiz edilmesiyle finansal bilgilerin değerlendirilmesi
+= İnceleme :: kayıt ve belgelerin ya da bir varlığın fiziki olarak incelenmesi
+~ Soru sorma
+
+@konu Yönetim beyanları
+@ref BDS 315
++ Gerçekleşme beyanı, kaydedilen işlem ve olayların gerçekten meydana geldiğini ve işletmeyle ilgili olduğunu ifade eder.
+- Gerçekleşme beyanı, gerçekleşen tüm işlemlerin kaydedildiğini ifade eder.
+
++ Tamlık beyanı, kaydedilmesi gereken tüm işlem, olay ve hesap bakiyelerinin kaydedildiğini ifade eder.
+- Tamlık beyanı, kaydedilen varlıkların gerçekten var olduğunu ifade eder.
+
++ Var olma beyanı, varlık, borç ve özkaynak paylarının mevcut olduğunu ifade eder.
+- Var olma beyanı, işlemlerin doğru döneme kaydedildiğini ifade eder.
+
++ Dönem ayırımı beyanı, işlem ve olayların doğru muhasebe dönemine kaydedildiğini ifade eder.
+- Dönem ayırımı beyanı, varlıkların işletmenin mülkiyetinde olduğunu ifade eder.
+
++ Haklar ve yükümlülükler beyanı, işletmenin varlıklar üzerinde hakka sahip olduğunu ve borçların işletmenin yükümlülüğü olduğunu ifade eder.
+- Haklar ve yükümlülükler beyanı, tutarların matematiksel olarak doğru hesaplandığını ifade eder.
+
++ Kayıtlardan başlayıp belgelere gidilen testler gerçekleşme ve var olma beyanlarına; belgelerden başlayıp kayıtlara gidilen testler tamlık beyanına yöneliktir.
+- Belgelerden başlayıp kayıtlara gidilen testler gerçekleşme beyanına yöneliktir.
+
+#tanim
+? {t} ifadesi aşağıdaki yönetim beyanlarından hangisine karşılık gelir?
+= Gerçekleşme :: kaydedilen işlem ve olayların gerçekten meydana gelmiş olması ve işletmeyle ilgili olması
+= Tamlık :: kaydedilmesi gereken tüm işlem ve olayların kaydedilmiş olması
+= Doğruluk :: kaydedilen işlem ve olaylara ilişkin tutar ve diğer verilerin uygun şekilde kaydedilmiş olması
+= Dönem ayırımı :: işlem ve olayların doğru muhasebe dönemine kaydedilmiş olması
+= Var olma :: varlık, borç ve özkaynak paylarının mevcut olması
+= Haklar ve yükümlülükler :: işletmenin varlıklar üzerinde hakka sahip olması ve borçların işletmenin yükümlülüğü olması
+~ Önemlilik
+
+@konu Belirli kalemler (BDS 501)
+@ref BDS 501
++ Stoklar önemliyse denetçi, uygulanabilir olması kaydıyla fiziki stok sayımında hazır bulunur.
+- Stoklar önemli olsa bile denetçinin stok sayımına katılması gerekmez; yönetimin sayım listesi yeterlidir.
+
++ Davalar ve tazminat talepleri için denetçi yönetime soru sorar ve gerektiğinde işletmenin hukuk müşaviriyle doğrudan iletişim kurar.
+- Davalar ve tazminat talepleri denetçinin sorumluluk alanında değildir.
+
++ Stok sayımına planlanan tarihte katılmak mümkün olmazsa denetçi başka bir tarihte sayım yapar veya gözlemler ve aradaki işlemleri test eder.
+- Stok sayımına katılmak mümkün olmazsa denetçi hiçbir alternatif prosedür uygulamadan olumlu görüş verir.
+
+@konu Dış teyitler (BDS 505)
+@ref BDS 505
++ Olumlu teyit talebinde karşı taraftan, bilgiyle mutabık olup olmadığını belirten veya istenen bilgiyi veren bir yanıt istenir.
+- Olumlu teyit talebinde karşı taraftan yalnızca bilgiyle mutabık olmadığı durumlarda yanıt vermesi istenir.
+
++ Olumsuz teyit talebinde karşı taraftan yalnızca bilgiyle mutabık olmadığı durumlarda yanıt vermesi istenir.
+- Olumsuz teyit talebinde karşı taraftan her durumda yanıt vermesi istenir.
+
++ Olumsuz teyitler daha az ikna edici kanıt sağlar ve tek başına ancak sınırlı koşullar birlikte gerçekleştiğinde kullanılabilir.
+- Olumsuz teyitler, olumlu teyitlerden daha ikna edici kanıt sağlar.
+
++ Yönetimin teyit gönderilmesine izin vermemesi halinde denetçi gerekçeyi sorgular, makullüğüne ilişkin kanıt arar ve alternatif prosedürler uygular.
+- Yönetim teyit gönderilmesine izin vermezse denetçi hiçbir değerlendirme yapmadan bu talebi kabul eder.
+
++ Denetçi, teyit taleplerinin gönderilmesi süreci üzerinde kontrolü elinde tutar.
+- Teyit talepleri işletme yönetimi tarafından gönderilir ve yanıtlar yönetime iletilir.
+
++ Yanıt alınamayan olumlu teyitler için denetçi alternatif denetim prosedürleri uygular.
+- Yanıt alınamayan olumlu teyitler mutabakat sağlanmış kabul edilir.
+
+#kume
+? BDS 505'e göre aşağıdakilerden hangisi olumsuz teyidin tek başına maddi doğrulama prosedürü olarak kullanılabilmesi için aranan koşullardan biri değildir?
+= Önemli yanlışlık riskinin düşük değerlendirilmesi ve ilgili kontrollerin işleyişine ilişkin yeterli kanıt elde edilmesi
+= Kitlenin çok sayıda küçük ve benzer bakiyeden oluşması
+= Çok düşük bir istisna oranının beklenmesi
+= Teyit talebi alıcılarının talebi dikkate almayacağına dair bir durumun bilinmemesi
+~ Bakiyelerin az sayıda ve yüksek tutarlı olması
+~ Önemli yanlışlık riskinin yüksek değerlendirilmesi
+~ Yönetimin olumlu teyit gönderilmesine izin vermemesi
+~ Hile riskinin önemli risk olarak belirlenmesi
+
+@konu İlk denetimler ve analitik prosedürler (BDS 510, 520)
+@ref BDS 510, BDS 520
++ İlk denetimlerde denetçi, açılış bakiyelerinin cari dönem finansal tablolarını önemli ölçüde etkileyen yanlışlıklar içermediğine ilişkin yeterli ve uygun kanıt elde eder.
+- İlk denetimlerde açılış bakiyeleri denetim kapsamı dışındadır.
+
++ Maddi analitik prosedürler, büyük hacimli ve zaman içinde öngörülebilir işlemlerde genellikle daha uygundur.
+- Maddi analitik prosedürler, öngörülemeyen tek seferlik işlemlerde daha etkilidir.
+
++ Denetçi, denetimin sonuna yakın, finansal tabloların işletmeye ilişkin anlayışıyla tutarlı olup olmadığına ilişkin genel bir sonuca varmak için analitik prosedürler uygular.
+- Denetimin sonunda analitik prosedür uygulanmaz; analitik prosedürler yalnızca planlama aşamasında kullanılır.
+
++ Analitik prosedürler beklenen tutardan önemli farklılıklar ortaya koyarsa denetçi yönetime soru sorar ve yanıtları uygun kanıtlarla doğrular.
+- Analitik prosedürlerde ortaya çıkan önemli farklılıklar yönetimin sözlü açıklamasıyla kapatılır.
+
+@konu Denetim örneklemesi (BDS 530)
+@ref BDS 530
++ Örnekleme riski, örneklem esas alınarak ulaşılan sonucun, kitlenin tamamına aynı prosedür uygulansaydı ulaşılacak sonuçtan farklı olma riskidir.
+- Örnekleme riski, denetçinin uygun olmayan bir prosedür seçmesinden kaynaklanan risktir.
+
++ Örnekleme dışı risk, örnekleme riskiyle ilgili olmayan herhangi bir nedenle denetçinin yanlış bir sonuca ulaşması riskidir.
+- Örnekleme dışı risk yalnızca örneklem büyüklüğünün küçük seçilmesinden kaynaklanır.
+
++ İstatistiksel örneklemede kalemler rastgele seçilir ve sonuçlar olasılık teorisiyle değerlendirilir.
+- İstatistiksel örneklemede kalemler denetçinin tercihine göre seçilir ve olasılık teorisi kullanılmaz.
+
++ Blok seçimi genellikle denetim örneklemesi için uygun bir seçim yöntemi değildir.
+- Blok seçimi, istatistiksel örneklemede en çok tercih edilen seçim yöntemidir.
+
++ Kabul edilebilir yanlışlık düzeyi düştükçe gerekli örneklem büyüklüğü artar.
+- Kabul edilebilir yanlışlık düzeyi düştükçe gerekli örneklem büyüklüğü azalır.
+
++ Kitleyi temsil etmediği açıkça ortaya konan bir yanlışlık anomali olarak değerlendirilebilir.
+- Anomali, örneklemde tespit edilen tüm yanlışlıkları ifade eder.
+
++ Detay testlerinde örneklemde bulunan yanlışlıklar kitleye yansıtılır.
+- Örneklemde bulunan yanlışlıkların kitleye yansıtılması gerekmez.
+
+#kume
+? BDS 530'a göre aşağıdakilerden hangisi örneklem seçim yöntemlerinden biri değildir?
+= Rastgele seçim
+= Sistematik seçim
+= Parasal birim örneklemesi
+= Gelişigüzel seçim
+= Blok seçimi
+~ Analitik seçim
+~ Teyit seçimi
+~ Önemlilik seçimi
+~ Beyan seçimi
+
+@konu Muhasebe tahminleri ve ilişkili taraflar (BDS 540, 550)
+@ref BDS 540, BDS 550
++ Muhasebe tahminlerinde tahmin belirsizliği, karmaşıklık ve sübjektiflik doğal riski etkileyen faktörlerdir.
+- Muhasebe tahminleri belirsizlik içermediği için denetimde özel bir değerlendirme gerektirmez.
+
++ Denetçi, muhasebe tahminlerinde yönetimin olası taraflılığına ilişkin göstergeleri değerlendirir.
+- Denetçi muhasebe tahminlerinde yönetimin taraflılığını değerlendirmez.
+
++ İlişkili taraflarla olağan iş akışı dışında gerçekleşen önemli işlemler önemli risk olarak ele alınır.
+- İlişkili taraflarla yapılan olağan dışı önemli işlemler denetçinin özel dikkatini gerektirmez.
+
++ Denetçi, yönetimin daha önce bildirmediği ilişkili taraf işlemleri tespit ederse bunu ekip üyelerine bildirir ve uygun prosedürleri uygular.
+- Yönetimin bildirmediği ilişkili taraf işlemleri tespit edilse dahi denetçi ek prosedür uygulamaz.
+
+@konu Sonraki olaylar (BDS 560)
+@ref BDS 560, TMS 10
++ Raporlama dönemi sonunda var olan koşullara ilişkin kanıt sağlayan olaylar düzeltme gerektiren olaylardır.
+- Raporlama döneminden sonra ortaya çıkan koşulları gösteren olaylar düzeltme gerektiren olaylardır.
+
++ Denetçi, finansal tablo tarihi ile denetim raporu tarihi arasında düzeltme veya açıklama gerektiren tüm olayları belirlemek için prosedürler uygular.
+- Denetçi, finansal tablo tarihinden sonraki olaylar için hiçbir prosedür uygulamaz.
+
++ Denetim raporu tarihinden sonra denetçinin sonraki olaylarla ilgili prosedür uygulama yükümlülüğü yoktur; ancak raporu etkileyebilecek bir olgudan haberdar olursa gereğini yapar.
+- Denetim raporu tarihinden sonra denetçi, tablolar yayımlanıncaya kadar sürekli yeni prosedürler uygulamak zorundadır.
+
+#kume
+? TMS 10 ve BDS 560 çerçevesinde aşağıdaki raporlama dönemi sonrası olaylardan hangisi düzeltme gerektiren olaylardan biri değildir?
+?+ TMS 10 ve BDS 560 çerçevesinde aşağıdaki raporlama dönemi sonrası olaylardan hangisi düzeltme gerektiren olaydır?
+= Dönem sonunda borçlu olan bir müşterinin dönem sonrasında iflas ettiğinin öğrenilmesi
+= Dönem sonunda devam eden bir davanın dönem sonrasında aleyhte sonuçlanması
+= Dönem sonu stoklarının net gerçekleşebilir değerinin dönem sonrası satışlarla maliyetin altında kaldığının anlaşılması
+= Dönem sonundan önce satın alınan bir varlığın maliyetinin dönem sonrasında kesinleşmesi
+~ Dönem sonrasında çıkan yangında fabrikanın zarar görmesi
+~ Dönem sonrasında önemli bir şirketin satın alınması
+~ Dönem sonrasında döviz kurlarında olağan dışı değişiklik olması
+~ Dönem sonrasında yeni pay ihraç edilmesi
+
+@konu İşletmenin sürekliliği (BDS 570)
+@ref BDS 570
++ Yönetimin işletmenin sürekliliğine ilişkin değerlendirmesi, finansal tablo tarihinden itibaren en az on iki aylık bir dönemi kapsamalıdır.
+- Yönetimin işletmenin sürekliliğine ilişkin değerlendirmesi, finansal tablo tarihinden itibaren üç aylık dönemi kapsar.
+
++ Önemli belirsizlik finansal tablolarda yeterince açıklanmışsa denetçi olumlu görüş verir ve raporda "İşletmenin Sürekliliğine İlişkin Önemli Belirsizlik" başlıklı ayrı bir bölüme yer verir.
+- Önemli belirsizlik yeterince açıklanmış olsa dahi denetçi her durumda olumsuz görüş verir.
+
++ İşletmenin sürekliliği esasının kullanılması uygun değilse ve tablolar bu esasa göre hazırlanmışsa denetçi olumsuz görüş verir.
+- İşletmenin sürekliliği esası uygun olmasa da tablolar bu esasa göre hazırlanmışsa denetçi olumlu görüş verir.
+
++ Önemli belirsizlik finansal tablolarda yeterince açıklanmamışsa denetçi duruma göre sınırlı olumlu veya olumsuz görüş verir.
+- Önemli belirsizlik açıklanmamışsa denetçi yalnızca dikkat çekme paragrafı ekler ve olumlu görüş verir.
+
+#sayi
+? BDS 570'e göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yönetimin işletmenin sürekliliğine ilişkin değerlendirmesi, finansal tablo tarihinden itibaren en az …… dönemi kapsamalıdır.
+= on iki aylık
+~ üç aylık | altı aylık | dokuz aylık | yirmi dört aylık
+
+@konu Yazılı açıklamalar (BDS 580)
+@ref BDS 580
+@c 2026/2
++ Yazılı açıklamalar denetim kanıtı niteliğindedir; ancak tek başına ele aldıkları konulara ilişkin yeterli ve uygun kanıt sağlamaz.
+- Yazılı açıklamalar, ele aldıkları konulara ilişkin tek başına yeterli ve uygun kanıt sağlar.
+
++ Yazılı açıklamaların tarihi, denetim raporu tarihine olabildiğince yakın olmalı; ancak rapor tarihinden sonra olmamalıdır.
+- Yazılı açıklamalar, denetim raporu tarihinden sonraki bir tarihi taşımalıdır.
+
++ Yazılı açıklamalar denetçiye hitaben yazılır.
+- Yazılı açıklamalar ortaklara hitaben yazılır.
+
++ Yönetim, sorumluluklarına ilişkin gerekli yazılı açıklamaları vermezse denetçi görüş bildirmekten kaçınır.
+- Yönetim gerekli yazılı açıklamaları vermezse denetçi olumlu görüş verir.
+
++ Yazılı açıklamalar, denetçinin elde etmesi gereken diğer denetim kanıtlarının yerine geçmez.
+- Yazılı açıklama alınması halinde diğer denetim prosedürlerinin uygulanmasına gerek kalmaz.
+
+@konu Başkalarının çalışmasından yararlanma (BDS 600, 610, 620)
+@ref BDS 600, BDS 610, BDS 620
++ Denetçi, kendi görevlendirdiği bir uzmanın çalışmasından yararlansa dahi bildirdiği görüşten tek başına sorumludur.
+- Denetçi bir uzmanın çalışmasından yararlanırsa görüşün sorumluluğu uzmana geçer.
+
++ Denetçi, iç denetçilerin çalışmasından yararlanmaya karar verirken iç denetim biriminin tarafsızlığını, yetkinliğini ve sistematik bir yaklaşım uygulayıp uygulamadığını değerlendirir.
+- Denetçi, iç denetim biriminin çalışmasını hiçbir değerlendirme yapmadan doğrudan kullanabilir.
+
++ Olumlu görüş içeren denetim raporunda, mevzuat gerektirmedikçe denetçinin görevlendirdiği uzmanın çalışmasına atıf yapılmaz.
+- Olumlu görüş içeren her denetim raporunda uzmanın adı ve çalışmasına atıf yapılması zorunludur.
+
++ Grup denetiminde grup denetim ekibi, grup finansal tablolarına ilişkin görüşten sorumludur.
+- Grup denetiminde görüşün sorumluluğu bağlı ortaklıkları denetleyen bileşen denetçilerine aittir.
+
+@k Rapor
+@konu Görüş türleri
+@ref BDY md. 30; BDS 700, BDS 705
+@c 2026/2
++ Finansal tablolar tüm önemli yönleriyle finansal raporlama çerçevesine uygun hazırlanmışsa olumlu görüş verilir.
+- Finansal tablolarda önemsiz yanlışlıklar bulunduğunda olumlu görüş verilemez.
+
++ Yanlışlıklar önemli olmakla birlikte yaygın değilse sınırlı olumlu görüş verilir.
+- Yanlışlıklar önemli ve yaygınsa sınırlı olumlu görüş verilir.
+
++ Yanlışlıklar hem önemli hem de yaygınsa olumsuz görüş verilir.
+- Yanlışlıklar hem önemli hem de yaygınsa görüş bildirmekten kaçınılır.
+
++ Yeterli ve uygun kanıt elde edilemeyen ve olası etkileri hem önemli hem de yaygın olabilecek durumlarda görüş bildirmekten kaçınılır.
+- Yeterli ve uygun kanıt elde edilemediğinde olası etkiler önemli ve yaygın olsa da olumsuz görüş verilir.
+
++ Yeterli ve uygun kanıt elde edilemeyen ve olası etkileri önemli ancak yaygın olmayan durumlarda sınırlı olumlu görüş verilir.
+- Yeterli kanıt elde edilemeyen ve olası etkileri önemli ancak yaygın olmayan durumlarda görüş bildirmekten kaçınılır.
+
++ Yaygın etkiler; belirli unsurlarla sınırlı olmayan, sınırlı olsa bile finansal tabloların önemli bir kısmını temsil eden veya açıklamalar bakımından kullanıcıların anlayışı için temel nitelikte olan etkilerdir.
+- Yaygın etki, yalnızca tutarı önemliliğin iki katını aşan yanlışlıkları ifade eder.
+
++ Denetçi görüşünü değiştirdiğinde raporda görüş bölümünden sonra, değişikliğe yol açan konuyu açıklayan bir dayanak bölümüne yer verir.
+- Görüş değiştirildiğinde değişikliğin nedeni raporda açıklanmaz.
+
+@konu Rapor unsurları (BDS 700, 701, 720)
+@ref BDS 700, BDS 701, BDS 720
++ BDS 700'e göre denetçi raporunda ilk bölüm "Görüş" başlığını taşır ve bunu "Görüşün Dayanağı" bölümü izler.
+- BDS 700'e göre denetçi raporu yönetimin sorumluluklarıyla başlar; görüş bölümü raporun sonunda yer alır.
+
++ Kilit denetim konuları, borsada işlem gören işletmelerin genel amaçlı tam set finansal tablolarının denetiminde raporda bildirilir.
+- Kilit denetim konuları yalnızca görüş bildirmekten kaçınılan raporlarda bildirilir.
+
++ Kilit denetim konuları, denetçinin mesleki muhakemesine göre cari dönem denetiminde en çok önem arz eden konulardır.
+- Kilit denetim konuları, yönetimin önemli gördüğü ve denetçiye bildirdiği konulardır.
+
++ Görüş bildirmekten kaçınılan raporlarda kilit denetim konularına yer verilmez.
+- Görüş bildirmekten kaçınılan raporlarda kilit denetim konularına mutlaka yer verilir.
+
++ Diğer bilgiler ile finansal tablolar arasında önemli bir tutarsızlık varsa denetçi bunu yönetimle görüşür ve gerekli işlemi yapar.
+- Diğer bilgiler denetçinin sorumluluğu dışında olduğundan okunmaz.
+
++ Denetçi raporu, görüşe dayanak oluşturacak yeterli ve uygun kanıtın elde edildiği tarihten önceki bir tarihi taşıyamaz.
+- Denetçi raporu, saha çalışmasına başlanılan tarih itibarıyla tarihlendirilir.
+
+@konu Dikkat çekme ve diğer hususlar (BDS 706)
+@ref BDS 706
++ Dikkat çekme paragrafı, finansal tablolarda uygun şekilde sunulan veya açıklanan ve kullanıcıların anlayışı için temel nitelikteki bir konuya dikkat çekmek amacıyla kullanılır.
+- Dikkat çekme paragrafı, finansal tablolarda açıklanmamış önemli yanlışlıkları bildirmek için kullanılır.
+
++ Dikkat çekme paragrafı denetçinin görüşünü değiştirmez.
+- Dikkat çekme paragrafı eklenmesi, görüşün sınırlı olumlu görüşe dönüştüğü anlamına gelir.
+
++ Diğer hususlar paragrafı, finansal tablolarda sunulmayan veya açıklanmayan ancak denetimin, denetçinin sorumluluklarının veya raporun anlaşılmasıyla ilgili bir konu için kullanılır.
+- Diğer hususlar paragrafı, finansal tablolarda açıklanmış bir konuya dikkat çekmek için kullanılır.
+
++ Dikkat çekme paragrafı, görüşün değiştirilmesinin yerine kullanılamaz.
+- Önemli bir yanlışlık bulunduğunda görüşü değiştirmek yerine dikkat çekme paragrafı eklenebilir.
+
+@konu Karşılaştırmalı bilgiler ve iletişim (BDS 710, 260)
+@ref BDS 710, BDS 260
++ Önceki dönem finansal tabloları başka bir denetçi tarafından denetlenmişse bu durum raporda diğer hususlar paragrafında belirtilebilir.
+- Önceki dönemi başka bir denetçinin denetlemiş olması raporda hiçbir şekilde belirtilemez.
+
++ Önceki dönem finansal tabloları denetlenmemişse bu durum cari dönem raporunda diğer hususlar paragrafında belirtilir.
+- Önceki dönem tabloları denetlenmemişse bu durum raporda belirtilmez.
+
++ Denetçi, üst yönetimden sorumlu olanlarla denetimin planlanan kapsamı ve zamanlaması ile önemli bulguları hakkında iletişim kurar.
+- Denetçinin üst yönetimden sorumlu olanlarla iletişim kurma yükümlülüğü yoktur.

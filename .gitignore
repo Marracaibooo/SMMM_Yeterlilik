@@ -1,0 +1,16 @@
+node_modules/
+www/
+.DS_Store
+*.keystore
+*.jks
+keystore.properties
+android/app/release/
+ios/App/build/
+__pycache__/
+*.p8
+*.p12
+*.mobileprovision
+upload.jks.base64.txt
+.env
+tools/soru-uretici/out/questions.json
+tools/marka/.ham/

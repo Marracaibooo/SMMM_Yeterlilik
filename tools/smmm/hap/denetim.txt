@@ -1,0 +1,81 @@
+// Muhasebe Denetimi – hap bilgiler. Kaynak: tools/smmm/banka/denetim_*.txt (01.12.2026), analiz_denetim.html.
+
+# Sınav taktiği
+- 20 soru, 45 dakika. 2026 testlerinde hesap sorusu çıkmadı; soruların çoğu tek kavram ve "yanlıştır / değildir" türünde. Yaklaşık yarısı Bağımsız Denetim Yönetmeliği'nden (kavramlar, yetkilendirme, faaliyet, gözetim), yarısı denetim standartlarından (BDS, KYS, Etik).
+- 4 yanlış 1 doğruyu götürür; **bir şıkkı bile eleyebiliyorsan işaretle**. Başarı için her dersten en az 50 puan (10 net) gerekir.
+- Çeldiriciler tek kelimeyle kurulur: **TMS ↔ TDS** (kıstas finansal tablolar için TMS'dir), **yeterli ↔ geçerli**, **ikaz ↔ uyarı**, **olumsuz görüş ↔ görüş bildirmekten kaçınma**. Şıkkı sonuna kadar oku.
+- 2026'da en çok soru: risk (9/40), kavramlar (8), yetkilendirme (8), faaliyet (7), etik ve kalite (5).
+
+## Kavramlar ve genel ilkeler
++ Denetimin unsurları: **denetimin konusu, tarafları, denetim kıstası, denetim kanıtları, denetim raporu**.
++ Denetim kıstası, uygunluğun değerlendirildiği ölçüttür; finansal tablolar için **Türkiye Muhasebe Standartları**. Denetim **Türkiye Denetim Standartlarına** göre yapılır.
++ Denetim kanıtı: denetçinin görüşünü dayandırdığı **yeterli ve uygun** bilgi, belge ve beyanlar. Denetim raporu: görüşü içeren, imzalanmış ve sorumluluğu üstlenilmiş belge.
++ Denetim türleri: **uygunluk** (mevzuata uygunluk), **faaliyet** (etkinlik ve verimlilik), **finansal tablo** denetimi (raporlama çerçevesine uygunluk hakkında görüş); iç denetim yönetime bağlı güvence ve danışmanlık, kamu denetimi Sayıştay gibi kurumlarca.
++ BDS 200: denetçi **makul güvence** sağlar (mutlak değil); **mesleki şüphecilik** (sorgulayıcı zihin) ve **mesleki muhakeme** (eğitim ve tecrübenin uygulanması) esastır.
++ Kilit yönetici, denetim ekibi, denetim ağı, denetimi üstlenen gibi tanımlar Yönetmelik'te yer alır; KAYİK = kamu yararını ilgilendiren kuruluş.
+! "Denetim kıstası Türkiye Denetim Standartlarıdır" şıkkı yanlıştır; kıstas muhasebe standartlarıdır.
+
+## Yetkilendirme
++ Denetim kuruluşu: **sermaye şirketi**; sermayesinin ve oy haklarının **yarısından fazlası** denetçilere ait; kadroda sorumlu denetçi şartlarını taşıyan en az **2** denetçi. Unvanda "bağımsız denetim" ibaresi aranmaz.
++ Bağımsız denetçi olmak için en az **3 yıl** uygulamalı mesleki eğitim; **15 yıl** mesleki tecrübesi olanda bu şart aranmaz. Denetçilik sınavı konuları: TMS, TDS, kurumsal yönetim ve finansal yönetim, sermaye piyasası mevzuatı…
++ Sorumlu denetçi: KAYİK denetimlerinde en az **15 yıl**, diğerlerinde en az **10 yıl** mesleki tecrübe.
++ Kendi adına denetim üstlenmek için sorumlu denetçi şartlarını taşımak ve gerekli kadroyu oluşturmak gerekir.
+! Sayılar birbirine karıştırılır: 3 yıl eğitim / 15 yıl muafiyet / 10–15 yıl sorumlu denetçi.
+
+## Bağımsız denetim faaliyeti
++ Etik ilkeler (Yönetmelik): **dürüstlük, tarafsızlık, mesleki yeterlilik ve özen, sır saklama, mesleki davranış**.
++ Denetlenen işletmeye yalnız 3568 kapsamında **vergi danışmanlığı, tasdik ve vergi denetimi** verilebilir; muhasebe kaydı, finansal tablo hazırlama, yönetim danışmanlığı, iç denetim, bilgi sistemi kurulumu ve değerleme hizmeti verilemez.
++ Bağımsızlığı zedeleyenler: kilit yöneticiyle **üçüncü derece** dahil kan veya kayın hısımlığı, işletmede mali çıkar, önceki yıl ücretinin haklı neden olmaksızın ödenmemesi, ücretin denetim sonucuna bağlanması veya denetim dışı hizmetlerle ilişkilendirilmesi. Olağan ekonomik ilişkiler çerçevesinde alışveriş bağımsızlığı zedelemez.
++ Rotasyon: son **10 yılda 7 yıl** denetlenen işletmenin denetimi **3 yıl** geçmedikçe yeniden üstlenilemez. Denetçi görevden ayrıldıktan sonra **2 yıl**, son 2 yılda denetlediği işletmede kilit yönetici olamaz.
++ Denetim ekibi en az **3** denetçi; kıdemli denetçi için **6 yıl**, başdenetçi için **10 yıl** denetçilik.
++ Denetim sözleşmesi denetçinin seçilmesinden itibaren en geç **60 gün** içinde imzalanır. TTK denetiminde rapor genel kuruldan en az **20 gün** önce yönetim organına teslim edilir.
++ Bildirimler: sözleşmeler ve raporlar imzadan itibaren **30 gün**, bilgi değişiklikleri **10 gün**, TTK 399'a göre görevden alma veya fesih **10 gün**, sigorta poliçesi **30 gün**; önceki yıl gelirleri **15 Mayıs** sonuna kadar Kuruma bildirilir.
++ Defterler ve raporlar **10 yıl** saklanır. Şeffaflık raporu (KAYİK denetleyenler) izleyen yılın **4. ayı** sonuna kadar bildirilir ve yayımlanır.
++ Sürekli eğitim: 3 yılda **120 kredi** (en az **60** temel konular; temel konulardan her yıl en az **20**; Etik Kurallar'dan en az **5**). Sicile tescili izleyen ikinci takvim yılı başında başlar; tamamlamayan denetim yapamaz.
++ Reklam yasağı: kurumsal broşür, iş ilanı, bilimsel yayın, seminer serbest; övücü reklam yasak.
+! "Verebilir" sorusunda yalnız 3568 kapsamındaki üç hizmet doğrudur: vergi danışmanlığı, tasdik, vergi denetimi.
+
+## Gözetim ve yaptırımlar
++ İdari yaptırımlar: **ikaz, uyarı, faaliyetin kısıtlanması, faaliyet izninin askıya alınması, faaliyet izninin iptali**; Kurul kararıyla uygulanır. Nakdi olmayan yaptırım idari para cezasına engel değildir.
++ Kısıtlama ve askıya alma **2 yıla** kadar; iptal süresizdir. Telafisi güç zarar hâlinde faaliyet **1 yıla** kadar durdurulabilir.
++ Yaptırımdan önce en az **10 günlük** savunma süresi verilir; süresinde savunma vermeyen bu haktan vazgeçmiş sayılır. Kurul gerekçesini belirterek alt yaptırıma karar verebilir.
++ İptal gerektirenler: yetkilendirmenin gerçeğe aykırı beyan veya hileyle alınması, şartların taşınmaması veya sonradan kaybedilmesi… Askıya alma gerektirenler: özen gösterilmeden gerçeğe aykırı görüş, rotasyon dahil denetim kısıtlamalarına aykırılık…
++ Kalite güvence incelemesi: KAYİK denetleyen kuruluşlar en az **3 yılda**, diğerleri en az **6 yılda** bir.
+! Yaptırım sırası: ikaz → uyarı → kısıtlama → askıya alma → iptal. "İkaz" en hafif olandır, "uyarı" ile karıştırma.
+
+## Etik kurallar ve kalite yönetimi
++ Etik Kurallar: temel ilkeler (dürüstlük, tarafsızlık, mesleki yeterlilik ve özen, gizlilik, mesleki davranış) ve tehditler (**kişisel çıkar, kendi kendini denetleme, savunuculuk, yakınlık, yıldırma**); tehdit önlemlerle kabul edilebilir düzeye indirilir. Hazırladığı kayıtları veya yaptığı değerlemeyi denetlemek **kendi kendini denetleme** tehdididir.
++ KYS 1 bileşenleri: **firmanın risk değerlendirme süreci, yönetişim ve liderlik, ilgili etik hükümler, müşteri ilişkilerinin ve işlerin kabulü ve devamı, işin yürütülmesi, kaynaklar, bilgi ve iletişim, izleme ve iyileştirme süreci**.
++ KYS 2: aynı işte sorumlu denetçi olarak görev yapan kişi, aynı işte kalite gözden geçirici olmak için en az **2 yıllık** soğuma süresi bekler.
++ BDS 220: sorumlu denetçi, işte kalitenin yönetilmesinden ve sonuçtan genel olarak sorumludur.
+! KYS 1 bileşenleri denetim firmasına aittir: "denetlenen işletmenin iç kontrol sistemi" veya "risk yönetim komitesi" bileşen değildir.
+! Denetimde tehdit adları (KGK Etik Kurallar) Meslek Hukuku'ndaki TÜRMOB etik yönetmeliğinden farklıdır: burada **kendi kendini denetleme** ve **savunuculuk**, orada yeniden değerlendirme ve taraf tutma.
+
+## Risk, önemlilik ve planlama
++ Denetim riski = **önemli yanlışlık riski × tespit riski**; önemli yanlışlık riski = **doğal risk + kontrol riski** (işletmede mevcuttur). Tespit riski denetçinin prosedürlerine bağlıdır; sıfırlanamaz, azaltılabilir.
++ Değerlendirilen önemli yanlışlık riski yükseldikçe kabul edilebilir tespit riski düşer ve **daha ikna edici** kanıt gerekir.
++ Doğal risk faktörleri: **karmaşıklık, sübjektiflik, değişim, belirsizlik, yönetimin taraflılığına veya hileye açıklık**.
++ İç kontrol bileşenleri (BDS 315): **kontrol çevresi, risk değerlendirme süreci, iç kontrol sistemini izleme süreci, bilgi sistemi ve iletişim, kontrol faaliyetleri**. Risk değerlendirme prosedürleri: soru sorma, analitik prosedürler, gözlem ve inceleme.
++ Önemlilik: yanlışlık kullanıcıların kararlarını etkilemesi makul beklenebiliyorsa önemlidir; mesleki muhakemeye dayanır, niteliği de dikkate alınır. **Performans önemliliği** önemlilikten düşük belirlenir. Açıkça önemsiz yanlışlıklar biriktirilmez.
++ Hile risk faktörleri (hile üçgeni): **teşvik veya baskı, fırsat, tutum veya haklı gösterme**.
++ BDS 210 ön koşul: yönetim; tabloları çerçeveye uygun hazırlama, hata ve hileden arındırılmış tablolar için gerekli **iç kontrol** ve denetçiye bilgi-erişim sağlama sorumluluğunu kabul eder.
++ Önceki denetimlerde test edilmiş, değişmemiş ve önemli riske ilişkin olmayan kontroller en az **her üç denetimde bir** test edilir.
+! İç kontrol eksikliklerini yönetime bildirmek **denetçinin** görevidir (BDS 265); yönetimin ön koşul sorumluluğu sayılmaz.
+
+## Denetim kanıtı
++ Kanıt prosedürleri: **inceleme, gözlem, dış teyit, yeniden hesaplama, yeniden uygulama, analitik prosedürler, soru sorma**.
++ Kanıt **yeterli** (miktar) ve **uygun** (kalite: ilgililik ve güvenilirlik) olmalıdır. Dış kaynaklı, doğrudan elde edilen ve belgeli kanıt daha güvenilirdir.
++ Olumsuz teyit tek başına ancak sıkı koşullarla (risk düşük, kalemler çok sayıda ve küçük, istisna oranı düşük beklentisi…) maddi doğrulama olarak kullanılabilir.
++ Örneklem seçimi: **rastgele, sistematik, parasal birim, gelişigüzel, blok** seçimi.
++ Düzeltme gerektiren sonraki olay: dönem sonunda var olan durumu doğrulayan olay (ör. dönem sonundaki borçlunun sonradan iflasının öğrenilmesi); düzeltme gerektirmeyen: dönem sonrası doğan durum.
++ Süreklilik değerlendirmesi finansal tablo tarihinden itibaren en az **12 ayı** kapsar. Nihai denetim dosyası genellikle rapor tarihinden itibaren **60 gün** içinde tamamlanır.
+! "Geçerli" kanıt değil "yeterli ve uygun" kanıt: tek kelimelik çeldiriciye dikkat.
+
+## Denetim raporu ve görüş
++ Tablolar tüm önemli yönleriyle çerçeveye uygunsa **olumlu görüş**.
++ Yanlışlık önemli ama yaygın değilse **sınırlı olumlu**; önemli ve yaygınsa **olumsuz görüş**.
++ Yeterli kanıt elde edilemezse: olası etki önemli ama yaygın değilse **sınırlı olumlu**, önemli ve yaygın olabilirse **görüş bildirmekten kaçınma**.
++ Görüş değiştirildiğinde görüş bölümünden sonra **dayanak** bölümü yer alır.
++ **Dikkat çekme paragrafı**: tablolarda uygun açıklanmış, temel nitelikteki konuya dikkat çeker; görüşü değiştirmez ve görüş değişikliğinin yerine kullanılamaz. **Diğer hususlar**: tablolarda yer almayan ama raporun anlaşılmasıyla ilgili konu (ör. önceki dönemi başka denetçinin denetlemesi).
++ Süreklilik: önemli belirsizlik **yeterince açıklanmışsa** olumlu görüş + "İşletmenin Sürekliliğine İlişkin Önemli Belirsizlik" bölümü; açıklanmamışsa sınırlı olumlu veya olumsuz; süreklilik esası uygun değilken kullanılmışsa **olumsuz** görüş.
+! Matris sorusu: önce "yanlışlık mı, kanıt eksikliği mi?", sonra "yaygın mı?" diye sor. Kanıt eksikliği + yaygın = kaçınma; yanlışlık + yaygın = olumsuz.

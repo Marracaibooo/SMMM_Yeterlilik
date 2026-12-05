@@ -1,0 +1,73 @@
+# Codemagic derleme hattı (https://codemagic.io)
+# Kişisel hesaplarda ayda 500 dakika macOS M2 ücretsizdir; iOS için Mac gerekmez.
+# Ayrıntılı kurulum: YAYINLAMA_REHBERI.md
+workflows:
+  ios-release:
+    name: iOS – TestFlight / App Store
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: SMMM ASC # Codemagic > Team settings > Integrations'ta API anahtarına verdiğiniz ad
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.smmmyeterlilik.sorubankasi
+      vars:
+        APP_STORE_APPLE_ID: 0000000000 # App Store Connect > Uygulama > Uygulama Bilgileri > Apple Kimliği (sayı)
+        XCODE_PROJECT: ios/App/App.xcodeproj
+        XCODE_SCHEME: App
+      node: 22
+      xcode: latest
+    scripts:
+      - name: Bağımlılıklar
+        script: npm ci
+      - name: Web paketini derle ve iOS projesine kopyala
+        script: |
+          npm run build
+          npx cap sync ios
+      - name: İmzalama profillerini uygula
+        script: xcode-project use-profiles --project "$XCODE_PROJECT"
+      - name: Derleme numarasını artır
+        script: |
+          LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" 2>/dev/null | tail -n 1)
+          case "$LATEST" in ''|*[!0-9]*) LATEST=0 ;; esac
+          cd ios/App && agvtool new-version -all $((LATEST + 1))
+      - name: IPA oluştur
+        script: xcode-project build-ipa --project "$XCODE_PROJECT" --scheme "$XCODE_SCHEME"
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false # derleme yüklenir; TestFlight iç test ve App Store gönderimi için yeterli
+        submit_to_app_store: false
+
+  # Android'i GitHub Actions ile derlemek önerilir (.github/workflows/android.yml).
+  # Codemagic'te derlemek isterseniz: Team settings > Code signing identities > Android keystores
+  # bölümüne upload.jks dosyasını "smmm_keystore" adıyla yükleyin.
+  android-release:
+    name: Android – Google Play (AAB)
+    instance_type: mac_mini_m2
+    max_build_duration: 45
+    environment:
+      android_signing:
+        - smmm_keystore
+      node: 22
+      java: 21
+    scripts:
+      - name: Android SDK yolu
+        script: echo "sdk.dir=$ANDROID_SDK_ROOT" > "$CM_BUILD_DIR/android/local.properties"
+      - name: Bağımlılıklar
+        script: npm ci
+      - name: Web paketini derle ve Android projesine kopyala
+        script: |
+          npm run build
+          npx cap sync android
+      - name: İmzalı AAB
+        script: |
+          cd android
+          chmod +x gradlew
+          ./gradlew bundleRelease -PversionCode=$BUILD_NUMBER
+    artifacts:
+      - android/app/build/outputs/bundle/release/*.aab

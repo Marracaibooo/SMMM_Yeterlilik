@@ -1,0 +1,157 @@
+@ VUK | Tebliğ ve süreler | Vergi Usul Kanunu'na göre tebliğ ve sürelere
++ Elektronik ortamda yapılan tebliğlerde belge, muhatabın elektronik adresine ulaştığı tarihi izleyen 5. günün sonunda tebliğ edilmiş sayılır.
++ İlan yoluyla tebliğde, ilan tarihinden itibaren 1 ay sonra tebliğ yapılmış sayılır.
++ Tebliğ; posta ile ilmühaberli taahhütlü olarak, memur vasıtasıyla, ilan yoluyla veya elektronik ortamda yapılabilir.
++ Süre gün olarak belirlenmişse sürenin başladığı gün hesaba katılmaz.
++ Sürenin son günü resmi tatile rastlarsa süre, tatili izleyen ilk iş gününün tatil saatinde biter.
++ Mücbir sebep hallerinde, sebep ortadan kalkıncaya kadar süreler işlemez.
++ Vergiyi doğuran olay, vergi kanunlarının vergiyi bağladıkları olayın vukuu veya hukuki durumun tekemmülü ile meydana gelir.
+- Elektronik tebligatta belge, elektronik adrese ulaştığı gün tebliğ edilmiş sayılır. => Ulaştığı tarihi izleyen 5. günün sonunda tebliğ edilmiş sayılır.
+- İlan yoluyla tebliğde, ilan tarihinden itibaren 15 gün sonra tebliğ yapılmış sayılır. => İlan tarihinden itibaren 1 ay sonra tebliğ yapılmış sayılır.
+- Gün olarak belirlenen sürelerde sürenin başladığı gün de hesaba katılır. => Başlangıç günü hesaba katılmaz.
+- Sürenin son günü resmi tatile rastlarsa süre, tatilden önceki son iş günü sona erer. => Süre tatili izleyen ilk iş günü sona erer.
+- Mücbir sebep halleri süreleri durdurmaz. => Mücbir sebep ortadan kalkıncaya kadar süreler işlemez.
+
+# Aşağıdakilerden hangisi Vergi Usul Kanunu'nda düzenlenen tebliğ şekillerinden biri değildir?
+#R Aşağıdakilerden hangisi Vergi Usul Kanunu'nda düzenlenen tebliğ şekillerinden biridir?
+* Posta ile ilmühaberli taahhütlü tebliğ
+* Memur vasıtasıyla tebliğ
+* İlan yoluyla tebliğ
+* Elektronik ortamda tebliğ
+x Telefonla sözlü bildirim => VUK'ta tebliğ şekli olarak düzenlenmemiştir.
+x Kısa mesaj (SMS) ile bildirim => Tebliğ şekli değildir; bilgilendirme amaçlıdır.
+x Sosyal medya hesabından duyuru => Tebliğ şekli değildir.
+
+@ VUK | Mükellefiyet ve zamanaşımı | Vergi Usul Kanunu'na göre mükellefiyet ve zamanaşımına
++ Vergi alacağının doğduğu takvim yılını izleyen yılın başından itibaren 5 yıl içinde tarh ve tebliğ edilmeyen vergiler zamanaşımına uğrar.
++ Vergi ziyaı cezası kesme yetkisi, vergi alacağının doğduğu yılı izleyen yıldan başlayarak 5 yıl içinde zamanaşımına uğrar.
++ Usulsüzlük cezası kesme yetkisi, fiilin işlendiği yılı izleyen yıldan başlayarak 2 yıl içinde zamanaşımına uğrar.
++ Özel usulsüzlük cezalarında zamanaşımı süresi 5 yıldır.
++ Verginin ödenmesi bakımından alacaklı vergi dairesine karşı muhatap olan kişi vergi sorumlusudur.
++ Küçüklerin ve kısıtlıların vergi ödevleri veli, vasi veya kayyımları tarafından yerine getirilir.
++ Tüzel kişilerin ödevleri yerine getirilmediği için tüzel kişi varlığından alınamayan vergiler kanuni temsilcilerin varlığından alınır.
++ Vergi kanunlarıyla kabul edilmiş mükellefiyet veya sorumluluk, özel sözleşmelerle başkalarına devredilemez.
+- Tarh zamanaşımı süresi, vergi alacağının doğduğu yıldan itibaren başlar. => Süre, alacağın doğduğu yılı izleyen yılın başından itibaren başlar.
+- Genel usulsüzlük cezalarında zamanaşımı süresi 5 yıldır. => Usulsüzlük cezalarında süre 2 yıldır.
+- Vergi mükellefiyeti özel bir sözleşmeyle başkasına devredilebilir. => Mükellefiyet ve sorumluluk özel sözleşmelerle devredilemez.
+- Tüzel kişinin varlığından alınamayan vergiler için kanuni temsilcilere başvurulamaz. => Bu vergiler kanuni temsilcilerin varlığından alınır.
+- Özel usulsüzlük cezalarında zamanaşımı süresi 2 yıldır. => Özel usulsüzlükte süre 5 yıldır.
+
+@ VUK | Defter, belge ve bildirimler | Vergi Usul Kanunu'na göre defter, belge ve bildirim ödevlerine
++ Fatura, malın teslimi veya hizmetin yapıldığı tarihten itibaren azami 7 gün içinde düzenlenir.
++ 7 gün içinde düzenlenmeyen fatura hiç düzenlenmemiş sayılır.
++ 2026 yılında fatura düzenleme sınırı 12.000 TL'dir; bu tutarın altındaki satışlarda da alıcı isterse fatura verilmesi zorunludur.
++ Bilanço esasına göre defter tutan mükellefler yevmiye defteri, defteri kebir ve envanter defteri tutar.
++ İşe başlama, işyerinin açıldığı tarihten itibaren 10 gün içinde vergi dairesine bildirilir.
++ Adres değişikliği ve işi bırakma, vukuundan itibaren 1 ay içinde bildirilir.
++ Defter ve belgeler, ilgili oldukları yılı izleyen takvim yılından başlayarak 5 yıl süreyle saklanır.
++ Serbest meslek erbabı, mesleki faaliyetine ilişkin her türlü tahsilatı için serbest meslek makbuzu düzenler.
++ Gider pusulası, vergiden muaf esnafa yaptırılan işler veya bunlardan satın alınan mallar için düzenlenir.
++ 2026 yılında işletme esasından bilanço esasına geçişte yıllık alış hadi 2.500.000 TL, yıllık satış hadi 3.500.000 TL'dir.
+- Fatura, malın teslim tarihinden itibaren 15 gün içinde düzenlenebilir. => Azami süre 7 gündür.
+- İşe başlama, işyerinin açılmasından itibaren 1 ay içinde bildirilir. => İşe başlama 10 gün içinde bildirilir.
+- Defter ve belgelerin saklama süresi 3 yıldır. => İzleyen yıldan başlayarak 5 yıldır.
+- Fatura düzenleme sınırının altında kalan satışlarda alıcı istese bile fatura verilmesi zorunlu değildir. => Alıcı isterse fatura verilmesi mecburidir.
+- İşletme esasına göre defter tutanlar envanter defteri tutmak zorundadır. => Envanter defteri bilanço esasında tutulur.
+- Adres değişikliği 10 gün içinde bildirilir. => Adres değişikliği 1 ay içinde bildirilir.
+
+@ VUK | Değerleme ve amortisman | Vergi Usul Kanunu'na göre değerleme ve amortismana
++ Amortismana tabi iktisadi kıymetler maliyet bedeliyle değerlenir.
++ Emtia maliyet bedeliyle değerlenir.
++ Azalan bakiyeler yönteminde amortisman oranı normal oranın iki katıdır ve %50'yi geçemez.
++ Azalan bakiyeler yöntemini yalnızca bilanço esasına göre defter tutan mükellefler uygulayabilir.
++ Azalan bakiyeler yönteminden normal amortisman yöntemine geçilebilir; normal yöntemden azalan bakiyeler yöntemine geçilemez.
++ Bilanço esasında kıst amortisman yalnızca binek otomobilleri için uygulanır.
++ Yabancı paralar borsa rayici ile değerlenir.
++ Senetli alacaklar, değerleme gününün kıymetine irca edilebilir (reeskont).
++ VUK'taki değerleme ölçüleri maliyet bedeli, borsa rayici, tasarruf değeri, mukayyet değer, itibari değer, vergi değeri, rayiç bedel ve emsal bedeli ile ücretidir.
++ 2025, 2026 ve 2027 hesap dönemlerinde (geçici vergi dönemleri dahil) enflasyon düzeltmesi yapılmaz.
+- Azalan bakiyeler yönteminde oran normal oranın üç katıdır. => Oran iki katıdır ve %50'yi geçemez.
+- Normal amortisman yönteminden azalan bakiyeler yöntemine geçilebilir. => Bu yönde geçiş yapılamaz; tersi mümkündür.
+- Kıst amortisman tüm amortismana tabi iktisadi kıymetlere uygulanır. => Yalnızca binek otomobillerinde uygulanır.
+- Yabancı paralar maliyet bedeliyle değerlenir. => Yabancı paralar borsa rayici ile değerlenir.
+- İşletme hesabı esasında defter tutanlar azalan bakiyeler yöntemini seçebilir. => Bu yöntem yalnızca bilanço esasında uygulanabilir.
+- 2026 hesap dönemi sonunda enflasyon düzeltmesi yapılması zorunludur. => 2025-2027 hesap dönemlerinde enflasyon düzeltmesi yapılmaz.
+
+# Aşağıdakilerden hangisi Vergi Usul Kanunu'nda sayılan değerleme ölçülerinden biri değildir?
+#R Aşağıdakilerden hangisi Vergi Usul Kanunu'nda sayılan değerleme ölçülerinden biridir?
+* Maliyet bedeli
+* Borsa rayici
+* Tasarruf değeri
+* Mukayyet değer
+* İtibari değer
+* Vergi değeri
+* Rayiç bedel
+* Emsal bedeli
+x Net gerçekleşebilir değer => TMS'de yer alan bir kavramdır; VUK değerleme ölçüsü değildir.
+x Gerçeğe uygun değer => TFRS kavramıdır; VUK'ta değerleme ölçüsü olarak sayılmamıştır.
+x Kullanım değeri => TMS 36 kavramıdır; VUK'ta sayılmamıştır.
+x Hurda değeri => VUK 261'de sayılan değerleme ölçülerinden değildir.
+
+@ VUK | Vergi cezaları | Vergi Usul Kanunu'ndaki vergi cezalarına
++ Vergi ziyaı cezası, ziyaa uğratılan verginin bir katıdır; 359. maddedeki fiillerle vergi ziyaına sebep olunursa üç kat uygulanır.
++ Tekerrür halinde vergi ziyaı cezası %50, usulsüzlük cezası %25 artırılır.
++ VUK 376 uyarınca vergi ziyaı cezasının yarısı indirilir.
++ 2026 yılında 40.000 TL'yi aşmayan usulsüzlük ve özel usulsüzlük cezalarında 376. madde indirimi %50 artırımlı (%75) uygulanır.
++ 376. madde indiriminden yararlanmak için ihbarnamenin tebliğinden itibaren 30 gün içinde başvurulması ve vergi ile kalan cezanın vadesinde ödenmesi gerekir.
++ Kaçakçılık suçlarından 359/a kapsamındaki fiiller için 18 aydan 5 yıla kadar hapis cezası öngörülmüştür.
++ Sahte belge düzenleme veya kullanma fiilleri (359/b) için 3 yıldan 8 yıla kadar hapis cezası öngörülmüştür.
++ Vergi suçları nedeniyle ceza kovuşturması yapılması, aynı fiil için vergi cezası kesilmesine engel değildir.
++ Ölüm halinde vergi cezaları düşer.
++ İncelemeye başlanmadan kanuni süre geçtikten sonra kendiliğinden verilen beyannameler üzerine tarh edilen vergilerde vergi ziyaı cezası %50 oranında uygulanır.
+- 359. maddedeki fiillerle vergi ziyaına sebep olunursa vergi ziyaı cezası iki kat uygulanır. => Bu durumda ceza üç kat uygulanır.
+- Tekerrür halinde vergi ziyaı cezası %25 artırılır. => Vergi ziyaı cezasında artırım %50, usulsüzlükte %25'tir.
+- Ölüm halinde vergi cezaları mirasçılara intikal eder. => Ölümle vergi cezaları düşer.
+- VUK 376 uyarınca vergi ziyaı cezasının üçte biri indirilir. => Vergi ziyaı cezasının yarısı indirilir.
+- 376. madde indiriminden yararlanmak için ihbarnamenin tebliğinden itibaren 15 gün içinde başvurmak gerekir. => Başvuru süresi 30 gündür.
+- Sahte belge düzenleme ve kullanma fiillerine 18 aydan 3 yıla kadar hapis cezası öngörülmüştür. => 359/b'de ceza 3 yıldan 8 yıla kadardır.
+- 2026 yılında 40.000 TL'yi aşmayan usulsüzlük cezalarında 376. madde indirimi %50'dir. => Bu cezalarda indirim %50 artırımlı uygulanır (%75).
+
+# Aşağıdakilerden hangisi VUK 359'a göre kaçakçılık suçlarından biri değildir?
+#R Aşağıdakilerden hangisi VUK 359'a göre kaçakçılık suçlarından biridir?
+* Defter ve kayıtlarda hesap ve muhasebe hileleri yapmak
+* Gerçek olmayan veya kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açmak
+* Defter, kayıt ve belgeleri tahrif etmek veya gizlemek
+* Defter, kayıt ve belgeleri yok etmek
+* Sahte belge düzenlemek veya kullanmak
+* Muhteviyatı itibarıyla yanıltıcı belge düzenlemek veya kullanmak
+x Beyannameyi kanuni süresinde vermemek => Usulsüzlük ve şartları varsa vergi ziyaı cezasını gerektirir; kaçakçılık suçu değildir.
+x Fatura düzenlememek => Özel usulsüzlük cezasını gerektirir.
+x İşe başlamayı süresinde bildirmemek => Usulsüzlük cezasını gerektirir.
+x Defterleri zamanında tasdik ettirmemek => Usulsüzlük cezasını gerektirir.
+
+@ VUK | Uzlaşma, izaha davet ve pişmanlık | Uzlaşma, izaha davet ve pişmanlık müesseselerine
++ 7524 sayılı Kanunla tarhiyat sonrası uzlaşmanın kapsamı cezalarla sınırlandırılmıştır; vergi aslı uzlaşma konusu yapılamaz.
++ 2026 yılında 40.000 TL'yi aşmayan usulsüzlük ve özel usulsüzlük cezaları için uzlaşma talep edilemez.
++ Tarhiyat öncesi uzlaşma ile tarhiyat sonrası uzlaşmadan yalnızca biri talep edilebilir.
++ Uzlaşılan cezalar için dava açılamaz ve hiçbir merciye şikâyette bulunulamaz.
++ İzaha davet şartlarını yerine getiren mükellefler için vergi ziyaı cezası %20 oranında uygulanır.
++ Pişmanlıkla verilen beyanname üzerine tahakkuk eden vergi, beyannamenin verildiği tarihten itibaren 15 gün içinde pişmanlık zammıyla birlikte ödenmelidir.
++ Pişmanlıktan yararlanmak için, haber vermeden önce olayın yetkili memurlarca tespit edilmemiş ve ihbar edilmemiş olması gerekir.
++ Pişmanlık şartlarına uyan mükellefe vergi ziyaı cezası kesilmez.
+- Tarhiyat sonrası uzlaşmada vergi aslı da uzlaşma konusu yapılabilir. => 7524 sayılı Kanunla yalnızca cezalar uzlaşma konusu yapılabilir.
+- Tarhiyat öncesi uzlaşmada anlaşma sağlanamazsa tarhiyat sonrası uzlaşma talep edilebilir. => Bu iki uzlaşmadan yalnızca biri talep edilebilir.
+- İzaha davette vergi ziyaı cezası %50 oranında uygulanır. => İzaha davette oran %20'dir.
+- Pişmanlıkla beyan edilen vergiler beyannamenin verildiği tarihten itibaren 30 gün içinde ödenmelidir. => Ödeme süresi 15 gündür.
+- 2026 yılında 10.000 TL tutarındaki özel usulsüzlük cezası için uzlaşma talep edilebilir. => 40.000 TL'yi aşmayan usulsüzlük cezalarında uzlaşma talep edilemez.
+- Pişmanlık hükümlerinden yararlanan mükellefe bir kat vergi ziyaı cezası kesilir. => Pişmanlık şartlarına uyulursa vergi ziyaı cezası kesilmez.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

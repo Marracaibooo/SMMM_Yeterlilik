@@ -1,0 +1,79 @@
+// Hukuk – hap bilgiler. Kaynak: tools/smmm/banka/hukuk_*.txt (01.12.2026), analiz_hukuk.html.
+
+# Sınav taktiği
+- 20 soru, 45 dakika. Hukuk testinde soruların çoğu "hangisi değildir / yanlıştır" türünde kavram ve süre sorusu; vaka soruları da çoğunlukla bir süre veya oranın uygulanmasıdır.
+- 4 yanlış 1 doğruyu götürür. Hiç fikrin yoksa boş bırakmak ile rastgele işaretlemenin beklenen değeri aynıdır; **bir şıkkı bile eleyebiliyorsan işaretle**.
+- 2026 testlerinde dağılım dengeli: sosyal güvenlik 10, borçlar 8, iş 8, ticaret 7, idari yargılama 7 soru (40 soruda). Hiçbir bölümü boş geçme.
+- Tarih sorularında süre, başlangıç gününü **izleyen günden** işler. İYUK sorularında son gün hafta sonuna denk gelirse ilk iş gününe uzar; adli tatile denk gelirse tatil bitimini izleyen günden itibaren **7 gün** uzar.
+- İki süreli zamanaşımlarında (öğrenmeden … / her hâlde …) **önce dolan** süre geçerlidir.
+
+## Ticaret Hukuku
++ Sermaye şirketleri: **anonim, limited ve sermayesi paylara bölünmüş komandit şirket**. Kollektif ve adi komandit şirket şahıs şirketidir.
++ Gerçek kişi tacirin unvanı kısaltılmamış **ad ve soyadından** oluşur. Ticari defterler ve envanter **10 yıl** saklanır.
++ Faturayı alan **8 gün** içinde itiraz etmezse içeriğini kabul etmiş sayılır. Ticari satışta açık ayıp **2 gün**, açık olmayan ayıp için inceleme ve ihbar **8 gün** içinde.
++ Ticari işlerde faiz serbesttir; bileşik faiz **3 aydan** kısa olmamak üzere işletilebilir. Tacir borçlu, fahiş ceza koşulunun indirilmesini isteyemez.
++ AŞ: olağan genel kurul faaliyet dönemi sonundan itibaren **3 ay** içinde; çağrı ilan ve toplantı günleri hariç en az **2 hafta** önce; yönetim kurulu üyeleri en çok **3 yıl** için seçilir; nakdi payların en az **%25**'i tescilden önce ödenir; payın itibari değeri en az **1 kuruş**.
++ Genel kurul kural olarak sermayenin en az **dörtte birinin** varlığıyla toplanır. Sermayenin **onda biri** (halka açıkta **yirmide biri**) toplantıya çağrı isteyebilir. Kararlara iptal davası karar tarihinden itibaren **3 ay** içinde.
++ Yıllık kârın **%5**'i, ödenmiş sermayenin **%20**'sine ulaşıncaya kadar genel kanuni yedek akçeye ayrılır. Sermaye ile kanuni yedeklerin **yarısı** zararla karşılıksız kalırsa yönetim kurulu genel kurulu hemen toplantıya çağırır (TTK 376).
++ Limited şirket: ortak sayısı en çok **50**; esas sermaye payı en az **25 TL**; nakdi payların bedeli tescilden itibaren **24 ay** içinde ödenebilir; pay devri yazılı ve imzalar noter onaylı. Kooperatif en az **7** ortakla kurulur.
++ Kambiyo senetleri: **poliçe, bono, çek**. Çek ibrazı: aynı yerde ödenecekse **10 gün**, başka yerde **1 ay**; yurt dışında düzenlenip Türkiye'de ödenecek ve kıtalar ayrıysa **3 ay**.
++ Zamanaşımı: poliçeyi kabul edene ve bonoyu düzenleyene karşı vadeden itibaren **3 yıl**; cirantanın diğerlerine karşı istemi ödediği günden itibaren **6 ay**; çekte hamilin başvurma hakkı ibraz süresinin bitiminden itibaren **3 yıl**.
++ Haksız rekabet davaları öğrenmeden **1 yıl**, her hâlde doğumundan **3 yıl** içinde; taşıyıcının sorumluluğunda zamanaşımı **1 yıl** (kasıt ve pervasızlık hariç).
+! "Kollektif şirket sermaye şirketidir" veya "adi komandit sermaye şirketidir" şıkları yanlıştır.
+! Genel kurul çağrısında AŞ için 2 hafta, halka açık ortaklık için (SPK) 3 hafta: karıştırma.
+
+## Borçlar Hukuku
++ Borcun kaynakları: **sözleşme, haksız fiil, sebepsiz zenginleşme**.
++ Hazır olanlar arasında süresiz öneri **hemen** kabul edilmezse öneren bağlı değildir.
++ Yanılma veya aldatmada, öğrenmeden itibaren **1 yıl** içinde bağlı olmadığını bildirmeyen sözleşmeyi onamış sayılır. Aşırı yararlanmada öğrenmeden **1 yıl**, her hâlde kurulmadan **5 yıl**.
++ Haksız fiil: zararı ve tazminat yükümlüsünü öğrenmeden **2 yıl**, her hâlde fiilden **10 yıl**. Sebepsiz zenginleşme: öğrenmeden **2 yıl**, her hâlde **10 yıl**.
++ Genel zamanaşımı **10 yıl**. Kira bedeli, anapara faizi, ücret gibi dönemsel edimler; konaklama bedeli, perakende satış, küçük sanat işleri ve vekâletten doğan alacaklar **5 yıl**.
++ Akdi faiz kanuni faizin **%50**, temerrüt faizi **%100** fazlasını aşamaz (ticari işler hariç).
++ Müteselsil borçluluk ancak irade açıklaması veya **kanunun** öngördüğü hâllerde doğar.
++ Borcu sona erdirenler: ifa, **ibra, yenileme, takas, alacaklı-borçlu sıfatlarının birleşmesi**, borçlunun sorumlu olmadığı sonraki imkânsızlık.
++ Satılanın ayıbından doğan davalar teslimden itibaren **2 yıl**.
++ Konut ve çatılı işyeri kirası: güvence en çok **3 aylık** kira; kiracı süre bitiminden en az **15 gün** önce bildirmezse sözleşme 1 yıl uzar; kira artışı **TÜFE**'nin 12 aylık ortalamasını geçemez; **5 yıldan** uzun sözleşmelerde yeni dönem kirasını hâkim belirler; **10 yıllık** uzama süresi sonunda kiraya veren, uzama yılının bitiminden en az **3 ay** önce bildirerek sebepsiz sona erdirebilir.
++ Gerçek kişilerin verdiği kefalet, kuruluştan itibaren **10 yıl** geçince kendiliğinden sona erer.
+! İki süreli zamanaşımında "her hâlde" süresi kısa olanı geçersiz kılmaz; hangisi önce dolarsa o uygulanır.
+! Ticari işlerde faiz serbest olduğundan %50/%100 sınırları ticari işler için uygulanmaz.
+
+## İş Hukuku
++ İş Kanunu uygulanmayanlar: deniz ve hava taşıma işleri, **50 veya daha az** işçili tarım ve orman işleri, ev hizmetleri, sporcular, çıraklar, rehabilite edilenler…
++ İşyeri **1 ay** içinde bildirilir. Eşit davranma borcuna aykırılıkta **4 aya kadar** ücret tutarında tazminat.
++ Deneme süresi en çok **2 ay** (TİS ile **4 ay**); bu sürede bildirimsiz ve tazminatsız fesih. Esaslı değişiklik **6 iş günü** içinde yazılı kabul edilmezse bağlamaz. Yazılı sözleşme yoksa çalışma koşulları **2 ay** içinde yazılı bildirilir. Çağrı üzerine çalışmada süre belirlenmemişse haftada **20 saat**.
++ Bildirim (ihbar) süreleri: 6 aydan az **2 hafta**, 6 ay–1,5 yıl **4 hafta**, 1,5–3 yıl **6 hafta**, 3 yıldan fazla **8 hafta**. Bu sürede günde en az **2 saat** iş arama izni. Fesih hakkının kötüye kullanılmasında bildirim ücretinin **3 katı**.
++ İş güvencesi: **30+** işçi ve en az **6 ay** kıdem. Arabulucuya fesih bildiriminden itibaren **1 ay** içinde; anlaşma olmazsa son tutanaktan itibaren **2 hafta** içinde dava; kesinleşen karardan sonra **10 iş günü** içinde işverene başvuru; işe başlatmama tazminatı **4–8 aylık** ücret.
++ Ahlak ve iyi niyete aykırılıkta haklı fesih, öğrenmeden itibaren **6 iş günü** (her hâlde fiilden 1 yıl) içinde kullanılır. Kusursuz hastalık bildirim süresini **6 hafta** aşarsa işveren haklı nedenle feshedebilir.
++ Ücret ödeme gününden itibaren **20 gün** içinde ödenmezse işçi çalışmaktan kaçınabilir; ücretin **dörtte birinden** fazlası haczedilemez; ücret kesme cezası ayda **2 gündeliği** aşamaz.
++ Haftalık çalışma en çok **45 saat**; denkleştirmede bile günlük **11 saat**; fazla çalışma yılda **270 saat** (%50 zamlı); telafi çalışması günde en çok **3 saat**; gece çalışması **7,5 saat**; 7,5 saatten uzun işlerde ara dinlenmesi **1 saat**.
++ Yıllık izin (en az 1 yıl çalışma): 1–5 yıl **14**, 5–15 yıl **20**, 15 yıl ve üstü **26 gün**; 18 yaş ve altı ile 50 yaş ve üstüne en az **20 gün**; bölünürse bir bölüm en az **10 gün**; **4 güne** kadar ücretsiz yol izni.
++ Süt izni günde toplam **1,5 saat** (1 yaşından küçük çocuk). **50+** işçili özel sektör işyerinde **%3** engelli çalıştırma.
++ Kıdem tazminatı her tam yıl için **30 günlük** ücret (en az 1 yıl kıdem); muvazzaf askerlik, kadının evlenmeden itibaren **1 yıl** içinde ayrılması ve işçinin ölümü kıdem tazminatına hak kazandırır.
+! Benzer süreler: deneme 2 ay (TİS 4) · arabulucu 1 ay · dava 2 hafta · işe başvuru 10 iş günü · haklı fesih 6 iş günü · esaslı değişiklik 6 iş günü.
+
+## Sosyal Güvenlik
++ Kısa vadeli sigorta kolları: **iş kazası ve meslek hastalığı, hastalık, analık**. Uzun vadeli: **malullük, yaşlılık, ölüm**. İşsizlik sigortası 5510'da değil **4447**'de düzenlenir.
++ 4/1-(b) (bağımsız çalışan): limited şirket ortağı, AŞ'nin yönetim kurulu üyesi olan ortağı, köy/mahalle muhtarı, serbest meslek kazancı nedeniyle mükellef olanlar… Hizmet akdiyle çalışan genel müdür 4/1-(a).
++ Sigortalı sayılmayanlar: işverenin işyerinde **ücretsiz çalışan eşi**, er ve erbaşlar, yedek subay okulu öğrencileri, süreklilik arz etmeyen gençlik-spor görevlileri…
++ Bildirim: ilk işyeri bildirgesindeki sigortalılar başlangıçtan itibaren **1 ay** içinde bildirilirse süresinde sayılır; işten ayrılış ayrılışı izleyen **10 gün** içinde; inşaat, balıkçılık, tarımda en geç **çalışmaya başladığı gün**.
++ İş kazası olaydan sonraki **3 iş günü** içinde SGK'ya bildirilir.
++ Geçici iş göremezlik: hastalıkta son 1 yılda en az **90 gün** prim ve iş göremezliğin **3. gününden** itibaren; ödenek ayakta tedavide günlük kazancın **üçte ikisi**, yatarak tedavide **yarısı**.
++ Sürekli iş göremezlik geliri için meslekte kazanma gücünde en az **%10** kayıp; sürekli tam iş göremezlikte aylık kazancın **%70**'i.
++ Malullük: çalışma gücünün en az **%60**'ı kaybı; en az **10 yıl** sigortalılık ve **1800 gün** prim.
++ Ölüm aylığı: en az **1800 gün** prim; ya da 4/1-(a)'da en az **5 yıl** sigortalılık ve **900 gün**.
++ İsteğe bağlı sigorta: Türkiye'de ikamet ve **18 yaş**. 4/1-(a) primleri ait olduğu ayı izleyen **ayın sonuna** kadar ödenir; Kurum alacakları **10 yıl** zamanaşımı.
+! İş kazası sayılan hâller: işyerinde bulunma, işverence yürütülen iş nedeniyle dışarıda bulunma, görevle başka yere gönderilme, süt izni, **işverence sağlanan taşıtla** gidiş-geliş. Yıllık izinde, hafta tatilinde evde veya işten ayrıldıktan sonra uğranan kaza iş kazası sayılmaz.
+! Kısa vadeli kollardan sağlanan haklar sorulduğunda malullük ve yaşlılık aylığı çeldiricidir.
+
+## İdari Yargılama
++ İdari dava türleri: **iptal, tam yargı** ve kamu hizmeti imtiyaz sözleşmelerinden doğan davalar. İptal davası **yetki, şekil, sebep, konu, maksat** yönlerinden biriyle açılır.
++ Dava açma süresi: Danıştay ve idare mahkemelerinde **60**, vergi mahkemelerinde **30 gün**; ivedi yargılamada **30 gün**; MEB ve ÖSYM merkezi sınavlarında **10 gün**. Süre, yazılı bildirimi **izleyen günden** başlar.
++ İdareye başvuruya **30 gün** içinde cevap verilmezse istek reddedilmiş sayılır (zımni ret).
++ İdari eylemde öğrenmeden **1 yıl**, her hâlde eylemden **5 yıl** içinde idareye başvurulur.
++ Adli tatil **20 Temmuz – 31 Ağustos**; süre tatile rastlarsa tatilin bitimini izleyen günden itibaren **7 gün** uzar.
++ İlk inceleme: görev ve yetki, idari merci tecavüzü, ehliyet, kesin ve yürütülmesi gereken işlem, süre aşımı, husumet, dilekçe şekli.
++ Dilekçe ret kararından sonra **30 gün** içinde yeniden dava açılabilir; eksik harç **30 gün** içinde tamamlanır; tebliğlere cevap süresi **30 gün**.
++ Yürütmenin durdurulması: telafisi güç zarar **ve** işlemin **açıkça** hukuka aykırılığı birlikte aranır; karara **7 gün** içinde bir kez itiraz.
++ Kararlar idarece en geç **30 gün** içinde uygulanır. Kanun yolları: **istinaf, temyiz, kanun yararına temyiz, yargılamanın yenilenmesi**; istinaf ve temyiz süresi tebliğden itibaren **30 gün**.
+! "Şikâyet" idari yargıda kanun yolu değildir; ilk inceleme konuları arasında "ivedilik" yoktur.
+! Vergi mahkemesi 30, idare mahkemesi 60 gün: vaka sorusunda önce mahkemeyi belirle.

@@ -1,0 +1,122 @@
+@ KDV | Konu ve vergiyi doğuran olay | Katma değer vergisinin konusu ve vergiyi doğuran olaya
++ Türkiye'de ticari, sınai, zirai faaliyet ve serbest meslek faaliyeti çerçevesinde yapılan teslim ve hizmetler KDV'nin konusuna girer.
++ Her türlü mal ve hizmet ithalatı KDV'nin konusuna girer.
++ Mal teslimlerinde vergiyi doğuran olay malın teslimi, hizmetlerde hizmetin yapılmasıdır.
++ Malın teslimi veya hizmetin yapılmasından önce fatura düzenlenirse vergiyi doğuran olay, faturada gösterilen miktarla sınırlı olarak fatura tarihinde meydana gelir.
++ Kısım kısım mal teslimi veya hizmet yapılması mutat olan işlerde vergiyi doğuran olay, her kısmın teslimi veya yapılmasıyla meydana gelir.
++ Malın alıcıya veya onun adına hareket edenlere gönderilmesi halinde, malın nakliyeciye tevdii teslim hükmündedir.
++ İthalatta vergiyi doğuran olay, gümrük vergisi ödeme yükümlülüğünün başlamasıyla; gümrük vergisine tabi değilse gümrük beyannamesinin tescili ile meydana gelir.
+- Malın tesliminden önce fatura düzenlenmesi vergiyi doğuran olayı etkilemez; vergiyi doğuran olay her durumda teslimle doğar. => Önce fatura düzenlenirse vergiyi doğuran olay faturadaki miktarla sınırlı olarak fatura tarihinde doğar.
+- Kısım kısım teslimi mutat olan işlerde vergiyi doğuran olay işin tamamlanmasıyla doğar. => Her kısmın teslimiyle doğar.
+- Mal ithalatı KDV'nin konusuna girmez. => Her türlü mal ve hizmet ithalatı KDV'nin konusuna girer.
+- Malın nakliyeciye tevdii teslim hükmünde değildir. => Malın alıcıya gönderilmesinde nakliyeciye tevdi teslim hükmündedir.
+
+@ KDV | İstisnalar | KDV istisnalarına
++ İhracat teslimleri ve bu teslimlere ilişkin hizmetler KDV'den istisnadır.
++ Yurt dışındaki müşteriler için yapılan ve Türkiye'de faydalanılmayan hizmetler hizmet ihracatı olarak istisnadır.
++ İhraç kaydıyla teslim edilen malın, ihracatçıya teslim tarihini izleyen ay başından itibaren 3 ay içinde ihraç edilmesi gerekir.
++ İhraç kaydıyla teslimde hesaplanan ancak tahsil edilmeyen KDV tecil edilir; mal süresinde ihraç edilince terkin edilir.
++ Tam istisna kapsamındaki işlemler nedeniyle yüklenilen KDV indirilebilir; indirimle giderilemeyen kısım iade edilir.
++ Kısmi istisna kapsamındaki işlemler nedeniyle yüklenilen KDV indirilemez ve iade edilmez; gider veya maliyet olarak dikkate alınır.
++ Kurumların aktifinde en az iki tam yıl bulunan iştirak hisselerinin satışı KDV'den istisnadır.
++ 15.07.2023'ten önce iktisap edilip en az iki tam yıl aktifte bulunan taşınmazların kurumlarca satışında KDV istisnası uygulanmaya devam eder.
++ Diplomatik istisnalar karşılıklılık esasına göre uygulanır.
+- İhraç kaydıyla teslim edilen malın teslimden itibaren 6 ay içinde ihraç edilmesi yeterlidir. => Süre, teslim tarihini izleyen ay başından itibaren 3 aydır.
+- İhracat istisnasında yüklenilen KDV indirilemez ve maliyete eklenir. => Tam istisnada yüklenilen KDV indirilir, giderilemeyen kısım iade edilir.
+- Kısmi istisna kapsamındaki işlemler nedeniyle yüklenilen KDV iade edilir. => Kısmi istisnada yüklenilen KDV indirilemez ve iade edilmez.
+- 2024'te iktisap edilip 2026'da satılan taşınmazın kurumlarca satışı KDV'den istisnadır. => 15.07.2023 ve sonrasında iktisap edilen taşınmazlarda istisna uygulanmaz.
+- Türkiye'de faydalanılan hizmetler, alıcı yurt dışında olsa bile hizmet ihracatı istisnasından yararlanır. => Hizmetten Türkiye'de faydalanılmaması gerekir.
+- Kurumların aktifinde 1 yıl bulunan iştirak hisselerinin satışı KDV'den istisnadır. => İstisna için en az iki tam yıl aktifte bulunma şartı vardır.
+
+@ KDV | Matrah ve oran | KDV matrahı ve oranlarına
++ Teslim ve hizmet işlemlerinde matrah, bu işlemlerin karşılığını oluşturan bedeldir.
++ Vade farkı, fiyat farkı, faiz, prim gibi çeşitli gelirler KDV matrahına dahildir.
++ Fatura veya benzeri belgelerde gösterilmek ve ticari teamüllere uygun olmak şartıyla yapılan iskontolar KDV matrahına dahil değildir.
++ Vade farkı, asıl işlemin tabi olduğu oran üzerinden vergilendirilir.
++ KDV'nin genel oranı %20'dir.
++ Özel tüketim vergisi KDV matrahına dahildir.
++ Satıcı tarafından yapılan ambalaj, navlun, sigorta ve komisyon gibi giderler KDV matrahına dahildir.
++ Dönem sonu değerlemesinden kaynaklanan kur farkları KDV'nin konusuna girmez.
+- Fatura üzerinde gösterilen ve teamüle uygun iskontolar KDV matrahına dahildir. => Bu iskontolar matraha dahil değildir.
+- Vade farkı her durumda genel oran olan %20 üzerinden vergilendirilir. => Vade farkı asıl işlemin oranına tabidir.
+- Özel tüketim vergisi KDV matrahına dahil edilmez. => ÖTV, KDV matrahına dahildir.
+- KDV'nin genel oranı %18'dir. => Genel oran %20'dir.
+- Dönem sonu değerlemesinden doğan kur farkı gelirleri KDV'ye tabidir. => Değerleme kur farkları KDV'ye tabi değildir.
+- Satıcının üstlenip bedele eklediği navlun gideri KDV matrahına dahil değildir. => Satıcının yaptığı ambalaj, navlun ve sigorta giderleri matraha dahildir.
+
+# Aşağıdakilerden hangisi KDV matrahına dahil değildir?
+#R Aşağıdakilerden hangisi KDV matrahına dahildir?
+* Vade farkı
+* Fiyat farkı
+* Özel tüketim vergisi
+* Satıcının yaptığı navlun gideri
+* Satıcının yaptığı ambalaj gideri
+* Satış komisyonu
+x Fatura üzerinde gösterilen ve teamüle uygun iskonto => KDVK 25 uyarınca matraha dahil değildir.
+x Hesaplanan KDV'nin kendisi => KDV kendi matrahına girmez.
+x Dönem sonu değerlemesinden doğan kur farkı => Bir teslim veya hizmet bedeli olmadığı için KDV'ye tabi değildir.
+
+@ KDV | İndirim ve iade | KDV'de indirim ve iadeye
++ İndirim hakkı, vergiyi doğuran olayın meydana geldiği takvim yılını izleyen takvim yılı sonuna kadar kullanılabilir; belgenin bu süre içinde defterlere kaydedilmesi gerekir.
++ Faaliyeti binek otomobili kiralama veya işletme olmayan mükelleflerin binek otomobili alımında yüklendikleri KDV indirilemez.
++ Deprem, sel ve yangın gibi afetler dışındaki nedenlerle zayi olan mallara ait KDV indirilemez.
++ Gelir veya kurumlar vergisi matrahının tespitinde indirimi kabul edilmeyen giderlere ait KDV indirilemez.
++ İhracat istisnasında iade edilecek KDV, ihracat bedelinin genel oranla (%20) çarpımı sonucu bulunan tutarı aşamaz.
++ Sorumlu sıfatıyla beyan edilen KDV, ödenmesi şartıyla ödendiği döneme ait 1 No.lu beyannamede indirilebilir.
+- İndirim hakkı yalnızca vergiyi doğuran olayın meydana geldiği takvim yılı sonuna kadar kullanılabilir. => İzleyen takvim yılı sonuna kadar kullanılabilir.
+- Otomobil kiralama işi yapmayan mükellefler binek otomobili alımında yüklendikleri KDV'yi indirebilir. => Bu KDV indirilemez.
+- Hırsızlık nedeniyle zayi olan mallara ait KDV indirilebilir. => Afetler dışındaki zayiler nedeniyle KDV indirilemez.
+- Kanunen kabul edilmeyen giderlere ait KDV indirilebilir. => KKEG niteliğindeki giderlere ait KDV indirilemez.
+- Sorumlu sıfatıyla beyan edilen KDV, ödenip ödenmediğine bakılmaksızın aynı dönemde indirilebilir. => İndirim ödeme şartına bağlıdır; ödendiği dönemde indirilir.
+
+# Aşağıdakilerden hangisi KDVK 30. maddeye göre indirilemeyecek KDV'lerden biri değildir?
+#R Aşağıdakilerden hangisi KDVK 30. maddeye göre indirilemeyecek KDV'lerden biridir?
+* Otomobil kiralama işi yapmayan bir şirketin binek otomobili alımında yüklendiği KDV
+* Hırsızlık nedeniyle zayi olan emtiaya ait KDV
+* Kanunen kabul edilmeyen gider niteliğindeki harcamaya ait KDV
+* Kısmi istisna kapsamındaki işlemlere ait yüklenilen KDV
+x Hammadde alışlarına ait KDV => Vergiye tabi işlemlerde kullanılan girdilerin KDV'si indirilebilir.
+x Üretimde kullanılan makine alımına ait KDV => İndirilebilir.
+x İhraç edilen malların bünyesine giren KDV => Tam istisnada yüklenilen KDV indirilebilir/iade edilir.
+x İşyeri kira bedeline ait KDV => İndirilebilir.
+x Otomobil kiralama şirketinin kiraya vermek için aldığı binek otomobile ait KDV => Kiralama işi yapanlar için indirim kısıtlaması yoktur.
+
+@ KDV | Sorumluluk ve tevkifat | KDV'de vergi sorumluluğu ve tevkifata
++ Yurt dışından alınan hizmetler için hizmeti alan, KDV'yi sorumlu sıfatıyla 2 No.lu KDV beyannamesiyle beyan eder.
++ Kısmi tevkifatta alıcı, hesaplanan KDV'nin belirlenen kısmını sorumlu sıfatıyla beyan eder; kalan kısmı satıcı kendi beyannamesinde beyan eder.
++ Yapım işlerinde KDV tevkifat oranı 4/10'dur.
++ Ticari reklam hizmetlerinde KDV tevkifat oranı 3/10'dur.
++ Yük taşımacılığı hizmetlerinde KDV tevkifat oranı 2/10'dur.
++ İşgücü temin hizmetlerinde KDV tevkifat oranı 9/10'dur.
++ Makine, teçhizat ve taşıtlara ait bakım-onarım hizmetlerinde KDV tevkifat oranı 7/10'dur.
++ 2026 yılında KDV dahil bedeli 12.000 TL'yi aşmayan işlemlerde kısmi tevkifat uygulanmaz.
+- Yapım işlerinde KDV tevkifat oranı 9/10'dur. => Yapım işlerinde oran 4/10'dur.
+- Ticari reklam hizmetlerinde KDV tevkifat oranı 5/10'dur. => Ticari reklamda oran 3/10'dur.
+- Temizlik, çevre ve bahçe bakım hizmetlerinde KDV tevkifat oranı 5/10'dur. => Bu hizmetlerde oran 9/10'dur.
+- Kısmi tevkifatta satıcı, hesaplanan KDV'nin tamamını 1 No.lu beyannamede beyan eder. => Satıcı yalnızca tevkif edilmeyen kısmı beyan eder.
+- 2026 yılında kısmi tevkifat sınırı KDV dahil 9.900 TL'dir. => 2026 için sınır KDV dahil 12.000 TL'dir (2025: 9.900 TL).
+- Yemek servis hizmetlerinde KDV tevkifat oranı 7/10'dur. => Yemek servis hizmetlerinde oran 5/10'dur.
+
+# Aşağıdakilerden hangisi için KDV tevkifat oranı 9/10 değildir?
+#R Aşağıdakilerden hangisi için KDV tevkifat oranı 9/10'dur?
+* İşgücü temin hizmeti
+* Özel güvenlik hizmeti
+* Temizlik, çevre ve bahçe bakım hizmeti
+* Yapı denetim hizmeti
+* Etüt, plan-proje ve danışmanlık hizmeti
+x Yapım işleri => Tevkifat oranı 4/10'dur.
+x Ticari reklam hizmeti => Tevkifat oranı 3/10'dur.
+x Yük taşımacılığı hizmeti => Tevkifat oranı 2/10'dur.
+x Yemek servis hizmeti => Tevkifat oranı 5/10'dur.
+x Makine ve teçhizat bakım-onarım hizmeti => Tevkifat oranı 7/10'dur.
+
+@ KDV | Mükellefiyet, beyan ve ödeme | KDV'de mükellefiyet, beyan ve ödemeye
++ Mal teslimi ve hizmet ifası işlemlerini yapanlar KDV mükellefidir; ithalatta mükellef ithalatı yapanlardır.
++ KDV'de vergilendirme dönemi kural olarak takvim yılının birer aylık dönemleridir.
++ 1 No.lu KDV beyannamesi vergilendirme dönemini izleyen ayın 28'i akşamına kadar verilir ve vergi aynı süre içinde ödenir.
++ İthalde alınan KDV, gümrük vergisi ile birlikte ve gümrük vergisinin ödenmesi gereken süre içinde ödenir.
++ 2 No.lu KDV beyannamesiyle beyan edilen vergi, ödenmesi şartıyla ödendiği döneme ait 1 No.lu beyannamede indirim konusu yapılır.
+- 1 No.lu KDV beyannamesi vergilendirme dönemini izleyen ayın 26'sı akşamına kadar verilir. => Beyan süresi izleyen ayın 28'idir.
+- İthalatta KDV mükellefi, malı yurt dışından gönderen satıcıdır. => İthalatta mükellef ithalatı yapanlardır.
+- KDV'de vergilendirme dönemi kural olarak yıllıktır. => Kural olarak aylıktır.
+

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Capacitor kütüphanesindeki varsayılan renkleri marka rengiyle geçersiz kılar. -->
+<resources>
+    <color name="colorPrimary">#CF2F57</color>
+    <color name="colorPrimaryDark">#A91F3E</color>
+    <color name="colorAccent">#CF2F57</color>
+</resources>

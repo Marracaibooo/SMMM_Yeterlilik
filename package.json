@@ -1,0 +1,28 @@
+{
+  "name": "smmm-yeterlilik",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SMMM yeterlilik sınavı: 8 ders, 8.000 soruluk çevrimdışı test uygulaması (Yeterlilik'e Hazırlanıyorum)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "sync": "npm run build && npx cap sync",
+    "assets": "capacitor-assets generate --ios --android",
+    "sorular": "python3 tools/smmm/hepsi.py"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/haptics": "^8.0.2",
+    "@capacitor/ios": "^8.6.3",
+    "@capacitor/preferences": "^8.0.1",
+    "@capacitor/splash-screen": "^8.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.6.3",
+    "@fontsource/barlow-condensed": "^5.3.0",
+    "@fontsource/source-sans-3": "^5.3.1",
+    "esbuild": "^0.28.2"
+  }
+}

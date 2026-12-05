@@ -1,0 +1,73 @@
+// Finansal Tablolar ve Analizi – hap bilgiler. Kaynak: tools/smmm/banka/fta_1.txt, fta_sablon.py, analiz_fta.html (01.12.2026).
+
+# Sınav taktiği
+- 20 soru, 45 dakika. 2026 testlerinde soruların neredeyse tamamı ortak bir bilanço ve gelir tablosu üzerinden **oran hesabıydı**; en çok faaliyet (devir) oranları (10/40), yatay ve trend analizi (9), likidite (7), dikey analiz (6).
+- Ortak veri setli sorularda önce tablodan **sık kullanılan toplamları** (dönen varlık, KVYK, ortalama stok/alacak, net satışlar) bir kez çıkar; sonraki soruları hızlanır.
+- Kabuller: yıl **360**, üç aylık dönem **90** gün; ortalama tutar = (dönem başı + dönem sonu) ÷ 2. Soru "dönem sonu" diyorsa ortalama alma.
+- Hesap makinesi yok; oranlar genelde yuvarlak çıkar. Küsurat çıkıyorsa pay-paydayı (SMM mi net satış mı?) kontrol et.
+- 4 yanlış 1 doğruyu götürür; formülü bildiğin hesap sorusunu boş bırakma. Başarı için her dersten en az 50 puan (10 net).
+
+## Finansal tablolar
++ TMS 1 tam set: **finansal durum tablosu, kâr veya zarar ve diğer kapsamlı gelir tablosu, özkaynak değişim tablosu, nakit akış tablosu, dipnotlar** (ve gerekiyorsa karşılaştırmalı dönem başı finansal durum tablosu).
++ Toplam kapsamlı gelir: ortaklarla yapılan işlemler dışındaki işlemlerden özkaynakta oluşan değişim. Diğer kapsamlı gelir: kâr-zarara alınmayan gelir-gider (ör. yeniden değerleme artışı).
++ Dönen/duran ve kısa/uzun vade ayrımı esastır; daha güvenilirse likidite sırası kullanılabilir. 12 ay içinde ödenecek yükümlülük kısa vadelidir. Süreklilik değerlendirmesi en az **12 ayı** kapsar.
++ Giderler **niteliğine (çeşit)** veya **fonksiyonuna** göre sunulabilir; hiçbir kalem **olağandışı** olarak sunulamaz.
++ MSUGT: temel mali tablolar **bilanço ve gelir tablosu**; ek mali tablolar **satışların maliyeti, fon akım, nakit akım, kâr dağıtım, özkaynak değişim** tabloları.
+! "MSUGT'ye göre nakit akım tablosu temel mali tablodur" yanlıştır; ek mali tablodur.
+
+## Yatay ve trend analizi
++ Yatay (karşılaştırmalı) analiz: değişim yüzdesi = (cari yıl − önceki yıl) ÷ önceki yıl × 100; mutlak değişim de incelenir.
++ Trend analizi: baz yıl **100**; trend yüzdesi = cari yıl ÷ baz yıl × 100. Baz yıl olağan, normal bir yıl seçilmelidir.
++ Tutar bulma: cari yıl = baz yıl × trend yüzdesi ÷ 100; önceki yıl = cari ÷ (1 + değişim oranı).
++ Baz yılı sıfır veya negatif kalemde trend yüzdesi anlamlı hesaplanamaz. Yatay ve trend analizi **dinamik**, dikey analiz **statik** analizdir.
+! Trend %125 demek, %125 artış değil **%25 artış** demektir.
+
+## Dikey analiz
++ Gelir tablosunda **net satışlar = 100**; bilançoda **aktif (pasif) toplamı = 100**. Brüt satışlar %100'ün üzerinde çıkar.
++ Kalem yüzdesi = kalem ÷ net satışlar (veya aktif toplamı) × 100; tutar = yüzde × net satışlar ÷ 100.
++ Gelir tablosu zinciri: brüt satışlar − satış indirimleri = net satışlar; − SMM = brüt satış kârı; − faaliyet giderleri = faaliyet kârı; ± diğer faaliyet gelir-giderleri; − finansman giderleri = olağan kâr…
++ Yüzde (ortak boyutlu) tablolar farklı büyüklükteki işletmeleri karşılaştırmayı kolaylaştırır.
+! Brüt satış yüzdesinden net satışı bulma: net satışlar = brüt satışlar ÷ (brüt satış yüzdesi ÷ 100).
+
+## Likidite oranları
++ **Cari oran** = dönen varlıklar ÷ KVYK; **asit-test (likidite)** = (dönen varlıklar − stoklar) ÷ KVYK; **nakit oranı** = (hazır değerler + menkul kıymetler) ÷ KVYK.
++ Net işletme sermayesi = dönen varlıklar − KVYK; brüt işletme sermayesi = dönen varlıklar. Net işletme sermayesi negatifse cari oran 1'in altındadır.
++ Geleneksel ölçü: cari oran ≈ **2**, likidite oranı ≈ **1**.
++ Cari oran 1'den büyükken kısa vadeli borcun nakitle ödenmesi cari oranı **yükseltir**; stokların payının artması likidite oranını düşürür.
++ Hedef oran sorusu: (DV − S) ÷ KVYK = hedef → S = DV − hedef × KVYK gibi bilinmeyeni yalnız bırak.
+! Asit-testte stoklar (ve paraya çevrilmesi güç diğer dönen kalemler) düşülür; peşin ödenmiş giderler de nakde dönmez.
+
+## Faaliyet oranları
++ **Stok devir hızı** = SMM ÷ ortalama stok; yarı mamulde **üretim maliyeti**, ilk maddede **kullanılan ilk madde** esas alınır. Devir süresi = 360 ÷ devir hızı.
++ **Alacak devir hızı** = (kredili) net satışlar ÷ ortalama ticari alacak; tahsil süresi = 360 ÷ devir hızı.
++ **Borç devir hızı** = satışların maliyeti ÷ ortalama ticari borç; ödeme süresi = 360 ÷ devir hızı.
++ **Aktif devir hızı** = net satışlar ÷ ortalama (veya dönem sonu) toplam aktif.
++ Faaliyet (işletme) dönemi = stok süresi + tahsil süresi; **nakit dönüşüm süresi** = faaliyet dönemi − borç ödeme süresi.
++ Ters soru: ortalama alacak = net satışlar × tahsil süresi ÷ 360 → (dönem başı + X) ÷ 2 = ortalama → X.
+! Payı karıştırma: stokta SMM, alacakta net satışlar, borçta satışların maliyeti. Üç aylık veride gün sayısı **90**.
+
+## Finansal yapı oranları
++ **Kaldıraç oranı** = toplam yabancı kaynak ÷ pasif toplamı; kaldıraç + özkaynak oranı = **%100**.
++ Devamlı sermaye = UVYK + özkaynak; devamlı sermaye oranı = (UVYK + özkaynak) ÷ pasif. Özkaynak payı = devamlı sermaye payı − UVYK payı.
++ Yabancı kaynakların özkaynağa oranı = (KVYK + UVYK) ÷ özkaynak.
++ **Faiz karşılama oranı** = faiz ve vergi öncesi kâr ÷ faiz giderleri = (vergi öncesi kâr + faiz) ÷ faiz.
++ Duran varlıklar ÷ devamlı sermaye > 1 ise duran varlıkların bir kısmı kısa vadeli kaynakla finanse edilmiştir. MDV ÷ özkaynak < 1 ise MDV özkaynakla karşılanmıştır.
++ Kaldıraç oranı yükseldikçe finansal risk artar.
+! Faiz karşılamada pay "vergi öncesi kâr" değil, ona **faiz eklenmiş** kârdır.
+
+## Kârlılık oranları
++ **Brüt kâr marjı** = brüt satış kârı ÷ net satışlar; **faaliyet kârı marjı** = faaliyet kârı ÷ net satışlar; **net kâr marjı** = net kâr ÷ net satışlar.
++ **Aktif kârlılığı** = net kâr ÷ toplam aktif; **özkaynak kârlılığı** = net kâr ÷ özkaynak.
++ **Du Pont**: aktif kârlılığı = net kâr marjı × aktif devir hızı (özkaynak kârlılığı = aktif kârlılığı × aktif ÷ özkaynak).
++ Borçlanma maliyeti aktif kârlılığından düşükse borçlanma (pozitif kaldıraç) özkaynak kârlılığını artırır.
++ Net satışlardaki artış oranı SMM'deki artış oranından yüksekse brüt kâr marjı iyileşir.
+! Du Pont şıklarında marj ile devir hızını **toplamak** veya **bölmek** çeldiricidir; çarpılır.
+
+## Nakit akış ve fon akım tabloları
++ TMS 7: nakit akışları **işletme, yatırım, finansman** faaliyetleri olarak sınıflanır. Nakit benzeri: vadesi genellikle edinimden itibaren **3 ay** veya daha kısa, değer riski önemsiz yatırım.
++ Yatırım faaliyetleri: MDV alım ödemeleri ve satış tahsilatları, başka işletmelerin pay/borçlanma araçlarının alımı-satımı, verilen avans ve borçlar.
++ Finansman faaliyetleri: pay ihracı, tahvil-bono ihracı, alınan krediler ve geri ödemeleri, kiralama yükümlülüğü ödemeleri…
++ İşletme faaliyetleri doğrudan veya **dolaylı** yöntemle raporlanır (TMS 7 doğrudanı teşvik eder). Dolaylı yöntemde amortisman net kâra **eklenir**; ticari alacak artışı **düşülür**, ticari borç artışı **eklenir**; stok artışı düşülür.
++ Gelir vergisi ödemeleri, yatırım veya finansmanla özdeşleştirilmedikçe işletme faaliyetidir.
++ Fon akım tablosu (MSUGT): fon kaynakları — dönem kârı, amortismanlar, duran varlık satışı, uzun vadeli borçlanma, sermaye artırımı; fon kullanımları — duran varlık alımı, kâr dağıtımı, uzun vadeli borç ödemesi.
+! Dolaylı yöntemde yön kuralı: aktif kalemdeki artış nakdi azaltır (−), pasif kalemdeki artış artırır (+).

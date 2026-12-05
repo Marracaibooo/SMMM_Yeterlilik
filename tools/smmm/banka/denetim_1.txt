@@ -1,0 +1,927 @@
+// Muhasebe Denetimi bilgi bankası — 1. bölüm: BDY (Bağımsız Denetim Yönetmeliği, RG 26.12.2012/28509, son değişiklik 15.06.2024)
+// Kaynak: konsolide metin; Bağımsız Denetçiler İçin Sürekli Eğitim Tebliği. Derleme tarihi: 01.12.2026.
+
+@k Kavramlar
+@konu Bağımsız denetimin tanımı ve amacı
+@ref BDY md. 4, 5
++ BDY'de bağımsız denetim; finansal tablolar ve diğer finansal bilgilerin finansal raporlama standartlarına uygunluğu ve doğruluğu hususunda makul güvence sağlayacak yeterli ve uygun kanıtların elde edilmesi amacıyla yapılan denetimdir.
+- BDY'de bağımsız denetim; finansal tabloların doğruluğu hususunda mutlak güvence sağlayacak kanıtların elde edilmesi amacıyla yapılan denetimdir.
+
++ Denetim, kullanıcılara denetim konusunun denetim kıstasına uyumuyla ilgili makul veya sınırlı güvence sağlar.
+- Denetim, kullanıcılara denetim konusunun denetim kıstasına uyumuyla ilgili her durumda mutlak güvence sağlar.
+
++ Mevzuatta veya sözleşmede sınırlı güvence öngörülmemişse denetim makul güvence verecek şekilde gerçekleştirilir.
+- Mevzuatta veya sözleşmede makul güvence öngörülmemişse denetim sınırlı güvence verecek şekilde gerçekleştirilir.
+
++ Denetim; mesleki etik ilkelere bağlı kalmak ve mesleki şüphecilik içinde bulunmak suretiyle yeterli ve uygun denetim kanıtının toplanmasını ve görüş oluşturulmasını kapsar.
+- Denetim; mesleki şüphecilik gerektirmeyen, yalnızca işletme yönetiminin beyanlarına dayanan bir görüş oluşturma sürecidir.
+
++ BDY'ye göre denetimin amacı, denetime tabi konuların belirlenmiş bir kıstasa uyumlu olup olmadığı hususunda kullanıcılara güvence sağlayacak bir görüş oluşturulmasıdır.
+- BDY'ye göre denetimin amacı, işletmedeki hile ve usulsüzlüklerin tamamının ortaya çıkarılmasıdır.
+
+#kume
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi denetimin unsurlarından biri değildir?
+= Denetimin konusu
+= Denetimin tarafları
+= Denetim kıstası
+= Denetim kanıtları
+= Denetim raporu
+~ Denetim ücreti
+~ Denetim ağı
+~ Kalite güvence incelemesi
+~ Mesleki sorumluluk sigortası
+
+@konu Denetim kıstası
+@ref BDY md. 8
+@c 2026/1, 2026/2
++ Finansal tabloların denetiminde denetim kıstası Türkiye Muhasebe Standartlarıdır.
+- Finansal tabloların denetiminde denetim kıstası Türkiye Denetim Standartlarıdır.
+- Finansal tabloların denetiminde denetim kıstası Vergi Usul Kanunu hükümleridir.
+
++ Yıllık faaliyet raporu ile riskin erken saptanması ve yönetimi sisteminin denetiminde kıstas, TTK ve ilgili mevzuatın ilgili hükümleridir.
+- Yıllık faaliyet raporunun denetiminde kıstas yalnızca Türkiye Muhasebe Standartlarıdır.
+
++ İlgili mevzuatta denetim kıstası belirlenmemişse kıstas Kamu Gözetimi Kurumu tarafından belirlenir.
+- İlgili mevzuatta denetim kıstası belirlenmemişse kıstası denetçi kendi mesleki muhakemesiyle belirler.
+- İlgili mevzuatta denetim kıstası belirlenmemişse kıstas TÜRMOB tarafından belirlenir.
+
++ İsteğe bağlı (ihtiyari) olarak yaptırılan denetimlerde denetim kıstası, denetimi talep edenlerce belirlenir.
+- İsteğe bağlı olarak yaptırılan denetimlerde denetim kıstası her durumda Kurum tarafından belirlenir.
+
+@konu Denetim kanıtı ve denetim raporu
+@ref BDY md. 9, 10
+@c 2026/1, 2026/2
++ BDY'ye göre denetim kanıtı, denetçinin görüşünü dayandırdığı yeterli ve uygun bilgi, belge ve beyanlardır.
+- BDY'ye göre denetim kanıtı, yalnızca işletme yönetiminden alınan yazılı beyanlardır.
+
++ Denetim, mesleki şüphecilik dikkate alınarak planlanır ve yürütülür.
+- Denetimin planlanmasında mesleki şüphecilik dikkate alınmaz; yalnızca yürütme aşamasında dikkate alınır.
+
++ Önemlilik, yanlışlığın veya uyumsuzluğun büyüklüğüne ve/veya niteliğine bağlıdır.
+- Önemlilik yalnızca yanlışlığın tutarına bağlıdır; niteliği dikkate alınmaz.
+
++ Denetim raporu; denetim kuruluşu veya denetim üstlenen bağımsız denetçi tarafından düzenlenen, denetçi görüşünü içeren, imzalanmış ve sorumluluğu üstlenilmiş belgedir.
+- Denetim raporu, denetlenen işletme yönetimi tarafından düzenlenip denetçiye onaylatılan belgedir.
+
+@konu Tanımlar
+@ref BDY md. 4
+@c 2026/2
++ Kilit yönetici; yönetim organı üyeleri dahil, işletmenin faaliyetlerini planlama, yönetme veya kontrol etme yetki ve sorumluluğuna doğrudan veya dolaylı olarak sahip olan kişidir.
+- Kilit yönetici, yalnızca işletmenin muhasebe biriminin yöneticisidir.
+
++ Denetim ekibi; sorumlu denetçi ile onun sorumluluğu altında görev yapan bağımsız denetçilerden oluşur.
+- Denetim ekibi; yalnızca sorumlu denetçi ile denetlenen işletmenin iç denetçilerinden oluşur.
+
++ Denetimi üstlenen; denetlenen işletme ile sözleşme imzalayan bağımsız denetim kuruluşu veya bağımsız denetçidir.
+- Denetimi üstlenen; denetim ekibinde görev alan en kıdemli denetçidir.
+
++ Denetim üstlenen bağımsız denetçi; kendi adına denetim üstlenebilmek için öngörülen şartları taşıdığı Kurum tarafından onaylanan bağımsız denetçidir.
+- Bağımsız Denetçi Belgesi alan her denetçi, ayrıca onay gerekmeksizin kendi adına denetim üstlenebilir.
+
++ Halka açık şirketler, bankalar ile sigorta, reasürans ve emeklilik şirketleri kamu yararını ilgilendiren kuruluş (KAYİK) kapsamındadır.
+- Halka açık şirketler KAYİK kapsamında değildir; KAYİK yalnızca bankaları ifade eder.
+
++ Denetim ağı; ortak mülkiyet, kontrol veya yönetim, ortak marka ya da mesleki kaynakların önemli bir kısmının ortak kullanımı gibi amaçlarla oluşturulan işbirliği yapılanmasıdır.
+- Denetim ağı, aynı ilde faaliyet gösteren denetim kuruluşlarının oluşturduğu meslek odasıdır.
+
++ BDY'de finansal tablolar, Türkiye Muhasebe Standartları uyarınca hazırlanması gereken finansal tabloları ifade eder.
+- BDY'de finansal tablolar, yalnızca Vergi Usul Kanunu'na göre hazırlanan bilanço ve gelir tablosunu ifade eder.
+
++ BDY'de geçen terimler, TMS ve TDS'lerdeki anlamlarıyla kullanılır.
+- BDY'de geçen terimler, Vergi Usul Kanunu'ndaki anlamlarıyla kullanılır.
+
++ BDY; TTK, 660 sayılı KHK ve ilgili mevzuat çerçevesinde yapılan bağımsız denetimlerin yanı sıra ihtiyari olarak yaptırılan bağımsız denetimleri de kapsar.
+- BDY yalnızca TTK uyarınca zorunlu olarak yapılan denetimleri kapsar; ihtiyari denetimler kapsam dışındadır.
+
+#tanim
+? Bağımsız Denetim Yönetmeliği'nde {t} şeklinde tanımlanan kavram aşağıdakilerden hangisidir?
+= Kilit yönetici :: yönetim organı üyeleri dahil, işletmenin faaliyetlerini planlama, yönetme veya kontrol etme yetki ve sorumluluğuna doğrudan veya dolaylı olarak sahip olan kişi
+= Denetim ekibi :: sorumlu denetçi ve onun sorumluluğu altında görev yapan bağımsız denetçilerden oluşan ekip
+= Denetimi üstlenen :: denetlenen işletme ile sözleşme imzalayan bağımsız denetim kuruluşu veya bağımsız denetçi
+= Denetim üstlenen bağımsız denetçi :: kendi adına denetim üstlenebilmek için öngörülen şartları taşıdığı Kurum tarafından onaylanan bağımsız denetçi
+= Denetim ağı :: ortak mülkiyet, kontrol veya yönetim, ortak marka ya da mesleki kaynakların önemli bir kısmının ortak kullanımı amacıyla oluşturulan işbirliği yapılanması
+= Denetlenen işletme :: bağımsız denetim yaptırmak üzere bağımsız denetim kuruluşu veya bağımsız denetçi ile sözleşme imzalamış olan işletme
+~ Sorumlu denetçi
+~ Kalite güvence sistemi
+
+#tanim
+? Bağımsız Denetim Yönetmeliği'ne göre {t} aşağıdakilerden hangisidir?
+= Denetim raporu :: denetim kuruluşu veya denetim üstlenen bağımsız denetçi tarafından düzenlenen, denetçi görüşünü içeren, imzalanmış ve sorumluluğu üstlenilmiş belge
+= Denetim kanıtı :: denetçinin görüşünü dayandırdığı yeterli ve uygun bilgi, belge ve beyanlar
+= Denetim kıstası :: denetime tabi konunun uyumunun değerlendirildiği, finansal tablolar için Türkiye Muhasebe Standartları olan ölçüt
+= Şeffaflık raporu :: KAYİK denetimi yapan denetim kuruluşlarının yıllık olarak Kuruma bildirip internet sitesinde yayımladığı rapor
+= Denetim sözleşmesi :: denetimin amacını, kapsamını, ekibini, ücretini ve tarihlerini belirleyen, denetçinin seçilmesinden itibaren en geç 60 gün içinde imzalanan belge
+~ Faaliyet raporu
+~ Yönetim mektubu
+
+@konu Denetimin genel ilkeleri (BDS 200)
+@ref BDS 200
+@c 2026/1, 2026/2
++ Makul güvence yüksek düzeyde, ancak mutlak olmayan bir güvencedir.
+- Makul güvence, finansal tablolarda hiçbir yanlışlık bulunmadığına ilişkin mutlak güvencedir.
+- Makul güvence, sınırlı güvenceden daha düşük düzeyde bir güvencedir.
+
++ Makul güvence, denetçinin denetim riskini kabul edilebilir düzeyde düşük bir seviyeye indirecek yeterli ve uygun denetim kanıtı elde etmesiyle sağlanır.
+- Makul güvence, denetim riskinin sıfıra indirilmesiyle sağlanır.
+
++ Mesleki şüphecilik; sorgulayıcı bir zihin yapısını, hata veya hileye işaret eden durumlara karşı uyanık olmayı ve kanıtların eleştirel bir gözle değerlendirilmesini içerir.
+- Mesleki şüphecilik, denetçinin yönetimin dürüst olmadığını varsayarak denetime başlamasıdır.
+
++ Mesleki muhakeme; denetçinin eğitim, bilgi ve tecrübesini denetim, muhasebe ve etik standartları çerçevesinde, koşullara uygun kararlar almak için kullanmasıdır.
+- Mesleki muhakeme, denetçinin standartlardan bağımsız olarak kişisel tercihlerine göre karar vermesidir.
+
++ Bağımsız denetimin doğal sınırlılıkları nedeniyle, denetim standartlara uygun planlanıp yürütülse bile bazı önemli yanlışlıkların tespit edilememesi kaçınılmaz bir risktir.
+- Denetim standartlara uygun planlanıp yürütüldüğünde tüm önemli yanlışlıkların tespit edilmesi garanti altındadır.
+
++ Finansal tabloların hazırlanması ve gerçeğe uygun sunumu yönetimin sorumluluğundadır; denetim bu sorumluluğu ortadan kaldırmaz.
+- Finansal tablolar bağımsız denetime tabi olduğunda, tabloların hazırlanma sorumluluğu denetçiye geçer.
+
++ Denetçinin genel amaçlarından biri, finansal tabloların bir bütün olarak hata veya hile kaynaklı önemli yanlışlık içerip içermediği hakkında makul güvence elde etmektir.
+- Denetçinin genel amacı, finansal tabloların her bir kaleminin hatasız olduğunu mutlak olarak teyit etmektir.
+
++ Denetçi, denetimle ilgili tüm BDS'lere uyar; bir BDS, yürürlükte olduğu ve ele aldığı durum mevcut olduğu takdirde denetimle ilgilidir.
+- Denetçi, denetimle ilgili BDS'lerden hangilerine uyacağını ücret düzeyine göre serbestçe seçebilir.
+
+#tanim
+? Türkiye Denetim Standartlarına göre {t} aşağıdaki kavramlardan hangisini ifade eder?
+= Mesleki şüphecilik :: sorgulayıcı bir zihin yapısını, hata veya hileye işaret eden durumlara karşı uyanık olmayı ve kanıtların eleştirel bir gözle değerlendirilmesini içeren tutum
+= Mesleki muhakeme :: ilgili eğitim, bilgi ve tecrübenin, denetim, muhasebe ve etik standartları çerçevesinde koşullara uygun eylem planına karar vermek için uygulanması
+= Makul güvence :: yüksek düzeyde, ancak mutlak olmayan güvence
+= Yanlışlık :: bir finansal tablo kaleminin raporlanan tutarı, sınıflandırması, sunumu veya açıklaması ile uygulanabilir çerçeveye göre olması gereken arasındaki fark
+= Denetim dosyası :: belirli bir denetime ilişkin denetim belgelerini içeren, fiziki veya elektronik ortamdaki bir veya daha fazla klasör
+~ Örnekleme riski
+~ Kilit denetim konusu
+
+@konu Denetim türleri
+@ref Denetim kavramları
++ Bağımsız denetim, işletmeden bağımsız meslek mensuplarınca yapılan bir dış denetim türüdür.
+- Bağımsız denetim, işletme personeli tarafından yürütülen bir iç denetim türüdür.
+
++ Uygunluk denetimi, işletmenin faaliyetlerinin yetkili bir otorite tarafından belirlenen kurallara ve mevzuata uygunluğunu inceler.
+- Uygunluk denetimi, faaliyetlerin etkinlik ve verimliliğini değerlendirmeye yönelik bir denetimdir.
+
++ Faaliyet denetimi, işletme faaliyetlerinin etkinlik ve verimliliğini değerlendirmeye yöneliktir.
+- Faaliyet denetimi, finansal tabloların muhasebe standartlarına uygunluğu hakkında görüş bildirmeye yöneliktir.
+
++ Finansal tablo denetimi, finansal tabloların belirlenmiş finansal raporlama çerçevesine uygunluğu hakkında görüş bildirmeye yöneliktir.
+- Finansal tablo denetimi, yalnızca vergi beyannamelerinin vergi kanunlarına uygunluğunu inceler.
+
++ İç denetim, işletme içinden ve yönetime bağlı olarak yürütülen bir güvence ve danışmanlık faaliyetidir.
+- İç denetim, Kamu Gözetimi Kurumu tarafından yetkilendirilmiş dış denetçilerce yürütülür.
+
++ Kamu denetimi, kamu kaynaklarının elde edilmesi ve kullanılmasının Sayıştay gibi kamu kurumlarınca denetlenmesidir.
+- Kamu denetimi, yalnızca halka açık şirketlerin finansal tablolarının bağımsız denetçilerce denetlenmesidir.
+
+#tanim
+? {t} şeklinde tanımlanan denetim türü aşağıdakilerden hangisidir?
+= Uygunluk denetimi :: işletme faaliyetlerinin yetkili bir otoritece belirlenen kurallara ve mevzuata uygunluğunun incelenmesi
+= Faaliyet denetimi :: işletme faaliyetlerinin etkinlik ve verimliliğinin değerlendirilmesi
+= Finansal tablo denetimi :: finansal tabloların belirlenmiş finansal raporlama çerçevesine uygunluğu hakkında görüş bildirilmesi
+= İç denetim :: işletme içinden ve yönetime bağlı olarak yürütülen güvence ve danışmanlık faaliyeti
+= Kamu denetimi :: kamu kaynaklarının elde edilmesi ve kullanılmasının kamu kurumlarınca denetlenmesi
+~ Vergi incelemesi
+
+@k Yetkilendirme
+@konu Yetkilendirme
+@ref BDY md. 11, 12
+@c 2026/1
++ Bağımsız denetim, yalnızca Kurum tarafından yetkilendirilen denetim kuruluşları ve bağımsız denetçiler tarafından yapılabilir.
+- Bağımsız denetim, SMMM ruhsatına sahip her meslek mensubu tarafından ayrıca yetki alınmaksızın yapılabilir.
+
++ KAYİK'lerin ve Kurumca büyüklük ve çalışan sayısı gibi kıstaslarla belirlenen işletmelerin denetimi yalnızca denetim kuruluşlarınca yapılabilir.
+- KAYİK'lerin denetimi, denetim üstlenen bağımsız denetçiler tarafından da tek başına yapılabilir.
+
++ KAYİK dışında kalan işletmelerin denetimi, denetim kuruluşları veya denetim üstlenen bağımsız denetçiler tarafından yapılabilir.
+- KAYİK dışında kalan işletmelerin denetimi yalnızca uluslararası bir ağa üye denetim kuruluşlarınca yapılabilir.
+
++ Sermaye şirketlerine Bağımsız Denetim Kuruluşu Belgesi, meslek mensuplarına ise Bağımsız Denetçi Belgesi verilir.
+- Şahıs şirketlerine de Bağımsız Denetim Kuruluşu Belgesi verilebilir.
+
+@konu Denetim kuruluşlarının yetkilendirilmesi
+@ref BDY md. 13
+@c 2026/1
++ Denetim kuruluşunun sermaye şirketi olarak kurulmuş olması gerekir.
+- Denetim kuruluşunun kollektif şirket olarak kurulmuş olması gerekir.
+
++ Denetim kuruluşu anonim şirketse paylarının nama yazılı olması gerekir.
+- Denetim kuruluşu anonim şirketse paylarının hamiline yazılı olması gerekir.
+
++ Denetim kuruluşunun ticaret unvanında "bağımsız denetim" ibaresinin bulunması gerekir.
+- Denetim kuruluşunun ticaret unvanında "mali müşavirlik" ibaresinin bulunması gerekir.
+
++ Denetim kuruluşunun sermayesinin ve oy haklarının yarısından fazlasının denetçilere ait olması gerekir.
+- Denetim kuruluşunun sermayesinin ve oy haklarının en az üçte birinin denetçilere ait olması yeterlidir.
+
++ Denetim kuruluşunun tüm ortaklarının meslek mensubu olması gerekir.
+- Denetim kuruluşunun ortaklarının meslek mensubu olması aranmaz; yöneticilerin denetçi olması yeterlidir.
+
++ Denetim kuruluşunun kadrosunda sorumlu denetçi olma şartlarını taşıyan en az iki sorumlu denetçi bulunmalıdır.
+- Denetim kuruluşunun kadrosunda en az beş sorumlu denetçi bulunmalıdır.
+
++ Denetim kuruluşunun yönetim organı üyelerinin tamamı meslek mensubu olmalı; çoğunluğu, yüzde yetmiş beşi geçmemek üzere kadrodaki denetçilerden oluşmalıdır.
+- Denetim kuruluşunun yönetim organı üyelerinin tamamının kadrodaki denetçilerden oluşması zorunludur.
+
++ Denetim kuruluşunun yazılı bir kalite yönetim sistemine sahip olması gerekir.
+- Denetim kuruluşlarında yazılı kalite yönetim sistemi yalnızca KAYİK denetimi yapılıyorsa aranır.
+
++ Denetim kuruluşunun denetçilerinin en az bir hesap dönemi tam zamanlı olarak istihdam edilmesi gerekir.
+- Denetim kuruluşunun denetçilerinin yarı zamanlı istihdam edilmesi yeterlidir.
+
++ Ticaret unvanını Yönetmeliğe uygun hale getirmesi gereken denetim kuruluşlarına üç ay süre verilir.
+- Ticaret unvanını Yönetmeliğe uygun hale getirmesi gereken denetim kuruluşlarına bir yıl süre verilir.
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denetim kuruluşunun sermayesinin ve oy haklarının …… denetçilere ait olması gerekir.
+= yarısından fazlasının
+~ en az üçte birinin | en az dörtte birinin | tamamının | en az yüzde kırkının
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denetim kuruluşunun kadrosunda sorumlu denetçi olma şartlarını taşıyan en az …… sorumlu denetçi bulunmalıdır.
+= iki
+~ bir | üç | dört | beş
+
+#kume
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi denetim kuruluşlarının yetkilendirilme şartlarından biri değildir?
+= Sermaye şirketi olarak kurulmuş olması
+= Ticaret unvanında "bağımsız denetim" ibaresinin bulunması
+= Sermaye ve oy haklarının yarısından fazlasının denetçilere ait olması
+= Kadrosunda en az iki sorumlu denetçi bulunması
+= Yazılı bir kalite yönetim sistemine sahip olması
+= Tüm ortaklarının meslek mensubu olması
+~ Uluslararası bir denetim ağına üye olması
+~ En az on yıldır faaliyette bulunması
+~ Ortaklarının tamamının yeminli mali müşavir olması
+~ Kadrosunda en az on denetçi bulunması
+
+@konu Bağımsız denetçilerin yetkilendirilmesi
+@ref BDY md. 14
+@c 2026/2
++ Bağımsız denetçi olabilmek için hukuk, iktisat, maliye, işletme, muhasebe, bankacılık, sigortacılık, kamu yönetimi veya siyasal bilgiler alanlarından birinde en az lisans düzeyinde eğitim almış olmak gerekir.
+- Bağımsız denetçi olabilmek için herhangi bir alanda ön lisans mezunu olmak yeterlidir.
+
++ Bağımsız denetçi olabilmek için meslek mensubu (SMMM veya YMM) olmak gerekir.
+- Bağımsız denetçi olabilmek için meslek mensubu olmak gerekmez; lisans diploması yeterlidir.
+
++ Bağımsız denetçi olabilmek için uygulamalı mesleki eğitimi tamamlamak ve Kurumca yapılan denetçilik sınavında başarılı olmak gerekir.
+- Bağımsız denetçi olabilmek için denetçilik sınavına girmek gerekmez; uygulamalı eğitim yeterlidir.
+
++ Kendi adına denetim üstlenmek isteyen bağımsız denetçinin sorumlu denetçi olma şartlarını taşıması gerekir.
+- Kendi adına denetim üstlenmek isteyen bağımsız denetçinin kıdemli denetçi unvanına sahip olması yeterlidir.
+
++ Kendi adına denetim üstlenmek isteyen denetçinin denetim kadrosunda kendisi hariç en az bir sorumlu denetçi bulunmalıdır.
+- Kendi adına denetim üstlenmek isteyen denetçinin kadrosunda başka bir sorumlu denetçi bulunması gerekmez.
+
++ Kendi adına denetim üstlenmek isteyen denetçinin yazılı kalite yönetimi politika ve prosedürlerine sahip olması gerekir.
+- Kendi adına denetim üstlenen denetçiler kalite yönetimi politika ve prosedürü oluşturmakla yükümlü değildir.
+
++ Kurumca onaylanan denetçiler sicile denetim üstlenen bağımsız denetçi olarak tescil edilir.
+- Kendi adına denetim üstlenen denetçilerin sicile tescili gerekmez.
+
+#kume
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi bir bağımsız denetçinin kendi adına denetim üstlenebilmesi için aranan şartlardan biri değildir?
+= Sorumlu denetçi olma şartlarını taşıması
+= Denetim kadrosunda kendisi hariç en az bir sorumlu denetçi bulunması
+= Denetçilerinin en az bir hesap dönemi tam zamanlı istihdam edilmesi
+= Yazılı kalite yönetimi politika ve prosedürlerine sahip olması
+= Başka bir denetim kuruluşunda ortak veya denetçi olarak görev almaması
+~ Kıdemli denetçi unvanına sahip olması
+~ Bir sermaye şirketi kurmuş olması
+~ En az beş yıldır yeminli mali müşavir olması
+~ Uluslararası bir denetim ağına üye olması
+
+@konu Uygulamalı mesleki eğitim ve mesleki tecrübe
+@ref BDY md. 15
+@c 2026/1, 2026/2
++ Bağımsız denetçi olabilmek için en az üç yıl uygulamalı mesleki eğitim almış olmak gerekir.
+- Bağımsız denetçi olabilmek için en az iki yıl uygulamalı mesleki eğitim almış olmak gerekir.
+- Bağımsız denetçi olabilmek için en az beş yıl uygulamalı mesleki eğitim almış olmak gerekir.
+
++ Uygulamalı mesleki eğitim, finansal tablo denetimi de dahil olmak üzere bir denetçi veya denetim kuruluşu yanında alınır.
+- Uygulamalı mesleki eğitim yalnızca üniversitelerin lisansüstü programlarında alınır.
+
++ En az on beş yıllık mesleki tecrübeye sahip olanlarda uygulamalı mesleki eğitim şartı aranmaz.
+- En az on yıllık mesleki tecrübeye sahip olanlarda uygulamalı mesleki eğitim şartı aranmaz.
+
++ BDY uygulamasında mesleki tecrübe, bağımsız denetimde fiilen geçirilen süredir; ancak 3568 sayılı Kanun kapsamındaki mesleki faaliyetler ile staj ve stajdan sayılan hizmetlerde geçen süreler de dikkate alınır.
+- BDY uygulamasında mesleki tecrübeye 3568 sayılı Kanun kapsamındaki staj süreleri hiçbir şekilde dahil edilmez.
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Bağımsız denetçi olabilmek için en az …… uygulamalı mesleki eğitim almış olmak gerekir.
+= üç yıl
+~ bir yıl | iki yıl | dört yıl | beş yıl | altı ay
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> En az …… mesleki tecrübeye sahip olanlarda uygulamalı mesleki eğitim şartı aranmaz.
+= on beş yıllık
+~ beş yıllık | yedi yıllık | on yıllık | yirmi yıllık
+
+@konu Denetçilik sınavı
+@ref BDY md. 16
++ Denetçilik sınavı; TMS, TDS, kurumsal yönetim ilkeleri ve finansal yönetim, sermaye piyasası, bankacılık, sigortacılık ve özel emeklilik mevzuatı ile sürdürülebilirlik raporlaması ve denetimi konularını kapsar.
+- Denetçilik sınavı yalnızca vergi mevzuatı ve ticaret hukuku konularını kapsar.
+
++ Genel denetim alanı için SMMM'ler Türkiye Muhasebe Standartları, Türkiye Denetim Standartları ile Kurumsal Yönetim İlkeleri ve Finansal Yönetim konularından sınava tabi tutulur.
+- Genel denetim alanı için SMMM'ler yalnızca Türkiye Denetim Standartları konusundan sınava tabi tutulur.
+
++ Genel denetim alanı için YMM'ler Türkiye Muhasebe Standartları ve Türkiye Denetim Standartları konularından sınava tabi tutulur.
+- YMM'ler denetçilik sınavından tamamen muaftır.
+
++ Sermaye piyasası, bankacılık veya sigortacılık alanında denetim yetkisi için ilgili mevzuat konularından da sınavda başarılı olmak gerekir.
+- Bankacılık alanında denetim yetkisi için ayrıca sınav aranmaz; genel denetim yetkisi yeterlidir.
+
++ Denetçilik sınavında başarılı olunan konuların sonuçları, ilan tarihini izleyen üçüncü takvim yılının sonuna kadar geçerlidir.
+- Denetçilik sınavında başarılı olunan konuların sonuçları süresiz olarak geçerlidir.
+
+#kume
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi denetçilik sınavı konularından biri değildir?
+?+ Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi denetçilik sınavı konularından biridir?
+= Türkiye Muhasebe Standartları
+= Türkiye Denetim Standartları
+= Kurumsal Yönetim İlkeleri ve Finansal Yönetim
+= Sermaye Piyasası Mevzuatı
+= Bankacılık Mevzuatı
+= Sigortacılık ve Özel Emeklilik Mevzuatı
+= Kurumsal Sürdürülebilirlik Raporlaması
+= Sürdürülebilirlik Denetimi
+~ Maliyet Muhasebesi
+~ İdari Yargılama Hukuku
+~ Vergi Usul Hukuku
+~ İcra ve İflas Hukuku
+
+@konu Sicil
+@ref BDY md. 17, 18
+@c 2026/2
++ Yetkilendirmeler ile ikaz, uyarı, faaliyet izninin askıya alınması ve iptali gibi yaptırımlar Kurumca elektronik ortamda tutulan sicile kaydedilir.
+- Yaptırım kararları sicile kaydedilmez; yalnızca denetçiye yazılı olarak bildirilir.
+
++ Faaliyet izni askıya alınanlar, denetim yapmayacağını bildirenler ve sürekli eğitim yükümlülüğünü yerine getirmeyenler sicilde gayri faal olarak gösterilir.
+- Faaliyet izni askıya alınan denetçiler sicilden tamamen silinir.
+
++ Sicile kayıtlı olmayanlar ile sicilde gayri faal olarak gösterilenler denetim faaliyetinde bulunamaz.
+- Sicilde gayri faal olarak gösterilen denetçiler yalnızca KAYİK dışındaki işletmeleri denetleyebilir.
+
+@konu Sorumlu denetçi
+@ref BDY md. 27, 28
+@c 2026/1
++ KAYİK denetimlerinde sorumlu denetçi olabilmek için en az on beş yıllık mesleki tecrübe gerekir.
+- KAYİK denetimlerinde sorumlu denetçi olabilmek için en az on yıllık mesleki tecrübe yeterlidir.
+
++ KAYİK dışındaki işletmelerin denetiminde sorumlu denetçi olabilmek için en az on yıllık mesleki tecrübe gerekir.
+- KAYİK dışındaki işletmelerin denetiminde sorumlu denetçi olabilmek için beş yıllık mesleki tecrübe yeterlidir.
+
++ Sorumlu denetçi, belirli bir denetimin yürütülmesinden sorumlu tutulan ve denetim raporunu imzalayan denetçidir.
+- Sorumlu denetçi denetim raporunu imzalayamaz; raporu yalnızca denetim kuruluşunun yönetim kurulu başkanı imzalar.
+
++ Denetim üstlenen bağımsız denetçi, kendi üstlendiği denetimlerin sorumlu denetçisidir.
+- Denetim üstlenen bağımsız denetçi, kendi üstlendiği denetimlerde sorumlu denetçi olamaz.
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> KAYİK denetimlerinde sorumlu denetçi olabilmek için en az …… mesleki tecrübe gerekir.
+= on beş yıllık
+~ beş yıllık | yedi yıllık | on yıllık | yirmi yıllık
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> KAYİK dışındaki işletmelerin denetiminde sorumlu denetçi olabilmek için en az …… mesleki tecrübe gerekir.
+= on yıllık
+~ üç yıllık | beş yıllık | yedi yıllık | on beş yıllık
+
+@k Faaliyet
+@konu Kalite ve kalite yönetim sistemi
+@ref BDY md. 19, 20
++ Denetim süreci, denetim teklifinin alınmasından raporlamaya kadar olan aşamaları kapsar ve TDS'ye uygun olarak belgelendirilir.
+- Denetim süreci yalnızca saha çalışmasını kapsar; teklif ve planlama aşamaları belgelendirilmez.
+
++ Denetim kuruluşları, asgari gerekliliklerini Kurumun belirlediği bir kalite yönetim sistemi çerçevesinde faaliyet gösterir.
+- Denetim kuruluşları kalite yönetim sistemini serbestçe belirler; Kurum asgari gereklilik belirleyemez.
+
++ Kalite yönetim sistemi politikalarından gerekçeli olarak sapılabilir; ancak gerekçe yazılı olarak belgelenip saklanır.
+- Kalite yönetim sistemi politikalarından hiçbir durumda sapılamaz.
+
+@konu Etik ilkeler
+@ref BDY md. 21
+@c 2026/1
++ BDY'de sayılan etik ilkeler dürüstlük, tarafsızlık, mesleki yeterlilik ve özen, sır saklama ve mesleki davranıştır.
+- BDY'de sayılan etik ilkeler şeffaflık, hesap verebilirlik, sorumluluk ve adalettir.
+
++ Tarafsızlık ilkesi; önyargı, çıkar çatışması veya başkalarının aşırı etkisinin mesleki yargıyı etkilememesini gerektirir.
+- Tarafsızlık ilkesi, denetçinin tüm işletmelere aynı denetim ücretini uygulamasını gerektirir.
+
++ Sır saklama ilkesi gereği denetimde elde edilen bilgiler, yasal veya mesleki bir hak ya da görev olmadıkça açıklanamaz; kişisel ya da üçüncü kişiler yararına kullanılamaz.
+- Sır saklama ilkesi, denetçinin elde ettiği bilgileri yasal bir zorunluluk bulunsa dahi hiçbir mercie açıklamamasını gerektirir.
+
++ Mesleki davranış ilkesi, mevzuata uyulmasını ve mesleğin itibarını zedeleyecek davranışlardan kaçınılmasını gerektirir.
+- Mesleki davranış ilkesi yalnızca denetim kuruluşunun iç yönetmeliklerine uyulmasını ifade eder.
+
++ Denetim kuruluşları, her denetimden önce ve en az yılda bir defa personelinden bağımsızlık, tarafsızlık ve sır saklamaya ilişkin yazılı taahhüt alır.
+- Denetim kuruluşları personelinden bağımsızlık taahhüdünü yalnızca işe girişte bir defa alır.
+
+#kume
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi denetçilerin uymakla yükümlü olduğu etik ilkelerden biri değildir?
+?+ Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi denetçilerin uymakla yükümlü olduğu etik ilkelerden biridir?
+= Dürüstlük
+= Tarafsızlık
+= Mesleki yeterlilik ve özen
+= Sır saklama
+= Mesleki davranış
+~ Kâr maksimizasyonu
+~ Müşteri memnuniyeti
+~ Şeffaflık
+~ Rekabetçilik
+~ Hesap verebilirlik
+
+@konu Bağımsızlık
+@ref BDY md. 22
+@c 2026/1
++ Denetçinin denetlenen işletmenin ortakları veya kilit yöneticileriyle üçüncü derece dahil kan veya kayın hısımlığının bulunması bağımsızlığı zedeler.
+- Denetçinin denetlenen işletmenin kilit yöneticileriyle kan veya kayın hısımlığı bağımsızlığı zedelemez; yalnızca ortaklık zedeler.
+
++ Önceki yıla ait denetim ücretinin haklı bir neden olmaksızın ödenmemiş olması bağımsızlığı zedeler.
+- Önceki yıla ait denetim ücretinin ödenmemiş olması bağımsızlığı hiçbir durumda etkilemez.
+
++ Denetim ücretinin denetimin sonucuna bağlanması veya denetim dışı hizmetlerle ilişkilendirilerek belirlenmesi bağımsızlığı zedeler.
+- Denetim ücretinin olumlu görüş verilmesi şartına bağlanması bağımsızlığı zedelemez.
+
++ Bağımsızlığın zedelendiği durumlarda denetim sonlandırılır ve durum Kuruma bildirilir.
+- Bağımsızlığın zedelendiği durumlarda denetim sürdürülür; durum yalnızca denetim raporunda açıklanır.
+
++ Denetim kuruluşu ve denetçiler, denetlenen işletmeye 3568 sayılı Kanun çerçevesinde tasdik, vergi danışmanlığı ve vergi denetimi dışında danışmanlık veya başka bir hizmet veremez.
+- Denetim kuruluşu, denetlediği işletmenin muhasebe kayıtlarını tutabilir ve finansal tablolarını hazırlayabilir.
+
++ Denetlenen işletmeye hizmet verme yasağı, denetim kuruluşunun ağı ve ilişkili kuruluşları aracılığıyla verilen hizmetleri de kapsar.
+- Denetlenen işletmeye hizmet verme yasağı, denetim kuruluşunun ağındaki diğer kuruluşları kapsamaz.
+
+#kume
+?+ Bağımsız Denetim Yönetmeliği'ne göre denetim kuruluşu, denetlediği işletmeye aşağıdaki hizmetlerden hangisini verebilir?
+= 3568 sayılı Kanun çerçevesinde vergi danışmanlığı
+= 3568 sayılı Kanun çerçevesinde tasdik
+= 3568 sayılı Kanun çerçevesinde vergi denetimi
+~ Muhasebe kayıtlarının tutulması
+~ Finansal tabloların hazırlanması
+~ Yönetim danışmanlığı
+~ İç denetim hizmeti
+~ Bilgi sistemleri tasarımı ve kurulumu
+~ Değerleme hizmeti
+
+#kume
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi bağımsızlığı zedeleyen durumlardan biri değildir?
+= Denetçinin işletmenin kilit yöneticisiyle üçüncü derece dahil kan veya kayın hısımlığının bulunması
+= Denetçinin denetlenen işletmede mali çıkarının bulunması
+= Önceki yıl denetim ücretinin haklı bir neden olmaksızın ödenmemiş olması
+= Denetim ücretinin denetimin sonucuna bağlanması
+= Denetim ücretinin denetim dışı hizmetlerle ilişkilendirilerek belirlenmesi
+~ Denetim kuruluşunun kurumsal broşür hazırlaması
+~ Denetçinin işletmeyle olağan ekonomik ilişkiler çerçevesinde alışveriş yapması
+~ Denetim kuruluşunun bilimsel yayın yapması
+
+@konu Reklam yasağı ve haksız rekabet
+@ref BDY md. 23, 24
+@c 2026/1
++ Denetim kuruluşları ve denetçiler doğrudan veya dolaylı olarak reklam yapamaz.
+- Denetim kuruluşları, yanıltıcı olmamak şartıyla gazete ve televizyonda ücretli reklam verebilir.
+
++ Denetçiler mesleki ve akademik unvanlar dışında unvan kullanamaz.
+- Denetçiler mesleki unvanlarının yanında ticari amaçlı her türlü sıfatı kullanabilir.
+
++ Kurumsal broşür hazırlanması, iş ilanı verilmesi, bilimsel yayın yapılması ile seminer ve eğitim düzenlenmesi reklam yasağı kapsamında değildir.
+- Denetim kuruluşlarının iş ilanı vermesi reklam yasağı kapsamında yasaklanmıştır.
+
++ İzin verilen tanıtım faaliyetlerinde diğer denetim kuruluşları veya denetçilerle karşılaştırma yapılamaz.
+- İzin verilen tanıtım faaliyetlerinde rakip denetim kuruluşlarının ücretleriyle karşılaştırma yapılabilir.
+
++ İzin verilen tanıtım faaliyetlerinde sonuç vaat edilemez; yanıltıcı veya abartılı bilgiye yer verilemez.
+- Denetim kuruluşları tanıtım broşürlerinde olumlu görüş verileceğini vaat edebilir.
+
++ Denetim kuruluşları ve denetçiler, denetimin kalitesini düşürecek veya meslektaşlarını zarara uğratacak şekilde haksız rekabette bulunamaz.
+- Haksız rekabet yasağı yalnızca denetim kuruluşlarını kapsar; denetim üstlenen bağımsız denetçiler bu yasağa tabi değildir.
+
++ Aynı işletmenin aynı dönemine ilişkin başka bir kuruluşla devam eden bir denetim sözleşmesi varken, Kurum izni olmaksızın denetim talebi kabul edilemez.
+- Başka bir kuruluşla devam eden sözleşme bulunsa dahi aynı döneme ilişkin denetim talebi serbestçe kabul edilebilir.
+
+#kume
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi denetim kuruluşlarının yapabileceği faaliyetlerden biri değildir?
+= Kurumsal broşür hazırlanması
+= İş ilanı verilmesi
+= Bilimsel yayın yapılması
+= Seminer ve eğitim düzenlenmesi
+~ Televizyonda ücretli reklam verilmesi
+~ Rakip kuruluşlarla ücret karşılaştırması yapan ilan verilmesi
+~ Olumlu görüş vaat eden tanıtım yapılması
+~ Sosyal medyada sponsorlu reklam yayınlanması
+
+@konu Sürekli eğitim
+@ref BDY md. 25; Sürekli Eğitim Tebliği
++ Sürekli eğitim yükümlülüğü, denetçinin sicile tescil edildiği tarihi izleyen ikinci takvim yılının başından itibaren başlar.
+- Sürekli eğitim yükümlülüğü, denetçinin sicile tescil edildiği gün başlar.
+
++ Sürekli eğitim yükümlülüğünü yerine getirmeyen denetçiler, yükümlülüğü tamamlayıncaya kadar denetim yapamaz ve denetim ekiplerinde görevlendirilemez.
+- Sürekli eğitim yükümlülüğünü yerine getirmeyen denetçiler yalnızca para cezasıyla cezalandırılır, denetim yapmaya devam eder.
+
++ Denetçiler üç yıllık dönemde, en az 60 kredisi temel mesleki konulardan olmak üzere 120 kredi karşılığı eğitimi tamamlamak zorundadır.
+- Denetçiler üç yıllık dönemde, en az 30 kredisi temel mesleki konulardan olmak üzere 90 kredi karşılığı eğitimi tamamlamak zorundadır.
+
++ Denetçiler temel mesleki konulardan her yıl en az 20 kredi karşılığı eğitimi tamamlamak zorundadır.
+- Denetçilerin her yıl belirli bir kredi tamamlama zorunluluğu yoktur; yalnızca üç yıllık toplam dikkate alınır.
+
++ Üç yıllık dönemde Etik Kurallar konusundan en az 5 kredi karşılığı eğitim tamamlanmalıdır.
+- Etik Kurallar konusundan eğitim almak sürekli eğitim yükümlülüğü kapsamında zorunlu değildir.
+
++ Üç yıllık dönemdeki 120 kredinin en çok 60 kredisi destekleyici konulardan sağlanabilir.
+- Üç yıllık dönemdeki 120 kredinin tamamı destekleyici konulardan sağlanabilir.
+
+#sayi
+? Bağımsız Denetçiler İçin Sürekli Eğitim Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denetçiler üç yıllık dönemde, en az 60 kredisi temel mesleki konulardan olmak üzere …… kredi karşılığı eğitimi tamamlamak zorundadır.
+= 120
+~ 60 | 80 | 90 | 150 | 180
+
+#sayi
+? Bağımsız Denetçiler İçin Sürekli Eğitim Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denetçiler temel mesleki konulardan her yıl en az …… kredi karşılığı eğitimi tamamlamak zorundadır.
+= 20
+~ 5 | 10 | 30 | 40 | 60
+
+@konu Denetim kısıtlamaları ve rotasyon
+@ref BDY md. 26
+@c 2026/1
++ Denetim kuruluşları, TTK uyarınca üstlenemeyecekleri ve bağımsızlığı zedeleyecek denetimleri kabul edemez.
+- Denetim kuruluşları, bağımsızlığı zedeleyecek denetimleri ücretin artırılması şartıyla kabul edebilir.
+
++ Denetim kuruluşları, mevcut iş yükü nedeniyle gereği gibi yürütemeyecekleri denetimleri kabul edemez.
+- Denetim kuruluşlarının iş yükü denetimin kabulünde dikkate alınmaz.
+
++ Denetim kuruluşları, ekibin sayı, beceri veya tecrübe bakımından yetersiz kalacağı denetimleri kabul edemez.
+- Denetim ekibinin tecrübesi yetersiz olsa dahi denetim, sorumlu denetçinin onayıyla kabul edilebilir.
+
++ Son on yılda yedi yıl denetim çalışması yürütülen aynı işletmenin denetimi, üç yıl geçmedikçe yeniden üstlenilemez.
+- Son on yılda beş yıl denetim çalışması yürütülen aynı işletmenin denetimi, iki yıl geçmedikçe yeniden üstlenilemez.
+- Son on yılda yedi yıl denetim çalışması yürütülen aynı işletmenin denetimi, bir yıl geçtikten sonra yeniden üstlenilebilir.
+
++ Rotasyon sürelerinin hesabında aynı denetim ağındaki ve ilişkili denetim kuruluşlarında geçen süreler birlikte dikkate alınır.
+- Rotasyon süreleri denetim kuruluşu değiştiğinde sıfırdan başlar; ağdaki diğer kuruluşlarda geçen süreler dikkate alınmaz.
+
++ Bir denetçinin aynı işletmenin denetiminde geçirdiği süreler, çalıştığı denetim kuruluşuna bakılmaksızın birlikte dikkate alınır.
+- Denetçinin aynı işletmede geçirdiği süreler, yalnızca aynı denetim kuruluşunda çalıştığı dönemler için dikkate alınır.
+
++ Denetçiler, denetçilik görevinden ayrılmalarından itibaren iki yıl geçmedikçe, son iki yılda denetiminde bulundukları işletmelerde ve bağlı ortaklıklarında kilit yönetici olarak görev alamaz.
+- Denetçiler, denetiminde bulundukları işletmede denetçilikten ayrıldıkları gün kilit yönetici olarak göreve başlayabilir.
+
++ Denetçiler aynı anda yalnızca bir denetim kuruluşu veya denetim üstlenen bağımsız denetçi adına denetim yapabilir.
+- Denetçiler aynı anda birden fazla denetim kuruluşu adına denetim yapabilir.
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denetim kuruluşları, son on yılda yedi yıl denetim çalışmasını yürüttükleri aynı işletmenin denetimini …… geçmedikçe yeniden üstlenemez.
+= üç yıl
+~ bir yıl | iki yıl | beş yıl | yedi yıl
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denetçiler, denetçilik görevinden ayrılmalarından itibaren …… geçmedikçe, son iki yılda denetiminde bulundukları işletmelerde kilit yönetici olarak görev alamaz.
+= iki yıl
+~ altı ay | bir yıl | üç yıl | beş yıl
+
+#kume
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi denetim kuruluşlarının kabul edemeyeceği denetimlerden biri değildir?
+= TTK uyarınca üstlenemeyecekleri denetimler
+= Bağımsızlığı zedeleyecek denetimler
+= Ekibin sayı, beceri veya tecrübe bakımından yetersiz kalacağı denetimler
+= Mevcut iş yükü nedeniyle gereği gibi yürütülemeyecek denetimler
+= Kurumun sözleşme kabulüne ilişkin düzenlemelerine aykırı denetimler
+~ Önceki yılı başka bir denetim kuruluşunca denetlenmiş işletmelerin denetimi
+~ Önceki yıl sınırlı olumlu görüş verilmiş işletmelerin denetimi
+~ Merkezi farklı bir ilde bulunan işletmelerin denetimi
+~ İlk kez bağımsız denetime tabi olan işletmelerin denetimi
+
+@konu Denetim ekipleri
+@ref BDY md. 27
+@c 2026/2
++ Denetim ekipleri en az üç denetçiden oluşur.
+- Denetim ekipleri en az beş denetçiden oluşur.
+- Denetim ekipleri yalnızca bir sorumlu denetçiden de oluşabilir.
+
++ Her denetim ekibinde sorumlu denetçi ve diğer kademeler için en az bir yedek bulunur.
+- Denetim ekiplerinde yedek denetçi bulunması zorunlu değildir.
+
++ Denetçilikte altı yılını doldurmayanlara kıdemli denetçi unvanı verilemez.
+- Denetçilikte üç yılını dolduranlara kıdemli denetçi unvanı verilir.
+
++ Denetçilikte on yılını doldurmayanlara başdenetçi unvanı verilemez.
+- Denetçilikte yedi yılını dolduranlara başdenetçi unvanı verilebilir.
+
++ Denetçi olmayan yardımcı personel, bilgi sistemleri uzmanları ve diğer uzmanlar ekipte yer alabilir; ancak denetçi olarak görevlendirilemez ve asgari denetçi sayısına dahil edilmez.
+- Ekipte yer alan bilgi sistemleri uzmanları asgari denetçi sayısına dahil edilir.
+
++ Kurum, işletme türüne göre denetim ekipleri için farklı asgari sayılar belirleyebilir.
+- Kurum, denetim ekiplerinin asgari sayısını hiçbir işletme türü için değiştiremez.
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denetçilikte …… doldurmayanlara kıdemli denetçi unvanı verilemez.
+= altı yılını
+~ iki yılını | üç yılını | dört yılını | on yılını
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denetçilikte …… doldurmayanlara başdenetçi unvanı verilemez.
+= on yılını
+~ beş yılını | altı yılını | yedi yılını | on beş yılını
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denetim ekipleri …… denetçiden az olamaz.
+= üç
+~ iki | dört | beş | altı
+
+@konu Denetim sözleşmesi
+@ref BDY md. 29
+@c 2026/1
++ Denetim sözleşmesi, denetçinin seçilmesinden itibaren en geç 60 gün içinde imzalanır.
+- Denetim sözleşmesi, denetçinin seçilmesinden itibaren en geç 30 gün içinde imzalanır.
+
++ İşletme yazılı uyarıya rağmen sözleşmeyi imzalamazsa denetçi durumu izleyen 10 gün içinde Kuruma bildirir.
+- İşletme sözleşmeyi imzalamazsa denetçi durumu izleyen 60 gün içinde Kuruma bildirir.
+
++ Denetim sözleşmesinde denetim hizmeti dışında başka bir hizmet yapılması öngörülemez.
+- Denetim sözleşmesinde denetim hizmetiyle birlikte muhasebe hizmeti de öngörülebilir.
+
++ Denetim ücretinin ödenmesi, denetim hizmeti dışında başka bir şarta bağlanamaz.
+- Denetim ücretinin ödenmesi, denetim görüşünün olumlu olması şartına bağlanabilir.
+
++ Denetçi, denetim sözleşmesini ancak haklı sebeplerle veya hakkında görevden alma davası açılmışsa feshedebilir.
+- Denetçi, denetim sözleşmesini herhangi bir sebep göstermeksizin dilediği zaman feshedebilir.
+
++ Denetim sözleşmesinin feshi 10 gün içinde yazılı olarak Kuruma bildirilir.
+- Denetim sözleşmesinin feshi Kuruma bildirilmez.
+
+#kume
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi denetim sözleşmesinde bulunması gereken asgari unsurlardan biri değildir?
+= Denetimin amacı, kapsamı ve dönemi
+= Denetimin konusu ve kıstası
+= Tarafların sorumlulukları
+= Denetimin TDS ve ilgili mevzuata uygun yapılacağına ilişkin hüküm
+= İstenen her türlü kayıt, doküman ve bilgiye sınırsız erişim sağlanacağına ilişkin hüküm
+= Ekip üyelerinin ad, unvan ve yedekleri ile ayrıntılı ücret dökümü
+= Denetimin başlangıç ve bitiş tarihleri ile raporun teslim tarihi
+= Mesleki sorumluluk sigortasına ilişkin hüküm
+= Sözleşmenin ancak mevzuat uyarınca feshedilebileceğine ilişkin hüküm
+~ Denetim sonucunda olumlu görüş verileceğine ilişkin taahhüt
+~ Denetim ücretinin görüş türüne göre değişeceğine ilişkin hüküm
+~ Denetçinin işletmeye muhasebe hizmeti de vereceğine ilişkin hüküm
+~ Sözleşmenin taraflarca her zaman gerekçesiz feshedilebileceğine ilişkin hüküm
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denetim sözleşmesi, denetçinin seçilmesinden itibaren en geç …… içinde imzalanır.
+= 60 gün
+~ 10 gün | 15 gün | 30 gün | 90 gün
+
+@konu Raporlama yükümlülüğü
+@ref BDY md. 30, 31, 37
++ TTK uyarınca yapılan denetimlerde denetim raporu, olağan genel kurul toplantısından en az 20 gün önce ve her durumda TTK'daki azami sürenin sonuna kadar yönetim organına teslim edilir.
+- TTK uyarınca yapılan denetimlerde denetim raporu, olağan genel kurul toplantısından en az 3 gün önce yönetim organına teslim edilir.
+- TTK uyarınca yapılan denetimlerde denetim raporu, genel kurul toplantısında ortaklara doğrudan teslim edilir.
+
++ Bilanço tarihi ile rapor tarihi arasında ortaya çıkan ve düzeltme veya açıklama gerektiren olaylar raporda dikkate alınır.
+- Bilanço tarihinden sonra ortaya çıkan olaylar hiçbir durumda denetim raporunda dikkate alınmaz.
+
++ Rapor tarihinden sonra ancak finansal tabloların yayımından önce öğrenilen olaylarda denetçi, düzeltme veya açıklama gerekip gerekmediğini değerlendirerek gereğini yapar.
+- Denetim raporu tarihinden sonra öğrenilen olaylarla ilgili denetçinin hiçbir sorumluluğu yoktur.
+
+@ref TTK md. 398/4, 402/6
++ Riskin erken saptanması sistemi ve komitesini kurması gereken şirketlerde denetçi, bu sisteme ilişkin ayrı bir rapor düzenleyerek denetim raporuyla birlikte yönetim kuruluna sunar.
+- Riskin erken saptanması sistemi ve komitesi hakkındaki denetçi raporu, denetim raporundan bağımsız olarak doğrudan Ticaret Bakanlığına sunulur.
+@ref BDY md. 30, 31, 37
+
++ Denetim sözleşmesi feshedilirse, fesih tarihine kadar yapılan denetimin sonuçları TTK uyarınca genel kurula raporlanır.
+- Denetim sözleşmesi feshedildiğinde o tarihe kadar yapılan çalışmalar raporlanmaz.
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> TTK uyarınca yapılan denetimlerde denetim raporları, olağan genel kurul toplantısından en az …… önce yönetim organına teslim edilir.
+= 20 gün
+~ 3 gün | 7 gün | 10 gün | 15 gün | 30 gün
+
+@konu Denetim ücreti ve sigorta
+@ref BDY md. 32, 33
++ Denetim ücreti, denetimin bağımsızlığını, tarafsızlığını ve kalitesini sağlayacak şekilde belirlenir.
+- Denetim ücreti, işletmenin talep ettiği görüş türüne göre belirlenir.
+
++ Kurum, denetim hizmetleri için yıllık ücret tarifesi yayımlayabilir.
+- Denetim ücretleri tamamen serbesttir; Kurum ücret tarifesi yayımlayamaz.
+
++ Ücret tarifesi yayımlanmayan yıllarda önceki yıl ücretleri, Hazine ve Maliye Bakanlığınca ilan edilen yeniden değerleme oranında artırılarak uygulanır.
+- Ücret tarifesi yayımlanmayan yıllarda önceki yıl ücretleri asgari ücret artış oranında artırılarak uygulanır.
+
++ Denetim kuruluşlarının ve denetim üstlenen bağımsız denetçilerin mesleki sorumluluk sigortası yaptırması zorunludur.
+- Mesleki sorumluluk sigortası yaptırılması isteğe bağlıdır.
+
++ Mesleki sorumluluk sigortası, ilk denetimden itibaren yapılan tüm denetimleri kapsar.
+- Mesleki sorumluluk sigortası yalnızca KAYİK denetimlerini kapsar.
+
+@konu Bildirimler
+@ref BDY md. 34
++ Kuruma daha önce bildirilen bilgilerde meydana gelen değişiklikler, değişikliği izleyen 10 gün içinde bildirilir.
+- Kuruma bildirilen bilgilerdeki değişiklikler, izleyen yılın Mayıs ayında toplu olarak bildirilir.
+
++ Denetim sözleşmeleri ve denetim raporları, imzalandıkları tarihten itibaren 30 gün içinde Kuruma bildirilir.
+- Denetim raporları, imzalandıkları tarihten itibaren 90 gün içinde Kuruma bildirilir.
+
++ TTK'nın 399. maddesi uyarınca görevden alma veya sözleşmenin feshi, işlemi izleyen 10 gün içinde Kuruma bildirilir.
+- Görevden alma veya sözleşmenin feshi Kuruma 60 gün içinde bildirilir.
+
++ Mesleki sorumluluk sigorta poliçesinin düzenlenmesi ve değişiklikleri 30 gün içinde Kuruma bildirilir.
+- Sigorta poliçesine ilişkin bildirimler yalnızca yıl sonunda yapılır.
+
++ Önceki takvim yılına ait gelirler, Mayıs ayının on beşinci günü sonuna kadar Kuruma bildirilir.
+- Önceki takvim yılına ait gelirler, Mart ayının son günü sonuna kadar Kuruma bildirilir.
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denetim sözleşmeleri ve denetim raporları imzalandıkları tarihten itibaren …… içinde Kuruma bildirilir.
+= 30 gün
+~ 7 gün | 10 gün | 15 gün | 60 gün
+
+@konu Saklama ve denetim dosyası
+@ref BDY md. 35
++ Denetim kuruluşları, defterlerini, denetim raporlarını ve kalite sistemine ilişkin belgeleri on yıl süreyle saklamak zorundadır.
+- Denetim kuruluşları denetim raporlarını beş yıl süreyle saklamak zorundadır.
+
++ Her denetim için eksiksiz bir denetim dosyası oluşturulur; dosyanın tercihen denetim sırasında oluşturulması esastır.
+- Denetim dosyası yalnızca denetim raporunun yayımından sonra, talep edilirse oluşturulur.
+
++ Saklama yükümlülüğü denetim üstlenen bağımsız denetçiler için de geçerlidir.
+- Saklama yükümlülüğü yalnızca denetim kuruluşlarına aittir; denetim üstlenen bağımsız denetçiler bu yükümlülüğe tabi değildir.
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Denetim kuruluşları, defterlerini ve denetim raporlarını …… süreyle saklamak zorundadır.
+= on yıl
+~ üç yıl | beş yıl | yedi yıl | on beş yıl
+
+@konu Şeffaflık raporu
+@ref BDY md. 36
+@c 2026/2
++ Bir takvim yılında KAYİK denetimi yapan denetim kuruluşları, yıllık şeffaflık raporunu izleyen yılın dördüncü ayının sonuna kadar Kuruma bildirir ve internet sitelerinde yayımlar.
+- Şeffaflık raporu yalnızca Kuruma gönderilir; internet sitesinde yayımlanmaz.
+- Şeffaflık raporu izleyen yılın ikinci ayının sonuna kadar yayımlanır.
+
++ Şeffaflık raporunun orijinali ve güncellenmiş hali beş yıl süreyle kamuya açık tutulur.
+- Şeffaflık raporu bir yıl süreyle kamuya açık tutulur.
+
++ Şeffaflık raporunda son kalite güvence incelemesinin tarihi ve önceki yıl denetlenen KAYİK'lerin listesi yer alır.
+- Şeffaflık raporunda denetlenen işletmelerin ticari sırlarına ilişkin ayrıntılı bilgiler yer alır.
+
++ Kişisel güvenliğe yönelik ciddi ve gerçek bir tehdit bulunması halinde, müşteri bilgilerinin raporda yer almaması Kurumca onaylanabilir.
+- Şeffaflık raporunda müşteri bilgileri hiçbir durumda çıkarılamaz.
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> KAYİK denetimi yapan denetim kuruluşları, yıllık şeffaflık raporunu izleyen yılın …… sonuna kadar Kuruma bildirir ve internet sitelerinde yayımlar.
+= dördüncü ayının
+~ birinci ayının | ikinci ayının | üçüncü ayının | altıncı ayının
+
+#kume
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi şeffaflık raporunda yer alması gereken bilgilerden biri değildir?
+= Denetim kuruluşunun ortaklık yapısı
+= Kilit yöneticiler ve organizasyon yapısı
+= Denetim ağı ve ilişkili kuruluşlar
+= Son kalite güvence incelemesinin tarihi
+= Önceki yıl denetlenen KAYİK'lerin listesi
+= Sürekli eğitim politikası ve bağımsızlık beyanı
+= Gelirlerin dağılımı
+~ Denetlenen işletmelerin vergi matrahları
+~ Denetçilerin kişisel banka bilgileri
+~ Müşterilerle yapılan sözleşmelerin tam metni
+
+@k Gözetim
+@konu Kalite güvence incelemesi
+@ref BDY md. 38
++ KAYİK denetimi yapan denetim kuruluşları asgari üç yılda bir kalite güvence incelemesine tabi tutulur.
+- KAYİK denetimi yapan denetim kuruluşları asgari altı yılda bir kalite güvence incelemesine tabi tutulur.
+
++ KAYİK denetimi yapmayan denetim kuruluşları asgari altı yılda bir kalite güvence incelemesine tabi tutulur.
+- KAYİK denetimi yapmayan denetim kuruluşları her yıl kalite güvence incelemesine tabi tutulur.
+
++ Kalite güvence incelemesi dönemleri ilk denetim sözleşmesinden itibaren hesaplanır.
+- Kalite güvence incelemesi dönemleri, denetim kuruluşunun ticaret siciline tescil tarihinden itibaren hesaplanır.
+
++ Denetim üstlenen bağımsız denetçiler, Kurumca gerekli görüldüğünde kalite güvence incelemesine tabi tutulur.
+- Denetim üstlenen bağımsız denetçiler hiçbir durumda kalite güvence incelemesine tabi tutulmaz.
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> KAYİK denetimi yapan denetim kuruluşları asgari …… bir kalite güvence incelemesine tabi tutulur.
+= üç yılda
+~ yılda | iki yılda | beş yılda | altı yılda
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> KAYİK denetimi yapmayan denetim kuruluşları asgari …… bir kalite güvence incelemesine tabi tutulur.
+= altı yılda
+~ iki yılda | üç yılda | dört yılda | on yılda
+
+@konu İdari yaptırımlar
+@ref BDY md. 39-45
++ BDY'de öngörülen idari yaptırımlar ikaz, uyarı, faaliyetin kısıtlanması, faaliyet izninin askıya alınması ve faaliyet izninin iptalidir.
+- BDY'de öngörülen idari yaptırımlar yalnızca uyarı ve faaliyet izninin iptalidir.
+
++ İdari yaptırımlar Kurul kararıyla uygulanır.
+- İdari yaptırımlar TÜRMOB disiplin kurulunca uygulanır.
+
++ Nakdi olmayan bir yaptırım uygulanması, idari para cezası verilmesine engel değildir.
+- Uyarı yaptırımı uygulanan bir eylem için ayrıca idari para cezası verilemez.
+
++ Faaliyetin kısıtlanması Kurul kararıyla iki yıla kadar uygulanır.
+- Faaliyetin kısıtlanması beş yıla kadar uygulanır.
+
++ Faaliyet izninin askıya alınması, eylemin ağırlığına göre Kurul kararıyla iki yıla kadar uygulanır.
+- Faaliyet izninin askıya alınması süresiz olarak uygulanır.
+
++ Faaliyet izninin iptali süresiz olarak uygulanır.
+- Faaliyet izninin iptali iki yıl süreyle uygulanır.
+
++ Faaliyetin kısıtlanması; sorumlu denetçi olarak görevlendirilememe, denetim alanı yetkisinin sınırlandırılması veya belirli kıstaslara uyan işletmelerin denetiminin kısıtlanması şeklinde olabilir.
+- Faaliyetin kısıtlanması yalnızca denetim ücretinin indirilmesi şeklinde uygulanır.
+
++ Yaptırım uygulanmadan önce ilgiliye en az 10 günlük savunma süresi verilir; süresinde savunma vermeyen bu haktan vazgeçmiş sayılır.
+- Savunma alınmadan yaptırım uygulanır; savunma hakkı yalnızca iptal yaptırımında tanınır.
+
++ Kurul, gerekçesini belirterek bir alt yaptırıma karar verebilir.
+- Kurul hiçbir durumda öngörülen yaptırımdan daha hafif bir yaptırıma karar veremez.
+
++ Faaliyet izni askıya alınan veya iptal edilenler yeni denetim sözleşmesi imzalayamaz.
+- Faaliyet izni askıya alınanlar askı süresince yeni denetim sözleşmesi imzalayabilir.
+
++ Kurul, telafisi güç zararların doğabileceği hallerde faaliyetin bir yıla kadar durdurulmasına karar verebilir.
+- Kurul faaliyeti en fazla bir ay süreyle durdurabilir.
+
++ Faaliyet izni, yetkilendirme şartlarının taşınmaması dışındaki nedenlerle iptal edilenler yeniden yetkilendirme başvurusunda bulunamaz.
+- Faaliyet izni iptal edilenler iki yıl sonra yeniden yetkilendirme başvurusunda bulunabilir.
+
++ Faaliyet izni iptal edilenler mühür, yetki belgesi ve kimliklerini Kurumca belirlenen sürede iade eder; iade etmeyenler Cumhuriyet Savcılığına bildirilir.
+- Faaliyet izni iptal edilenlerin yetki belgelerini iade etme yükümlülüğü yoktur.
+
++ Mücbir sebep hallerinde süreler işlemez; mücbir sebebin ortaya çıkmasından itibaren 20 gün içinde belgeleriyle bildirim yapılır.
+- Mücbir sebep halleri BDY'deki süreleri etkilemez.
+
++ Personelden yazılı bağımsızlık, tarafsızlık ve sır saklama taahhüdü alınmaması ikaz yaptırımını gerektirir.
+- Personelden yazılı taahhüt alınmaması faaliyet izninin iptalini gerektirir.
+
++ Reklam yasağına veya haksız rekabet yasağına aykırılık faaliyetin kısıtlanmasını gerektirir.
+- Reklam yasağına aykırılık her durumda faaliyet izninin iptalini gerektirir.
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Faaliyet izninin askıya alınması, eylemin ağırlığına göre Kurul kararıyla …… kadar uygulanır.
+= iki yıla
+~ üç aya | altı aya | bir yıla | beş yıla
+
+#sayi
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İdari yaptırım uygulanmadan önce ilgiliye en az …… savunma süresi verilir.
+= 10 günlük
+~ 3 günlük | 7 günlük | 15 günlük | 30 günlük
+
+#kume
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi uyarı yaptırımını gerektiren hallerden biri değildir?
+= Mesleki sorumluluk sigortası yaptırılmaması
+= Şeffaflık raporunun hazırlanmaması, bildirilmemesi veya yayımlanmaması
+= Kuruma yapılacak bildirimlerin zamanında, eksiksiz veya doğru yapılmaması
+= Sürekli eğitimini tamamlamamış personelin denetimde çalıştırılması
+= Denetim raporlarının zamanında teslim edilmemesi
+= Kurumun ücret tarifesine uyulmaması
+~ Yetkilendirmenin gerçeğe aykırı beyanla alınması
+~ Kasıtlı olarak gerçeğe aykırı görüş bildirilmesi
+~ Yetkilendirme şartlarının kaybedilmesi
+~ Reklam yasağına aykırı davranılması
+
+#kume
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi faaliyet izninin iptalini gerektiren hallerden biri değildir?
+?+ Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi faaliyet izninin iptalini gerektirir?
+= Yetkilendirmenin gerçeğe aykırı beyanla veya hileli yollarla alınması
+= Yetkilendirme şartlarının taşınmaması veya sonradan kaybedilmesi
+= Kasıtlı olarak gerçeğe aykırı görüş bildirilmesi
+= Bağımsızlık ve tarafsızlığın denetime güveni sarsacak şekilde kaybedilmesi
+= Askıya almayı gerektiren bir eylemin kesinleşmeden itibaren iki yıl içinde tekrarlanması
+~ Şeffaflık raporunun geç yayımlanması
+~ Kurumun ücret tarifesine uyulmaması
+~ Bildirimlerin geç yapılması
+~ Personelden yazılı bağımsızlık taahhüdü alınmaması
+
+#kume
+? Bağımsız Denetim Yönetmeliği'ne göre aşağıdakilerden hangisi faaliyet izninin askıya alınmasını gerektiren hallerden biri değildir?
+= Özen gösterilmeden gerçeğe aykırı görüş bildirilmesi
+= Rotasyon dahil denetim kısıtlamalarına uyulmaması
+= Denetim ekiplerine ilişkin şartlara uyulmaması
+= Sorumlu denetçi şartlarını taşımayan birinin sorumlu denetçi olarak görevlendirilmesi
+= İkaz veya uyarıyı gerektiren bir eylemin kesinleşmeden itibaren iki yıl içinde tekrarlanması
+~ Personelden yazılı bağımsızlık taahhüdü alınmaması
+~ Kurumun ücret tarifesine uyulmaması
+~ Yetkilendirmenin hileli yollarla alınması
+~ Mesleki sorumluluk sigortası yaptırılmaması

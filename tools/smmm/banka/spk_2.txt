@@ -1,0 +1,1297 @@
+// SPK Mevzuatı bilgi bankası — 2. bölüm: Yatırım kuruluşları, Kolektif yatırım kuruluşları, Piyasa kurumları, Kurul-denetim-tedbir ve yaptırımlar. Derleme: 02.12.2026.
+// Kaynak: 6362 sayılı Kanun md. 35/B-35/C, 37-61, 62-105, 106-118; III-37.1 Yatırım Hizmetleri, III-39.1 Yatırım Kuruluşları, III-52.1 Yatırım Fonları,
+// III-48.1 GYO, III-48.3 GSYO, III-48.5 MKYO, III-52.3 Gayrimenkul Yatırım Fonları tebliğleri; 2026/1 ve 2026/2 SPK Mevzuatı test kitapçıkları.
+
+@k Yatırım Kuruluşları
+@konu Yatırım hizmetleri ve yan hizmetler
+@ref 6362 md. 37
++ Emirlerin alınması ve iletilmesi, emirlerin müşteri hesabına gerçekleştirilmesi, kendi hesabına alım satım, portföy yöneticiliği, yatırım danışmanlığı ve halka arzda yüklenimli veya yüklenimsiz satışa aracılık yatırım hizmet ve faaliyetlerindendir.
+- Yatırım danışmanlığı, 6362 sayılı Kanun'a göre yatırım hizmeti değil yan hizmettir.
+- Kendi hesabına alım satım, yatırım hizmet ve faaliyetleri arasında sayılmamıştır.
+
+@ref 6362 md. 38
++ Sermaye piyasaları ile ilgili danışmanlık hizmetleri, yatırım araştırması ve genel yatırım tavsiyesi ile servet yönetimi ve finansal planlama yan hizmetlerdendir.
+- Servet yönetimi ve finansal planlama yan hizmet değil, yatırım hizmetidir.
+- Yatırım araştırması ve genel yatırım tavsiyesi, yatırım danışmanlığı faaliyetinin bir türü olarak yatırım hizmeti sayılır.
+
+@ref YH Tebliği md. 7
++ Yan hizmetler Kurula bildirilir; bildirimi takiben 20 iş günü içinde Kurulca aksi yönde görüş bildirilmedikçe bu hizmetlere başlanabilir.
+- Yan hizmetlere başlanabilmesi için her biri için ayrı yetki belgesi alınması zorunludur.
+- Yan hizmetlere, Kurula bildirimden itibaren 60 gün geçmeden başlanamaz.
+
+@ref 6362 md. 39
++ Yatırım hizmet ve faaliyetlerinde bulunulabilmesi için Kuruldan izin alınması zorunludur; izin başvuruları en geç altı ay içinde karara bağlanır.
+- Yatırım hizmetleri için Kurul izni aranmaz; Türkiye Sermaye Piyasaları Birliğine üyelik yeterlidir.
+- Yatırım hizmetleri için yapılan izin başvuruları en geç iki yıl içinde karara bağlanır.
+
+@ref YH Tebliği md. 5
++ Yatırım hizmetleri ve faaliyetleri amacı olmaksızın kendi portföyleri için sermaye piyasası araçlarına ilişkin işlem yapılması Kurul iznine tabi değildir.
+- Kendi portföyü için sermaye piyasası aracı alıp satan her şirket Kuruldan yatırım hizmeti izni almak zorundadır.
+
+@ref YH Tebliği
++ Emir iletimine aracılık, müşteri emirlerinin işlem aracılığı yetkisine sahip yatırım kuruluşlarına iletilmesidir.
+- Emir iletimine aracılık, emirlerin yatırım kuruluşunun kendi hesabından gerçekleştirilmesidir.
+
++ İşlem aracılığı, emirlerin müşteri adına ve hesabına veya kendi adına ve müşteri hesabına gerçekleştirilmesidir.
+- İşlem aracılığı, sermaye piyasası araçlarının yatırım kuruluşunun kendi hesabından alım satımıdır.
+
++ Sermaye piyasası araçlarının yatırım kuruluşunun kendi hesabından alım satımı portföy aracılığı faaliyetidir.
+- Kendi hesabına alım satım faaliyeti emir iletimine aracılık olarak adlandırılır.
+
++ Halka arzda satılamayan araçların satın alınmasının taahhüt edildiği aracılık türü aracılık yüklenimidir; yüklenimde bulunmaksızın satışa aracılık ise en iyi gayret aracılığıdır.
+- En iyi gayret aracılığında aracı kurum, satılamayan araçların tamamını satın almayı taahhüt eder.
+
++ Bireysel portföy yöneticiliği, müşteriyle yapılan portföy yönetim sözleşmesi çerçevesinde müşteri portföyünün vekil sıfatıyla yönetilmesidir.
+- Bireysel portföy yöneticiliğinde portföyün mülkiyeti sözleşmeyle yatırım kuruluşuna geçer.
+
++ Yatırım danışmanlığı, müşteriye özel olarak sunulan kişiselleştirilmiş yatırım tavsiyesini kapsar; genel nitelikteki yatırım tavsiyesi ise yan hizmettir.
+- Kamuya açık bir yayında herkese yönelik yapılan genel yatırım tavsiyesi yatırım danışmanlığı faaliyeti sayılır.
+
+@ref 6362 md. 39, 45
++ Kredili işlem, açığa satış ve ödünç alma-verme işlemlerine ilişkin ilke ve esaslar Kurulca belirlenir.
+- Kredili işlem ve açığa satış işlemleri 6362 sayılı Kanun'a göre tamamen yasaktır.
+
++ Yatırım kuruluşları borsada işlem yapabilmek için ilgili borsadan da yetki almak zorundadır.
+- Kurul izni alan yatırım kuruluşları borsadan ayrıca yetki almaksızın borsada işlem yapabilir.
+
+@konu Aracı kurum türleri
+@ref YH Tebliği md. 8
+@c 2026/1
++ Emir iletimine aracılık ve yatırım danışmanlığı faaliyetlerinden herhangi birini veya tamamını yürütecek aracı kurumlar dar yetkili aracı kurum olarak adlandırılır.
+- Dar yetkili aracı kurumlar aracılık yüklenimi ve genel saklama faaliyetinde bulunabilir.
+- Dar yetkili aracı kurumlar yalnızca portföy aracılığı faaliyetinde bulunabilir.
+
++ İşlem aracılığı, en iyi gayret aracılığı, sınırlı saklama hizmeti ve bireysel portföy yöneticiliği faaliyetlerinden herhangi birini yürütecek aracı kurumlar kısmi yetkili aracı kurum olarak adlandırılır.
+- Kısmi yetkili aracı kurumlar genel saklama hizmeti ve aracılık yüklenimi faaliyetinde bulunabilir.
+
++ Portföy aracılığı, genel saklama hizmeti ve aracılık yüklenimi faaliyetlerinden herhangi birini veya tamamını yürütecek aracı kurumlar geniş yetkili aracı kurum olarak adlandırılır.
+- Geniş yetkili aracı kurum olmak için emir iletimine aracılık izni yeterlidir.
+
+@ref YK Tebliği md. 4
+@c -
++ Aracı kurum, 6362 sayılı Kanun'un 37. maddesindeki belirli yatırım hizmet ve faaliyetlerini münhasıran yapmak üzere Kurulca yetkilendirilen yatırım kuruluşudur.
+- Aracı kurumlar, yatırım hizmetleri yanında mevduat toplama faaliyetinde de bulunabilen kuruluşlardır.
+
+@ref 6362 md. 43-45
++ Aracı kurumlar anonim ortaklık şeklinde kurulur; paylarının tamamı nama yazılı olmalı ve nakit karşılığı çıkarılmalıdır.
+- Aracı kurumlar limited şirket şeklinde de kurulabilir ve hamiline yazılı pay çıkarabilir.
+- Aracı kurumların payları ayni sermaye karşılığında da çıkarılabilir.
+
++ Aracı kurum kuruluşunda sermayenin Kurulca belirlenen tutardan az olmaması ve ortaklık yapısının şeffaf ve açık olması gerekir.
+- Aracı kurumlar için asgari sermaye şartı aranmaz.
+
++ Yatırım kuruluşlarının kurucu ortaklarında iflas veya konkordato kararı bulunmaması ve gerekli mali güç ile dürüstlüğe sahip olma şartları aranır.
+- Yatırım kuruluşlarının kurucu ortaklarında mali güç şartı aranmaz.
+
++ Yatırım kuruluşlarının yöneticilerinde mesleki tecrübe ve eğitim şartı aranır.
+- Yatırım kuruluşu yöneticileri için tecrübe ve eğitim şartı öngörülmemiştir.
+
+@ref 6362 md. 41
++ Faaliyetten feragat, iki yıl süreyle faaliyette bulunmama, izin için yanıltıcı beyanda bulunma veya kuruluş şartlarının kaybedilip üç ay içinde yeniden sağlanamaması hâllerinde faaliyet izni iptal edilir.
+- Yatırım kuruluşu beş yıl süreyle faaliyette bulunmasa bile izni iptal edilemez.
+- Kuruluş şartlarını kaybeden yatırım kuruluşuna şartları yeniden sağlaması için iki yıl süre verilir.
+
+@konu Müşteri ilişkileri ve müşteri varlıkları
+@ref 6362 md. 46
++ Yatırım kuruluşları, müşterilerine ait nakit ve sermaye piyasası araçlarını kendi malvarlıklarından ayrı izler.
+- Yatırım kuruluşları müşteri nakitlerini kendi malvarlıklarıyla birlikte izleyebilir.
+
++ Yatırım kuruluşlarındaki müşteri varlıkları, kuruluşun borçları nedeniyle haczedilemez, rehnedilemez ve iflas masasına dahil edilemez.
+- Yatırım kuruluşunun iflası hâlinde müşteri varlıkları iflas masasına dahil edilir.
+
++ Müşteri hesaplarındaki varlıklar yatırım kuruluşunun kullandığı kredilere teminat gösterilemez.
+- Yatırım kuruluşları müşteri hesaplarındaki varlıkları kendi kredilerine teminat olarak gösterebilir.
+
+@ref 6362 md. 42
++ Yatırım kuruluşları ile müşteriler arasındaki sözleşmeler yazılı olarak veya Kurulca belirlenen usulle uzaktan iletişim araçlarıyla kurulabilir.
+- Yatırım kuruluşları ile müşteriler arasındaki sözleşmeler yalnızca noter huzurunda kurulabilir.
+
+@ref YH Tebliği md. 40
+@c 2026/2
++ Yerindelik testi; bireysel portföy yöneticiliği veya yatırım danışmanlığı kapsamında sunulacak hizmetin müşterinin yatırım amaçları, mali durumu ile bilgi ve tecrübesiyle uyumlu olup olmadığının değerlendirilmesidir.
+- Yerindelik testi yalnızca emir iletimine aracılık hizmetinde uygulanır.
+- Yerindelik testinde müşterinin yalnızca bilgi ve tecrübesi değerlendirilir; mali durumu ve yatırım amaçları dikkate alınmaz.
+
++ Bireysel portföy yöneticiliği veya yatırım danışmanlığı hizmeti sunmak üzere çerçeve sözleşme imzalanmadan önce yerindelik testi yapılması zorunludur.
+- Yerindelik testi, yatırım danışmanlığı hizmeti sunulduktan sonra yapılabilir.
+
++ Yerindelik testi için istenen bilgilerin verilmemesi veya eksik ya da güncel olmadığı açıkça anlaşılan bilgi verilmesi hâlinde bireysel portföy yöneticiliği veya yatırım danışmanlığı hizmeti sunulamaz.
+- Müşteri yerindelik testi için bilgi vermezse yatırım danışmanlığı hizmeti genel müşteri profiline göre sunulabilir.
+
+@ref YK Tebliği md. 33
++ Uygunluk testi, yatırım kuruluşunca pazarlanan ya da müşterinin talep ettiği ürün veya hizmetin müşteriye uygun olup olmadığının değerlendirilmesi amacıyla yapılır.
+- Uygunluk testi, müşterinin vergi yükümlülüklerinin tespiti amacıyla yapılır.
+
++ Yatırım kuruluşları uygunluk testini genel müşterilere yapmakla yükümlüdür.
+- Uygunluk testi profesyonel müşteriler için de her durumda zorunludur.
+
++ Borsalarda ve teşkilatlanmış diğer pazar yerlerinde işlem gören kamu borçlanma araçları için uygunluk testi yapılması zorunlu değildir.
+- Borsada işlem gören kamu borçlanma araçları dahil bütün sermaye piyasası araçlarında uygunluk testi her durumda zorunludur.
+
+@ref YK Tebliği
+@c -
++ Profesyonel müşteri tanımı kapsamına girmeyen müşteriler genel müşteri kabul edilir.
+- Profesyonel müşteri olmayan müşteriler kurumsal müşteri olarak sınıflandırılır.
+
++ Yatırım kuruluşları, portföy yönetim şirketleri, kolektif yatırım kuruluşları ve emeklilik fonları profesyonel müşteri sayılır.
+- Kolektif yatırım kuruluşları ve emeklilik fonları genel müşteri olarak sınıflandırılır.
+
++ Yatırım kuruluşları, müşterileriyle işlem yapmaya başlamadan önce sunulacak hizmete ilişkin sözleşme yapmak ve müşteriyi tanıma kuralının gereklerini yerine getirmek zorundadır.
+- Yatırım kuruluşları müşteriyi tanıma kuralının gereklerini ilk işlemden sonra yerine getirebilir.
+
+@ref YH Tebliği
++ Yatırım kuruluşları müşteri emirlerini, müşteri için mümkün olan en iyi sonucu sağlayacak şekilde gerçekleştirmekle yükümlüdür.
+- Yatırım kuruluşları müşteri emirlerini kendi menfaatlerine en uygun koşullarda gerçekleştirebilir.
+
++ Yatırım danışmanlığı yetkisi bulunmayan yatırım kuruluşları müşterilerine kişiye özel yatırım tavsiyesinde bulunamaz.
+- Yatırım danışmanlığı yetkisi bulunmayan aracı kurumlar da müşterilerine kişiye özel yatırım tavsiyesi verebilir.
+
++ Yatırım kuruluşları, faaliyetlerinde ortaya çıkabilecek çıkar çatışmalarını tespit etmek ve önlemek için gerekli politika ve tedbirleri oluşturur.
+- Yatırım kuruluşlarının çıkar çatışmalarına ilişkin politika oluşturma yükümlülüğü yoktur.
+
+@konu Mali durumun bozulması ve tedrici tasfiye
+@ref 6362 md. 97
++ Yatırım kuruluşlarının mali durumunun bozulması hâlinde Kurul, en fazla üç ay süre vererek mali yapının güçlendirilmesini isteyebilir.
+- Mali durumu bozulan yatırım kuruluşuna mali yapısını güçlendirmesi için en fazla iki yıl süre verilebilir.
+
++ Mali durumu bozulan yatırım kuruluşunun faaliyetleri geçici olarak durdurulabilir, yetkileri kaldırılabilir, tedrici tasfiyesine veya iflasının istenmesine karar verilebilir.
+- Mali durumu bozulan yatırım kuruluşları hakkında Kurulun iflas istemine yetkisi yoktur.
+
+@ref 6362 md. 86
+@c 2026/2
++ Kurul, bankalar hariç olmak üzere, hakkında tazmin kararı verilen yatırım kuruluşlarının tedrici tasfiyesine karar verebilir.
+- Kurul, bankalar dahil bütün yatırım kuruluşları hakkında tedrici tasfiye kararı verebilir.
+- Tedrici tasfiye, halka açık ortaklıklara yönelik bir tedbir olarak düzenlenmiştir.
+
++ Tedrici tasfiye işlemleri Yatırımcı Tazmin Merkezi tarafından yürütülür.
+- Tedrici tasfiye işlemleri ticaret mahkemesince atanan iflas idaresince yürütülür.
+
++ Tedrici tasfiye süresince yatırım kuruluşu hakkında iflas kararı verilemez ve takipler durur.
+- Tedrici tasfiye süresince alacaklılar yatırım kuruluşu hakkında icra takibine devam edebilir.
+
+@k Kolektif Yatırım Kuruluşları
+@konu Yatırım ortaklıkları
+@ref 6362 md. 48-49
+@c 2026/1
++ Yatırım ortaklıkları anonim ortaklık şeklinde kurulur ve sabit veya değişken sermayeli olabilir.
+- Yatırım ortaklıkları limited şirket şeklinde de kurulabilir.
+- Yatırım ortaklıkları yalnızca değişken sermayeli olarak kurulabilir.
+
++ Sabit sermayeli yatırım ortaklığına kuruluş izni verilebilmesi için kayıtlı sermayeli anonim ortaklık olunması ve Kurulca belirlenen tutardan az olmayan başlangıç sermayesine sahip olunması gerekir.
+- Sabit sermayeli yatırım ortaklıkları esas sermaye sistemiyle kurulmak zorundadır.
+
+@ref MKYO Tebliği
+@c -
++ Menkul kıymet yatırım ortaklıkları sabit sermayeli veya değişken sermayeli olarak kurulabilir.
+- Menkul kıymet yatırım ortaklıkları yalnızca sabit sermayeli olarak kurulabilir.
+
++ Portföy yönetim şirketleri, yatırım fonlarının kurulması ve yönetimi yanında yatırım ortaklıklarının portföylerini de yönetebilir.
+- Portföy yönetim şirketleri yatırım ortaklıklarının portföylerini yönetemez.
+
+@ref 6362 md. 55
++ Portföy yönetim şirketi, ana faaliyet konusu yatırım fonlarının kurulması ve yönetimi olan ve faaliyete geçmesi Kurul iznine tabi anonim ortaklıktır.
+- Portföy yönetim şirketleri limited şirket olarak kurulabilir ve faaliyete geçmeleri için Kurul izni gerekmez.
+
++ Portföy yönetim şirketleri ana faaliyetleri yanında portföy yöneticiliği ve yatırım danışmanlığı faaliyetlerinde de bulunabilir.
+- Portföy yönetim şirketleri yatırım danışmanlığı faaliyetinde bulunamaz.
+
+@konu Değişken sermayeli yatırım ortaklığı
+@ref 6362 md. 50-51
+@c 2026/2
++ Değişken sermayeli yatırım ortaklıklarında sermaye her zaman net aktif değere eşittir.
+- Değişken sermayeli yatırım ortaklıklarında sermaye, esas sözleşmede belirtilen sabit tutardır.
+
++ Değişken sermayeli yatırım ortaklıklarında yatırımcı payları idari hak vermez.
+- Değişken sermayeli yatırım ortaklıklarında yatırımcı payları genel kurulda oy hakkı verir.
+
++ Değişken sermayeli yatırım ortaklıklarında kurucu payları nama yazılıdır.
+- Değişken sermayeli yatırım ortaklıklarında kurucu payları hamiline yazılı olmak zorundadır.
+
++ Değişken sermayeli yatırım ortaklıklarına Türk Ticaret Kanunu'nun asgari sermaye ve nominal değere ilişkin hükümleri uygulanmaz.
+- Değişken sermayeli yatırım ortaklıklarında Türk Ticaret Kanunu'nun asgari sermaye hükümleri aynen uygulanır.
+
++ Değişken sermayeli yatırım ortaklıklarının payları kurucu payları ve yatırımcı payları olarak ikiye ayrılır.
+- Değişken sermayeli yatırım ortaklıklarında tek tür pay bulunur ve tüm paylar oy hakkı verir.
+
+@konu Gayrimenkul ve girişim sermayesi yatırım ortaklıkları
+@ref GYO Tebliği
+@c -
++ Gayrimenkul yatırım ortaklıklarının aktif toplamının asgari %51'i gayrimenkul yatırımlarından oluşmalıdır.
+- Gayrimenkul yatırım ortaklıklarının aktif toplamının en az %90'ı gayrimenkul yatırımlarından oluşmalıdır.
+
++ Gayrimenkul yatırım ortaklıkları kuruluşta, başlangıç veya çıkarılmış sermayelerinin %25'i oranındaki paylarının halka arz edileceğini Kurula taahhüt eder.
+- Gayrimenkul yatırım ortaklıkları kuruluşta paylarının tamamını halka arz etmeyi taahhüt eder.
+
++ Gayrimenkul yatırım ortaklıkları kayıtlı sermayeli anonim ortaklık şeklinde kurulur.
+- Gayrimenkul yatırım ortaklıkları limited şirket olarak kurulabilir.
+
+@ref GSYO Tebliği
++ Girişim sermayesi yatırım ortaklıkları, başlangıç veya çıkarılmış sermayelerinin %25'i oranındaki paylarının halka arz edileceğini veya nitelikli yatırımcıya satılacağını Kurula taahhüt eder.
+- Girişim sermayesi yatırım ortaklıklarının paylarının tamamı kuruluşta halka arz edilmek zorundadır.
+
++ Anonim ortaklıklar esas sözleşmelerini mevzuata uygun hâle getirerek girişim sermayesi yatırım ortaklığına dönüşebilir.
+- Mevcut anonim ortaklıklar girişim sermayesi yatırım ortaklığına dönüşemez; yalnızca yeni kuruluş mümkündür.
+
+@konu Yatırım fonları
+@ref 6362 md. 52
+@c 2026/1
++ Yatırım fonları portföy yönetim şirketleri tarafından kurulur ve yönetilir.
+- Yatırım fonları aracı kurumlarca kurulur; portföy yönetim şirketleri yalnızca danışmanlık verir.
+- Yatırım fonlarını bankalar kurar ve yönetir.
+
++ Yatırım fonlarının tüzel kişiliği yoktur; yalnızca sicil işlemleriyle sınırlı olarak tüzel kişilik tanınır.
+- Yatırım fonları anonim ortaklık niteliğinde tam tüzel kişiliğe sahiptir.
+
++ Yatırım fonunun kuruluş izni için portföy saklama kuruluşuyla sözleşme yapılması ve içtüzüğün Kurulca onaylanması gerekir; kuruluş başvurusu iki ay içinde karara bağlanır.
+- Yatırım fonu kuruluş başvuruları en geç bir yıl içinde karara bağlanır.
+
+@ref Fon Tebliği md. 3
+@c -
++ Yatırım fonu, tasarruf sahiplerinden katılma payı karşılığında toplanan para ve diğer varlıklarla, tasarruf sahipleri hesabına inançlı mülkiyet esaslarına göre portföy işletmek amacıyla kurulan malvarlığıdır.
+- Yatırım fonu, ortaklarından sermaye taahhüdü alınarak kurulan bir anonim ortaklıktır.
+
+@ref 6362 md. 53
+@c 2026/1
++ Fon malvarlığı kurucunun ve portföy saklayıcısının malvarlığından ayrıdır; teminat gösterilemez, rehnedilemez, haczedilemez ve iflas masasına dahil edilemez.
+- Fon malvarlığı kurucunun borçları nedeniyle haczedilebilir.
+- Fon malvarlığı kurucunun kredi borçlarına teminat gösterilebilir.
+
++ Yatırım fonunun tasfiyesinde tasfiyeden elde edilen tutardan yalnızca katılma payı sahiplerine ödeme yapılır.
+- Fonun tasfiyesinde kurucunun alacaklıları katılma payı sahiplerinden önce ödenir.
+
+@ref Fon Tebliği
+@c -
++ Yatırım fonu içtüzüğü Kurulca onaylandıktan sonra ticaret siciline tescil ettirilerek ilan edilir.
+- Yatırım fonu içtüzüğünün Kurulca onaylanması gerekmez; kurucunun yönetim kurulu kararı yeterlidir.
+
++ Yatırım fonu katılma paylarının ihracı için Kurulca onaylanmış izahname gerekir.
+- Yatırım fonu katılma payları izahname düzenlenmeksizin ve Kurul onayı alınmaksızın satılabilir.
+
++ Şemsiye fon, bir içtüzükle kurulan ve altında aynı türde birden fazla fonun ihraç edilebildiği fon yapısıdır.
+- Şemsiye fon, yalnızca tek bir fonun ihraç edilebildiği ve içtüzüğü bulunmayan yapıdır.
+
+@ref Fon Tebliği
+@c -
++ Yatırım fonu katılma paylarının itibari değeri yoktur ve kaydi olarak tutulur.
+- Yatırım fonu katılma paylarının itibari değeri 1 TL'dir ve basılı olarak ihraç edilir.
+
+@konu Fon türleri
+@ref Fon Tebliği md. 6
+@c 2026/1
++ Para piyasası fonlarında portföyün tamamı devamlı olarak vadesine en fazla 184 gün kalmış likiditesi yüksek araçlardan oluşur ve portföyün günlük ağırlıklı ortalama vadesi en fazla 45 gündür.
+- Para piyasası fonlarında portföyün ağırlıklı ortalama vadesi en fazla 184 gündür.
+- Para piyasası fonlarında portföydeki araçların vadesine en fazla 45 gün kalmış olmalıdır; ortalama vade sınırı yoktur.
+
++ Para piyasası fonu portföyüne vadeye kalan gün sayısı hesaplanamayan varlıklar dahil edilemez.
+- Para piyasası fonu portföyüne vadesi hesaplanamayan paylar da sınırsız olarak dahil edilebilir.
+
+@c -
++ Diğer fonların ve borsa yatırım fonlarının katılma paylarından oluşan fonları kapsayan şemsiye fonlar fon sepeti şemsiye fonu olarak adlandırılır.
+- Diğer fonların katılma paylarına yatırım yapan fonları kapsayan şemsiye fonlar para piyasası şemsiye fonu olarak adlandırılır.
+
++ Portföyünün tamamı kira sertifikaları, katılma hesapları, ortaklık payları, altın ve diğer faize dayalı olmayan araçlardan oluşan fonları kapsayan şemsiye fonlar katılım şemsiye fonudur.
+- Katılım şemsiye fonlarının portföyüne faize dayalı borçlanma araçları da sınırsız olarak alınabilir.
+
+@ref GYF Tebliği
++ Gayrimenkul yatırım fonlarında fon toplam değerinin en az %80'i gayrimenkul yatırımlarından oluşmalıdır.
+- Gayrimenkul yatırım fonlarında fon toplam değerinin en az %51'i gayrimenkul yatırımlarından oluşması yeterlidir.
+
++ Gayrimenkul ve girişim sermayesi yatırım fonlarının katılma payları yalnızca nitelikli yatırımcılara satılır.
+- Gayrimenkul yatırım fonlarının katılma payları tüm yatırımcılara halka arz yoluyla satılır.
+
++ Serbest fonların katılma payları yalnızca nitelikli yatırımcılara satılır.
+- Serbest fonların katılma payları herhangi bir sınırlama olmaksızın tüm yatırımcılara satılabilir.
+
++ Borsa yatırım fonlarının katılma payları borsada işlem görür.
+- Borsa yatırım fonlarının katılma payları borsada işlem göremez; yalnızca kurucuya iade edilebilir.
+
+@konu Fon portföy sınırlamaları
+@ref Fon Tebliği md. 6
++ Borçlanma araçları şemsiye fonuna bağlı fonlarda fon toplam değerinin en az %80'i kamu ve/veya özel sektör borçlanma araçlarına yatırılır.
+- Borçlanma araçları şemsiye fonuna bağlı fonlarda fon toplam değerinin en az %51'i borçlanma araçlarına yatırılması yeterlidir.
+
++ Hisse senedi şemsiye fonuna bağlı fonlarda fon toplam değerinin en az %80'i yerli ve/veya yabancı ihraççıların paylarına yatırılır.
+- Hisse senedi şemsiye fonuna bağlı fonlarda paylara yatırım oranı en az %25'tir.
+
++ Kıymetli madenler şemsiye fonuna bağlı fonlarda fon toplam değerinin en az %80'i borsada işlem gören altın ve diğer kıymetli madenler ile bunlara dayalı araçlara yatırılır.
+- Kıymetli madenler şemsiye fonlarında altın ve kıymetli madenlere yatırım oranı en fazla %20 olabilir.
+
++ Fon sepeti şemsiye fonuna bağlı fonlarda fon toplam değerinin en az %80'i diğer fonların ve borsa yatırım fonlarının katılma paylarına yatırılır.
+- Fon sepeti fonlarında diğer fonların katılma paylarına yatırım fon toplam değerinin %20'sini aşamaz.
+
++ Hisse senedi yoğun fonlarda fon toplam değerinin en az %80'i Borsa İstanbul'da işlem gören ihraççı paylarına yatırılır.
+- Hisse senedi yoğun fonlarda paylara yatırım oranı en az %51'dir.
+
++ Belirli bir varlık sınıfına yatırım oranı zorunluluğu bulunmayan ve diğer şemsiye fon türlerine girmeyen fonlar değişken şemsiye fona bağlıdır.
+- Değişken şemsiye fonlarda portföyün en az %80'i paylardan oluşmak zorundadır.
+
++ Endeks fonların unvanında "Endeks" ibaresi bulunur ve fonun getirisinin endeksle korelasyonu en az %90 olmalıdır.
+- Endeks fonlarda endeksle korelasyon zorunluluğu yoktur.
+
+@ref Fon Tebliği md. 17-24
++ Fon portföyüne tek bir ihraççının sermaye piyasası araçlarından alınabilecek miktar, fon toplam değerinin %10'unu aşamaz.
+- Fon portföyüne tek bir ihraççının sermaye piyasası araçlarından fon toplam değerinin %50'sine kadar alınabilir.
+
++ Aynı gruba dahil ihraççıların sermaye piyasası araçlarına yapılan yatırım fon toplam değerinin %20'sini aşamaz.
+- Aynı gruba dahil ihraççılara yapılan yatırım için herhangi bir sınır öngörülmemiştir.
+
++ Bir fon, tek bir ihraççının sermayesinin veya oy haklarının %10'undan fazlasına sahip olamaz.
+- Bir fon, bir ihraççının oy haklarının çoğunluğuna sahip olarak yönetim kontrolünü elde edebilir.
+
++ Yatırım fonları açığa satış ve kredili menkul kıymet işlemi yapamaz.
+- Yatırım fonları portföylerinde sınırsız açığa satış işlemi yapabilir.
+
++ Fon adına kullanılabilecek kredi tutarı fon toplam değerinin %10'unu aşamaz.
+- Fon adına fon toplam değerinin iki katına kadar kredi kullanılabilir.
+
++ Fon sepeti fonlarında tek bir fonun veya borsa yatırım fonunun katılma paylarına yapılan yatırım fon toplam değerinin %20'sini aşamaz.
+- Fon sepeti fonları tüm portföylerini tek bir fonun katılma paylarına yatırabilir.
+
+@ref Fon Tebliği md. 25
++ Serbest fonlar, Tebliğdeki genel portföy sınırlamalarına tabi değildir ve katılma payları yalnızca nitelikli yatırımcılara satılır.
+- Serbest fonlar diğer fonlarla aynı portföy sınırlamalarına tabidir ve tüm yatırımcılara satılabilir.
+
+@konu Yatırım fonları
+@ref Fon Tebliği md. 12, 14
++ Yatırım fonlarında birim pay değeri, fon toplam değerinin dolaşımdaki katılma payı sayısına bölünmesiyle bulunur.
+- Birim pay değeri, fonun kuruluşunda belirlenen sabit bir tutardır ve değişmez.
+
++ Yatırım fonlarında birim pay değeri kural olarak her gün hesaplanır ve ilan edilir; serbest fonlarda bu hesaplama en az ayda bir yapılabilir.
+- Yatırım fonlarında birim pay değeri yılda bir kez hesaplanır.
+
++ Yatırımcı bilgi formu en fazla iki sayfadan oluşur.
+- Yatırımcı bilgi formunun en az yirmi sayfa olması zorunludur.
+
++ Fon portföy yöneticilerinin Sermaye Piyasası Faaliyetleri İleri Düzey Lisansına sahip olması gerekir.
+- Fon portföy yöneticisi olarak çalışmak için herhangi bir lisans aranmaz.
+
+@ref Fon Tebliği md. 28-29
++ Süresiz fonlarda kurucu, altı ay önceden Kurula bildirimde bulunarak feshi ihbar etmek suretiyle fonu sona erdirebilir.
+- Süresiz fonlarda kurucu herhangi bir bildirim süresi olmaksızın fonu derhâl sona erdirebilir.
+
++ Kurucunun iflası veya tasfiyesi hâlinde Kurul, fonu başka bir kurucuya devredebilir.
+- Kurucunun iflası hâlinde fon varlıkları kurucunun iflas masasına dahil edilir.
+
++ Fonun tasfiyesinde bakiye, katılma payı sahiplerine payları oranında dağıtılır.
+- Fonun tasfiyesinde bakiye, kurucu ile katılma payı sahipleri arasında eşit olarak paylaştırılır.
+
+@konu Portföy saklama
+@ref 6362 md. 56
+@c 2026/1
++ Portföy saklama kuruluşu, portföy yönetim şirketiyle aynı tüzel kişi olamaz.
+- Portföy yönetim şirketi, yönettiği fonun portföy saklama hizmetini de kendisi yürütebilir.
+
++ Portföy saklayıcısı yatırım kararı almaz; fon varlıklarını saklar ve fonun işlemlerinin mevzuata ve içtüzüğe uygunluğunu izler.
+- Portföy saklama kuruluşu, fon portföyüne alınacak varlıklara ilişkin yatırım kararlarını verir.
+
++ Portföy saklama hizmeti, katılma paylarının ihraç ve itfasının mevzuata ve fon içtüzüğüne uygunluğunun sağlanmasını kapsar.
+- Katılma paylarının ihraç ve itfasının içtüzüğe uygunluğunun izlenmesi portföy saklama hizmetinin kapsamı dışındadır.
+
++ Birim katılma payı değerinin belirlenen değerleme esaslarına göre hesaplanması portföy saklama hizmetinin kapsamındadır.
+- Birim pay değerinin hesaplanması yalnızca Kurul tarafından yapılır; portföy saklayıcısının bu konuda görevi yoktur.
+
++ Portföy saklayıcısı, mevzuata ve fon içtüzüğüne aykırı olmamak kaydıyla yönetim şirketinin talimatlarını yerine getirir.
+- Portföy saklayıcısı, mevzuata aykırı olsa bile yönetim şirketinin bütün talimatlarını yerine getirmek zorundadır.
+
+@k Piyasa Kurumları
+@konu Borsalar ve teşkilatlanmış piyasalar
+@ref 6362 md. 65
+@c -
++ Borsaların kuruluşuna Kurulun uygun görüşü üzerine Cumhurbaşkanı izin verir; borsanın faaliyete geçmesi Kurul iznine bağlıdır.
+- Borsaların kuruluşuna Kurul tek başına izin verir; faaliyete geçiş için ayrıca izin gerekmez.
+
++ Borsalar anonim şirket şeklinde kurulur ve paylarının tamamı nama yazılı olmalıdır.
+- Borsalar kamu kurumu niteliğinde meslek kuruluşu olarak kurulur.
+- Borsaların payları hamiline yazılı olarak çıkarılabilir.
+
++ Borsa esas sözleşmesindeki değişiklikler Kurul iznine tabidir.
+- Borsa esas sözleşmesi değişiklikleri yalnızca borsa genel kurulunun kararıyla yürürlüğe girer.
+
++ Borsa ile piyasa işleticisi arasında yapılan anlaşma Kurul onayı olmadan hüküm ifade etmez.
+- Borsa, piyasa işleticisiyle yaptığı anlaşmayı Kurula bildirmekle yükümlü değildir.
+
+@ref 6362 md. 66
++ Borsa dışındaki teşkilatlanmış piyasaların gözetim ve denetim mercii Kuruldur.
+- Borsa dışındaki teşkilatlanmış piyasalar Kurulun gözetim ve denetimine tabi değildir.
+
+@ref 6362 md. 67-73
++ Kurul, borsaların düzenleme, gözetim ve denetim merciidir; borsaların mali denetimi Kurulca ilan edilen listedeki bağımsız denetim kuruluşlarınca yapılır.
+- Borsaların gözetim ve denetimi Hazine ve Maliye Bakanlığına aittir; Kurulun yetkisi yoktur.
+
++ Borsa veya piyasa işleticisi, kendi düzenlemelerindeki şartların oluşması hâlinde işlemleri durdurabilir veya kottan çıkarabilir; bu durum Kurula bildirilir ve kamuya açıklanır.
+- Borsa, işlemleri durdurma veya kottan çıkarma kararlarını kamuya açıklamaz.
+
++ Borsa gelirlerinin tahsili ve borsa üyelerine ilişkin disiplin hükümleri, borsa tarafından hazırlanıp Kurulca onaylanan yönetmeliklerle belirlenir.
+- Borsa gelirleri ve disiplin hükümleri borsa yönetim kurulu kararıyla Kurul onayı aranmaksızın belirlenir.
+
++ Kurumsal yönetim ilkelerine ilişkin hükümler borsalara kıyasen uygulanır.
+- Kurumsal yönetim ilkeleri borsalar için hiçbir şekilde uygulanmaz.
+
+@konu Bağımsız denetim, derecelendirme ve değerleme
+@ref 6362 md. 62-64
++ Sermaye piyasasında bağımsız denetim yapacak kuruluşların Kamu Gözetimi Kurumunca yetkilendirilmiş olması ve Kurulca belirlenen ek şartları taşıması gerekir; bu kuruluşların listesi kamuya açıklanır.
+- Sermaye piyasasında bağımsız denetim yapacak kuruluşların Kamu Gözetimi Kurumunca yetkilendirilmesi gerekmez.
+
++ Kurul, standart ve mevzuata aykırı faaliyette bulunan bağımsız denetim kuruluşlarını listeden çıkarabilir.
+- Bağımsız denetim kuruluşları bir kez listeye alındıktan sonra listeden çıkarılamaz.
+
++ Bağımsız denetim kuruluşları, mevzuata uygun olarak denetlenmeyen finansal tablolara ilişkin raporlardan doğan zararlardan raporu imzalayanlarla birlikte sorumludur.
+- Bağımsız denetim raporundan doğan zararlardan yalnızca raporu imzalayan denetçi sorumludur; denetim kuruluşu sorumlu tutulamaz.
+
++ Derecelendirme ve değerleme kuruluşları, hazırladıkları raporlardaki yanlış, yanıltıcı veya eksik bilgilerden doğan zararlardan sorumludur.
+- Derecelendirme kuruluşları raporlarındaki hatalardan sorumlu tutulamaz.
+
++ Bağımsız denetçiler; mevzuat ihlallerini, faaliyetin sürekliliğini tehdit eden durumları ve olumsuz görüş verilmesini gerektiren hâlleri Kurula derhâl bildirmekle yükümlüdür.
+- Bağımsız denetçiler, tespit ettikleri mevzuat ihlallerini yalnızca yıllık denetim raporunda açıklar; Kurula ayrıca bildirim yapmazlar.
+
++ Bağımsız denetçinin Kurula yaptığı bu bildirim hukuki ve cezai sorumluluk doğurmaz.
+- Bağımsız denetçinin Kurula yaptığı bildirim sır saklama yükümlülüğünün ihlali sayılır ve cezai sorumluluk doğurur.
+
+@konu Takas, saklama ve MKK
+@ref 6362 md. 77-78
+@c 2026/2
++ Merkezi takas kuruluşu anonim ortaklık şeklinde kurulur ve kuruluşuna Kurulun teklifi üzerine ilgili Bakan izin verir.
+- Merkezi takas kuruluşu, Merkez Bankası bünyesinde bir birim olarak kurulur.
+
++ Merkezi takas kuruluşu, takas işlemlerinde teslim, bedel ödemesi ve teminat işlemlerini yürütür.
+- Merkezi takas kuruluşu, sermaye piyasası araçlarının ihraç izni verir.
+
++ Uygulamada borsa piyasalarında merkezi takas kuruluşu ve merkezi karşı taraf hizmetlerini İstanbul Takas ve Saklama Bankası A.Ş. (Takasbank) yürütür.
+- Uygulamada merkezi karşı taraf hizmetini Merkezi Kayıt Kuruluşu yürütür.
+
++ Merkezi karşı taraf, alıcıya karşı satıcı ve satıcıya karşı alıcı rolünü üstlenir.
+- Merkezi karşı taraf yalnızca alıcıya karşı garantör olur; satıcıya karşı yükümlülük üstlenmez.
+
++ Merkezi karşı taraf hizmetinde alınan teminatların mülkiyeti takas kuruluşuna geçer.
+- Merkezi karşı tarafa verilen teminatların mülkiyeti her durumda teminatı veren üyede kalır.
+
++ Kurul, piyasalar veya araçlar itibarıyla merkezi takas kuruluşlarının merkezi karşı taraf rolünü üstlenmesini zorunlu tutabilir.
+- Merkezi karşı taraf hizmeti tamamen ihtiyaridir; Kurul bu hizmeti zorunlu tutamaz.
+
+@ref 6362 md. 79
+@c -
++ Takas işlemleri kesindir; geri alınamaz ve iptal edilemez.
+- Takas işlemleri taraflardan birinin iflası hâlinde geri alınabilir.
+
+@ref 6362 md. 80-81
++ Kaydileştirilen sermaye piyasası araçlarının merkezi saklama kuruluşu Merkezi Kayıt Kuruluşudur.
+- Kaydileştirilen sermaye piyasası araçlarının merkezi saklama kuruluşu borsadır.
+
++ Merkezi Kayıt Kuruluşu, kaydileştirme işlemlerini yürütür ve kaydileştirilen sermaye piyasası araçlarını kayden izler.
+- Merkezi Kayıt Kuruluşu, sermaye piyasası araçlarına ilişkin alım satım emirlerini eşleştirir.
+
++ Merkezi Kayıt Kuruluşu, sermaye piyasası araçları ve hak sahiplerine ilişkin elektronik veri bankası oluşturur.
+- Elektronik veri bankası oluşturma görevi Türkiye Sermaye Piyasaları Birliğine aittir.
+
++ Merkezi Kayıt Kuruluşu, kayıt hatalarından doğan zararlardan kusuru oranında sorumludur.
+- Merkezi Kayıt Kuruluşu kayıt hatalarından doğan zararlardan hiçbir şekilde sorumlu tutulamaz.
+
+@konu Yatırımcı tazmini
+@ref 6362 md. 82-85
+@c 2026/1
++ Yatırım kuruluşunun nakit ödeme veya sermaye piyasası aracı teslim yükümlülüğünü yerine getirememesi hâlinde Kurul tazmin kararı verir.
+- Yatırım kuruluşlarına ilişkin tazmin kararını Yatırımcı Tazmin Merkezi yönetim kurulu kendiliğinden verir.
+
++ Tazmin kararı, yükümlülüğün yerine getirilemediğinin tespitinden itibaren üç ay içinde alınır.
+- Tazmin kararı, yükümlülüğün yerine getirilemediğinin tespitinden itibaren bir yıl içinde alınır.
+- Tazmin kararı için herhangi bir süre öngörülmemiştir.
+
+@c -
++ Yatırımcı Tazmin Merkezi kamu tüzel kişiliğine sahiptir ve yatırım kuruluşlarının Merkeze katılımı zorunludur.
+- Yatırımcı Tazmin Merkezi özel hukuk tüzel kişisidir ve yatırım kuruluşlarının katılımı isteğe bağlıdır.
+
++ Yatırım kuruluşları Yatırımcı Tazmin Merkezine giriş aidatı, yıllık aidat ve gerektiğinde ek aidat öder.
+- Yatırım kuruluşları Yatırımcı Tazmin Merkezine aidat ödemez; Merkez yalnızca Hazine yardımıyla finanse edilir.
+
++ Tazmin kapsamı, yatırım hizmeti kapsamında saklanan veya yönetilen nakit ve sermaye piyasası araçlarına ilişkin taleplerdir.
+- Tazmin kapsamı, yatırımcının bütün yatırım zararlarını kapsar.
+
++ Yatırım danışmanlığı hizmetinden veya fiyat hareketlerinden doğan zararlar tazmin kapsamı dışındadır.
+- Yatırımcının fiyat düşüşlerinden doğan zararları da Yatırımcı Tazmin Merkezince karşılanır.
+
++ Hak sahibi her bir yatırımcıya ödenecek azami tazmin tutarı Kanunda yüz bin Türk lirası olarak belirlenmiştir ve her yıl yeniden değerleme oranında artırılır.
+- Yatırımcı başına ödenecek tazmin tutarının üst sınırı yoktur.
+
++ Cumhurbaşkanı, yatırımcı başına azami tazmin tutarını beş katına kadar artırmaya yetkilidir.
+- Azami tazmin tutarını artırma yetkisi yalnızca Türkiye Büyük Millet Meclisine aittir.
+
++ Yatırım kuruluşunun yönetim kurulu üyeleri, yöneticileri ve sermayesinin %5 veya daha fazlasına sahip ortakları tazmin edilmez.
+- Yatırım kuruluşunun sermayesinin %5'inden fazlasına sahip ortakları da tazmin kapsamındadır.
+
++ Tazmin talebi, tazmin kararının ilanından itibaren bir yıl içinde yapılmalıdır.
+- Tazmin talebi, tazmin kararının ilanından itibaren beş yıl içinde yapılabilir.
+
++ Tazmin ödemeleri hak sahipliğinin belirlenmesinden sonra üç ay içinde yapılır; bu süre Kurul onayıyla en fazla üç ay uzatılabilir.
+- Tazmin ödemeleri hak sahipliğinin belirlenmesinden sonra iki yıl içinde yapılır.
+
+@konu Meslek birlikleri
+@ref 6362 md. 74-76
++ Türkiye Sermaye Piyasaları Birliği kamu kurumu niteliğinde meslek kuruluşudur.
+- Türkiye Sermaye Piyasaları Birliği Kurulun bir daire başkanlığıdır.
+
++ Yatırım kuruluşları, kitle fonlama platformları ve kripto varlık hizmet sağlayıcıları Türkiye Sermaye Piyasaları Birliğine üye olmak zorundadır.
+- Kripto varlık hizmet sağlayıcıları Türkiye Sermaye Piyasaları Birliğine üye olmak zorunda değildir.
+
++ Türkiye Sermaye Piyasaları Birliğine üyelik başvurusu, yetki belgesinin alınmasından itibaren üç ay içinde yapılır.
+- Türkiye Sermaye Piyasaları Birliğine üyelik başvurusu, yetki belgesinin alınmasından itibaren bir yıl içinde yapılır.
+
++ Türkiye Sermaye Piyasaları Birliğinin organları genel kurul, yönetim kurulu ve denetleme kuruludur.
+- Türkiye Sermaye Piyasaları Birliğinin tek organı yönetim kuruludur.
+
++ Lisans sahibi değerleme uzmanları ve değerleme kuruluşları Değerleme Uzmanları Birliğine üye olmak için üç ay içinde başvurmakla yükümlüdür.
+- Değerleme kuruluşlarının Değerleme Uzmanları Birliğine üyeliği isteğe bağlıdır.
+
+@konu Veri depolama
+@ref 6362 md. 87
+@c 2026/1
++ Veri depolama kuruluşu, sistemik riskin izlenmesi amacıyla sermaye piyasası işlemlerine ilişkin bilgilerin Kurula veya yetkilendirilen kuruluşa bildirilmesini sağlar.
+- Veri depolama kuruluşu, borsada emirleri eşleştiren ve takası gerçekleştiren kuruluştur.
+
++ Sermaye piyasasında işlem gerçekleştirenler, işlem bilgilerini bildirirken gizlilik gerekçesiyle bilgi vermekten kaçınamaz.
+- Bildirim yükümlüleri ticari sır gerekçesiyle işlem bilgilerini bildirmekten kaçınabilir.
+
++ Kurul, finansal işlem yapan gerçek ve tüzel kişilere tanımlayıcı kod alma zorunluluğu getirebilir.
+- Kurulun tanımlayıcı kod alma zorunluluğu getirme yetkisi yoktur.
+
+@konu Kripto varlık hizmet sağlayıcıları
+@ref 6362 md. 3, 35/B, 35/C
+@c 2026/1
++ Kripto varlık; dağıtık defter teknolojisi veya benzer bir teknoloji kullanılarak elektronik olarak oluşturulup saklanabilen, dijital ağlar üzerinden dağıtılan ve değer veya hak ifade edebilen gayri maddi varlıktır.
+- Kripto varlık, Türkiye Cumhuriyet Merkez Bankasınca ihraç edilen dijital paradır.
+
++ Platform; kripto varlık alım satımı, ilk satış veya dağıtım, takas, transfer ve saklama işlemlerinden en az birinin gerçekleştirildiği kuruluştur.
+- Platform tanımı yalnızca kripto varlıkların saklama hizmetini kapsar.
+
++ Kripto varlık hizmet sağlayıcıların kurulması ve faaliyete geçmesi Kurul iznine tabidir.
+- Kripto varlık hizmet sağlayıcıların kuruluşu için yalnızca ticaret siciline bildirim yeterlidir.
+
++ Kripto varlık hizmet sağlayıcıların bilgi sistemleri ve teknolojik altyapıları TÜBİTAK tarafından belirlenen kriterlere uygun olmalıdır.
+- Kripto varlık hizmet sağlayıcıların teknolojik altyapısı için TÜBİTAK kriterleri aranmaz.
+
++ Kripto varlık hizmet sağlayıcıların yönetim kurulu üyeleri, mali güç şartı hariç olmak üzere kurucu ortaklar için aranan şartları taşımak zorundadır.
+- Kripto varlık hizmet sağlayıcıların yönetim kurulu üyelerinde kurucu ortaklar için aranan mali güç şartı da aranır.
+- Kripto varlık hizmet sağlayıcıların yönetim kurulu üyeleri için herhangi bir şart aranmaz.
+
+@c -
++ Müşterilere ait nakit ve kripto varlıklar platformun malvarlığından ayrıdır; haczedilemez, rehnedilemez, iflas masasına dahil edilemez ve üzerlerine ihtiyati tedbir konulamaz.
+- Platformun iflası hâlinde müşterilere ait kripto varlıklar iflas masasına dahil edilir.
+
++ Kripto varlıklar yatırımcı tazminine ilişkin hükümlere tabi değildir.
+- Kripto varlık hizmet sağlayıcılarının müşterileri Yatırımcı Tazmin Merkezi güvencesinden yararlanır.
+
++ Kripto varlık hizmet sağlayıcıların müşterilere karşı sorumluluğunu ortadan kaldıran veya sınırlayan sözleşme şartları geçersizdir.
+- Kripto varlık hizmet sağlayıcılar müşteri sözleşmelerine koydukları şartlarla sorumluluklarını tamamen kaldırabilir.
+
++ Kripto varlık hizmet sağlayıcılara verilen faaliyet iznine kamu güvencesi anlamı yüklenemez.
+- Kurul izniyle faaliyet gösteren platformlardaki kripto varlıklar devlet güvencesindedir.
+
+@ref 6362 md. 99/A, 99/B
++ Türkçe internet sitesi kullanılması, Türkiye'de iş yeri açılması veya Türkiye'de yerleşik kişilere yönelik tanıtım yapılması, yurt dışında yerleşik platformların faaliyetlerinin Türkiye'ye yönelik sayılmasında dikkate alınan ölçütlerdendir.
+- Yurt dışında yerleşik platformların Türkçe internet sitesi kullanması, faaliyetlerinin Türkiye'ye yönelik sayılmasında dikkate alınmaz.
+
++ Kripto varlık hizmet sağlayıcıların mali denetimleri ve bilgi sistemleri denetimleri, Kurulca ilan edilen listedeki bağımsız denetim kuruluşlarınca yapılır.
+- Kripto varlık hizmet sağlayıcıların bilgi sistemleri denetimini yalnızca Türkiye Sermaye Piyasaları Birliği yapar.
+
+@k Denetim, Tedbirler ve Yaptırımlar
+@konu Kurul teşkilatı ve denetim
+@ref 6362 md. 117-119
++ Sermaye Piyasası Kurulu, kamu tüzel kişiliğini haiz, idari ve mali özerkliğe sahip bir kurumdur.
+- Sermaye Piyasası Kurulu, tüzel kişiliği bulunmayan bir bakanlık birimidir.
+
++ Kurul, Kanunla verilen görevlerini kendi sorumluluğu altında bağımsız olarak yerine getirir; hiçbir organ veya makam Kurulun kararlarını etkilemek amacıyla emir ve talimat veremez.
+- Kurul kararları, ilgili bakanlığın onayıyla yürürlüğe girer.
+
++ Kurulun karar organı, biri başkan ve biri ikinci başkan olmak üzere yedi üyeden oluşur.
+- Kurulun karar organı dokuz üyeden oluşur.
+- Kurulun karar organı başkan dahil beş üyeden oluşur.
+
++ Kurul başkanı, ikinci başkanı ve üyeleri Cumhurbaşkanınca atanır.
+- Kurul üyeleri Türkiye Büyük Millet Meclisince seçilir.
+
++ Kurul Başkanı, Kurul karar organının ve Başkanlık teşkilatının başıdır.
+- Kurul Başkanlık teşkilatının başı, Kurul üyeleri arasından seçilen bir genel sekreterdir.
+
++ Sermaye Piyasası Kurulunun merkezi İstanbul'dadır.
+- Sermaye Piyasası Kurulunun merkezi Kanun gereği İzmir'dedir.
+
++ Kurul, en az beş üyeyle toplanır ve en az dört üyenin aynı yöndeki oyuyla karar alır; çekimser oy kullanılamaz.
+- Kurul, üç üyeyle toplanır ve hazır bulunanların salt çoğunluğuyla karar alır.
+
++ Kurul üyelerinin en az lisans düzeyinde öğrenim görmüş olması gerekir.
+- Kurul üyeliği için öğrenim şartı aranmaz.
+
++ Kurul üyelerinden mazeretsiz olarak bir takvim yılı içinde beş toplantıya katılmayanlar üyelikten çekilmiş sayılır.
+- Kurul üyeleri toplantılara katılmasa da üyelikleri süre sonuna kadar devam eder.
+
++ Kurul üyeleri, Kurulun düzenlediği kuruluşlarda pay sahibi olamaz; atanmadan önce sahip oldukları bu payları otuz gün içinde elden çıkarır.
+- Kurul üyeleri, Kurulun denetlediği aracı kurumlarda sınırsız pay sahibi olabilir.
+
++ Kurul üyeleri görevden ayrıldıktan sonra iki yıl süreyle yatırım kuruluşlarında görev alamaz.
+- Kurul üyelerinin görevden ayrıldıktan sonra yatırım kuruluşlarında çalışmasına ilişkin herhangi bir sınırlama yoktur.
+
+@ref 6362 md. 129, 136-137
++ Kurul, yıllık faaliyet raporunu izleyen yılın haziran ayı sonuna kadar internet sitesinde yayımlar ve ilgili Bakana sunar.
+- Kurulun yıllık faaliyet raporu yayımlama yükümlülüğü yoktur.
+
++ 6362 sayılı Kanun Türkiye Cumhuriyet Merkez Bankasına uygulanmaz; bankalar ise yalnızca sermaye piyasası faaliyetleri bakımından Kanuna tabidir.
+- 6362 sayılı Kanun Türkiye Cumhuriyet Merkez Bankasının bütün işlemlerine uygulanır.
+
++ Borsalarda, merkezi takas ve merkezi saklama kuruluşlarında ve Merkezi Kayıt Kuruluşunda grev ve lokavt yapılamaz.
+- Borsalarda grev ve lokavt yasağı bulunmamaktadır.
+
+@ref 6362 md. 117, 128
++ Kurulun kararları yerindelik denetimine tabi tutulamaz; Kurul kararlarına karşı idari yargı yoluna başvurulabilir.
+- Kurul kararları ilgili bakanlığın yerindelik denetimine tabidir.
+
++ Halka açık ortaklıkların yönetim kurullarında toplantı nisabının sağlanamaması hâlinde Kurul, eksik üyeleri resen atayabilir.
+- Halka açık ortaklığın yönetim kurulunda toplantı nisabı sağlanamazsa ortaklık kendiliğinden tasfiye hâline girer.
+
+@ref 6362 md. 88-90
++ Kurul denetimleri, Kurul Başkanınca görevlendirilen meslek personeli tarafından yapılır; program dışı denetim de yapılabilir.
+- Kurul denetimleri yalnızca yıllık denetim programı kapsamında yapılabilir.
+
++ Denetim sırasında arama yapılabilmesi için Kurul Başkanının talebi üzerine sulh ceza hâkiminin karar vermesi gerekir.
+- Kurul denetim elemanları hâkim kararı olmaksızın arama yapabilir.
+- Denetim sırasında yapılacak aramaya Kurul Başkanı tek başına karar verir.
+
++ İncelemenin varlığı ve niteliği sır olarak saklanır; denetlenenler gizlilik gerekçesiyle Kurula bilgi vermekten kaçınamaz.
+- Denetlenenler ticari sır gerekçesiyle Kurul denetim elemanlarına bilgi vermekten kaçınabilir.
+
+@ref 6362 md. 102, 128
++ Yatırım kuruluşları, suç şüphesi taşıyan işlemleri Kurula veya Kurulca belirlenen kurumlara bildirmekle yükümlüdür.
+- Yatırım kuruluşlarının suç şüphesi taşıyan işlemleri bildirme yükümlülüğü yoktur.
+
++ Kurul; bakanlıklardan, resmî ve özel kuruluşlardan ve kişilerden görüş ve bilgi isteyebilir ve bunlar istenen bilgiyi vermekle yükümlüdür.
+- Özel kuruluşlar Kurulun bilgi taleplerini karşılamakla yükümlü değildir.
+
+@konu Kurulun tedbirleri
+@ref 6362 md. 92-96
+@c 2026/2
++ Kurul, hukuka aykırı olarak sermayenin azalmasına yol açan işlemler hakkında tespitten itibaren üç ay ve her hâlde işlemden itibaren üç yıl içinde iptal davası açabilir.
+- Kurul, hukuka aykırı işlemler hakkında işlemden itibaren on yıl içinde iptal davası açabilir.
+
++ Kurul, hukuka aykırı işlemler hakkında beş yıl içinde butlan veya yokluk davası açabilir.
+- Kurulun butlan veya yokluk davası açma yetkisi yoktur.
+
++ Kurul, sorumluluğu mahkeme kararıyla tespit edilen yönetim kurulu üyelerini görevden alabilir ve ilk genel kurula kadar yerlerine atama yapabilir.
+- Kurulun, görevden aldığı yönetim kurulu üyelerinin yerine atama yapma yetkisi yoktur.
+
++ Kurul, mevzuata aykırılık hâlinde ilgililerin imza yetkilerini sınırlayabilir veya kaldırabilir ve lisanslarını geçici veya sürekli olarak iptal edebilir.
+- Lisanslar yalnızca mahkeme kararıyla iptal edilebilir; Kurulun lisans iptal yetkisi yoktur.
+
++ Kurul, halka açık ortaklıkların genel kurul toplantılarına oy hakkı olmayan gözlemci gönderebilir.
+- Kurul, halka açık ortaklıkların genel kurul toplantılarına oy hakkına sahip temsilci gönderir.
+
+@ref 6362 md. 99
+@c -
++ İzinsiz sermaye piyasası faaliyeti tespit edildiğinde Kurul, işlemlerin iptali ve toplanan paraların iadesi için tespitten itibaren bir yıl ve her hâlde işlem tarihinden itibaren beş yıl içinde dava açabilir.
+- İzinsiz faaliyet nedeniyle Kurul tespitten itibaren on yıl içinde dava açabilir.
+
+@ref 6362 md. 101
+@c 2026/1
++ Piyasa bozucu eylemler, bilgi suistimali veya piyasa dolandırıcılığı incelemelerinde Kurul; borsada geçici veya sürekli işlem yasağı, takas yönteminin değiştirilmesi, kredili alım ve açığa satışın sınırlandırılması, teminat yükümlülüğü getirilmesi ve işlem veya pozisyon limiti uygulanması gibi tedbirler alabilir.
+- Piyasa bozucu eylemler kapsamında Kurul, ilgililer hakkında adli para cezasına hükmedebilir.
+- Piyasa bozucu eylemler kapsamında Kurul, ilgililerin malvarlığının müsaderesine karar verebilir.
+
++ Kurul, sermaye piyasası suçlarıyla bağlantılı internet içeriklerinin çıkarılmasına veya erişimin engellenmesine karar verebilir.
+- Kurulun internet içeriğinin çıkarılması veya erişimin engellenmesi yönünde karar verme yetkisi yoktur.
+
+@ref 6362 md. 91
+@c -
++ Kanuna aykırı sermaye piyasası aracı ihracı hâlinde Kurul ihtiyati tedbir ve ihtiyati haciz isteyebilir; bu taleplerde teminat aranmaz.
+- Kanuna aykırı ihraç hâlinde Kurulun ihtiyati tedbir talep edebilmesi için teminat yatırması zorunludur.
+
+@konu İdari para cezaları
+@ref 6362 md. 103-104
+@c 2026/2
++ Kurul düzenlemelerine aykırılık yoluyla menfaat sağlanmışsa verilecek idari para cezası bu menfaatin iki katından az olamaz.
+- Menfaat sağlanması hâlinde idari para cezası menfaatin yarısından az olamaz.
+- Menfaat sağlanması hâlinde idari para cezası menfaat tutarıyla sınırlıdır.
+
++ Tüzel kişilere, son bağımsız denetimden geçmiş yıllık finansal tablolardaki brüt satış hasılatının %1'i ile vergi öncesi kârın %20'sinden yüksek olanına kadar idari para cezası verilebilir.
+- Tüzel kişilere verilecek idari para cezası brüt satış hasılatının %50'sine kadar çıkabilir.
+
++ Piyasa bozucu eylemler, suç oluşturmamaları kaydıyla idari para cezasıyla yaptırıma bağlanır.
+- Piyasa bozucu eylemler 6362 sayılı Kanun'da hapis cezası gerektiren suç olarak düzenlenmiştir.
+
++ Piyasa bozucu eylem, makul bir ekonomik veya finansal gerekçeyle açıklanamayan ve piyasaların güven, açıklık ve istikrar içinde çalışmasını bozan eylem ve işlemlerdir.
+- Piyasa bozucu eylem, yalnızca yalan haber yayılması suretiyle işlenen ve hapis cezası gerektiren fiildir.
+
+@ref 6362 md. 105
+@c -
++ İdari para cezası uygulanmadan önce ilgilinin savunması alınır; savunma istem yazısının tebliğinden itibaren otuz gün içinde savunma verilmezse savunma hakkından feragat edilmiş sayılır.
+- İdari para cezası öncesinde savunma için verilen süre yedi gündür.
+- Kurul idari para cezası uygulamadan önce ilgilinin savunmasını almak zorunda değildir.
+
++ İdari yaptırım kararı verilmeden önce bir kabahatin birden fazla işlenmesi hâlinde verilecek ceza iki kat artırılır.
+- Kabahatin birden fazla işlenmesi hâlinde ceza artırılmaz; yalnızca ihtar verilir.
+
++ Kabahatin birden fazla işlenmesiyle menfaat sağlanmış veya zarara yol açılmışsa ceza, bu menfaat veya zararın üç katından az olamaz.
+- Kabahatin birden fazla işlenmesiyle menfaat sağlanmışsa ceza, menfaatin yarısı kadar artırılır.
+
++ Tahsil edilen idari para cezalarının yarısı genel bütçeye, yarısı Yatırımcı Tazmin Merkezine aktarılır.
+- Tahsil edilen idari para cezalarının tamamı Kurul bütçesine gelir kaydedilir.
+
++ Kurulun idari para cezası kararlarına karşı idari yargı yoluna başvurulabilir.
+- Kurulun idari para cezası kararlarına karşı yalnızca sulh ceza hâkimliğine itiraz edilebilir.
+
+@konu Sermaye piyasası suçları
+@ref 6362 md. 106
++ Bilgi suistimali, sermaye piyasası araçları veya ihraççılar hakkında henüz kamuya açıklanmamış bilgiye dayanarak emir veren, emri değiştiren veya iptal eden ve bu yolla menfaat sağlayan kişilerce işlenir.
+- Bilgi suistimali, kamuya açıklanmış bilgilere dayanılarak işlem yapılmasıyla işlenir.
+
++ Bilgi suistimali suçu üç yıldan beş yıla kadar hapis veya adli para cezasıyla cezalandırılır; adli para cezasının miktarı elde edilen menfaatin iki katından az olamaz.
+- Bilgi suistimali suçunda adli para cezasının miktarı menfaatin yarısından az olamaz.
+
++ Bilgi suistimali suçunun failleri arasında ihraççının yöneticileri, pay sahipliği nedeniyle bilgiye sahip olanlar, görevi gereği bilgiye erişenler ve suç işleyerek bilgiyi elde edenler sayılmıştır.
+- Bilgi suistimali suçu yalnızca ihraççının yönetim kurulu üyeleri tarafından işlenebilir.
+
+@ref 6362 md. 107
+@c 2026/2
++ İşlem bazlı piyasa dolandırıcılığı, fiyatlara veya arz ve talebe ilişkin yanlış ya da yanıltıcı izlenim uyandırmak amacıyla alım satım yapmak, emir vermek, emir iptal etmek, emir değiştirmek veya hesap hareketi gerçekleştirmektir.
+- İşlem bazlı piyasa dolandırıcılığı, yalan veya yanıltıcı haber ve söylenti yayılmasıyla işlenir.
+
++ Bilgi bazlı piyasa dolandırıcılığı; fiyatları, değerleri veya yatırımcı kararlarını etkilemek amacıyla yalan, yanlış veya yanıltıcı bilgi vermek, söylenti çıkarmak, haber, yorum veya rapor hazırlamak ya da bunları yaymak ve bu yolla menfaat sağlamaktır.
+- Bilgi bazlı piyasa dolandırıcılığı, yanıltıcı izlenim uyandırmak amacıyla emir verilmesi ve emir iptal edilmesiyle işlenir.
+
++ İşlem bazlı piyasa dolandırıcılığı üç yıldan beş yıla kadar hapis ve beş bin günden on bin güne kadar adli para cezasını gerektirir.
+- İşlem bazlı piyasa dolandırıcılığı yalnızca idari para cezasını gerektirir.
+
++ İşlem bazlı piyasa dolandırıcılığında adli para cezasının miktarı, suçun işlenmesiyle elde edilen menfaatten az olamaz.
+- İşlem bazlı piyasa dolandırıcılığında adli para cezası menfaatin onda birini aşamaz.
+
+@ref 6362 md. 109-110
+@c -
+@ref 6362 md. 108-114
++ Merkez Bankası veya diğer kamu kurumlarının para, kur, kamu borç yönetimi ya da finansal istikrar amacıyla gerçekleştirdiği işlemler piyasa dolandırıcılığı ve bilgi suistimali kapsamında değerlendirilmez.
+- Merkez Bankasının para politikası amacıyla yaptığı işlemler piyasa dolandırıcılığı suçu kapsamında değerlendirilir.
+
++ Kurulca izin verilen fiyat istikrarını sağlayıcı işlemler ile geri alım programları kapsamındaki işlemler piyasa dolandırıcılığı kapsamında değerlendirilmez.
+- Kurulca izin verilen fiyat istikrarını sağlayıcı işlemler işlem bazlı piyasa dolandırıcılığı suçunu oluşturur.
+
++ İzahname veya ihraç belgesi onaylanmaksızın sermaye piyasası aracı satanlar ile izinsiz sermaye piyasası faaliyetinde bulunanlar iki yıldan beş yıla kadar hapis ve beş bin günden on bin güne kadar adli para cezasıyla cezalandırılır.
+- İzinsiz sermaye piyasası faaliyeti yalnızca idari para cezası gerektirir.
+
++ Kurul izni olmaksızın kripto varlık hizmet sağlayıcı faaliyetinde bulunmak ayrı bir suç olarak düzenlenmiştir.
+- İzinsiz kripto varlık hizmet sağlayıcılığı herhangi bir yaptırıma bağlanmamıştır.
+
++ Kurulun istediği bilgi ve belgeleri vermeyenler bir yıldan üç yıla kadar, Kurul denetimini engelleyenler ise altı aydan iki yıla kadar hapis cezasıyla cezalandırılır.
+- Kurul denetimini engellemek yalnızca uyarı yaptırımı gerektirir.
+
++ Bilgi suistimali veya piyasa dolandırıcılığı suçlarından yararlanan tüzel kişiler hakkında bunlara özgü güvenlik tedbirleri uygulanır.
+- Tüzel kişiler hakkında 6362 sayılı Kanun'daki suçlar nedeniyle hiçbir yaptırım uygulanamaz.
+
++ Halka açık ortaklığın kârını veya malvarlığını emsallerine aykırı işlemlerle azaltarak örtülü kazanç aktarımında bulunmak güveni kötüye kullanma suçu kapsamında cezalandırılır.
+- Örtülü kazanç aktarımı yalnızca idari para cezası gerektirir; suç olarak düzenlenmemiştir.
+
++ 6362 sayılı Kanun'daki güveni kötüye kullanma suçu, Türk Ceza Kanunu'nun nitelikli güveni kötüye kullanma hükmüne göre cezalandırılır.
+- 6362 sayılı Kanun'daki güveni kötüye kullanma suçu yalnızca adli para cezası gerektirir.
+
+@ref 6362 md. 110/A
+@c 2026/2
++ Kripto varlık hizmet sağlayıcıların yönetim kurulu üyeleri ve çalışanlarının görevleri nedeniyle zilyetliklerine bırakılan varlıkları zimmetlemesi sekiz yıldan on dört yıla kadar hapis ve beş bin güne kadar adli para cezasını gerektirir.
+- Kripto varlık hizmet sağlayıcılardaki zimmet suçu üç aydan bir yıla kadar hapis cezası gerektirir.
+
++ Kripto varlık hizmet sağlayıcılardaki zimmet suçu, zimmetin açığa çıkmamasını sağlamaya yönelik hileli davranışlarla işlenirse on dört yıldan yirmi yıla kadar hapis cezası verilir.
+- Kripto varlık zimmetinin hileli davranışlarla işlenmesi cezayı artırmaz.
+
++ Kripto varlık hizmet sağlayıcılardaki zimmet suçuna ilişkin davalar ağır ceza mahkemelerinde görülür.
+- Kripto varlık hizmet sağlayıcılardaki zimmet suçuna ilişkin davalar asliye ticaret mahkemelerinde görülür.
+
+@konu Soruşturma ve yargılama
+@ref 6362 md. 115-116
+@c 2026/1
++ 6362 sayılı Kanun'da tanımlanan suçlara ilişkin davalar, Hâkimler ve Savcılar Kurulunun ihtisas mahkemesi olarak görevlendirdiği asliye ceza mahkemelerinde görülür.
+- 6362 sayılı Kanun'daki suçlara ilişkin davalar asliye ticaret mahkemelerinde görülür.
+- 6362 sayılı Kanun'daki suçlara ilişkin davalara idare mahkemeleri bakar.
+
+@c -
++ 6362 sayılı Kanun'da yazılı suçlardan dolayı soruşturma yapılması Kurulun yazılı başvurusuna bağlıdır.
+- 6362 sayılı Kanun'daki suçlar için Cumhuriyet savcısı resen soruşturma başlatır; Kurulun başvurusu aranmaz.
+
++ Kanunda yazılı suçlara ilişkin iddianame kabul edildiğinde Kurul davaya katılan sıfatını kazanır.
+- Kurul, sermaye piyasası suçlarına ilişkin davalara hiçbir şekilde katılamaz.
+
++ Kurul, sermaye piyasası suçları hakkında verilen kovuşturmaya yer olmadığına dair karara itiraz edebilir.
+- Kovuşturmaya yer olmadığına dair kararlara karşı Kurulun itiraz hakkı yoktur.
+
++ Kripto varlık hizmet sağlayıcılardaki zimmet suçunda gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısı, Kurulun başvurusunu beklemeden soruşturma işlemlerine başlayabilir.
+- Kripto varlık zimmet suçunda Kurulun başvurusu olmadan hiçbir soruşturma işlemi yapılamaz.
+
+// ============================================================================ öğeler (bölüm 2)
+@k Yatırım Kuruluşları
+@konu Yatırım hizmetleri ve yan hizmetler
+@ref 6362 md. 37-38
+@c -
+#kume
+? 6362 sayılı Kanun'a göre aşağıdakilerden hangisi yatırım hizmet ve faaliyetlerinden biri değildir?
+?+ 6362 sayılı Kanun'a göre aşağıdakilerden hangisi yatırım hizmet ve faaliyetlerinden biridir?
+= Emirlerin alınması ve iletilmesi
+= Emirlerin müşteri hesabına gerçekleştirilmesi
+= Kendi hesabına alım satım
+= Portföy yöneticiliği
+= Yatırım danışmanlığı
+= Halka arzda yüklenimli satışa aracılık
+= Halka arzda yüklenimsiz satışa aracılık
+~ Yatırım araştırması ve genel yatırım tavsiyesi
+~ Servet yönetimi ve finansal planlama
+~ Sermaye piyasaları ile ilgili danışmanlık hizmeti
+~ Proje finansmanı dahil kredi ve ödünç hizmetleri
+
+@konu Aracı kurum türleri
+@ref YH Tebliği md. 8
+@c 2026/1
+#kume
+?+ Yatırım Hizmetleri Tebliği'ne göre dar yetkili aracı kurum aşağıdaki faaliyetlerden hangisini yürütebilir?
+= Emir iletimine aracılık
+= Yatırım danışmanlığı
+~ İşlem aracılığı
+~ Portföy aracılığı
+~ Aracılık yüklenimi
+~ Genel saklama hizmeti
+~ Bireysel portföy yöneticiliği
+~ En iyi gayret aracılığı
+
+@konu Aracı kurum türleri
+@ref YH Tebliği md. 8
+#tanim
+? Yatırım Hizmetleri Tebliği'ne göre {t} faaliyetlerinden herhangi birini yürütecek aracı kurum hangi grupta yer alır?
+= Dar yetkili aracı kurum :: emir iletimine aracılık ve yatırım danışmanlığı
+= Kısmi yetkili aracı kurum :: işlem aracılığı, en iyi gayret aracılığı, sınırlı saklama hizmeti ve bireysel portföy yöneticiliği
+= Geniş yetkili aracı kurum :: portföy aracılığı, genel saklama hizmeti ve aracılık yüklenimi
+~ Sınırlı yetkili aracı kurum
+~ Tam yetkili aracı kurum
+~ Özel yetkili aracı kurum
+
+@konu Yatırım hizmetleri ve yan hizmetler
+@ref YH Tebliği md. 7
+@c -
+#sayi
+? Yatırım Hizmetleri Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kurula bildirimi takiben …… içinde Kurulca aksi yönde görüş bildirilmedikçe bildirilen yan hizmetlere başlanabilir.
+= 20 iş günü
+~ 10 iş günü | 5 iş günü | 30 gün | 60 gün | 3 ay | 15 gün
+
+@konu Yatırım hizmetleri ve yan hizmetler
+@ref 6362 md. 39
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yatırım hizmet ve faaliyetlerine ilişkin izin başvuruları en geç …… içinde karara bağlanır.
+= altı ay
+~ iki ay | üç ay | bir yıl | otuz gün | dokuz ay | iki yıl
+
+@konu Aracı kurum türleri
+@ref 6362 md. 41
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> …… süreyle faaliyette bulunmayan yatırım kuruluşunun faaliyet izni iptal edilir.
+= İki yıl
+~ Altı ay | Bir yıl | Üç yıl | Beş yıl | On sekiz ay | Dört yıl
+
+@konu Mali durumun bozulması ve tedrici tasfiye
+@ref 6362 md. 97
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Mali durumu bozulan yatırım kuruluşuna mali yapısını güçlendirmesi için en fazla …… süre verilebilir.
+= üç ay
+~ bir ay | altı ay | bir yıl | iki yıl | on beş gün | dokuz ay
+
+@k Denetim, Tedbirler ve Yaptırımlar
+@konu Kurulun tedbirleri
+@ref 6362 md. 92-97
+@c 2026/2
+#kume
+? 6362 sayılı Kanun'a göre aşağıdakilerden hangisi Kurulun ihraççılara yönelik alabileceği tedbirlerden biri değildir?
+= Hukuka aykırı işlemler hakkında iptal davası açılması
+= Sorumluluğu mahkeme kararıyla tespit edilen yönetim kurulu üyelerinin görevden alınması
+= İlgililerin imza yetkilerinin sınırlandırılması veya kaldırılması
+= Genel kurul toplantısına gözlemci gönderilmesi
+= Örtülü kazanç aktarımında iade için dava açılması
+~ Tedrici tasfiye kararı verilmesi
+
+@k Yatırım Kuruluşları
+@konu Mali durumun bozulması ve tedrici tasfiye
+@ref 6362 md. 97
+@c -
+#kume
+? 6362 sayılı Kanun'a göre aşağıdakilerden hangisi mali durumu bozulan yatırım kuruluşları hakkında alınabilecek tedbirlerden biri değildir?
+= Mali yapının güçlendirilmesi için süre verilmesi
+= Faaliyetlerin geçici olarak durdurulması
+= Yetkilerin kaldırılması
+= Tedrici tasfiyeye karar verilmesi
+= İflasının istenmesi
+~ Pay alım teklifi zorunluluğu getirilmesi
+~ Kayıtlı sermaye tavanı izninin uzatılması
+~ Ayrılma hakkı tanınması
+
+@konu Müşteri ilişkileri ve müşteri varlıkları
+@ref YH Tebliği md. 40
+@c 2026/2
+#kume
+?+ Yatırım Hizmetleri Tebliği'ne göre aşağıdaki hizmetlerden hangisinin sunulmasından önce yerindelik testi yapılması zorunludur?
+= Yatırım danışmanlığı
+= Bireysel portföy yöneticiliği
+~ Emir iletimine aracılık
+~ İşlem aracılığı
+~ Portföy aracılığı
+~ Aracılık yüklenimi
+~ En iyi gayret aracılığı
+
+@k Kolektif Yatırım Kuruluşları
+@konu Yatırım fonları
+@ref 6362 md. 52
+@c -
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yatırım fonu kuruluş başvuruları …… içinde karara bağlanır.
+= iki ay
+~ bir ay | üç ay | altı ay | bir yıl | otuz iş günü | dokuz ay
+
+@konu Fon türleri
+@ref Fon Tebliği md. 6
+@c 2026/1
+#sayi
+? Yatırım Fonlarına İlişkin Esaslar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Para piyasası fonlarında portföyün tamamı devamlı olarak vadesine en fazla …… kalmış likiditesi yüksek araçlardan oluşur.
+= 184 gün
+~ 45 gün | 90 gün | 365 gün | 270 gün | 30 gün | 120 gün
+
+@konu Fon türleri
+@ref Fon Tebliği md. 6
+#sayi
+? Yatırım Fonlarına İlişkin Esaslar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Para piyasası fonlarında portföyün günlük olarak hesaplanan ağırlıklı ortalama vadesi en fazla …… olabilir.
+= 45 gün
+~ 30 gün | 60 gün | 90 gün | 184 gün | 15 gün | 120 gün
+
+@konu Fon türleri
+@ref Fon Tebliği md. 6
+@c -
+#tanim
+? Yatırım Fonlarına İlişkin Esaslar Tebliği'ne göre {t} hangi şemsiye fon türüdür?
+= Para piyasası şemsiye fonu :: portföyünün tamamı vadesine en fazla 184 gün kalmış araçlardan oluşan ve ağırlıklı ortalama vadesi en fazla 45 gün olan fonları kapsayan şemsiye fon
+= Katılım şemsiye fonu :: portföyünün tamamı kira sertifikaları, katılma hesapları, ortaklık payları ve diğer faize dayalı olmayan araçlardan oluşan fonları kapsayan şemsiye fon
+= Fon sepeti şemsiye fonu :: diğer fonların ve borsa yatırım fonlarının katılma paylarından oluşan fonları kapsayan şemsiye fon
+= Kıymetli madenler şemsiye fonu :: borsada işlem gören altın ve diğer kıymetli madenler ile bunlara dayalı araçlara yatırılan fonları kapsayan şemsiye fon
+~ Değişken şemsiye fon
+~ Endeks şemsiye fonu
+
+@konu Gayrimenkul ve girişim sermayesi yatırım ortaklıkları
+@ref GYO Tebliği
+#sayi
+? Gayrimenkul Yatırım Ortaklıklarına İlişkin Esaslar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Gayrimenkul yatırım ortaklıklarının aktif toplamının asgari …… gayrimenkul yatırımlarından oluşmalıdır.
+= %51'i
+~ %25'i | %75'i | %80'i | %90'ı | %33'ü | %60'ı
+
+@konu Gayrimenkul ve girişim sermayesi yatırım ortaklıkları
+@ref GYO Tebliği
+#sayi
+? Gayrimenkul Yatırım Ortaklıklarına İlişkin Esaslar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Gayrimenkul yatırım ortaklıkları kuruluşta, başlangıç veya çıkarılmış sermayelerinin …… oranındaki paylarının halka arz edileceğini Kurula taahhüt eder.
+= %25'i
+~ %10'u | %49'u | %51'i | %20'si | %33'ü | %15'i
+
+@konu Fon türleri
+@ref GYF Tebliği
+#sayi
+? Gayrimenkul Yatırım Fonlarına İlişkin Esaslar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Gayrimenkul yatırım fonlarında fon toplam değerinin en az …… gayrimenkul yatırımlarından oluşmalıdır.
+= %80'i
+~ %51'i | %25'i | %60'ı | %90'ı | %70'i | %100'ü
+
+@konu Yatırım fonları
+@ref 6362 md. 48-56
+#kume
+?+ 6362 sayılı Kanun'a göre aşağıdakilerden hangisi fon malvarlığı için yapılabilecek bir işlemdir?
+= İçtüzük ve izahnameye uygun olarak portföye varlık alınması
+~ Kurucunun borçları için haczedilmesi
+~ Kurucunun kredilerine teminat gösterilmesi
+~ Rehnedilmesi
+~ Kurucunun iflası hâlinde iflas masasına dahil edilmesi
+~ Portföy saklayıcısının borçları için ihtiyati tedbir konulması
+
+@konu Portföy saklama
+@ref 6362 md. 56
+@c 2026/1
+#kume
+?+ 6362 sayılı Kanun'a göre aşağıdakilerden hangisi portföy saklama kuruluşunun görevleri arasında yer alır?
+= Fon varlıklarının saklanması
+= Fon işlemlerinin içtüzük ve mevzuata uygunluğunun izlenmesi
+~ Fon portföyüne alınacak varlıklara ilişkin yatırım kararlarının verilmesi
+~ Fonun yatırım stratejisinin belirlenmesi
+~ Fon içtüzüğünün onaylanması
+~ Fonun kuruluş izninin verilmesi
+~ Fon portföyünün yönetilmesi
+
+@k Piyasa Kurumları
+@konu Takas, saklama ve MKK
+@ref 6362 md. 77-81
+@c -
+#tanim
+? 6362 sayılı Kanun'a göre {t} kuruluş aşağıdakilerden hangisidir?
+= Merkezi karşı taraf :: takas işlemlerinde alıcıya karşı satıcı ve satıcıya karşı alıcı rolünü üstlenen
+= Merkezi Kayıt Kuruluşu :: kaydileştirilen sermaye piyasası araçlarının merkezi saklamasını yapan ve bu araçları kayden izleyen
+= Veri depolama kuruluşu :: sistemik riskin izlenmesi amacıyla sermaye piyasası işlemlerine ilişkin bilgilerin bildirildiği
+= Yatırımcı Tazmin Merkezi :: yatırım kuruluşunun nakit ödeme veya araç teslim yükümlülüğünü yerine getirememesi hâlinde yatırımcıları tazmin eden
+= Varlık kiralama şirketi :: münhasıran kira sertifikası ihraç etmek amacıyla anonim ortaklık şeklinde kurulan
+~ Türkiye Sermaye Piyasaları Birliği
+~ Borsa
+~ Portföy yönetim şirketi
+
+@konu Yatırımcı tazmini
+@ref 6362 md. 82-85
+@c 2026/1
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Tazmin kararı, yükümlülüğün yerine getirilemediğinin tespitinden itibaren …… içinde alınır.
+= üç ay
+~ bir ay | altı ay | bir yıl | on beş gün | iki ay | iki yıl
+
+@konu Yatırımcı tazmini
+@ref 6362 md. 85
+@c -
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Tazmin talebi, tazmin kararının ilanından itibaren …… içinde yapılmalıdır.
+= bir yıl
+~ üç ay | altı ay | iki yıl | beş yıl | otuz gün | on yıl
+
+@konu Yatırımcı tazmini
+@ref 6362 md. 84
+#kume
+? 6362 sayılı Kanun'a göre aşağıdakilerden hangisi, yatırım kuruluşundaki alacağı Yatırımcı Tazmin Merkezince tazmin edilmeyecek kişiler arasında yer almaz?
+= Yatırım kuruluşunun yönetim kurulu üyesi
+= Yatırım kuruluşunun yöneticisi
+= Yatırım kuruluşunun sermayesinin %5 veya daha fazlasına sahip ortağı
+= Yatırım kuruluşuyla aynı gruptaki şirket
+~ Yatırım kuruluşunda hesabı bulunan ve kuruluşla başka bir ilişkisi olmayan bireysel yatırımcı
+
+@konu Yatırımcı tazmini
+@ref 6362 md. 84
+#kume
+?+ 6362 sayılı Kanun'a göre aşağıdaki taleplerden hangisi Yatırımcı Tazmin Merkezinin tazmin kapsamındadır?
+= Yatırım kuruluşunca iade edilmeyen ve yatırım hizmeti kapsamında saklanan nakit
+= Yatırım kuruluşunca teslim edilmeyen ve müşteri adına saklanan sermaye piyasası aracı
+~ Pay fiyatlarının düşmesinden kaynaklanan zarar
+~ Yatırım danışmanlığı hizmetine dayanılarak yapılan yatırımın zararı
+~ Kitle fonlaması yoluyla yapılan yatırımın zararı
+~ Kripto varlık platformunda tutulan varlıkların değer kaybı
+~ Yatırım kuruluşunun yönetim kurulu üyesinin hesabındaki nakit
+
+@konu Meslek birlikleri
+@ref 6362 md. 74
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Türkiye Sermaye Piyasaları Birliğine üyelik başvurusu, yetki belgesinin alınmasından itibaren …… içinde yapılır.
+= üç ay
+~ bir ay | altı ay | bir yıl | on beş gün | iki ay | iki yıl
+
+@konu Kripto varlık hizmet sağlayıcıları
+@ref 6362 md. 35/B
+@c 2026/1
+#kume
+?+ 6362 sayılı Kanun'a göre kripto varlık hizmet sağlayıcıların yönetim kurulu üyeleri için aşağıdaki şartlardan hangisi aranmaz?
+= Kurucu ortaklar için aranan mali güç şartı
+~ İflas veya konkordato kararı bulunmaması
+~ Kanunda sayılan suçlardan hükümlü olmaması
+~ Kurulca işlem yasağı getirilmemiş olması
+~ Gerekli dürüstlük ve itibara sahip olması
+~ Kasten işlenen suçtan beş yıl veya daha fazla hapis cezasına mahkûm olmaması
+
+@k Denetim, Tedbirler ve Yaptırımlar
+@konu Kurulun tedbirleri
+@ref 6362 md. 101
+@c 2026/1
+#kume
+? 6362 sayılı Kanun'a göre aşağıdakilerden hangisi piyasa bozucu eylemler, bilgi suistimali veya piyasa dolandırıcılığına ilişkin incelemelerde Kurulun alabileceği tedbirlerden biri değildir?
+= Borsada geçici işlem yasağı getirilmesi
+= Borsada sürekli işlem yasağı getirilmesi
+= Takas yönteminin değiştirilmesi
+= Kredili alım, açığa satış ve ödünç işlemlerinin sınırlandırılması
+= Teminat yükümlülüğü getirilmesi
+= İşlem veya pozisyon limiti getirilmesi
+= Piyasa verisi dağıtımının sınırlandırılması
+~ Adli para cezasına hükmedilmesi
+~ Hapis cezasına hükmedilmesi
+~ İlgililerin malvarlığının müsaderesine karar verilmesi
+
+@konu Kurulun tedbirleri
+@ref 6362 md. 92
+@c -
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kurul, hukuka aykırı olarak sermayenin azalmasına yol açan işlemler hakkında tespitten itibaren …… ve her hâlde işlemden itibaren üç yıl içinde iptal davası açabilir.
+= üç ay
+~ bir ay | altı ay | bir yıl | otuz gün | iki yıl | on beş gün
+
+@konu Kurulun tedbirleri
+@ref 6362 md. 99
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İzinsiz sermaye piyasası faaliyeti nedeniyle Kurul, tespitten itibaren …… ve her hâlde işlem tarihinden itibaren beş yıl içinde dava açabilir.
+= bir yıl
+~ üç ay | altı ay | iki yıl | otuz gün | üç yıl | on sekiz ay
+
+@konu Kurul teşkilatı ve denetim
+@ref 6362 md. 118
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kurulun karar organı, biri başkan ve biri ikinci başkan olmak üzere …… üyeden oluşur.
+= yedi
+~ beş | dokuz | on bir | üç | altı | sekiz
+
+@konu İdari para cezaları
+@ref 6362 md. 105
+@c 2026/2
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İdari para cezası öncesinde savunma istem yazısının tebliğinden itibaren …… içinde savunma verilmezse savunma hakkından feragat edilmiş sayılır.
+= otuz gün
+~ yedi gün | on beş gün | altmış gün | on gün | üç ay | iki iş günü
+
+@konu İdari para cezaları
+@ref 6362 md. 105
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Tahsil edilen idari para cezalarının …… genel bütçeye, kalanı Yatırımcı Tazmin Merkezine aktarılır.
+= yarısı
+~ tamamı | dörtte biri | üçte biri | dörtte üçü | beşte biri | üçte ikisi
+
+@konu Sermaye piyasası suçları
+@ref 6362 md. 106-110/A
+@c -
+#tanim
+? 6362 sayılı Kanun'a göre {t} hangi fiili ifade eder?
+= Bilgi suistimali :: henüz kamuya açıklanmamış bilgiye dayanarak emir verip menfaat sağlamak
+= İşlem bazlı piyasa dolandırıcılığı :: fiyatlara veya arz ve talebe ilişkin yanıltıcı izlenim uyandırmak amacıyla alım satım yapmak, emir vermek veya emir iptal etmek
+= Bilgi bazlı piyasa dolandırıcılığı :: fiyatları etkilemek amacıyla yalan, yanlış veya yanıltıcı bilgi, söylenti, haber, yorum veya rapor yaymak ve menfaat sağlamak
+= Piyasa bozucu eylem :: suç oluşturmayan ve makul bir ekonomik gerekçeyle açıklanamayan, piyasaların güven ve istikrar içinde işleyişini bozan eylem ve işlemler
+~ Örtülü kazanç aktarımı
+~ Güveni kötüye kullanma
+~ İzinsiz sermaye piyasası faaliyeti
+
+@konu Sermaye piyasası suçları
+@ref 6362 md. 110/A
+@c 2026/2
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kripto varlık hizmet sağlayıcılarda zimmet suçu …… kadar hapis ve beş bin güne kadar adli para cezasını gerektirir.
+= sekiz yıldan on dört yıla
+~ iki yıldan beş yıla | üç yıldan beş yıla | bir yıldan üç yıla | beş yıldan on yıla | on yıldan on beş yıla | altı aydan iki yıla
+
+@konu Soruşturma ve yargılama
+@ref 6362 md. 116
+@c 2026/1
+#kume
+?+ 6362 sayılı Kanun'a göre bilgi suistimali ve piyasa dolandırıcılığı suçlarına ilişkin davalara hangi mahkeme bakar?
+= Hâkimler ve Savcılar Kurulunun ihtisas mahkemesi olarak görevlendirdiği asliye ceza mahkemesi
+~ Asliye ticaret mahkemesi
+~ İdare mahkemesi
+~ Sulh ceza hâkimliği
+~ Tüketici mahkemesi
+~ Vergi mahkemesi
+
+@k Kolektif Yatırım Kuruluşları
+@konu Fon portföy sınırlamaları
+@ref Fon Tebliği md. 6
+@c -
+#sayi
+? Yatırım Fonlarına İlişkin Esaslar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Hisse senedi yoğun fonlarda fon toplam değerinin en az …… Borsa İstanbul'da işlem gören ihraççı paylarına yatırılır.
+= %80'i
+~ %51'i | %25'i | %60'ı | %90'ı | %70'i | %100'ü
+
+@konu Fon portföy sınırlamaları
+@ref Fon Tebliği md. 17
+#sayi
+? Yatırım Fonlarına İlişkin Esaslar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Fon portföyüne tek bir ihraççının sermaye piyasası araçlarından alınabilecek miktar fon toplam değerinin …… aşamaz.
+= %10'unu
+~ %5'ini | %20'sini | %25'ini | %50'sini | %15'ini | %33'ünü
+
+@konu Fon portföy sınırlamaları
+@ref Fon Tebliği md. 17
+#sayi
+? Yatırım Fonlarına İlişkin Esaslar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Aynı gruba dahil ihraççıların sermaye piyasası araçlarına yapılan yatırım fon toplam değerinin …… aşamaz.
+= %20'sini
+~ %10'unu | %30'unu | %50'sini | %40'ını | %25'ini | %15'ini
+
+@konu Fon portföy sınırlamaları
+@ref Fon Tebliği md. 6
+#tanim
+? Yatırım Fonlarına İlişkin Esaslar Tebliği'ne göre fon toplam değerinin en az %80'i {t} yatırılan fonları kapsayan şemsiye fon hangisidir?
+= Borçlanma araçları şemsiye fonu :: kamu ve/veya özel sektör borçlanma araçlarına
+= Hisse senedi şemsiye fonu :: yerli ve/veya yabancı ihraççıların paylarına
+= Kıymetli madenler şemsiye fonu :: borsada işlem gören altın ve diğer kıymetli madenler ile bunlara dayalı araçlara
+= Fon sepeti şemsiye fonu :: diğer fonların ve borsa yatırım fonlarının katılma paylarına
+~ Değişken şemsiye fon
+~ Para piyasası şemsiye fonu
+~ Serbest şemsiye fon
+
+@konu Yatırım fonları
+@ref Fon Tebliği md. 12
+#sayi
+? Yatırım Fonlarına İlişkin Esaslar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Yatırımcı bilgi formu en fazla …… sayfadan oluşur.
+= iki
+~ bir | üç | dört | beş | on | altı
+
+@konu Yatırım fonları
+@ref Fon Tebliği md. 28
+#sayi
+? Yatırım Fonlarına İlişkin Esaslar Tebliği'ne göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Süresiz fonlarda kurucu, …… önceden feshi ihbar ederek fonu sona erdirebilir.
+= altı ay
+~ bir ay | üç ay | bir yıl | on beş gün | iki ay | iki yıl
+
+@konu Portföy saklama
+@ref 6362 md. 56
+@c 2026/1
+#kume
+? 6362 sayılı Kanun'a göre aşağıdakilerden hangisi portföy saklama hizmetinin kapsamında yer almaz?
+= Katılma paylarının ihraç ve itfasının mevzuata ve fon içtüzüğüne uygunluğunun sağlanması
+= Birim katılma payı değerinin değerleme esaslarına göre hesaplanması
+= Mevzuata ve içtüzüğe aykırı olmayan yönetim şirketi talimatlarının yerine getirilmesi
+= Varlıklarla ilgili işlemlerden doğan bedelin uygun sürede aktarılması
+= Varlık alım satımlarının ve portföy yapısının mevzuata uygunluğunun sağlanması
+~ Fon portföyüne alınacak varlıklara ilişkin yatırım kararlarının verilmesi
+
+@k Piyasa Kurumları
+@konu Bağımsız denetim, derecelendirme ve değerleme
+@ref 6362 md. 64
+@c -
+#kume
+?+ 6362 sayılı Kanun'a göre bağımsız denetçinin Kurula yaptığı bildirimle ilgili olarak aşağıdakilerden hangisi doğrudur?
+= Bildirim hukuki ve cezai sorumluluk doğurmaz.
+~ Bildirim sır saklama yükümlülüğünün ihlali sayılır.
+~ Bildirim yalnızca denetlenen şirketin onayıyla yapılabilir.
+~ Bildirim ancak yıllık denetim raporunun yayımlanmasından sonra yapılabilir.
+~ Bildirimde bulunan denetçi hakkında disiplin soruşturması açılması zorunludur.
+~ Bildirim yalnızca Kamu Gözetimi Kurumuna yapılabilir.
+
+@k Denetim, Tedbirler ve Yaptırımlar
+@konu Kurul teşkilatı ve denetim
+@ref 6362 md. 119
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kurul en az beş üyeyle toplanır ve en az …… üyenin aynı yöndeki oyuyla karar alır.
+= dört
+~ üç | beş | altı | iki | yedi | bir
+
+@konu Kurul teşkilatı ve denetim
+@ref 6362 md. 121
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> Kurul üyeleri görevden ayrıldıktan sonra …… süreyle yatırım kuruluşlarında görev alamaz.
+= iki yıl
+~ bir yıl | üç yıl | beş yıl | altı ay | on yıl | dört yıl
+
+@konu Sermaye piyasası suçları
+@ref 6362 md. 109
+#sayi
+? 6362 sayılı Kanun'a göre aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> İzinsiz sermaye piyasası faaliyetinde bulunanlar …… kadar hapis ve beş bin günden on bin güne kadar adli para cezasıyla cezalandırılır.
+= iki yıldan beş yıla
+~ üç aydan bir yıla | bir yıldan üç yıla | beş yıldan on yıla | sekiz yıldan on dört yıla | altı aydan iki yıla | on yıldan on beş yıla

@@ -1,0 +1,949 @@
+// Finansal Muhasebe bilgi bankası — Tekdüzen Hesap Planı (MSUGT), TMS/TFRS, VUK ve TTK değerleme hükümleri.
+// Kaynak: Muhasebe Sistemi Uygulama Genel Tebliği hesap açıklamaları; TMS 1, 2, 8, 10, 16, 23, 36, 37, 38, 40; TFRS 15, 16; VUK md. 278-285, 315-328; TTK md. 344, 347, 519. Derleme: 01.12.2026.
+
+@k Hazır değerler
+@konu Kasa ve sayım farkları
+@ref TDHP
++ Kasa hesabı aktif karakterlidir; borç kalanı verir veya kalansız kalır, alacak kalanı vermez.
+- Kasa hesabı, işlemlerin yoğun olduğu dönemlerde alacak kalanı verebilir.
+
++ Kasaya giren yabancı paralar, işlem günündeki kurla Türk lirasına çevrilerek kaydedilir.
+- Kasaya giren yabancı paralar yalnızca döviz tutarıyla kaydedilir; Türk lirası karşılığı dönem sonunda belirlenir.
+
++ Nedeni araştırılan sayım noksanları geçici olarak 197 Sayım ve Tesellüm Noksanları hesabında izlenir.
+- Nedeni araştırılan sayım noksanları doğrudan 689 Diğer Olağandışı Gider ve Zararlar hesabına kaydedilir.
+
++ Nedeni dönem sonuna kadar bulunamayan sayım fazlaları 679 Diğer Olağandışı Gelir ve Kârlar hesabına aktarılır.
+- Nedeni dönem sonuna kadar bulunamayan sayım fazlaları 500 Sermaye hesabına eklenir.
+
++ Nedeni dönem sonuna kadar bulunamayan sayım noksanları 689 Diğer Olağandışı Gider ve Zararlar hesabına aktarılır.
+- Nedeni dönem sonuna kadar bulunamayan sayım noksanları 197 hesabında süresiz olarak bekletilir.
+
+@konu Çekler
++ 101 Alınan Çekler hesabında, işletmenin alacaklarına karşılık müşterilerden aldığı çekler izlenir.
+- 101 Alınan Çekler hesabında, işletmenin kendi düzenleyip verdiği çekler izlenir.
+
++ 103 Verilen Çekler ve Ödeme Emirleri hesabı aktifi düzenleyici (−) bir hesaptır ve alacak kalanı verir.
+- 103 Verilen Çekler ve Ödeme Emirleri hesabı kısa vadeli yabancı kaynaklar sınıfında yer alır.
+
++ İşletmenin verdiği çek bankaca ödendiğinde 103 hesabı borçlandırılır, 102 Bankalar hesabı alacaklandırılır.
+- İşletmenin verdiği çek bankaca ödendiğinde 320 Satıcılar hesabı yeniden borçlandırılır.
+
++ Müşteri çekinin satıcıya ciro edilmesinde 101 Alınan Çekler hesabı alacaklandırılır.
+- Müşteri çekinin satıcıya ciro edilmesinde 103 Verilen Çekler ve Ödeme Emirleri hesabı alacaklandırılır.
+
+@konu Bankalar ve mevduat
++ Vadeli ve vadesiz banka mevduatları 102 Bankalar hesabında izlenir.
+- Vadeli mevduatlar 112 Kamu Kesimi Tahvil, Senet ve Bonoları hesabında izlenir.
+
++ Mevduat faizinden kesilen stopaj, yıllık beyannamede mahsup edilebileceği için 193 Peşin Ödenen Vergiler ve Fonlar hesabına borç kaydedilir.
+- Mevduat faizinden kesilen stopaj 770 Genel Yönetim Giderleri hesabına gider yazılır.
+
++ Kredi kartıyla yapılan satışlardan doğan ve banka tarafından henüz hesaba geçirilmeyen tutarlar uygulamada 108 Diğer Hazır Değerler hesabında izlenir.
+- Kredi kartıyla yapılan satış bedelleri satış anında 102 Bankalar hesabına borç yazılır.
+
+@konu Menkul kıymetler
+@ref TDHP; TMS 32
++ Kısa vadede (bir yıl içinde) elden çıkarılmak üzere edinilen hisse senetleri 110 Hisse Senetleri hesabında izlenir.
+- Kısa vadede satılmak üzere edinilen hisse senetleri 242 İştirakler hesabında izlenir.
+
++ Menkul kıymetlerin satışından doğan kârlar 645 Menkul Kıymet Satış Kârları hesabında izlenir.
+- Menkul kıymetlerin satışından doğan kârlar 679 Diğer Olağandışı Gelir ve Kârlar hesabında izlenir.
+
++ Menkul kıymetlerin satışından doğan zararlar 655 Menkul Kıymet Satış Zararları hesabında izlenir.
+- Menkul kıymetlerin satışından doğan zararlar 689 Diğer Olağandışı Gider ve Zararlar hesabında izlenir.
+
++ Borsa değeri maliyetin altına düşen menkul kıymetler için ayrılan karşılık 654 Karşılık Giderleri borç, 119 Menkul Kıymetler Değer Düşüklüğü Karşılığı alacak kaydıyla muhasebeleştirilir.
+- Borsa değeri düşen menkul kıymetler için ayrılan karşılık 655 Menkul Kıymet Satış Zararları hesabına kaydedilir.
+
++ 119 Menkul Kıymetler Değer Düşüklüğü Karşılığı hesabı aktifi düzenleyici (−) bir hesaptır.
+- 119 Menkul Kıymetler Değer Düşüklüğü Karşılığı hesabı kısa vadeli yabancı kaynaklarda gösterilir.
+
++ Kısa vadeli elde tutulan Hazine bonoları ve devlet tahvilleri 112 Kamu Kesimi Tahvil, Senet ve Bonoları hesabında izlenir.
+- Hazine bonoları 111 Özel Kesim Tahvil, Senet ve Bonoları hesabında izlenir.
+
++ İskontolu alınan bir bononun vadesinde tahsilinde, nominal değer ile alış bedeli arasındaki fark faiz geliri olarak kaydedilir.
+- İskontolu alınan bir bononun vadesinde tahsilinde, nominal değer ile alış bedeli arasındaki fark menkul kıymet satış kârı olarak kaydedilir.
+
+@konu Yabancı paralar
+@ref TDHP; TMS 21
++ Dönem sonunda yabancı para mevcutları değerleme günündeki kurla değerlenir; kur artışından doğan fark 646 Kambiyo Kârları hesabına alacak yazılır.
+- Dönem sonunda yabancı paralar ilk kayıt kurunda bırakılır; kur farkı ancak paralar satıldığında kayda alınır.
+
++ Yabancı para mevcutlarında kur düşüşünden doğan farklar 656 Kambiyo Zararları hesabına borç yazılır.
+- Yabancı para mevcutlarında kur düşüşünden doğan farklar 657 Reeskont Faiz Giderleri hesabına borç yazılır.
+
+@konu Hesap sınıflandırması
+@ref TDHP
+#tanim
+? Tekdüzen Hesap Planı'na göre {t} hangi hesapta izlenir?
+= 101 Alınan Çekler :: müşterilerden alacaklara karşılık alınan ve henüz tahsil edilmemiş çekler
+= 103 Verilen Çekler ve Ödeme Emirleri :: işletmenin kendi banka hesabına düzenleyip verdiği ve henüz ödenmemiş çekler
+= 108 Diğer Hazır Değerler :: kredi kartıyla yapılan satışlardan doğan ve banka tarafından henüz hesaba aktarılmamış tutarlar
+= 112 Kamu Kesimi Tahvil, Senet ve Bonoları :: kısa vadede elden çıkarılmak üzere satın alınan Hazine bonoları
+= 119 Menkul Kıymetler Değer Düşüklüğü Karşılığı :: borsa değeri maliyetinin altına düşen kısa vadeli hisse senetleri için ayrılan karşılık
+= 197 Sayım ve Tesellüm Noksanları :: kasa sayımında ortaya çıkan ve nedeni araştırılan eksiklik
+~ 102 Bankalar
+~ 121 Alacak Senetleri
+
+@konu Hesap sınıflandırması
+@ref TDHP
+#kume
+? Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi Hazır Değerler grubunda yer almaz?
+?+ Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi Hazır Değerler grubunda yer alır?
+= Kasa
+= Alınan Çekler
+= Bankalar
+= Verilen Çekler ve Ödeme Emirleri
+= Diğer Hazır Değerler
+~ Hisse Senetleri
+~ Alacak Senetleri
+~ Kamu Kesimi Tahvil, Senet ve Bonoları
+~ Verilen Depozito ve Teminatlar
+~ Gelir Tahakkukları
+
+@k Alacaklar
+@konu Alıcılar ve satışlar
+@ref TDHP
++ 120 Alıcılar hesabında, işletmenin esas faaliyet konusunu oluşturan mal ve hizmet satışlarından doğan senetsiz alacaklar izlenir.
+- 120 Alıcılar hesabında, ortaklara verilen borç paralar izlenir.
+
++ Esas faaliyet dışındaki işlemlerden (ör. kullanılmış bir demirbaşın satışı) doğan senetsiz alacaklar 136 Diğer Çeşitli Alacaklar hesabında izlenir.
+- Kullanılmış bir demirbaşın veresiye satışından doğan alacak 120 Alıcılar hesabında izlenir.
+
++ Satıştan iadeler 610, satış iskontoları 611 hesabında izlenir; her ikisi brüt satışlardan indirilerek net satışlara ulaşılır.
+- Satış iskontoları gelir tablosunda faaliyet giderleri arasında gösterilir.
+
++ Satıştan iadelerde iadeye ait KDV, 391 Hesaplanan KDV hesabının borcuna kaydedilerek düzeltilir.
+- Satıştan iadelerde iadeye ait KDV, 191 İndirilecek KDV hesabının alacağına kaydedilir.
+
++ Ortakların taahhüt ettikleri ancak ödemedikleri sermaye 131 Ortaklardan Alacaklar hesabında değil, 501 Ödenmemiş Sermaye hesabında izlenir.
+- Ortakların ödemedikleri sermaye taahhütleri 131 Ortaklardan Alacaklar hesabında izlenir.
+
+@konu Alacak senetleri
++ 121 Alacak Senetleri hesabında, ticari faaliyetlerden doğan ve senede bağlanmış alacaklar izlenir.
+- 121 Alacak Senetleri hesabında, işletmenin satıcılara verdiği senetler izlenir.
+
++ Alacak senedinin bankaya iskonto ettirilmesinde banka tarafından kesilen iskonto faizi 780 Finansman Giderleri hesabına kaydedilir.
+- Alacak senedinin iskontosunda kesilen faiz 647 Reeskont Faiz Gelirleri hesabına kaydedilir.
+
++ Vadesinde ödenmeyen ve dava ya da icra takibine konu olan senetli alacak 128 Şüpheli Ticari Alacaklar hesabına aktarılır.
+- Vadesinde ödenmeyen senet, protesto edildiği gün doğrudan 689 hesabına zarar yazılır.
+
+@konu Reeskont
+@ref VUK md. 281, 285; TDHP
++ Alacak senetleri reeskontu 122 Alacak Senetleri Reeskontu (−) hesabında izlenir ve alacak senetlerinden indirilerek gösterilir.
+- Alacak senetleri reeskontu 322 Borç Senetleri Reeskontu hesabında izlenir.
+
++ Alacak senetleri için ayrılan reeskont 657 Reeskont Faiz Giderleri hesabına borç yazılır.
+- Alacak senetleri için ayrılan reeskont 647 Reeskont Faiz Gelirleri hesabına alacak yazılır.
+
++ Borç senetleri için hesaplanan reeskont 647 Reeskont Faiz Gelirleri hesabına alacak yazılır.
+- Borç senetleri için hesaplanan reeskont 657 Reeskont Faiz Giderleri hesabına borç yazılır.
+
++ VUK'a göre reeskont uygulaması isteğe bağlıdır; ancak alacak senetlerini reeskonta tabi tutan mükellef borç senetlerini de reeskonta tabi tutmak zorundadır.
+- VUK'a göre alacak senetlerine reeskont uygulayan mükellef, borç senetlerine uygulayıp uygulamamakta serbesttir.
+
++ VUK'a göre reeskontta senette faiz oranı belirtilmişse bu oran, belirtilmemişse Merkez Bankasının reeskont işlemlerinde uyguladığı faiz oranı kullanılır.
+- VUK'a göre reeskontta her durumda yasal faiz oranı kullanılır.
+
++ Önceki dönemde ayrılan alacak senedi reeskontu yeni dönemin başında 122 borç, 647 Reeskont Faiz Gelirleri alacak kaydıyla iptal edilir.
+- Önceki dönemde ayrılan alacak senedi reeskontu senet tahsil edilinceye kadar iptal edilmez.
+
+@konu Şüpheli alacaklar
+@ref VUK md. 323; TDHP
++ VUK'a göre dava veya icra safhasında bulunan alacaklar şüpheli alacak sayılır ve bunlar için karşılık ayrılabilir.
+- VUK'a göre vadesi geçen her alacak, dava veya icra aşamasına bakılmaksızın şüpheli alacak sayılır.
+
++ VUK'a göre protestoya veya yazıyla bir defadan fazla istenmesine rağmen ödenmeyen ve dava ile icra takibine değmeyecek kadar küçük alacaklar da şüpheli alacak sayılır.
+- VUK'a göre küçük alacaklar hiçbir koşulda şüpheli alacak sayılmaz.
+
++ Teminatlı alacaklarda şüpheli alacak karşılığı, alacağın teminattan geri kalan kısmı için ayrılır.
+- Teminatlı alacaklarda karşılık, teminat dahil alacağın tamamı için ayrılır.
+
++ Karşılık ayrılmış şüpheli alacağın tahsil edilen kısmına ait karşılık 644 Konusu Kalmayan Karşılıklar hesabına alacak yazılır.
+- Karşılık ayrılmış şüpheli alacak tahsil edildiğinde 654 Karşılık Giderleri hesabı alacaklandırılır.
+
++ Şüpheli alacaklar 128 Şüpheli Ticari Alacaklar hesabında, bunlar için ayrılan karşılıklar 129 Şüpheli Ticari Alacaklar Karşılığı (−) hesabında izlenir.
+- Şüpheli alacak karşılıkları 379 Diğer Borç ve Gider Karşılıkları hesabında izlenir.
+
++ Tamamı için karşılık ayrılmış şüpheli alacak değersiz hale gelince 129 hesabı borçlandırılarak 128 hesabı kapatılır.
+- Tamamı için karşılık ayrılmış şüpheli alacak değersiz hale gelince alacak tutarı ayrıca 689 hesabına gider yazılır.
+
+@konu Depozito ve teminatlar
+@ref TDHP
++ Bir işin yapılmasını sağlamak amacıyla verilen ve bir yıl içinde geri alınacak depozito ve teminatlar 126 Verilen Depozito ve Teminatlar hesabında izlenir.
+- Verilen depozito ve teminatlar 326 Alınan Depozito ve Teminatlar hesabında izlenir.
+
++ Geri alınma süresi bir yılı aşan verilen depozito ve teminatlar 226 hesabında izlenir.
+- Geri alınma süresi bir yılı aşan verilen depozito ve teminatlar 180 Gelecek Aylara Ait Giderler hesabında izlenir.
+
+@konu Personel avansları
++ İşletme işleri için personele verilen ve sonradan belgeye bağlanarak kapatılacak avanslar 195 İş Avansları hesabında izlenir.
+- Personele ücretlerine mahsuben verilen avanslar 195 İş Avansları hesabında izlenir.
+
++ Personele ücretlerinden mahsup edilmek üzere verilen avanslar 196 Personel Avansları hesabında izlenir.
+- Personele verilen ücret avansları 335 Personele Borçlar hesabına alacak yazılır.
+
+@konu Hesap sınıflandırması
+@ref TDHP
+#tanim
+? Tekdüzen Hesap Planı'na göre {t} hangi hesapta izlenir?
+= 120 Alıcılar :: esas faaliyet konusu mal satışlarından doğan senetsiz alacaklar
+= 121 Alacak Senetleri :: ticari mal satışı karşılığında müşterilerden alınan bonolar
+= 126 Verilen Depozito ve Teminatlar :: kiralanan iş yeri için kiraya verene ödenen ve bir yıl içinde iade alınacak depozito
+= 128 Şüpheli Ticari Alacaklar :: dava veya icra aşamasına gelmiş ticari alacaklar
+= 136 Diğer Çeşitli Alacaklar :: kullanılmış bir demirbaşın veresiye satışından doğan senetsiz alacak
+= 195 İş Avansları :: iş seyahatine çıkan personele harcamaları belgelendirilmek üzere verilen tutar
+= 196 Personel Avansları :: personele ücretinden mahsup edilmek üzere verilen avans
+= 131 Ortaklardan Alacaklar :: şirket ortağına verilen borç para
+~ 127 Diğer Ticari Alacaklar
+~ 335 Personele Borçlar
+
+@k Stoklar
+@konu Stok değerleme yöntemleri
+@ref TMS 2
++ TMS 2'ye göre stoklar, maliyet ile net gerçekleşebilir değerden düşük olanı ile ölçülür.
+- TMS 2'ye göre stoklar her durumda gerçeğe uygun değerle ölçülür.
+
++ TMS 2, son giren ilk çıkar (LIFO) maliyet formülünün kullanılmasına izin vermez.
+- TMS 2'ye göre stok maliyeti son giren ilk çıkar (LIFO) yöntemiyle belirlenebilir.
+
++ TMS 2'ye göre birbirinin yerine kullanılabilen stokların maliyeti ilk giren ilk çıkar (FIFO) veya ağırlıklı ortalama maliyet yöntemiyle belirlenir.
+- TMS 2'ye göre birbirinin yerine kullanılabilen stoklar için yalnızca ağırlıklı ortalama maliyet yöntemi kullanılabilir.
+
++ Birbirinin yerine kullanılamayan ve belirli projeler için ayrılmış stokların maliyeti özel tanımlama yöntemiyle belirlenir.
+- Özel tanımlama yöntemi, birbirinin yerine kullanılabilen çok sayıda stok kalemi için zorunlu yöntemdir.
+
++ Fiyatların sürekli yükseldiği dönemlerde FIFO yöntemi, ağırlıklı ortalama yöntemine göre daha yüksek dönem sonu stok değeri verir.
+- Fiyatların sürekli yükseldiği dönemlerde FIFO yöntemi en düşük dönem sonu stok değerini verir.
+
++ Sürekli envanter yönteminde her satışta satılan malın maliyeti 621 hesabına borç, 153 hesabına alacak yazılır.
+- Sürekli envanter yönteminde satılan malın maliyeti yalnızca dönem sonunda tek kayıtla hesaplanır.
+
++ Aralıklı envanter yönteminde satılan malın maliyeti dönem sonunda; dönem başı stok + net alışlar − dönem sonu stok formülüyle bulunur.
+- Aralıklı envanter yönteminde satılan malın maliyeti her satışta ayrı ayrı kaydedilir.
+
+@konu Stok değer düşüklüğü (TMS 2)
+@ref TMS 2; VUK md. 278
++ Net gerçekleşebilir değer; olağan iş akışı içindeki tahmini satış fiyatından, tahmini tamamlanma maliyeti ile satışı gerçekleştirmek için gerekli tahmini maliyetlerin düşülmesiyle bulunur.
+- Net gerçekleşebilir değer, tahmini satış fiyatına tahmini satış giderlerinin eklenmesiyle bulunur.
+
++ Stoklar net gerçekleşebilir değere genellikle kalem kalem indirgenir; benzer veya ilişkili kalemler gerektiğinde gruplandırılabilir.
+- Stok değer düşüklüğü her zaman tüm stokların toplamı üzerinden tek bir tutar olarak hesaplanır.
+
++ Net gerçekleşebilir değerdeki sonraki artış nedeniyle yapılan iptal, daha önce ayrılan değer düşüklüğü tutarıyla sınırlıdır.
+- Net gerçekleşebilir değerdeki artışın maliyeti aşan kısmı da gelir yazılır.
+
++ 158 Stok Değer Düşüklüğü Karşılığı hesabı aktifi düzenleyici (−) bir hesaptır ve alacak kalanı verir.
+- 158 Stok Değer Düşüklüğü Karşılığı hesabı borç kalanı verir.
+
++ VUK'a göre afetler veya bozulma, çürüme, kırılma gibi nedenlerle değeri önemli ölçüde azalan mallar emsal bedeliyle değerlenir.
+- VUK'a göre değeri önemli ölçüde azalan mallar da her durumda maliyet bedeliyle değerlenir.
+
+@konu Stok maliyeti (TMS 2)
+@ref TMS 2
++ TMS 2'ye göre stokların maliyeti; satın alma maliyetleri, dönüştürme maliyetleri ve stokları mevcut durumuna ve konumuna getirmek için katlanılan diğer maliyetlerden oluşur.
+- TMS 2'ye göre satış giderleri stok maliyetine dahil edilir.
+
++ TMS 2'ye göre normal dışı (anormal) fire tutarları stok maliyetine dahil edilmez, oluştukları dönemde gider yazılır.
+- TMS 2'ye göre anormal fire tutarları stok maliyetine eklenir.
+
++ TMS 2'ye göre sonraki üretim aşamasına geçmeden önce gerekli olanlar dışındaki depolama maliyetleri stok maliyetine dahil edilmez.
+- TMS 2'ye göre tüm depolama maliyetleri stok maliyetine eklenir.
+
++ Ticari iskontolar, indirimler ve benzeri kalemler satın alma maliyetinin belirlenmesinde düşülür.
+- Ticari iskontolar stok maliyetini etkilemez; ayrıca gelir olarak kaydedilir.
+
++ Sabit genel üretim giderleri, üretim tesislerinin normal kapasitesi esas alınarak dönüştürme maliyetlerine dağıtılır.
+- Sabit genel üretim giderleri, normal kapasiteye bakılmaksızın fiili üretime tamamen dağıtılır.
+
++ Satın alma maliyeti; satın alma fiyatını, ithalat vergileri ile vergi idaresinden geri alınamayan diğer vergileri ve nakliye, yükleme-boşaltma maliyetlerini içerir.
+- İndirilebilir KDV stokların satın alma maliyetine dahil edilir.
+
++ Stok alımları için verilen avanslar ile ithalat sırasında katlanılan giderler, mal teslim alınıncaya kadar 159 Verilen Sipariş Avansları hesabında izlenir.
+- İthalat sırasında katlanılan gümrük vergisi ve navlun doğrudan 770 Genel Yönetim Giderleri hesabına kaydedilir.
+
+@konu Ticari mal alışları
+@ref TDHP
++ Alıştan iadeler ve alış iskontoları 153 Ticari Mallar hesabına alacak kaydedilir.
+- Alış iskontoları 611 Satış İskontoları hesabına kaydedilir.
+
++ Satılan malın müşteriye teslimi için satıcının katlandığı nakliye gideri 760 Pazarlama, Satış ve Dağıtım Giderleri hesabına kaydedilir.
+- Satılan malın müşteriye teslimi için satıcının katlandığı nakliye gideri 153 Ticari Mallar hesabına eklenir.
+
++ Alıcıya ait olup malın işletmeye getirilmesi için ödenen nakliye bedeli ticari malın maliyetine eklenir.
+- Alıcıya ait nakliye bedeli her durumda pazarlama gideri olarak kaydedilir.
+
+@konu Hesap sınıflandırması
+@ref TDHP
+#tanim
+? Tekdüzen Hesap Planı'na göre {t} hangi hesapta izlenir?
+= 150 İlk Madde ve Malzeme :: üretimde kullanılmak üzere satın alınan hammadde
+= 151 Yarı Mamuller - Üretim :: üretim süreci henüz tamamlanmamış ürünler
+= 152 Mamuller :: üretimi tamamlanmış ve satışa hazır ürünler
+= 153 Ticari Mallar :: işlenmeden satılmak üzere satın alınan mallar
+= 159 Verilen Sipariş Avansları :: stok alımı için satıcıya peşin ödenen tutar
+= 158 Stok Değer Düşüklüğü Karşılığı :: net gerçekleşebilir değeri maliyetinin altına düşen stoklar için ayrılan karşılık
+~ 157 Diğer Stoklar
+~ 340 Alınan Sipariş Avansları
+
+@konu Stok maliyeti (TMS 2)
+@ref TMS 2
+#kume
+? TMS 2'ye göre aşağıdakilerden hangisi stok maliyetine dahil edilmez?
+?+ TMS 2'ye göre aşağıdakilerden hangisi stok maliyetine dahil edilir?
+= Satın alma fiyatı
+= İthalat vergileri
+= Malın işletmeye getirilmesi için ödenen nakliye
+= Yükleme ve boşaltma giderleri
+= Normal kapasiteye göre dağıtılan sabit genel üretim giderleri
+~ Normal dışı (anormal) fireler
+~ Satış giderleri
+~ İndirilebilir KDV
+~ Stokların mevcut konumuna gelmesine katkısı olmayan genel yönetim giderleri
+~ Sonraki üretim aşaması için gerekli olmayan depolama giderleri
+
+@k Duran varlıklar
+@konu MDV edinimi
+@ref TMS 16
++ TMS 16'ya göre bir maddi duran varlık kalemi ilk kayda alınırken maliyet bedeliyle ölçülür.
+- TMS 16'ya göre maddi duran varlıklar ilk kayda alınırken gerçeğe uygun değerle ölçülür.
+
++ Maliyet; ticari iskontolar düşülmüş satın alma fiyatı, ithalat vergileri ve iade edilmeyen vergiler, varlığı kullanıma hazır hale getirme maliyetleri ile söküm ve restorasyon maliyetlerinin ilk tahminini içerir.
+- Yeni bir tesisin açılış ve tanıtım maliyetleri maddi duran varlığın maliyetine eklenir.
+
++ TMS 16'ya göre günlük bakım ve onarım maliyetleri varlığın defter değerine eklenmez, gider olarak muhasebeleştirilir.
+- TMS 16'ya göre günlük bakım ve onarım giderleri varlığın maliyetine eklenir.
+
++ Varlığın ekonomik ömrünü uzatan veya kapasitesini artıran harcamalar varlığın maliyetine eklenir.
+- Varlığın kapasitesini artıran harcamalar her durumda dönem gideri yazılır.
+
++ TMS 16'ya göre ilk kayda alındıktan sonra maliyet modeli ya da yeniden değerleme modeli muhasebe politikası olarak seçilebilir.
+- TMS 16'ya göre ilk kayıttan sonra yalnızca maliyet modeli kullanılabilir.
+
+@konu Yeniden değerleme (TMS 16)
+@ref TMS 16
++ Yeniden değerleme modeli seçildiğinde, ilgili maddi duran varlık sınıfının tamamı yeniden değerlenir.
+- Yeniden değerleme modeli seçildiğinde yalnızca değeri artan varlıklar yeniden değerlenir.
+
++ Yeniden değerleme artışı diğer kapsamlı gelirde muhasebeleştirilir ve özkaynakta yeniden değerleme artışı adı altında birikir.
+- Yeniden değerleme artışı her durumda doğrudan kâr veya zarara kaydedilir.
+
++ Yeniden değerleme artışı, aynı varlık için daha önce kâr veya zararda muhasebeleştirilen bir azalışı tersine çevirdiği ölçüde kâr veya zararda muhasebeleştirilir.
+- Daha önce gider yazılan bir değer azalışından sonra oluşan yeniden değerleme artışının tamamı özkaynağa kaydedilir.
+
++ Yeniden değerleme azalışı, varsa aynı varlığa ait yeniden değerleme artışı tutarı kadar özkaynaktan düşülür; kalan kısım gider yazılır.
+- Yeniden değerleme azalışı, önceki artışlar dikkate alınmadan doğrudan özkaynaktan düşülür.
+
+@konu Amortisman
+@ref TMS 16; VUK md. 313-321
++ TMS 16'ya göre kalıntı değer ve faydalı ömür en az her hesap dönemi sonunda gözden geçirilir.
+- TMS 16'ya göre faydalı ömür ilk kayıtta belirlenir ve hiçbir koşulda değiştirilemez.
+
++ TMS 16'ya göre amortisman, varlık kullanıma hazır olduğunda başlar.
+- TMS 16'ya göre amortisman, varlık kullanıma hazır olup olmadığına bakılmaksızın satın alma tarihinde başlar.
+
++ Arsa ve araziler, sınırsız faydalı ömre sahip olduklarından amortismana tabi tutulmaz.
+- Arsa ve araziler 50 yıllık faydalı ömre göre amortismana tabi tutulur.
+
++ Amortisman yöntemindeki değişiklik, muhasebe tahmininde değişiklik olarak ileriye yönelik uygulanır.
+- Amortisman yöntemindeki değişiklik geriye dönük olarak uygulanır.
+
++ VUK'a göre azalan bakiyeler usulünde amortisman oranı normal oranın iki katıdır ve %50'yi geçemez.
+- VUK'a göre azalan bakiyeler usulünde amortisman oranı normal oranın üç katıdır.
+
++ VUK'a göre azalan bakiyeler usulünden normal amortisman usulüne geçilebilir; normal usulden azalan bakiyeler usulüne geçilemez.
+- VUK'a göre normal amortisman usulünden azalan bakiyeler usulüne istenildiği zaman geçilebilir.
+
++ Birikmiş amortismanlar 257 hesabında izlenir ve maddi duran varlıklardan indirilerek gösterilir.
+- Birikmiş amortismanlar bilançoda kısa vadeli yabancı kaynaklarda gösterilir.
+
++ Üretim miktarı (faaliyet) yönteminde amortisman, varlığın beklenen toplam kullanımı içinde dönem kullanımının payına göre hesaplanır.
+- Üretim miktarı yönteminde amortisman tutarı her yıl eşittir.
+
+@konu MDV satışı ve yenileme fonu
+@ref VUK md. 328; TDHP
++ VUK md. 328'e göre yenileme fonu, satılan varlığın yerine yenisinin alınması niyetiyle satış kârının pasifte geçici olarak tutulmasıdır.
+- Yenileme fonu, satış kârının ortaklara dağıtılması amacıyla ayrılan bir yedek akçedir.
+
++ Yenileme fonu üç yıl içinde yenileme için kullanılmazsa kâra eklenir.
+- Yenileme fonu süresiz olarak pasifte tutulabilir.
+
++ Yenileme fonu, yeni alınan iktisadi kıymet için ayrılan amortismanlara mahsup edilir.
+- Yenileme fonu, yeni alınan iktisadi kıymetin maliyet bedeline eklenir.
+
++ Yenileme fonu 549 Özel Fonlar hesabında izlenir.
+- Yenileme fonu 540 Yasal Yedekler hesabında izlenir.
+
++ Maddi duran varlık satışında satış tarihine kadar ayrılan birikmiş amortisman borçlandırılarak kapatılır; satış bedeli ile net defter değeri arasındaki fark kâr veya zarardır.
+- Maddi duran varlık satışında birikmiş amortisman kapatılmaz, satış bedeli ile maliyet arasındaki fark kâr veya zarardır.
+
+@konu İştirakler ve bağlı ortaklıklar
+@ref TDHP; TMS 28
++ Oy hakkı veya yönetime katılma hakkı %10 ile %50 arasında olan ortaklıklardaki paylar 242 İştirakler hesabında izlenir.
+- Oy hakkı %10'dan az olan ortaklıklardaki paylar 242 İştirakler hesabında izlenir.
+
++ %50'den fazla oy hakkına veya yönetim çoğunluğunu seçme hakkına sahip olunan ortaklıklardaki paylar 245 Bağlı Ortaklıklar hesabında izlenir.
+- Bağlı ortaklık ilişkisi için sermaye payının %25'i aşması yeterlidir.
+
++ İştirake taahhüt edilen ancak henüz ödenmeyen sermaye 243 İştiraklere Sermaye Taahhütleri (−) hesabında izlenir.
+- İştirake taahhüt edilen ancak henüz ödenmeyen sermaye 501 Ödenmemiş Sermaye hesabında izlenir.
+
++ İştiraklerden alınan kâr payları 640, bağlı ortaklıklardan alınan kâr payları 641 hesabında izlenir.
+- İştiraklerden alınan kâr payları 645 Menkul Kıymet Satış Kârları hesabında izlenir.
+
++ İştirakin kâr dağıtım kararıyla doğan ancak henüz tahsil edilmeyen kâr payı alacağı 132 İştiraklerden Alacaklar hesabına borç yazılır.
+- İştirakin kâr dağıtım kararı, kâr payı tahsil edilinceye kadar kayda alınmaz.
+
+@konu Maddi olmayan duran varlıklar
+@ref TMS 38
++ TMS 38'e göre araştırma aşamasındaki harcamalar oluştukları anda gider olarak muhasebeleştirilir.
+- TMS 38'e göre araştırma aşamasındaki harcamalar aktifleştirilir.
+
++ TMS 38'e göre geliştirme aşamasındaki harcamalar, standarttaki koşulların tamamı sağlanırsa maddi olmayan duran varlık olarak aktifleştirilir.
+- TMS 38'e göre geliştirme harcamaları koşullar sağlansa bile gider yazılır.
+
++ TMS 38'e göre işletme içinde oluşturulan şerefiye varlık olarak muhasebeleştirilmez.
+- İşletme içinde oluşturulan şerefiye, bağımsız bir değerleme raporuyla aktifleştirilebilir.
+
++ Sınırsız faydalı ömre sahip maddi olmayan duran varlıklar itfa edilmez; değer düşüklüğü testine tabi tutulur.
+- Sınırsız faydalı ömre sahip maddi olmayan duran varlıklar 20 yılda itfa edilir.
+
++ İşletme içinde oluşturulan markalar, yayın başlıkları ve müşteri listeleri maddi olmayan duran varlık olarak muhasebeleştirilmez.
+- İşletme içinde oluşturulan marka ve müşteri listeleri maddi olmayan duran varlık olarak aktifleştirilir.
+
++ Kiralanan gayrimenkullere yapılan ve kira süresince yararlanılacak harcamalar 264 Özel Maliyetler hesabında izlenir.
+- Kiralanan gayrimenkullere yapılan kalıcı tadilat harcamaları 252 Binalar hesabında izlenir.
+
+@konu Yatırım amaçlı gayrimenkuller (TMS 40)
+@ref TMS 40
++ TMS 40'a göre kira geliri veya değer artış kazancı ya da her ikisini elde etmek amacıyla elde tutulan gayrimenkuller yatırım amaçlı gayrimenkuldür.
+- İşletmenin kendi faaliyetlerinde kullandığı genel müdürlük binası yatırım amaçlı gayrimenkuldür.
+
++ Olağan faaliyetler kapsamında satılmak üzere elde tutulan gayrimenkuller stok olarak muhasebeleştirilir.
+- Olağan faaliyetler kapsamında satılmak üzere inşa edilen konutlar yatırım amaçlı gayrimenkuldür.
+
++ Gerçeğe uygun değer modelinde değer değişimlerinden doğan kazanç veya kayıplar oluştukları dönemde kâr veya zararda muhasebeleştirilir.
+- Gerçeğe uygun değer modelinde değer artışları özkaynakta yeniden değerleme artışı olarak birikir.
+
++ Gerçeğe uygun değer modeli uygulanan yatırım amaçlı gayrimenkuller için amortisman ayrılmaz.
+- Gerçeğe uygun değer modelinde de yatırım amaçlı gayrimenkuller için amortisman ayrılır.
+
++ Sahibi tarafından kullanılan bir gayrimenkul gerçeğe uygun değerle izlenecek yatırım amaçlı gayrimenkule transfer edilirse, transfer tarihindeki değer farkı TMS 16'daki yeniden değerleme gibi işlem görür.
+- Sahibi tarafından kullanılan gayrimenkulün yatırım amaçlı gayrimenkule transferinde oluşan değer artışı doğrudan hasılat olarak kaydedilir.
+
+@konu Değer düşüklüğü ve borçlanma maliyetleri
+@ref TMS 36; TMS 23
++ TMS 36'ya göre geri kazanılabilir tutar; varlığın satış maliyetleri düşülmüş gerçeğe uygun değeri ile kullanım değerinden yüksek olanıdır.
+- TMS 36'ya göre geri kazanılabilir tutar, satış maliyetleri düşülmüş gerçeğe uygun değer ile kullanım değerinden düşük olanıdır.
+
++ Defter değeri geri kazanılabilir tutarı aşıyorsa değer düşüklüğü zararı muhasebeleştirilir.
+- Değer düşüklüğü, defter değeri geri kazanılabilir tutarın altında kaldığında muhasebeleştirilir.
+
++ Şerefiye için muhasebeleştirilen değer düşüklüğü zararı sonraki dönemlerde iptal edilemez.
+- Şerefiye için muhasebeleştirilen değer düşüklüğü zararı sonraki dönemlerde iptal edilebilir.
+
++ TMS 23'e göre özellikli bir varlığın edinimi, inşası veya üretimiyle doğrudan ilişkilendirilebilen borçlanma maliyetleri varlığın maliyetine eklenir.
+- TMS 23'e göre özellikli varlıklarla ilgili borçlanma maliyetleri her durumda gider yazılır.
+
++ Özellikli varlık, amaçlanan kullanıma veya satışa hazır hale gelmesi zorunlu olarak uzun bir süreyi gerektiren varlıktır.
+- Kısa sürede ve tekrarlayan biçimde üretilen stoklar özellikli varlıktır.
+
+@konu Hesap sınıflandırması
+@ref TDHP
+#tanim
+? Tekdüzen Hesap Planı'na göre {t} hangi hesapta izlenir?
+= 252 Binalar :: genel müdürlük binasının ekonomik ömrünü uzatan dış cephe yalıtım ve yenileme maliyeti
+= 250 Arazi ve Arsalar :: fabrika kurmak üzere satın alınan arsa
+= 253 Tesis, Makine ve Cihazlar :: üretimde kullanılacak makinenin montaj maliyeti
+= 254 Taşıtlar :: ürünlerin dağıtımında kullanılan kamyonet
+= 255 Demirbaşlar :: büroda kullanılan mobilya ve bilgisayarlar
+= 258 Yapılmakta Olan Yatırımlar :: inşası devam eden fabrika binası için yapılan harcamalar
+= 259 Verilen Avanslar :: sipariş edilen bir makine için satıcıya ödenen avans
+= 260 Haklar :: satın alınan patent ve lisans bedelleri
+= 264 Özel Maliyetler :: kiralanan mağazada yapılan kalıcı tadilat harcamaları
+= 242 İştirakler :: oy haklarının %30'una sahip olunan şirketteki paylar
+= 245 Bağlı Ortaklıklar :: sermayesinin %70'ine sahip olunan şirketteki paylar
+= 280 Gelecek Yıllara Ait Giderler :: peşin ödenen kiranın bilanço tarihinden bir yıl sonrasına ait kısmı
+~ 256 Diğer Maddi Duran Varlıklar
+~ 263 Araştırma ve Geliştirme Giderleri
+
+@k Yabancı kaynaklar
+@konu Banka kredileri
+@ref TDHP
++ Bilanço tarihinden itibaren bir yıl içinde ödenecek banka kredileri 300 Banka Kredileri hesabında izlenir.
+- Vadesi bir yıldan uzun banka kredileri 300 Banka Kredileri hesabında izlenir.
+
++ Uzun vadeli kredilerin bir yıl içinde ödenecek anapara taksitleri ve faizleri 303 hesabına aktarılır.
+- Uzun vadeli kredilerin cari kısmı, vadesi gelinceye kadar 400 hesabında bırakılır.
+
++ Döneme ait olup henüz ödenmemiş kredi faizi dönem sonunda 780 Finansman Giderleri hesabına borç yazılarak tahakkuk ettirilir.
+- Döneme ait ödenmemiş kredi faizi ödendiği dönemde gider yazılır; dönem sonunda tahakkuk ettirilmez.
+
+@konu Çıkarılmış menkul kıymetler
++ İşletmenin çıkardığı kısa vadeli bonolar 305, uzun vadeli tahviller 405 hesabında izlenir.
+- İşletmenin çıkardığı tahviller 112 Kamu Kesimi Tahvil, Senet ve Bonoları hesabında izlenir.
+
++ Menkul kıymet ihraç farkı, nominal değer ile satış bedeli arasındaki farktır; 308 veya 408 hesabında izlenir ve vade boyunca finansman giderine aktarılır.
+- Menkul kıymet ihraç farkı, ihraç tarihinde tamamen gelir yazılır.
+
++ 308 Menkul Kıymetler İhraç Farkı hesabı pasifi düzenleyici (−) bir hesaptır.
+- 308 Menkul Kıymetler İhraç Farkı hesabı aktifi düzenleyici bir hesaptır.
+
+@konu Borç senetleri ve reeskont
++ İşletmenin düzenleyip satıcılara verdiği senetler 321 Borç Senetleri hesabında izlenir.
+- İşletmenin düzenleyip satıcılara verdiği senetler 121 Alacak Senetleri hesabında izlenir.
+
++ 322 Borç Senetleri Reeskontu hesabı pasifi düzenleyici (−) bir hesaptır ve borç kalanı verir.
+- 322 Borç Senetleri Reeskontu hesabı alacak kalanı verir.
+
+@konu Alınan avanslar ve depozitolar
++ Müşterilerden alınan sipariş avansları 340 Alınan Sipariş Avansları hesabında izlenir.
+- Müşterilerden alınan sipariş avansları 159 Verilen Sipariş Avansları hesabında izlenir.
+
++ Alınan depozito ve teminatlar iade edileceği için borç niteliğindedir ve 326 hesabında izlenir.
+- Alınan depozito ve teminatlar tahsil edildiği anda gelir yazılır.
+
+@konu Ücret ve kıdem
++ Personele ödenecek net ücretler 335 Personele Borçlar hesabında izlenir.
+- Personele ödenecek net ücretler 196 Personel Avansları hesabında izlenir.
+
++ Ücretlerden kesilen gelir vergisi ve damga vergisi 360 Ödenecek Vergi ve Fonlar hesabında izlenir.
+- Ücretlerden kesilen gelir vergisi 193 Peşin Ödenen Vergiler ve Fonlar hesabında izlenir.
+
++ SGK işçi ve işveren payları 361 Ödenecek Sosyal Güvenlik Kesintileri hesabında izlenir.
+- SGK işveren payı personelin brüt ücretinden kesilerek ödenir.
+
++ Kıdem tazminatı karşılığı, ödeme zamanı bir yıldan uzun ise 472, bir yıl içinde ise 372 hesabında izlenir.
+- Kıdem tazminatı karşılığı her durumda 335 Personele Borçlar hesabında izlenir.
+
+@konu Karşılıklar ve tahakkuklar
+@ref TMS 37; TDHP
++ TMS 37'ye göre karşılık; geçmiş bir olaydan kaynaklanan mevcut bir yükümlülük bulunması, kaynak çıkışının muhtemel olması ve tutarın güvenilir biçimde tahmin edilebilmesi halinde muhasebeleştirilir.
+- TMS 37'ye göre gelecekteki faaliyet zararları için karşılık ayrılır.
+
++ TMS 37'ye göre koşullu yükümlülükler finansal tablolara alınmaz; kaynak çıkışı uzak bir ihtimal değilse dipnotlarda açıklanır.
+- TMS 37'ye göre koşullu yükümlülükler her durumda karşılık olarak muhasebeleştirilir.
+
++ TMS 37'ye göre koşullu varlıklar finansal tablolara alınmaz; ekonomik yarar girişi muhtemel ise açıklanır.
+- TMS 37'ye göre koşullu varlıklar muhtemel hale geldiği anda varlık olarak muhasebeleştirilir.
+
++ Tutarı kesinleşmemiş ve dönem sonunda tahmin edilen giderler için ayrılan karşılıklar 373 Maliyet Giderleri Karşılığı hesabında izlenebilir.
+- Tutarı tahmin edilen giderler için ayrılan karşılıklar 180 Gelecek Aylara Ait Giderler hesabında izlenir.
+
++ 381 Gider Tahakkukları hesabında döneme ait olup henüz ödenmemiş giderler izlenir.
+- 381 Gider Tahakkukları hesabında peşin ödenen ve gelecek döneme ait giderler izlenir.
+
+@konu KDV ve vergiler
+@ref TDHP
++ 191 İndirilecek KDV hesabında alışlarda ödenen ve indirim konusu yapılabilecek KDV izlenir.
+- 191 İndirilecek KDV hesabında satışlarda hesaplanan KDV izlenir.
+
++ İndirilecek KDV'nin hesaplanan KDV'yi aşan kısmı 190 Devreden KDV hesabına aktarılır.
+- İndirilecek KDV'nin hesaplanan KDV'yi aşan kısmı 360 Ödenecek Vergi ve Fonlar hesabına aktarılır.
+
++ Hesaplanan KDV'nin indirilecek KDV'yi aşan kısmı 360 Ödenecek Vergi ve Fonlar hesabına alacak yazılır.
+- Hesaplanan KDV'nin indirilecek KDV'yi aşan kısmı 190 Devreden KDV hesabına borç yazılır.
+
++ Dönem içinde ödenen geçici vergiler 193 Peşin Ödenen Vergiler ve Fonlar hesabında izlenir.
+- Dönem içinde ödenen geçici vergiler 770 Genel Yönetim Giderleri hesabına gider yazılır.
+
++ 371 Dönem Kârının Peşin Ödenen Vergi ve Diğer Yükümlülükleri hesabı, 370 hesabından indirilerek gösterilen pasifi düzenleyici bir hesaptır.
+- 371 Dönem Kârının Peşin Ödenen Vergi ve Diğer Yükümlülükleri hesabı aktif karakterli bir dönen varlık hesabıdır.
+
+@konu Hesap sınıflandırması
+@ref TDHP
+#tanim
+? Tekdüzen Hesap Planı'na göre {t} hangi hesapta izlenir?
+= 300 Banka Kredileri :: altı ay vadeli işletme kredisi
+= 303 Uzun Vadeli Kredilerin Anapara Taksitleri ve Faizleri :: uzun vadeli kredinin bilanço tarihinden itibaren bir yıl içinde ödenecek taksiti
+= 305 Çıkarılmış Bonolar ve Senetler :: işletmenin ihraç ettiği altı ay vadeli bonolar
+= 405 Çıkarılmış Tahviller :: işletmenin ihraç ettiği beş yıl vadeli tahviller
+= 321 Borç Senetleri :: satıcıya verilen ve işletmece düzenlenmiş bonolar
+= 326 Alınan Depozito ve Teminatlar :: kiracıdan alınan ve bir yıl içinde iade edilecek depozito
+= 335 Personele Borçlar :: tahakkuk ettirilen ancak henüz ödenmeyen net ücretler
+= 340 Alınan Sipariş Avansları :: müşteriden ileride teslim edilecek mal için alınan avans
+= 360 Ödenecek Vergi ve Fonlar :: ücretlerden kesilen ve vergi dairesine ödenecek gelir vergisi
+= 361 Ödenecek Sosyal Güvenlik Kesintileri :: ücretlerden kesilen SGK işçi payı
+= 381 Gider Tahakkukları :: döneme ait olup henüz ödenmemiş kredi faizi
+= 380 Gelecek Aylara Ait Gelirler :: peşin tahsil edilen ve izleyen aylara ait kira geliri
+~ 329 Diğer Ticari Borçlar
+~ 336 Diğer Çeşitli Borçlar
+
+@konu Hesap sınıflandırması
+@ref TDHP
+#tanim
+? Tekdüzen Hesap Planı'na göre {t} hangi hesap grubunda izlenir?
+= Mali Borçlar :: para ve sermaye piyasalarından sağlanan krediler ile çıkarılan menkul kıymetlerden doğan borçlar
+= Ticari Borçlar :: esas faaliyet konusuyla ilgili mal ve hizmet alımlarından doğan borçlar
+= Diğer Borçlar :: ortaklara, iştiraklere, bağlı ortaklıklara ve personele olan ticari olmayan borçlar
+= Alınan Avanslar :: müşterilerden sipariş karşılığında alınan avanslar
+= Borç ve Gider Karşılıkları :: dönem kârı üzerinden hesaplanan vergi ile kıdem tazminatı ve maliyet giderleri için ayrılan karşılıklar
+= Ödenecek Vergi ve Diğer Yükümlülükler :: ödenecek vergi, fon ve sosyal güvenlik kesintileri
+= Hazır Değerler :: kasa, alınan çekler ve banka mevduatları
+= Menkul Kıymetler :: kısa vadede elden çıkarılmak üzere edinilen hisse senetleri ve bonolar
+= Mali Duran Varlıklar :: iştirakler, bağlı ortaklıklar ve uzun vadeli elde tutulan menkul kıymetler
+~ Diğer Kısa Vadeli Yabancı Kaynaklar
+~ Diğer Dönen Varlıklar
+
+@konu Hesap sınıflandırması
+@ref TDHP
+#kume
+? Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi Mali Borçlar grubunda yer almaz?
+?+ Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi Mali Borçlar grubunda yer alır?
+= Banka Kredileri
+= Çıkarılmış Bonolar ve Senetler
+= Menkul Kıymetler İhraç Farkı
+= Uzun Vadeli Kredilerin Anapara Taksitleri ve Faizleri
+= Finansal Kiralama İşlemlerinden Borçlar
+~ Borç Senetleri
+~ Satıcılar
+~ Alınan Sipariş Avansları
+~ Ödenecek Vergi ve Fonlar
+~ Gider Tahakkukları
+
+@k Özkaynaklar
+@konu Sermaye
+@ref TTK md. 332, 344, 347, 580; TDHP
++ Taahhüt edilen ancak henüz ödenmemiş sermaye 501 Ödenmemiş Sermaye (−) hesabında izlenir ve sermayeden indirilerek gösterilir.
+- Ortakların ödemediği sermaye taahhüdü 131 Ortaklardan Alacaklar hesabında izlenir.
+
++ TTK'ya göre nakden taahhüt edilen payların itibari değerlerinin en az %25'i tescilden önce, kalanı tescili izleyen 24 ay içinde ödenir.
+- TTK'ya göre nakden taahhüt edilen payların tamamı tescilden önce ödenmelidir.
+
++ TTK'ya göre paylar itibari değerlerinin altında çıkarılamaz.
+- TTK'ya göre paylar, genel kurul kararıyla itibari değerinin altında çıkarılabilir.
+
++ Anonim şirketlerde esas sermaye 250.000 TL'den, kayıtlı sermaye sistemini benimseyen halka açık olmayan anonim şirketlerde başlangıç sermayesi 500.000 TL'den az olamaz.
+- Anonim şirketlerde asgari esas sermaye 50.000 TL'dir.
+
++ Limited şirketlerde asgari sermaye 50.000 TL'dir.
+- Limited şirketlerde asgari sermaye 10.000 TL'dir.
+
++ Ayni sermaye olarak konulan varlık, değerlendirilen tutarıyla ilgili varlık hesabına borç, 501 Ödenmemiş Sermaye hesabına alacak yazılır.
+- Ayni sermaye olarak konulan varlık 520 Hisse Senedi İhraç Primleri hesabına alacak yazılarak kaydedilir.
+
+@konu Sermaye artırımı
++ Payların nominal değerin üzerinde satışından elde edilen fark 520 Hisse Senedi İhraç Primleri hesabında izlenir.
+- Hisse senedi ihraç primleri 645 Menkul Kıymet Satış Kârları hesabında gelir olarak izlenir.
+
++ İç kaynaklardan sermaye artırımında işletmeye nakit girişi olmaz; özkaynak kalemleri arasında aktarma yapılır.
+- İç kaynaklardan sermaye artırımı işletmenin toplam özkaynaklarını artırır.
+
++ Nakdi sermaye artırımında ortakların taahhüdü 501 Ödenmemiş Sermaye borç, 500 Sermaye alacak kaydıyla muhasebeleştirilir.
+- Nakdi sermaye artırımında taahhüt tarihinde 102 Bankalar hesabı borçlandırılır.
+
+@konu Yedekler ve kâr dağıtımı
+@ref TTK md. 519; TDHP
++ TTK'ya göre yıllık kârın %5'i, ödenmiş sermayenin %20'sine ulaşıncaya kadar genel kanuni yedek akçeye ayrılır.
+- TTK'ya göre yıllık kârın %10'u, ödenmiş sermayenin %50'sine ulaşıncaya kadar genel kanuni yedek akçeye ayrılır.
+
++ TTK'ya göre pay sahiplerine %5 oranında kâr payı ödendikten sonra kâra katılan kişilere dağıtılacak toplam tutarın %10'u da genel kanuni yedek akçeye eklenir.
+- TTK'ya göre ikinci tertip yedek akçe, dağıtılacak kâr payının %25'i olarak hesaplanır.
+
++ Genel kanuni yedek akçe, sermayenin veya çıkarılmış sermayenin yarısını aşmadıkça yalnızca zararların kapatılmasına ve işletmeyi devam ettirmeye yönelik önlemlere harcanabilir.
+- Genel kanuni yedek akçe her durumda ortaklara kâr payı olarak dağıtılabilir.
+
++ Yasal yedekler 540, statü yedekleri 541, olağanüstü yedekler 542 hesabında izlenir.
+- Olağanüstü yedekler 540 Yasal Yedekler hesabında izlenir.
+
++ Önceki yıllarda dağıtılmayan kârlar 570 Geçmiş Yıllar Kârları, kapatılmayan zararlar 580 Geçmiş Yıllar Zararları (−) hesabında izlenir.
+- 580 Geçmiş Yıllar Zararları hesabı uzun vadeli yabancı kaynaklarda gösterilir.
+
++ Dönem net kârı 590, dönem net zararı 591 Dönem Net Zararı (−) hesabında izlenir.
+- Dönem net zararı 580 Geçmiş Yıllar Zararları hesabına doğrudan kaydedilir.
+
+@konu Yedekler ve kâr dağıtımı
+@ref TTK md. 519
+#sayi
+? Aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> TTK'ya göre yıllık kârın yüzde ……, ödenmiş sermayenin yüzde yirmisine ulaşıncaya kadar genel kanuni yedek akçeye ayrılır.
+= beşi
+~ onu | yirmisi | üçü | yirmi beşi
+
+@konu Sermaye
+@ref TTK md. 344
+#sayi
+? Aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> TTK'ya göre nakden taahhüt edilen payların itibari değerlerinin en az yüzde ……'i tescilden önce ödenir.
+= yirmi beş
+~ elli | on | yüz | otuz
+
+@konu Sermaye
+@ref TTK md. 344
+#sayi
+? Aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> TTK'ya göre nakden taahhüt edilip tescilden önce ödenmeyen sermaye, tescili izleyen …… ay içinde ödenir.
+= yirmi dört
+~ on iki | otuz altı | altı | kırk sekiz
+
+@konu Hesap sınıflandırması
+@ref TDHP
+#kume
+? Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi özkaynakları azaltan (−) hesaplardan biri değildir?
+?+ Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi özkaynakları azaltan (−) bir hesaptır?
+= 501 Ödenmemiş Sermaye
+= 580 Geçmiş Yıllar Zararları
+= 591 Dönem Net Zararı
+= 503 Sermaye Düzeltmesi Olumsuz Farkları
+~ 520 Hisse Senedi İhraç Primleri
+~ 549 Özel Fonlar
+~ 570 Geçmiş Yıllar Kârları
+~ 522 MDV Yeniden Değerleme Artışları
+~ 542 Olağanüstü Yedekler
+
+@k Dönem sonu
+@konu Gelecek dönem gelir ve giderleri
+@ref TDHP
++ Peşin ödenen ve izleyen aylara ait giderler 180 Gelecek Aylara Ait Giderler hesabında izlenir.
+- Peşin ödenen ve izleyen aylara ait giderler 381 Gider Tahakkukları hesabında izlenir.
+
++ Peşin tahsil edilen ve izleyen aylara ait gelirler 380 Gelecek Aylara Ait Gelirler hesabında izlenir.
+- Peşin tahsil edilen ve izleyen aylara ait gelirler 181 Gelir Tahakkukları hesabında izlenir.
+
++ Bilanço tarihinden itibaren bir yıldan sonraki dönemlere ait peşin ödenmiş giderler 280 Gelecek Yıllara Ait Giderler hesabında izlenir.
+- Bir yıldan sonraki dönemlere ait peşin ödenmiş giderler 180 hesabında izlenir.
+
++ 280 hesabında izlenen tutarın izleyen 12 ay içinde gidere dönüşecek kısmı dönem sonunda 180 hesabına aktarılır.
+- 280 hesabında izlenen tutar, süresi bitinceye kadar hiçbir aktarma yapılmadan aynı hesapta tutulur.
+
+@konu Tahakkuklar
+@ref TDHP; MSUGT
++ Döneme ait olup henüz tahsil edilmemiş gelirler 181 Gelir Tahakkukları hesabında izlenir.
+- Döneme ait olup tahsil edilmemiş gelirler 380 Gelecek Aylara Ait Gelirler hesabında izlenir.
+
++ Gelir ve giderlerin tahakkuk ettirilmesi dönemsellik kavramının bir gereğidir.
+- Gelir ve giderlerin tahakkuk ettirilmesi parayla ölçülme kavramının bir gereğidir.
+
+@konu Yansıtma ve kapanış
+@ref MSUGT
++ 7/A seçeneğinde giderler fonksiyon esasına göre 7 sınıfındaki hesaplarda toplanır; dönem sonunda yansıtma hesapları aracılığıyla 6 sınıfına aktarılır.
+- 7/A seçeneğinde giderler çeşit esasına göre 790–798 hesaplarında izlenir.
+
++ 7/B seçeneğinde giderler çeşit esasına göre izlenir.
+- 7/B seçeneğinde giderler fonksiyon esasına göre 710–770 hesaplarında izlenir.
+
++ Gelir tablosu hesapları dönem sonunda 690 Dönem Kârı veya Zararı hesabına devredilerek kapatılır.
+- Gelir tablosu hesapları dönem sonunda doğrudan 590 Dönem Net Kârı hesabına devredilir.
+
++ 690 hesabının vergi karşılığı düşüldükten sonraki kalanı 692 Dönem Net Kârı veya Zararı hesabına, oradan da 590 veya 591 hesabına aktarılır.
+- 692 Dönem Net Kârı veya Zararı hesabı dönem sonunda 570 Geçmiş Yıllar Kârları hesabına doğrudan devredilir.
+
++ 760 Pazarlama, Satış ve Dağıtım Giderleri hesabında toplanan giderler dönem sonunda 761 yansıtma hesabı aracılığıyla 631 hesabına aktarılır.
+- 760 Pazarlama, Satış ve Dağıtım Giderleri hesabı dönem sonunda 632 Genel Yönetim Giderleri hesabına aktarılır.
+
+@konu Gelir tablosu
+@ref TDHP
+#tanim
+? Tekdüzen Hesap Planı'na göre {t} gelir tablosunda hangi grupta yer alır?
+= Diğer Faaliyetlerden Olağan Gelir ve Kârlar :: menkul kıymet satış kârları, kambiyo kârları ve faiz gelirleri
+= Diğer Faaliyetlerden Olağan Gider ve Zararlar :: kambiyo zararları, reeskont faiz giderleri ve karşılık giderleri
+= Finansman Giderleri :: kısa ve uzun vadeli borçlanma giderleri
+= Satış İndirimleri :: satıştan iadeler, satış iskontoları ve diğer indirimler
+= Satışların Maliyeti :: satılan mamuller, ticari mallar ve hizmetlerin maliyeti
+= Faaliyet Giderleri :: araştırma-geliştirme, pazarlama-satış-dağıtım ve genel yönetim giderleri
+= Olağandışı Gelir ve Kârlar :: önceki dönem gelir ve kârları ile diğer olağandışı gelir ve kârlar
+= Olağandışı Gider ve Zararlar :: çalışmayan kısım gider ve zararları ile önceki dönem gider ve zararları
+= Brüt Satışlar :: yurtiçi satışlar, yurtdışı satışlar ve diğer gelirler
+~ Dönem Net Kârı veya Zararı
+
+@konu Gelir tablosu
+@ref TDHP
+#kume
+? Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi Diğer Faaliyetlerden Olağan Gelir ve Kârlar grubunda yer almaz?
+?+ Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi Diğer Faaliyetlerden Olağan Gelir ve Kârlar grubunda yer alır?
+= Faiz Gelirleri
+= Komisyon Gelirleri
+= Konusu Kalmayan Karşılıklar
+= Menkul Kıymet Satış Kârları
+= Kambiyo Kârları
+= Reeskont Faiz Gelirleri
+= İştiraklerden Temettü Gelirleri
+~ Önceki Dönem Gelir ve Kârları
+~ Diğer Olağandışı Gelir ve Kârlar
+~ Yurtdışı Satışlar
+~ Diğer Gelirler
+
+@konu Hesap sınıflandırması
+@ref TDHP
+#kume
+? Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi aktifi düzenleyici (−) hesaplardan biri değildir?
+?+ Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi aktifi düzenleyici (−) bir hesaptır?
+= 103 Verilen Çekler ve Ödeme Emirleri
+= 119 Menkul Kıymetler Değer Düşüklüğü Karşılığı
+= 122 Alacak Senetleri Reeskontu
+= 129 Şüpheli Ticari Alacaklar Karşılığı
+= 158 Stok Değer Düşüklüğü Karşılığı
+= 257 Birikmiş Amortismanlar
+= 243 İştiraklere Sermaye Taahhütleri
+~ 322 Borç Senetleri Reeskontu
+~ 308 Menkul Kıymetler İhraç Farkı
+~ 501 Ödenmemiş Sermaye
+~ 197 Sayım ve Tesellüm Noksanları
+~ 580 Geçmiş Yıllar Zararları
+
+@konu Hesap sınıflandırması
+@ref TDHP
+#kume
+? Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi pasifi düzenleyici (−) hesaplardan biri değildir?
+?+ Tekdüzen Hesap Planı'na göre aşağıdakilerden hangisi pasifi düzenleyici (−) bir hesaptır?
+= 308 Menkul Kıymetler İhraç Farkı
+= 322 Borç Senetleri Reeskontu
+= 371 Dönem Kârının Peşin Ödenen Vergi ve Diğer Yükümlülükleri
+= 501 Ödenmemiş Sermaye
+= 580 Geçmiş Yıllar Zararları
+= 591 Dönem Net Zararı
+~ 122 Alacak Senetleri Reeskontu
+~ 257 Birikmiş Amortismanlar
+~ 103 Verilen Çekler ve Ödeme Emirleri
+~ 129 Şüpheli Ticari Alacaklar Karşılığı
+~ 397 Sayım ve Tesellüm Fazlaları
+
+@k Kavramlar
+@konu Temel kavramlar
+@ref MSUGT
++ Kişilik kavramı, işletmenin sahip veya sahiplerinden, yöneticilerinden ve diğer ilgililerden ayrı bir kişiliğe sahip olduğunu kabul eder.
+- Kişilik kavramına göre işletme ile ortaklarının işlemleri aynı kayıtlarda birlikte izlenir.
+
++ İşletmenin sürekliliği kavramı, işletmenin faaliyetlerini bir son verme amacı ve zorunluluğu olmaksızın sürdüreceğini kabul eder.
+- İşletmenin sürekliliği kavramına göre işletmenin ömrü kuruluşta belirlenen süreyle sınırlıdır.
+
++ Dönemsellik kavramı, gelir ve giderlerin tahakkuk esasına göre ilgili oldukları dönemle ilişkilendirilmesini gerektirir.
+- Dönemsellik kavramına göre gelir ve giderler tahsil veya ödeme anında kaydedilir.
+
++ Maliyet esası kavramı, varlıkların edinilmesinde ödenen para veya üstlenilen borç tutarının esas alınmasını gerektirir.
+- Maliyet esası kavramına göre varlıklar her dönem sonunda piyasa değeriyle yeniden ölçülür.
+
++ Tutarlılık kavramı, seçilen muhasebe politikalarının birbirini izleyen dönemlerde değiştirilmeden uygulanmasını gerektirir; haklı nedenle yapılan değişikliklerin etkileri açıklanır.
+- Tutarlılık kavramına göre muhasebe politikaları hiçbir koşulda değiştirilemez.
+
++ İhtiyatlılık kavramı gereği muhtemel giderler ve zararlar için karşılık ayrılır, muhtemel gelir ve kârlar için kayıt yapılmaz.
+- İhtiyatlılık kavramı gereği muhtemel gelir ve kârlar da gerçekleşmiş gibi kayda alınır.
+
++ Özün önceliği kavramına göre işlemlerin muhasebeleştirilmesinde biçimlerinden çok özleri esas alınır.
+- Özün önceliği kavramına göre işlemler yalnızca hukuki biçimlerine göre muhasebeleştirilir.
+
++ Önemlilik kavramına göre önemli kalemlerin finansal tablolarda ayrı gösterilmesi, önemsiz kalemlerin birleştirilebilmesi mümkündür.
+- Önemlilik kavramına göre tutarına bakılmaksızın her kalem finansal tablolarda ayrı bir satırda gösterilmelidir.
+
+@konu Temel kavramlar
+@ref MSUGT
+#kume
+? Muhasebe Sistemi Uygulama Genel Tebliği'ne göre aşağıdakilerden hangisi muhasebenin temel kavramlarından biri değildir?
+?+ Muhasebe Sistemi Uygulama Genel Tebliği'ne göre aşağıdakilerden hangisi muhasebenin temel kavramlarındandır?
+= Sosyal sorumluluk
+= Kişilik
+= İşletmenin sürekliliği
+= Dönemsellik
+= Parayla ölçülme
+= Maliyet esası
+= Tarafsızlık ve belgelendirme
+= Tutarlılık
+= Tam açıklama
+= İhtiyatlılık
+= Önemlilik
+= Özün önceliği
+~ Gerçeğe uygun değer esası
+~ Kârlılık
+~ Vergi güvenliği
+~ Likidite
+~ Nakit esası
+
+@konu Temel kavramlar
+@ref MSUGT
+#tanim
+? Muhasebe Sistemi Uygulama Genel Tebliği'nde {t} şeklinde açıklanan temel kavram aşağıdakilerden hangisidir?
+= Kişilik :: işletmenin sahip veya sahiplerinden, yöneticilerinden, çalışanlarından ve diğer ilgililerden ayrı bir kişiliğe sahip olduğunun kabul edilmesi
+= İşletmenin sürekliliği :: işletmenin faaliyetlerini bir son verme amacı ve zorunluluğu olmaksızın sürdüreceğinin kabul edilmesi
+= Dönemsellik :: sonsuz kabul edilen işletme ömrünün belirli dönemlere bölünmesi ve her dönemin faaliyet sonuçlarının diğer dönemlerden bağımsız olarak saptanması
+= Parayla ölçülme :: parayla ölçülebilen iktisadi olayların muhasebeye yansıtılması ve ortak ölçü birimi olarak paranın kullanılması
+= Maliyet esası :: para ve alacaklar dışındaki varlıkların ve hizmetlerin edinilmesinde ödenen para veya üstlenilen borç tutarının esas alınması
+= Tarafsızlık ve belgelendirme :: muhasebe kayıtlarının gerçek durumu yansıtan ve usulüne uygun düzenlenmiş objektif belgelere dayandırılması
+= Tutarlılık :: seçilen muhasebe politikalarının birbirini izleyen dönemlerde değiştirilmeden uygulanması
+= Tam açıklama :: finansal tabloların, kullanıcıların doğru karar vermelerine yardımcı olacak ölçüde yeterli, açık ve anlaşılır olması
+= İhtiyatlılık :: muhasebe olaylarında temkinli davranılması; muhtemel gider ve zararlar için karşılık ayrılması, muhtemel gelir ve kârlar için kayıt yapılmaması
+= Önemlilik :: bir hesap kalemi veya olayın nispi ağırlığının, finansal tablolara dayanılarak yapılacak değerlendirmeleri ve kararları etkileyebilecek düzeyde olması
+= Özün önceliği :: işlemlerin muhasebeye yansıtılmasında ve değerlemelerinde biçimlerinden çok özlerinin esas alınması
+= Sosyal sorumluluk :: muhasebenin organizasyonunda ve finansal tabloların düzenlenmesinde belirli kişi veya grupların değil tüm toplumun çıkarlarının gözetilmesi
+
+@konu Finansal tabloların sunuluşu (TMS 1)
+@ref TMS 1
++ TMS 1'e göre tam bir finansal tablolar seti; finansal durum tablosu, kâr veya zarar ve diğer kapsamlı gelir tablosu, özkaynak değişim tablosu, nakit akış tablosu ve dipnotlardan oluşur.
+- TMS 1'e göre fon akım tablosu, tam bir finansal tablolar setinin zorunlu unsurudur.
+
++ TMS 1'e göre bir standart veya yorum gerektirmedikçe ya da izin vermedikçe varlıklar ile yükümlülükler, gelirler ile giderler mahsup edilmez.
+- TMS 1'e göre varlıklar ile yükümlülükler her durumda mahsup edilerek net gösterilir.
+
++ TMS 1'e göre bir varlık, raporlama döneminden sonraki 12 ay içinde gerçekleşmesi beklendiğinde dönen varlık olarak sınıflandırılır.
+- TMS 1'e göre bir varlık, raporlama döneminden sonraki 24 ay içinde gerçekleşmesi beklendiğinde dönen varlık olarak sınıflandırılır.
+
++ TMS 1'e göre işletme, nakit akış bilgileri dışındaki finansal tablolarını tahakkuk esasına göre hazırlar.
+- TMS 1'e göre tüm finansal tablolar nakit esasına göre hazırlanır.
+
++ TMS 1'e göre finansal tablolar en az yıllık olarak sunulur ve önceki döneme ait karşılaştırmalı bilgi verilir.
+- TMS 1'e göre finansal tablolarda önceki döneme ait karşılaştırmalı bilgi verilmez.
+
+@konu Muhasebe politikaları ve sonraki olaylar (TMS 8, TMS 10)
+@ref TMS 8; TMS 10
++ TMS 8'e göre muhasebe politikası değişiklikleri, geçiş hükmü yoksa geriye dönük olarak uygulanır.
+- TMS 8'e göre muhasebe politikası değişiklikleri yalnızca ileriye yönelik uygulanır.
+
++ TMS 8'e göre muhasebe tahminlerindeki değişikliklerin etkisi ileriye yönelik olarak muhasebeleştirilir.
+- TMS 8'e göre muhasebe tahminlerindeki değişiklikler geriye dönük olarak düzeltilir.
+
++ TMS 8'e göre önemli önceki dönem hataları geriye dönük olarak düzeltilir.
+- TMS 8'e göre önemli önceki dönem hataları yalnızca cari dönem kâr veya zararında düzeltilir.
+
++ TMS 10'a göre raporlama dönemi sonundaki koşullara ilişkin kanıt sağlayan sonraki olaylar düzeltme gerektiren olaylardır.
+- TMS 10'a göre raporlama döneminden sonra ortaya çıkan tüm olaylar finansal tablolarda düzeltme gerektirir.
+
++ TMS 10'a göre raporlama döneminden sonra ilan edilen kâr payları raporlama dönemi sonunda yükümlülük olarak muhasebeleştirilmez.
+- TMS 10'a göre raporlama döneminden sonra ilan edilen kâr payları raporlama dönemi sonunda borç olarak kaydedilir.
+
++ TMS 10'a göre raporlama döneminden sonra yatırımların piyasa değerinde meydana gelen düşüş düzeltme gerektirmeyen bir olaydır.
+- TMS 10'a göre raporlama döneminden sonra yatırımların piyasa değerinde meydana gelen düşüş düzeltme gerektiren bir olaydır.
+
++ TMS 10'a göre raporlama döneminden sonra bir müşterinin iflas etmesi, genellikle raporlama dönemi sonunda alacağın değer düşüklüğüne uğradığını gösteren düzeltme gerektiren bir olaydır.
+- TMS 10'a göre raporlama döneminden sonra bir müşterinin iflası hiçbir durumda düzeltme gerektirmez.
+
+@konu Hasılat ve kiralamalar (TFRS 15, TFRS 16)
+@ref TFRS 15; TFRS 16
++ TFRS 15'e göre hasılat beş adımda muhasebeleştirilir: sözleşmenin belirlenmesi, edim yükümlülüklerinin belirlenmesi, işlem bedelinin belirlenmesi, işlem bedelinin edim yükümlülüklerine dağıtılması ve edim yükümlülükleri yerine getirildikçe hasılatın kaydedilmesi.
+- TFRS 15'e göre hasılat, müşteriden nakit tahsil edildiği anda muhasebeleştirilir.
+
++ TFRS 15'e göre hasılat, malın veya hizmetin kontrolü müşteriye devredildiğinde ya da devredildikçe muhasebeleştirilir.
+- TFRS 15'e göre hasılat, sözleşmenin imzalandığı tarihte tamamen muhasebeleştirilir.
+
++ TFRS 16'ya göre kiracı, kiralamanın başlangıcında kullanım hakkı varlığı ve kira yükümlülüğü muhasebeleştirir.
+- TFRS 16'ya göre kiracı tüm kiralamaları faaliyet kiralaması olarak doğrudan gider yazar.
+
++ TFRS 16'ya göre kiracı, kısa vadeli kiralamalar ile dayanak varlığı düşük değerli olan kiralamalarda kullanım hakkı varlığı muhasebeleştirmeyebilir.
+- TFRS 16'ya göre düşük değerli varlık kiralamalarında da kullanım hakkı varlığı muhasebeleştirilmesi zorunludur.
+
+@konu Kavramsal çerçeve
+@ref Finansal Raporlamaya İlişkin Kavramsal Çerçeve
++ Kavramsal Çerçeve'ye göre temel niteliksel özellikler ihtiyaca uygunluk ve gerçeğe uygun sunumdur.
+- Kavramsal Çerçeve'ye göre temel niteliksel özellikler karşılaştırılabilirlik ve anlaşılabilirliktir.
+
++ Karşılaştırılabilirlik, doğrulanabilirlik, zamanında sunum ve anlaşılabilirlik destekleyici niteliksel özelliklerdir.
+- Gerçeğe uygun sunum, destekleyici niteliksel özelliklerden biridir.
+
++ Kavramsal Çerçeve'ye göre finansal tablolar, işletmenin sürekliliği varsayımına göre hazırlanır.
+- Kavramsal Çerçeve'ye göre finansal tablolar, işletmenin tasfiye edileceği varsayımına göre hazırlanır.
+
+@konu Finansal tabloların sunuluşu (TMS 1)
+@ref TMS 1
+#sayi
+? Aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> TMS 1'e göre bir varlığın dönen varlık olarak sınıflandırılabilmesi için raporlama döneminden sonraki …… ay içinde gerçekleşmesi beklenir.
+= on iki
+~ altı | yirmi dört | on sekiz | üç
+
+@konu Hasılat ve kiralamalar (TFRS 15, TFRS 16)
+@ref TFRS 16
+#sayi
+? Aşağıdaki cümlede boş bırakılan yere hangisi gelmelidir?
+> TFRS 16'ya göre kiralama süresi …… ay veya daha kısa olan ve satın alma opsiyonu içermeyen kiralamalar kısa vadeli kiralama sayılır.
+= on iki
+~ altı | yirmi dört | otuz altı | üç

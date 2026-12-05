@@ -1,0 +1,199 @@
+@ KVK | Mükellefiyet | Kurumlar vergisi mükellefiyetine
++ Sermaye şirketleri, kooperatifler, iktisadi kamu kuruluşları, dernek veya vakıflara ait iktisadi işletmeler ve iş ortaklıkları kurumlar vergisi mükellefidir.
++ Kanuni merkezi veya iş merkezinden biri Türkiye'de bulunan kurumlar tam mükelleftir.
++ Tam mükellef kurumlar, Türkiye içinde ve dışında elde ettikleri kazançların tamamı üzerinden vergilendirilir.
++ Kanuni merkezi ve iş merkezinin her ikisi de Türkiye'de bulunmayan kurumlar dar mükelleftir.
++ Kanuni merkez, kuruluş kanunlarında, tüzüklerinde, ana statülerinde veya şirket sözleşmelerinde gösterilen merkezdir.
++ İş merkezi, iş bakımından işlemlerin fiilen toplandığı ve yönetildiği merkezdir.
++ Faaliyet konuları ve nitelikleri bakımından Türk sermaye şirketlerine benzeyen yabancı kurumlar sermaye şirketi sayılır.
++ İktisadi işletmenin tüzel kişiliğinin ve bağımsız muhasebesinin bulunmaması kurumlar vergisi mükellefiyetini etkilemez.
++ İş ortaklıklarında kurumlar vergisi mükellefiyeti, ortaklığın kendisi adına tesis edilir.
++ Kurumlar vergisinden muafiyet, muaf kurumun KVK 15 ve 30. maddelerdeki vergi kesintisi yapma yükümlülüğünü ortadan kaldırmaz.
+- Dar mükellef kurumlar, Türkiye içinde ve dışında elde ettikleri kazançların tamamı üzerinden vergilendirilir. => Dar mükellefler yalnızca Türkiye'de elde ettikleri kazançlar üzerinden vergilendirilir.
+- Tam mükellefiyet için kanuni merkezin ve iş merkezinin birlikte Türkiye'de bulunması şarttır. => Bunlardan birinin Türkiye'de bulunması tam mükellefiyet için yeterlidir.
+- Kollektif şirketler kurumlar vergisi mükellefidir. => Kollektif şirket şahıs şirketidir; ortakları gelir vergisi mükellefidir.
+- Adi ortaklıklar kurumlar vergisi mükellefidir. => Adi ortaklıklar KV mükellefi değildir; ortaklar paylarına düşen kazanç için ayrı ayrı gelir vergisi mükellefidir.
+- Dernek ve vakıfların kendileri kurumlar vergisi mükellefidir. => Mükellef olan, dernek ve vakıfların kendileri değil, onlara ait iktisadi işletmelerdir.
+- Kurumlar vergisinden muaf olan bir kurum, muafiyet nedeniyle vergi kesintisi yapma yükümlülüğünden de kurtulur. => Muafiyet, KVK 15 ve 30. maddelerdeki vergi kesintisi yükümlülüğünü ortadan kaldırmaz.
+- İş ortaklığında kurumlar vergisi mükellefiyeti, ortaklığı oluşturan kurumlar adına ayrı ayrı tesis edilir. => İş ortaklığının kendisi kurumlar vergisi mükellefidir.
+
+# Aşağıdakilerden hangisi kurumlar vergisi mükellefi değildir?
+#R Aşağıdakilerden hangisi kurumlar vergisi mükellefidir?
+* Anonim şirket
+* Limited şirket
+* Sermayesi paylara bölünmüş komandit şirket
+* Kooperatif
+* İş ortaklığı
+* Bir derneğe ait iktisadi işletme
+* İktisadi kamu kuruluşu
+x Kollektif şirket => Kollektif şirket bir şahıs şirketidir; ortakları gelir vergisi mükellefidir.
+x Adi komandit şirket => Adi komandit şirket şahıs şirketidir; kurumlar vergisi mükellefi değildir.
+x Adi ortaklık => Adi ortaklığın tüzel kişiliği yoktur; ortaklar gelir vergisi mükellefidir.
+x Bir vakfın kendisi => Mükellef olan, vakfın kendisi değil vakfa ait iktisadi işletmedir.
+
+@ KVK | İştirak kazancı istisnası | Kurumlar Vergisi Kanunu'ndaki iştirak kazancı istisnalarına
++ Tam mükellef bir kurumun sermayesine katılımdan elde edilen kâr payları, iştirak oranı ve elde tutma süresi şartı aranmaksızın istisnadır.
++ Tam mükellef girişim sermayesi yatırım fonlarının katılma paylarından elde edilen kâr payları yurt içi iştirak kazancı istisnası kapsamındadır.
++ Yatırım fonlarının katılma payları ile yatırım ortaklıklarının hisse senetlerinden elde edilen kâr payları kural olarak yurt içi iştirak kazancı istisnası dışındadır.
++ Yurt dışı iştirak kazancı istisnası için yurt dışı iştirakin anonim veya limited şirket niteliğinde olması gerekir.
++ Yurt dışı iştirak kazancı istisnası için iştirakin ödenmiş sermayesine en az %10 oranında iştirak edilmiş olması gerekir.
++ Yurt dışı iştirak kazancı istisnası için iştirak payının, kâr payının elde edildiği tarih itibarıyla kesintisiz en az 1 yıl süreyle elde tutulması gerekir.
++ Yurt dışı iştirak kazancının, elde edildiği ülkede en az %15 oranında gelir ve kurumlar vergisi benzeri vergi yükü taşıması gerekir.
++ Yurt dışı iştirak kazancı istisnası için kâr payının, kâr payının elde edildiği dönemin beyanname verme süresine kadar Türkiye'ye transfer edilmesi gerekir.
++ Yurt içi iştirak kazançları, asgari kurumlar vergisi matrahının tespitinde indirim olarak dikkate alınabilir.
+- Yurt içi iştirak kazancı istisnasından yararlanmak için iştirak payının en az 1 yıl elde tutulması gerekir. => Yurt içi iştirak kazancı istisnasında elde tutma süresi şartı yoktur.
+- Yurt içi iştirak kazancı istisnası için iştirak payının sermayenin en az %10'u olması gerekir. => Yurt içi istisnada iştirak oranı şartı yoktur.
+- Yurt dışı iştirak kazancı istisnasında iştirak payının en az 2 yıl elde tutulması gerekir. => Süre şartı kesintisiz en az 1 yıldır.
+- Yurt dışı iştirak kazancı istisnasında iştirak oranının en az %5 olması yeterlidir. => İştirak oranı en az %10 olmalıdır.
+- Yurt dışı iştirak kazancı istisnası için kâr payının Türkiye'ye transfer edilmesi şart değildir. => Kâr payı beyanname verme süresine kadar Türkiye'ye transfer edilmelidir.
+- Yurt dışı iştirak kazancı istisnası için iştirakin şirket türü önemli değildir; şahıs şirketinden alınan kâr payları da istisnadır. => Yurt dışı iştirak anonim veya limited şirket niteliğinde olmalıdır.
+- Yatırım fonlarının katılma paylarından elde edilen kâr payları yurt içi iştirak kazancı istisnasından yararlanır. => Kural olarak istisna dışındadır; girişim sermayesi yatırım fonları hariçtir.
+- Yurt dışı iştirak kazancı istisnasında vergi yükü şartı aranmaz. => İştirak kazancı en az %15 oranında vergi yükü taşımalıdır.
+
+@ KVK | Taşınmaz ve iştirak hissesi satış kazancı | KVK 5/1-e kapsamındaki taşınmaz ve iştirak hissesi satış kazancı istisnasına
++ Kurumların aktifinde en az 2 tam yıl bulunan iştirak hisselerinin satışından doğan kazançların %75'i kurumlar vergisinden istisnadır.
++ 15.07.2023 tarihinden önce iktisap edilen taşınmazların satışından doğan kazançlarda istisna oranı %25'tir.
++ 15.07.2023 ve sonrasında iktisap edilen taşınmazların satışından doğan kazançlara bu istisna uygulanmaz.
++ İstisna edilen kazanç kısmı, satışın yapıldığı yılı izleyen 5. yılın sonuna kadar pasifte özel bir fon hesabında tutulmalıdır.
++ Satış bedelinin, satışın yapıldığı yılı izleyen ikinci takvim yılının sonuna kadar tahsil edilmesi gerekir.
++ Fon hesabındaki tutar sermaye artırımı dışında başka bir hesaba nakledilir veya işletmeden çekilirse, zamanında tahakkuk ettirilmeyen vergiler ziyaa uğramış sayılır.
++ Taşınmaz ve iştirak hissesi ticaretiyle uğraşan kurumların bu amaçla elde bulundurdukları değerlerin satışından doğan kazançlar istisna kapsamında değildir.
++ Satış bedelinin süresinde tahsil edilmeyen kısmına isabet eden istisna nedeniyle zamanında tahakkuk ettirilmeyen vergiler ziyaa uğramış sayılır.
+- İştirak hissesi satış kazancının %50'si istisnadır. => İştirak hissesi satış kazancının %75'i istisnadır.
+- İştirak hisselerinin 1 yıl aktifte kalması istisnadan yararlanmak için yeterlidir. => Hisselerin en az 2 tam yıl (730 gün) aktifte bulunması gerekir.
+- 2024 yılında satın alınıp 2026 yılında satılan taşınmazın satış kazancının %25'i istisnadır. => 15.07.2023 ve sonrasında iktisap edilen taşınmazlarda istisna uygulanmaz.
+- İstisna edilen kazanç, satışın yapıldığı yılı izleyen 3. yılın sonuna kadar fon hesabında tutulmalıdır. => Fon hesabında tutma süresi, satış yılını izleyen 5. yılın sonuna kadardır.
+- Satış bedeli en geç satışın yapıldığı hesap döneminin sonuna kadar tahsil edilmelidir. => Satış bedeli, satış yılını izleyen ikinci takvim yılı sonuna kadar tahsil edilmelidir.
+- Taşınmaz ticaretiyle uğraşan kurumlar da ticari amaçla elde tuttukları taşınmazların satış kazancında istisnadan yararlanır. => Bu kurumların ticari amaçla elde tuttukları değerler istisna kapsamında değildir.
+- 15.07.2023'ten önce iktisap edilen taşınmazların satış kazancında istisna oranı %75'tir. => Bu taşınmazlarda istisna oranı %25'tir.
+
+@ KVK | Diğer istisnalar | Kurumlar Vergisi Kanunu'ndaki diğer istisnalara
++ Anonim şirketlerin kuruluşlarında veya sermaye artırımlarında çıkardıkları hisse senetlerinin itibari değerinden fazla bedelle elden çıkarılmasından sağlanan emisyon primi kazancının tamamı istisnadır.
++ Yurt dışındaki iş yeri veya daimi temsilciler aracılığıyla elde edilen kurum kazançlarının istisnası için kazancın en az %15 oranında vergi yükü taşıması gerekir.
++ Yurt dışı şube kazancı istisnası için kazancın beyanname verme süresine kadar Türkiye'ye transfer edilmesi gerekir.
++ Yurt dışında yapılan inşaat, onarım, montaj işleri ile teknik hizmetlerden sağlanıp Türkiye'de genel sonuç hesaplarına intikal ettirilen kazançlar istisnadır.
++ Kooperatiflerin ortakları için yaptıkları işlemlerden doğan risturnlar, şartları sağlanırsa kurumlar vergisinden istisnadır.
++ Bankalara borçlu kurumların borçlarına karşılık taşınmaz ve iştirak hisselerini bankalara devrinden doğan kazançlar şartlarıyla istisnadır.
++ Yurt dışı inşaat, onarım, montaj ve teknik hizmet kazançları asgari kurumlar vergisi matrahından indirilemez.
+- Emisyon primi kazancının %75'i istisnadır. => Emisyon primi kazancının tamamı istisnadır.
+- Yurt dışı şube kazancı istisnasında vergi yükü şartı aranmaz. => Şube kazancının en az %15 oranında vergi yükü taşıması gerekir.
+- Yurt dışı inşaat, onarım, montaj ve teknik hizmet kazançlarının istisna olması için kazancın Türkiye'ye transfer edilmesi şarttır. => Bu kazançlarda Türkiye'de genel sonuç hesaplarına intikal ettirilmesi yeterlidir.
+- Yurt dışı inşaat, onarım ve montaj kazançları asgari kurumlar vergisi hesabında matrahtan indirilebilir. => Bu istisna asgari kurumlar vergisi matrahından indirilemez.
+
+@ KVK | Kanunen kabul edilmeyen giderler | Kurumlar vergisinde kanunen kabul edilmeyen giderlere
++ Her türlü para cezaları, vergi cezaları ile gecikme zammı ve gecikme faizleri kanunen kabul edilmeyen giderdir.
++ Ödenen kurumlar vergisi ve geçici vergi kanunen kabul edilmeyen giderdir.
++ Örtülü sermaye üzerinden ödenen veya hesaplanan faiz, kur farkı ve benzeri giderler kanunen kabul edilmeyen giderdir.
++ Transfer fiyatlandırması yoluyla örtülü olarak dağıtılan kazançlar kanunen kabul edilmeyen giderdir.
++ Öz sermaye üzerinden ödenen veya hesaplanan faizler kanunen kabul edilmeyen giderdir.
++ Finansman gider kısıtlamasında, yabancı kaynakların öz kaynakları aşan kısmına isabet eden finansman giderlerinin %10'u kanunen kabul edilmeyen giderdir.
++ Finansman gider kısıtlaması kredi kuruluşları, finansal kuruluşlar, finansal kiralama, faktoring ve finansman şirketlerine uygulanmaz.
++ İşle ilgili olmak şartıyla sözleşme veya ilam gereğince ödenen zarar, ziyan ve tazminatlar gider yazılabilir.
+- İşle ilgili olarak sözleşme gereği ödenen tazminatlar kanunen kabul edilmeyen giderdir. => İşle ilgili olmak şartıyla sözleşme veya ilam gereği ödenen tazminatlar gider yazılabilir.
+- Gecikme zammı ve gecikme faizi, işle ilgili olduğu için gider yazılabilir. => Gecikme zammı ve gecikme faizi kanunen kabul edilmeyen giderdir.
+- Örtülü sermaye tespit edilse bile bu borçlar üzerinden hesaplanan faizler gider yazılabilir. => Örtülü sermaye faizleri kanunen kabul edilmeyen giderdir.
+- Finansman gider kısıtlaması bankalar dahil tüm kurumlara uygulanır. => Kredi kuruluşları, finansal kuruluşlar, finansal kiralama, faktoring ve finansman şirketleri kapsam dışıdır.
+- Finansman gider kısıtlamasında, yabancı kaynakların tamamına isabet eden finansman giderlerinin %10'u gider yazılamaz. => Kısıtlama yalnızca yabancı kaynakların öz kaynakları aşan kısmına isabet eden giderlerin %10'udur.
+- Ödenen geçici vergiler, kurumlar vergisinden mahsup edilmeden önce gider olarak indirilebilir. => Kurumlar vergisi ve geçici vergi kanunen kabul edilmeyen giderdir.
+
+# Aşağıdakilerden hangisi kurumlar vergisinde kanunen kabul edilmeyen giderlerden biri değildir?
+#R Aşağıdakilerden hangisi kurumlar vergisinde kanunen kabul edilmeyen giderlerden biridir?
+* Vergi ziyaı cezası
+* Gecikme zammı
+* Ödenen kurumlar vergisi
+* Örtülü sermaye üzerinden ödenen faiz
+* Öz sermaye üzerinden hesaplanan faiz
+* Transfer fiyatlandırması yoluyla örtülü dağıtılan kazanç
+* Trafik para cezası
+x İşle ilgili olarak sözleşme gereği ödenen tazminat => İşle ilgili sözleşme veya ilam gereği ödenen tazminatlar gider yazılabilir.
+x Çalışanlara ödenen ücretler => Personel ücretleri indirilebilir giderdir.
+x İşletmeye ait iktisadi kıymetlerin amortismanı => Amortismanlar indirilebilir giderdir.
+x İşyeri kira gideri => İşle ilgili kira gideri indirilebilir.
+x İşle ilgili seyahat ve konaklama giderleri => İşin genel gidişiyle orantılı seyahat giderleri indirilebilir.
+
+@ KVK | Zarar mahsubu, indirimler ve asgari kurumlar vergisi | Kurumlar vergisinde zarar mahsubu, indirimler ve asgari kurumlar vergisine
++ Mali zararlar, beş yıldan fazla nakledilmemek şartıyla izleyen dönemlerin kurum kazancından indirilebilir.
++ Genel ve özel bütçeli kamu idarelerine, belediyelere, köylere, kamu yararına çalışan derneklere ve vergi muafiyeti tanınan vakıflara yapılan bağış ve yardımlar kurum kazancının %5'ine kadar indirilebilir.
++ Kamu idareleri, il özel idareleri, belediyeler ve köylere bağışlanan okul, sağlık tesisi ve öğrenci yurdu harcamalarının tamamı indirilebilir.
++ Amatör spor dallarına yapılan sponsorluk harcamalarının tamamı, profesyonel spor dallarına yapılanların %50'si indirilebilir.
++ Bağış, yardım ve sponsorluk indirimleri, beyan edilen kurum kazancıyla sınırlıdır; kazanç yoksa indirim yapılamaz.
++ Asgari kurumlar vergisi, indirim ve istisnalar düşülmeden önceki kurum kazancının %10'u oranında hesaplanır.
++ Asgari kurumlar vergisi geçici vergi dönemlerinde uygulanmaz.
++ Yeni kurulan kurumlara, kuruluşun yapıldığı hesap dönemi dahil üç hesap dönemi boyunca asgari kurumlar vergisi uygulanmaz.
+- Mali zararlar, süre sınırı olmaksızın izleyen yıllara devredilebilir. => Mali zararlar en fazla 5 yıl nakledilebilir.
+- Genel bağış ve yardımların indirimi kurum kazancının %10'u ile sınırlıdır. => Sınır kurum kazancının %5'idir.
+- Profesyonel spor dallarına yapılan sponsorluk harcamalarının tamamı indirilebilir. => Profesyonel spor dallarında harcamaların %50'si indirilebilir.
+- Asgari kurumlar vergisi oranı %15'tir. => Asgari kurumlar vergisi oranı %10'dur.
+- Asgari kurumlar vergisi geçici vergi dönemlerinde de dikkate alınır. => Asgari kurumlar vergisi geçici vergide uygulanmaz.
+- Yurt içi iştirak kazançları asgari kurumlar vergisi hesabında matrahtan indirilemez. => Yurt içi iştirak kazançları asgari kurumlar vergisi matrahından indirilebilir.
+- Kurum zararla kapansa bile bağış ve yardımlar indirilerek zarar artırılabilir. => Bağış ve yardım indirimi beyan edilen kazançla sınırlıdır.
+
+@ KVK | Örtülü sermaye ve transfer fiyatlandırması | Örtülü sermaye ve transfer fiyatlandırması yoluyla örtülü kazanç dağıtımına
++ Ortaklardan veya ortaklarla ilişkili kişilerden temin edilen borçların, hesap dönemi içinde herhangi bir tarihte dönem başı öz sermayenin üç katını aşan kısmı örtülü sermaye sayılır.
++ Örtülü sermaye hesabında ilişkili kişi niteliğindeki banka veya finans kurumlarından temin edilen borçların yarısı dikkate alınır.
++ Örtülü sermaye üzerinden ödenen faizler, hesap döneminin son günü itibarıyla tam mükellefler için dağıtılmış kâr payı sayılır.
++ İlişkili kişilerle emsallere uygunluk ilkesine aykırı fiyatla mal veya hizmet alım-satımı yapılması halinde kazanç, transfer fiyatlandırması yoluyla örtülü olarak dağıtılmış sayılır.
++ Ortağın eşi, ortağın ve eşinin üstsoy ve altsoyu ile üçüncü dereceye kadar (bu derece dahil) kan ve kayın hısımları ilişkili kişi sayılır.
++ İlişkili kişi tanımında, doğrudan veya dolaylı olarak en az %10 oranında sermaye, oy veya kâr payı hakkına sahip olunması ölçüt alınır.
+- Örtülü sermaye sınırı, kurumun dönem sonu öz sermayesinin üç katıdır. => Sınır, dönem başı öz sermayenin üç katıdır.
+- Örtülü sermaye sınırı, dönem başı öz sermayenin iki katıdır. => Sınır, dönem başı öz sermayenin üç katıdır.
+- İlişkili bir bankadan temin edilen borçların tamamı örtülü sermaye hesabında dikkate alınır. => İlişkili banka borçlarının yarısı dikkate alınır.
+- Örtülü sermaye üzerinden ödenen faizler kâr payı sayılmaz. => Bu faizler dağıtılmış kâr payı (dar mükellefte ana merkeze aktarılan tutar) sayılır.
+- İlişkili kişi tanımında sermayeye en az %25 oranında sahip olunması aranır. => Ölçüt en az %10'dur.
+- Ortağın ikinci dereceden sonraki kan hısımları ilişkili kişi sayılmaz. => Üçüncü dereceye kadar (dahil) kan ve kayın hısımları ilişkili kişidir.
+
+@ KVK | Tasfiye, birleşme, devir ve bölünme | Kurumlarda tasfiye, birleşme, devir ve bölünmeye
++ Tasfiye dönemi bir takvim yılından fazla sürerse her takvim yılı için ayrı tasfiye kârı tespit edilerek beyan edilir.
++ Birleşme, devir ve bölünmede beyanname, işlemin ticaret siciline tescil edildiği tarihten itibaren 30 gün içinde verilir.
++ Devir ve birleşmede devralan kurum, devrolunan kurumun vergi borçlarını ödemeyi ve diğer ödevlerini yerine getirmeyi taahhüt eder.
++ Devralınan kurumun zararları, devir tarihindeki öz sermayesini aşmamak şartıyla devralan kurum kazancından indirilebilir.
++ Devralınan kurum zararlarının indirilebilmesi için son 5 yıla ait beyannamelerin kanuni süresinde verilmiş olması gerekir.
++ Devralınan kurum zararlarının indirilebilmesi için devralınan kurumun faaliyetine en az 5 yıl devam edilmesi gerekir.
++ Kısmi bölünmede bölünen kurumun tüzel kişiliği devam eder.
++ Tam bölünmede bölünen kurum tasfiyesiz olarak infisah eder.
+- Birleşme ve devirde beyanname, tescilden itibaren 15 gün içinde verilir. => Beyanname tescilden itibaren 30 gün içinde verilir.
+- Tam bölünmede bölünen kurumun tüzel kişiliği devam eder. => Tam bölünmede kurum tasfiyesiz infisah eder; tüzel kişilik kısmi bölünmede devam eder.
+- Devralınan kurum zararları, devralınan kurumun öz sermayesiyle sınırlı olmaksızın indirilebilir. => Zarar, devir tarihindeki öz sermaye ile sınırlıdır.
+- Devralınan kurumun faaliyetine 2 yıl devam edilmesi, zararın devralan kurumca indirilmesi için yeterlidir. => Faaliyete en az 5 yıl devam edilmesi gerekir.
+- Tasfiye dönemi birden fazla takvim yılı sürse bile tüm dönem için tek tasfiye kârı tespit edilir. => Her takvim yılı için ayrı tasfiye kârı tespit edilir.
+
+@ KVK | Oran, beyan, geçici vergi ve stopaj | Kurumlar vergisinin oranı, beyanı, geçici vergi ve kâr payı stopajına
++ Kurumlar vergisi genel oranı %25'tir.
++ Bankalar, finansal kiralama, faktoring ve finansman şirketleri, sigorta ve reasürans şirketleri ile emeklilik şirketlerinde kurumlar vergisi oranı %30'dur.
++ Kurumlar vergisi beyannamesi, hesap döneminin kapandığı ayı izleyen dördüncü ayın 1'inden 25'ine kadar verilir ve aynı ayın sonuna kadar ödenir.
++ Geçici vergi, üçer aylık dönemler itibarıyla hesaplanır ve dönemi izleyen ikinci ayın 17'si akşamına kadar beyan edilip ödenir.
++ Yılın son geçici vergi dönemi (Ekim-Aralık) için geçici vergi beyannamesi verilmez.
++ Tam mükellef kurumların tam mükellef gerçek kişi ortaklarına dağıttıkları kâr payları üzerinden %15 oranında stopaj yapılır.
++ Tam mükellef kurumların tam mükellef kurumlara dağıttıkları kâr payları üzerinden stopaj yapılmaz.
++ Kârın sermayeye eklenmesi kâr dağıtımı sayılmaz.
++ İhracat yapan kurumların ihracattan elde ettikleri kazançlara kurumlar vergisi 5 puan indirimli uygulanır (2026 için %20).
++ Kurumlar vergisi beyannamesi, kurumun kanuni veya iş merkezinin bulunduğu yerin vergi dairesine verilir.
+- Kurumlar vergisi genel oranı %20'dir. => Genel oran %25'tir.
+- Bankalarda kurumlar vergisi oranı %25'tir. => Bankalar ve diğer finans kuruluşlarında oran %30'dur.
+- Kurumlar vergisi beyannamesi hesap döneminin kapandığı ayı izleyen üçüncü ayın 25'ine kadar verilir. => Beyanname dördüncü ayın 1-25'i arasında verilir.
+- Geçici vergi dönemi izleyen ikinci ayın 26'sına kadar ödenir. => Geçici vergi dönemi izleyen ikinci ayın 17'sine kadar beyan edilip ödenir.
+- Ekim-Aralık dönemi için de geçici vergi beyannamesi verilir. => Son dönem için geçici vergi beyannamesi verilmez.
+- Tam mükellef kurumların gerçek kişi ortaklarına dağıttıkları kâr paylarında stopaj oranı %10'dur. => Kâr payı stopajı oranı %15'tir.
+- Kârın sermayeye eklenmesi kâr dağıtımı sayılır ve %15 stopaja tabidir. => Kârın sermayeye eklenmesi kâr dağıtımı sayılmaz.
+- Tam mükellef kurumların tam mükellef kurum ortaklarına dağıttıkları kâr payları %15 stopaja tabidir. => Kurum ortaklara yapılan dağıtımlarda stopaj yapılmaz.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
