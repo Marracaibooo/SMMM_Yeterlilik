@@ -7,7 +7,7 @@ workflows:
     instance_type: mac_mini_m2
     max_build_duration: 60
     integrations:
-      app_store_connect: SMMM ASC # Codemagic > Team settings > Integrations'ta API anahtarına verdiğiniz ad
+      app_store_connect: SMMM Yeterlilik # Codemagic > Team settings > Integrations'ta API anahtarına verdiğiniz ad
     environment:
       ios_signing:
         distribution_type: app_store
